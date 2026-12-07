@@ -94,6 +94,12 @@ EDITIONS = {
     "VU": ("vu_customs_tariff_hs2022_v4", "dot8"),
 }
 REGISTRY = {r["id"]: r for r in json.loads((ROOT / "data/official-tariff-sources.json").read_bytes())}
+OFFICIAL_COPIES = {
+    "eac_cet_june_2025_rra": (
+        "https://www.eac.int/documents?controller=download&file=45388100-f05b-4615-b2f8-dc9abfe2e9b7"
+        "&name=CET+2022+VERSION+updated+June+2025.pdf&task=download.file"
+    ),
+}
 
 
 def observations(source, ledger, now):
@@ -142,6 +148,7 @@ def index_publication(db, feed, ledger, originals=None):
     require(feed.startswith("PUB-") and feed[4:] in EDITIONS, "unknown tariff edition")
     source_id, profile = EDITIONS[feed[4:]]
     source = REGISTRY[source_id]
+    retrieved_url = source["url"]
     ledger = ledger if ledger is not None else json.loads(download(WATCH, 10 * 1024 * 1024))
     now = datetime.now(timezone.utc)
     docs = None
@@ -157,7 +164,13 @@ def index_publication(db, feed, ledger, originals=None):
         if docs is not None:
             rows = read_group(docs, profile, originals)
         else:
-            raw = read_original(source, file_hash, originals)
+            try:
+                raw = read_original(source, file_hash, originals)
+            except OSError:
+                if originals or source_id not in OFFICIAL_COPIES:
+                    raise
+                retrieved_url = OFFICIAL_COPIES[source_id]
+                raw = read_original({**source, "url": retrieved_url}, file_hash, None)
             if profile == "eu":
                 from .national import eu_lines
 
@@ -172,7 +185,7 @@ def index_publication(db, feed, ledger, originals=None):
             require(current and current[0] == file_hash, "publication changed during refresh")
             count = confirm_cached_lines(db, feed, stamp)
         else:
-            count = install_lines(db, feed, "@", source["url"], file_hash, rows, stamp)
+            count = install_lines(db, feed, "@", retrieved_url, file_hash, rows, stamp)
         db.execute("DELETE FROM publication_members WHERE feed=?", (feed,))
         db.executemany(
             "INSERT INTO publication_members VALUES(?,?,?)", [(feed, c, t) for c, t in members.items()]
