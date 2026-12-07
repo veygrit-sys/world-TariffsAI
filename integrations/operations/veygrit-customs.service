@@ -1,0 +1,19 @@
+[Unit]
+Description=Veygrit merchant customs monitoring and order review
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/world-TariffsAI
+EnvironmentFile=%h/.config/veygrit-customs/merchant.env
+StateDirectory=veygrit-customs
+StateDirectoryMode=0700
+UMask=0077
+ExecStart=%h/world-TariffsAI/.venv/bin/python -m operations.cli --db %h/.local/state/veygrit-customs/merchant.sqlite --merchant ${VEYGRIT_MERCHANT} loop --passes 0 --interval 21600 --output %h/.local/state/veygrit-customs/current.json
+Restart=on-failure
+RestartSec=60
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target

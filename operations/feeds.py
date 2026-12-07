@@ -237,6 +237,14 @@ def acquire(db, feed, ledger):
                 for c, entries in buckets.items()
             ]
             return install_lines(db, feed, dest, snap["sourceUrl"], snap["sha256"], rows, stamp)
+        if feed == "UN-HS2022":
+            from .international import refresh_hs
+
+            return refresh_hs(db)
+        if feed.startswith("PUB-"):
+            from .publications import index_publication
+
+            return index_publication(db, feed, ledger)
         if feed in ("JP-TARIFF", "CN-TARIFF", "GB-NOMENCLATURE", "EU-CN") or re.fullmatch(r"JP-\d{2}", feed):
             from .national import refresh_national
 

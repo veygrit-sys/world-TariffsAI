@@ -195,6 +195,11 @@
           <select id="coverage-country"></select
         ></label>
         <p id="coverage-detail" aria-live="polite"></p>
+        <details id="official-sources">
+          <summary>公式資料・取得履歴</summary>
+          <p id="source-status" role="status"></p>
+          <ul id="source-links"></ul>
+        </details>
       </section>
       <div class="layout">
         <nav id="stages" aria-label="業務を選択"></nav>
@@ -231,6 +236,15 @@
       <section class="wide">
         <h2>公表税番の検索</h2>
         <form id="lookup" class="tools">
+          <label
+            >検索する資料
+            <select id="catalog-scope">
+              <option value="destination">仕向地の公表品目表</option>
+              <option value="international">
+                国連のHS 2022共通6桁（英語）
+              </option>
+            </select>
+          </label>
           <label
             >仕向地
             <input

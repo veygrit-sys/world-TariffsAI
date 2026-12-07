@@ -35,11 +35,22 @@ def parse(argv):
     sub.add_argument("--revision", type=int, default=1)
     sub = cmd("refresh", "feeds")
     sub.add_argument("--observations")
+    sub = cmd("shopify-snapshot", "file")
+    sub.add_argument("--shop", required=True)
+    cmd("source-review", "order", "fingerprint", "evidence")
+    cmd("source-ack", "notice")
+    cmd("sources", "country")
+    cmd("index-audit")
+    sub = cmd("indexes")
+    sub.add_argument("--editions", default="all")
+    sub.add_argument("--observations")
+    sub.add_argument("--originals", help="directory of watcher-verified registered original files")
     sub = cmd("watch")
     sub.add_argument("--observations")
     sub = cmd("search", "country")
     sub.add_argument("--code", default="")
     sub.add_argument("--words", default="")
+    sub.add_argument("--scope", choices=("destination", "international"), default="destination")
     sub.add_argument("--offset", type=int, default=0)
     sub = cmd("ocr", "file", "id", "kind")
     sub.add_argument("--languages", default="eng")
@@ -49,7 +60,9 @@ def parse(argv):
     sub.add_argument("--date")
     sub = cmd("loop")
     sub.add_argument("--input")
-    sub.add_argument("--feeds", default="US-HTS,JP-TARIFF,CN-TARIFF,EU-CN,GB-NOMENCLATURE,US-CSL")
+    sub.add_argument(
+        "--feeds", default="US-HTS,JP-TARIFF,CN-TARIFF,EU-CN,GB-NOMENCLATURE,US-CSL,UN-HS2022,@published"
+    )
     sub.add_argument("--observations")
     sub.add_argument("--comtrade", action="append", default=[], metavar="YEAR,REPORTER,PARTNER,HS,FLOW")
     sub.add_argument("--interval", type=int, default=21600)
@@ -115,7 +128,15 @@ def run_loop(db, args):
             errors["observations"] = type(e).__name__
             with transaction(db):
                 db.execute("UPDATE observations SET state='incomplete'")
-        for feed in dict.fromkeys(filter(None, args.feeds.split(","))):
+        from .publications import EDITIONS
+
+        requested = [
+            name
+            for part in args.feeds.split(",")
+            for name in (["PUB-" + key for key in EDITIONS] if part == "@published" else [part])
+            if name
+        ]
+        for feed in dict.fromkeys(requested):
             try:
                 refresh(db, feed, ledger)
             except Exception as e:
@@ -162,9 +183,44 @@ def execute(db, args):
     if c == "refresh":
         ledger = read_watch(args.observations) if args.observations else None
         return {feed: refresh(db, feed, ledger) for feed in args.feeds.split(",")}
+    if c == "shopify-snapshot":
+        from .intake import shopify_snapshot
+
+        return shopify_snapshot(db, read(args.file), args.shop)
+    if c == "sources":
+        from .source_directory import source_directory
+
+        return source_directory(db, args.country)
+    if c == "index-audit":
+        from .index_audit import audit
+
+        return audit(db)
+    if c == "source-review":
+        from .holds import review_source
+
+        return review_source(db, args.order, args.fingerprint, read(args.evidence))
+    if c == "source-ack":
+        from .holds import acknowledge
+        from .store import utc
+
+        return acknowledge(db, args.notice, utc())
+    if c == "indexes":
+        from .publications import EDITIONS, index_batch
+
+        return index_batch(
+            db,
+            EDITIONS if args.editions == "all" else args.editions.split(","),
+            read_watch(args.observations),
+            args.originals,
+        )
     if c == "watch":
         return {"countries": sync_watch(db, read_watch(args.observations))}
     if c == "search":
+        if args.scope == "international":
+            from .international import search_hs
+
+            rows, total = search_hs(db, args.country, args.code, args.words, 50, args.offset)
+            return {"scope": "international_hs6", "total": total, "offset": args.offset, "rows": rows}
         rows, total = search(db, args.country, args.code, args.words, 50, args.offset)
         for r in rows:
             r["published"] = json.loads(r["published"])
@@ -258,6 +314,9 @@ def main(argv=None):
         if args.command == "loop":
             return run_loop(db, args)
         result = execute(db, args)
+        if args.command == "indexes" and any("error" in item for item in result.values()):
+            print(json.dumps(result, ensure_ascii=False, indent=2))
+            return 2
         if result is not None:
             print(json.dumps(result, ensure_ascii=False, indent=2))
     finally:

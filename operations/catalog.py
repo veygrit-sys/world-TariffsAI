@@ -13,6 +13,8 @@ def search(db, destination, hint="", words="", limit=50, offset=0):
     where, args = (
         (["country IN (?,?)"], [destination, "EU"]) if destination in EU else (["country=?"], [destination])
     )
+    where[0] = "(" + where[0] + " OR feed IN (SELECT feed FROM publication_members WHERE country=?))"
+    args.append(destination)
     if hint:
         code(hint)
         where.append("code LIKE ?")
@@ -22,19 +24,47 @@ def search(db, destination, hint="", words="", limit=50, offset=0):
         if not terms:
             return [], 0
         for word in terms:
-            where.append("lower(description) LIKE ?")
-            args.append("%" + word + "%")
+            where.append(
+                "(lower(description) LIKE ? OR (feed IN ('PUB-KR','PUB-NC','PUB-CHLI','PUB-IS') AND substr(code,1,6) IN (SELECT code FROM international_hs WHERE lower(description) LIKE ?)))"
+            )
+            args.extend(["%" + word + "%"] * 2)
     else:
         return [], 0
     predicate = " AND ".join(where)
     total = db.execute("SELECT count(DISTINCT code) FROM tariffs WHERE " + predicate, args).fetchone()[0]
     rows = db.execute(
-        "WITH selected AS (SELECT *, row_number() OVER (PARTITION BY code ORDER BY (feed LIKE 'SIGNED-%') DESC, (feed='GB-NOMENCLATURE'), (feed='JP-TARIFF') DESC, feed) pos FROM tariffs WHERE "
+        "WITH selected AS (SELECT *, row_number() OVER (PARTITION BY code ORDER BY (feed LIKE 'SIGNED-%') DESC, (feed='GB-NOMENCLATURE'), (feed='JP-TARIFF') DESC, (feed='PUB-' || ?) DESC, feed) pos FROM tariffs WHERE "
         + predicate
         + ") SELECT feed,country,code,description,published,hash FROM selected WHERE pos=1 ORDER BY code LIMIT ? OFFSET ?",
-        [*args, limit, offset],
+        [destination, *args, limit, offset],
     )
-    return [dict(r) for r in rows], total
+    results = []
+    for row in rows:
+        item = dict(row)
+        if item["country"] == "@":
+            from .publications import EDITIONS, REGISTRY
+
+            source = REGISTRY[EDITIONS[item["feed"][4:]][0]]
+            item.update(
+                country=destination,
+                source=source["url"],
+                scope=source["scope"],
+                publicationNote=source["note"],
+            )
+            if item["feed"] in ("PUB-KR", "PUB-NC", "PUB-CHLI", "PUB-IS"):
+                from .international import URL
+
+                heading = db.execute(
+                    "SELECT description FROM international_hs WHERE code=?", (item["code"][:6],)
+                ).fetchone()
+                if heading:
+                    item["internationalHs6"] = {
+                        "code": item["code"][:6],
+                        "description": heading[0],
+                        "source": URL,
+                    }
+        results.append(item)
+    return results, total
 
 
 def catalog_work(db, f, asof, now):
@@ -108,6 +138,7 @@ def catalog_work(db, f, asof, now):
                         )
                     )
                     or r["feed"] == "GB-NOMENCLATURE"
+                    or r["feed"].startswith("PUB-")
                     or len(matched) != 1
                     or not freshness(feeds.get(r["feed"]), now, 12 if r["country"] in ("US", "JP", "CN") else 36)
                 ):
@@ -160,10 +191,19 @@ def catalog_work(db, f, asof, now):
 
 
 def impact(db, f, asof):
+    members = defaultdict(list)
+    for feed, dest in db.execute("SELECT feed,country FROM publication_members ORDER BY country"):
+        members[feed].append(dest)
     changes = [
         (dest, r["code"], r["stamp"][:10], r["feed"] + ":" + r["stamp"] + ":" + r["code"])
         for r in db.execute("SELECT * FROM changes ORDER BY stamp,feed,code")
-        for dest in (sorted(EU) if r["country"] == "EU" else [r["country"]])
+        for dest in (
+            members[r["feed"]]
+            if r["country"] == "@"
+            else sorted(EU)
+            if r["country"] == "EU"
+            else [r["country"]]
+        )
     ]
     changes += [(r["country"], r["prefix"], r["date"], r["id"]) for r in f["change"].values()]
     output = []

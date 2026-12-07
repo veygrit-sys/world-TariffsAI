@@ -13,6 +13,24 @@ def api(db, path, query, mode="merchant"):
         return {"mode": mode, "report": run(db)}
     if path == "/api/operations/catalog":
         p = parse_qs(query, max_num_fields=5)
+        scope = p.get("scope", ["destination"])[0]
+        if scope == "sources":
+            from .source_directory import source_directory
+
+            return source_directory(db, p.get("country", [""])[0])
+        require(scope in ("destination", "international"), "invalid search scope")
+        if scope == "international":
+            from .international import search_hs
+
+            rows, total = search_hs(
+                db,
+                p.get("country", [""])[0],
+                p.get("code", [""])[0],
+                p.get("words", [""])[0],
+                25,
+                int(p.get("offset", ["0"])[0]),
+            )
+            return {"scope": "international_hs6", "total": total, "rows": rows}
         rows, total = search(
             db,
             p.get("country", [""])[0],

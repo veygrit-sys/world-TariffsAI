@@ -402,11 +402,15 @@ def connect(path, merchant):
     db.execute("PRAGMA foreign_keys=ON")
     db.executescript("""
     CREATE TABLE IF NOT EXISTS channel_orders (channel TEXT,id TEXT,stamp TEXT,hash TEXT,PRIMARY KEY(channel,id));
+    CREATE TABLE IF NOT EXISTS observed_documents(country TEXT,url TEXT,kind TEXT,hash TEXT,status TEXT,stamp TEXT,PRIMARY KEY(country,url,kind));
     CREATE TABLE IF NOT EXISTS observations (country TEXT PRIMARY KEY,stamp TEXT,hash TEXT,state TEXT);
+    CREATE TABLE IF NOT EXISTS international_hs(code TEXT PRIMARY KEY,description TEXT NOT NULL);
     CREATE TABLE IF NOT EXISTS markets (scope TEXT PRIMARY KEY,body TEXT);
     CREATE TABLE IF NOT EXISTS owner (singleton INTEGER PRIMARY KEY CHECK(singleton=1), merchant TEXT NOT NULL);
     CREATE TABLE IF NOT EXISTS facts (kind TEXT,id TEXT,rev INTEGER,body TEXT,hash TEXT,PRIMARY KEY(kind,id,rev));
     CREATE INDEX IF NOT EXISTS facts_current ON facts(kind,id,rev DESC);
+    CREATE TABLE IF NOT EXISTS publication_members(feed TEXT,country TEXT,stamp TEXT NOT NULL,PRIMARY KEY(feed,country));
+    CREATE INDEX IF NOT EXISTS publication_country ON publication_members(country,feed);
     CREATE TABLE IF NOT EXISTS feeds (id TEXT PRIMARY KEY,url TEXT,checked TEXT,hash TEXT,error TEXT);
     CREATE TABLE IF NOT EXISTS tariffs (feed TEXT,country TEXT,code TEXT,description TEXT,published TEXT,hash TEXT,PRIMARY KEY(feed,code));
     CREATE INDEX IF NOT EXISTS code_lookup ON tariffs(country,code);
@@ -416,6 +420,11 @@ def connect(path, merchant):
     CREATE TABLE IF NOT EXISTS cycles (hash TEXT PRIMARY KEY,date TEXT,created TEXT,report TEXT);
     CREATE TABLE IF NOT EXISTS deliveries (id TEXT PRIMARY KEY,kind TEXT,subject TEXT,payload TEXT,mode TEXT,status TEXT,receipt TEXT);
     CREATE TABLE IF NOT EXISTS receipts (id TEXT PRIMARY KEY,delivery TEXT,status TEXT,body TEXT);
+    CREATE TABLE IF NOT EXISTS channel_bindings(channel TEXT PRIMARY KEY,tenant TEXT NOT NULL);
+    CREATE TABLE IF NOT EXISTS channel_intakes(channel TEXT,id TEXT,stamp TEXT,source_hash TEXT,body TEXT,PRIMARY KEY(channel,id));
+    CREATE TABLE IF NOT EXISTS order_source_state(id TEXT PRIMARY KEY,country TEXT,accepted TEXT,observed TEXT,status TEXT,revision INTEGER,generation INTEGER);
+    CREATE TABLE IF NOT EXISTS source_reviews(id TEXT,country TEXT,hash TEXT,evidence TEXT,PRIMARY KEY(id,country,hash));
+    CREATE TABLE IF NOT EXISTS source_notices(id TEXT PRIMARY KEY,subject TEXT,created TEXT,body TEXT,acknowledged TEXT);
     CREATE TABLE IF NOT EXISTS channel_events (channel TEXT,id TEXT,hash TEXT,PRIMARY KEY(channel,id));
     CREATE TABLE IF NOT EXISTS workbench_imports (order_id TEXT,revision INTEGER,hash TEXT,PRIMARY KEY(order_id,revision));
     """)

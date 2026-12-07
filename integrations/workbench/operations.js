@@ -84,6 +84,14 @@
       ))
         entries.push(["提携先の回答", r]);
     }
+    if (stage.id === "impact") {
+      for (const h of report.sourceHolds || []) entries.push(["注文保留", h]);
+      for (const m of report.sourceInbox || [])
+        entries.push(["加盟店への通知", m]);
+    }
+    if (stage.id === "commerce")
+      for (const intake of report.channelIntakes || [])
+        entries.push(["受注取込の確認", intake]);
     const visible = entries.filter(([, v]) =>
       JSON.stringify(v).toLowerCase().includes(filter),
     );
@@ -111,7 +119,51 @@
     overdue: "更新期限超過",
     unobserved: "この加盟店で未取得",
   };
+  let sourceRequest = 0;
+  async function showSources() {
+    const request = ++sourceRequest;
+    const list = el("source-links");
+    list.replaceChildren();
+    if (!el("official-sources").open) return;
+    el("source-status").textContent = "取得中";
+    try {
+      const params = new URLSearchParams({
+        country: el("coverage-country").value,
+        scope: "sources",
+      });
+      const response = await fetch("/api/operations/catalog?" + params);
+      if (!response.ok) throw Error();
+      const { publications } = await response.json();
+      if (request !== sourceRequest) return;
+      for (const doc of publications) {
+        const a = document.createElement("a"),
+          li = document.createElement("li");
+        a.href = doc.url;
+        a.textContent = doc.authority || new URL(doc.url).hostname;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        const status =
+          doc.status === "observed"
+            ? "原本を取得"
+            : doc.status === "registered_link"
+              ? "参照先"
+              : doc.status;
+        li.append(
+          a,
+          "　" + status + (doc.stamp ? "　" + doc.stamp.slice(0, 10) : ""),
+        );
+        if (doc.note) li.append(document.createElement("br"), doc.note);
+        list.append(li);
+      }
+      el("source-status").textContent = publications.length + "件";
+    } catch {
+      if (request === sourceRequest)
+        el("source-status").textContent = "公式資料を取得できませんでした。";
+    }
+  }
+  el("official-sources").ontoggle = showSources;
   function showDestination() {
+    showSources();
     const row = report?.destinationCoverage[el("coverage-country").value];
     if (!row) return;
     const when = row.attemptedAt
@@ -241,6 +293,7 @@
     const pos = more ? offset + 25 : 0,
       params = new URLSearchParams({
         country,
+        scope: el("catalog-scope").value,
         offset: String(pos),
         [/^\d+$/.test(query) ? "code" : "words"]: query,
       });
@@ -257,7 +310,9 @@
           "–" +
           (pos + data.rows.length) +
           "件を表示"
-        : "取得済みの公表税表に一致する税番はありません。";
+        : el("catalog-scope").value === "international"
+          ? "取得済みの国際HS 2022分類に一致する品目はありません。"
+          : "取得済みの公表税表に一致する税番はありません。";
       el("found").replaceChildren();
       for (const r of data.rows) detail(el("found"), r.code, r);
       el("next").disabled = pos + data.rows.length >= data.total;
@@ -273,6 +328,11 @@
   el("lookup").onsubmit = (e) => {
     e.preventDefault();
     lookup(false);
+  };
+  el("catalog-scope").onchange = () => {
+    el("found").replaceChildren();
+    el("next").disabled = true;
+    if (el("query").value.trim()) lookup(false);
   };
   el("next").onclick = () => lookup(true);
   load();

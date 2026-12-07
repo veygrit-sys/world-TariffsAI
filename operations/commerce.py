@@ -94,7 +94,7 @@ def shopify_webhook(db, raw, headers, shop, secret):
     topic = headers.get("x-shopify-topic")
     require(topic in ("orders/create", "orders/updated", "orders/cancelled"), "unsupported Shopify topic")
     payload = json.loads(raw)
-    order_id = "shopify:" + str(payload["id"])
+    order_id = ("shopify:test:" if payload.get("test") is True else "shopify:") + str(payload["id"])
     stamp = payload["updated_at"]
     dest = (payload.get("shipping_address") or {}).get("country_code")
     when = stamp[:10]
