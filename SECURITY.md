@@ -1,6 +1,6 @@
 # Security
 
-This package processes structured customs decision-support requests. It does not store addresses, file declarations, perform payments or authorise shipments.
+The Node.js decision-support API processes structured customs requests. It does not store addresses, file declarations, perform payments or authorise shipments.
 
 ## Implemented boundaries
 
@@ -33,3 +33,10 @@ Preserve the global/China operational boundary of the address service. This pack
 Automated tests use synthetic data and mocked model/identity services. They do not establish customs authority approval, complete worldwide tax coverage, live sanctions screening, real-EC compatibility, a legal tariff classification or actual shipping acceptance. Container build, live Ollama inference, production Next.js packaging and external identity-service integration need environment-specific validation.
 
 Report security issues through the repository owner's private security channel when configured. Do not post addresses, identity documents, keys or production payloads in a public issue.
+
+
+## Optional merchant operations service
+
+The local operations workbench stores a single merchant's private records in SQLite. Run the management interface on loopback. The separate `serve --channels-only` process exposes only store-signed Shopify requests and authenticated partner receipts behind the merchant's TLS gateway. Scope credentials and databases to one merchant. Restrict access to uploaded trade documents, business partner names and the local database.
+
+A review cycle performs local calculations and approved public data reads. Sending a packet to a contracted broker or filing provider requires a separate delivery command and server-configured credentials. Accepted responses identify the attesting provider and retain any authority reference and evidence. The direct government filing channel, representation, customer authorizations, and custody of private documents are integration responsibilities. The sample merchant is isolated from live deliveries.
