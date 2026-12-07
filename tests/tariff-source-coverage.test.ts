@@ -11,7 +11,8 @@ test("tariff source coverage counts shared sources per destination and separates
   assert.equal(totals.destinationsWithDocumentedCustomsScope, 12);
   assert.equal(totals.destinations, totals.acquisitionScopeDestinations + totals.excludedDestinations);
   assert.equal(totals.automaticAcquisitionDestinations,
-    totals.baseScheduleAcquisitionDestinations + totals.policyDocumentOnlyAcquisitionDestinations);
+    totals.baseScheduleAcquisitionDestinations + totals.partialScheduleAcquisitionDestinations +
+    totals.policyDocumentOnlyAcquisitionDestinations + totals.referenceDocumentOnlyAcquisitionDestinations);
   assert.equal(totals.acquisitionScopeDestinations,
     totals.automaticAcquisitionDestinations + totals.officialScheduleLookupOnlyDestinations +
     totals.otherOfficialReferenceOnlyDestinations + totals.withoutSpecificReferenceDestinations);

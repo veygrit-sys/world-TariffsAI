@@ -136,7 +136,10 @@ test("a customs-union original is downloaded once for multiple selected destinat
     assert.equal(report.status, "acquired_for_review");
     assert.equal(report.approvalGranted, false);
     assert.equal(report.tariffEffectiveDateVerified, false);
-    assert.deepEqual(visited, ["https://caricom.org/wp-content/uploads/CET-based-on-HS2022-Final.pdf"]);
+    assert.deepEqual(visited.sort(), [
+      "https://caricom.org/wp-content/uploads/CET-based-on-HS2022-Final.pdf",
+      "https://treaties.un.org/doc/Publication/UNTS/Volume%202259/v2259.pdf",
+    ]);
     assert.deepEqual(report.results.map(({ country }) => country), ["AG", "DM"]);
     for (const result of report.results) {
       assert.equal(result.assets[0]?.sourceScope, "customs_union");
@@ -176,16 +179,15 @@ test("registered acquisition can pin a subset of official assets for an in-scope
   }
 });
 
-test("a reference-only destination yields official links without fetching or publishing any originals", async () => {
+test("a territory-specific notice preserves its limited role and excluded countries cannot fetch originals", async () => {
   const output = await mkdtemp(join(tmpdir(), "official-reference-"));
-  const fetchImpl: typeof fetch = async () => { assert.fail("manual references must never be fetched"); };
+  const fetchImpl: typeof fetch = async () => pdf();
   try {
-    const report = await acquireTariffSources({ output, countries: ["BA"], timeoutMs: 1000, fetchImpl, now });
-    assert.equal(report.status, "incomplete");
-    assert.equal(report.results[0]?.status, "reference_only");
+    const report = await acquireTariffSources({ output, countries: ["EH"], timeoutMs: 1000, fetchImpl, now });
+    assert.equal(report.status, "acquired_for_review");
     assert.ok(report.results[0]?.references?.some(({ url }) => url.startsWith("https://")));
-    assert.equal(report.results[0]?.assets.length, 0);
-    assert.deepEqual(await readdir(output), ["runs"]);
+    assert.deepEqual(report.results[0]?.assets.map(s => [s.sourceId, s.kind]), [["eh_guergarate_industrial_imports", "customs_guidance"]]);
+    assert.equal(report.approvalGranted, false);
     await assert.rejects(acquireTariffSources({ output, countries: ["KP"], timeoutMs: 1000, fetchImpl, now }), /INVALID_ACQUISITION_OPTIONS/);
   } finally {
     await rm(output, { recursive: true, force: true });
@@ -237,7 +239,7 @@ test("an interrupted registered PDF can be recovered and published as one verifi
   const output = await mkdtemp(join(tmpdir(), "official-range-"));
   const { original, requests, fetchImpl } = pdfRangeFixture("valid");
   try {
-    const run = await acquireTariffSources({ output, countries: ["MU"], timeoutMs: 1000, fetchImpl, now });
+    const run = await acquireTariffSources({ output, countries: ["MU"], sourceIds: ["mu_mra_integrated_tariff_2026"], timeoutMs: 1000, fetchImpl, now });
     assert.equal(run.status, "acquired_for_review");
     assert.equal(run.approvalGranted, false);
     const asset = run.results[0]!.assets[0]!;
@@ -258,12 +260,50 @@ test("range fallback discards weak, changed or misplaced source bytes", async ()
       ["wrong_offset", "SOURCE_RANGE_INVALID_CONTENT_RANGE"],
     ] as const) {
       const { fetchImpl } = pdfRangeFixture(mode);
-      const run = await acquireTariffSources({ output, countries: ["MU"], timeoutMs: 1000, fetchImpl, now });
+      const run = await acquireTariffSources({ output, countries: ["MU"], sourceIds: ["mu_mra_integrated_tariff_2026"], timeoutMs: 1000, fetchImpl, now });
       assert.equal(run.status, "incomplete");
       assert.equal(run.results[0]?.failures[0]?.reason, reason);
       assert.deepEqual(await readdir(output), ["runs"]);
     }
   } finally {
     await rm(output, { recursive: true, force: true });
+  }
+});
+
+test("commodity trees and tariff HTML fragments reject generic pages and wrong commodity results", async () => {
+  const output = await mkdtemp(join(tmpdir(), "official-scoped-results-"));
+  try {
+    for (const [country, id, wrong] of [
+      ["LA", "la_ahtn_commodity_tree", '{"id":"/","country_code":"XX","children":[]}'],
+      ["TN", "tn_douane_coffee_090111", '<div><table><tr><td>Other commodity</td></tr></table></div>'],
+    ] as const) {
+      const run = await acquireTariffSources({ output, countries: [country], sourceIds: [id], timeoutMs: 1000,
+        fetchImpl: async () => html(wrong), now });
+      assert.equal(run.status, "incomplete");
+      assert.equal(run.results[0]?.assets.length, 0);
+    }
+    assert.deepEqual(await readdir(output), ["runs"]);
+  } finally {
+    await rm(output, { recursive: true, force: true });
+  }
+});
+
+test("a full 200 representation with Content-Range must cover and deliver every byte", async () => {
+  const output = await mkdtemp(join(tmpdir(), "official-full-range-"));
+  const bytes = Buffer.from("%PDF-1.6\nwhole file\n%%EOF");
+  try {
+    for (const [status, start, size, accepted] of [
+      [200, 0, bytes.length, true], [206, 0, bytes.length, false],
+      [200, 1, bytes.length, false], [200, 0, bytes.length + 1, false],
+    ] as const) {
+      const fetchImpl: typeof fetch = async () => new Response(bytes, {
+        status, headers: { "content-type": "application/pdf", "content-range": `bytes ${start}-${size - 1}/${size}` },
+      });
+      const result = await acquireTariffSources({output, countries: ["ZW"], sourceIds: ["zw_zimra_tariff_si203_2022"], timeoutMs: 1000, fetchImpl, now});
+      assert.equal(result.status, accepted ? "acquired_for_review" : "incomplete");
+      assert.equal(result.results[0]!.assets.length, accepted ? 1 : 0);
+    }
+  } finally {
+    await rm(output, {recursive: true, force: true});
   }
 });

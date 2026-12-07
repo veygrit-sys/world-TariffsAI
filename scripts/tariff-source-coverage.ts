@@ -6,7 +6,7 @@ import { antarcticEvidenceCountry } from "../src/tariff-source-registry.ts";
 
 export { listOfficialTariffReferences } from "../src/tariff-source-directory.ts";
 import {
-  geographicCountries, acquisitionScopeCountries, sourceCoverageForCountry,
+  geographicCountries, acquisitionScopeCountries, publicationCoverage, sourceCoverageForCountry,
 } from "../src/tariff-source-directory.ts";
 
 const wcoMembers = new Set((JSON.parse(readFileSync(new URL("../data/wco-members.json", import.meta.url), "utf8")) as
@@ -56,8 +56,9 @@ export async function tariffSourceCoverage(options: { country?: string; date?: s
     : destinations.filter(({ country }) => !options.country || country === options.country);
   const dated = options.date === undefined ? null : await datedCoverage(options.date);
   const automatic = destinations.filter(({ hasDiscoveryAdapter, directDownloads }) => hasDiscoveryAdapter || directDownloads.length);
-  const baseSchedules = automatic.filter(({ hasDiscoveryAdapter, directDownloads }) =>
-    hasDiscoveryAdapter || directDownloads.some(({ role }) => role === undefined || role === "base_schedule"));
+  const baseSchedules = automatic.filter(row => publicationCoverage(row) === "base_schedule");
+  const partialSchedules = automatic.filter(row => publicationCoverage(row) === "partial_schedule");
+  const notices = automatic.filter(row => publicationCoverage(row) === "policy_only");
   const wcoDestinations = destinations.filter(({ country }) => wcoMembers.has(country));
   return {
     schemaVersion: 1,
@@ -70,7 +71,9 @@ export async function tariffSourceCoverage(options: { country?: string; date?: s
       excludedDestinations: destinations.length - acquisitionScopeCountries.size,
       automaticAcquisitionDestinations: automatic.length,
       baseScheduleAcquisitionDestinations: baseSchedules.length,
-      policyDocumentOnlyAcquisitionDestinations: automatic.length - baseSchedules.length,
+      partialScheduleAcquisitionDestinations: partialSchedules.length,
+      policyDocumentOnlyAcquisitionDestinations: notices.length,
+      referenceDocumentOnlyAcquisitionDestinations: automatic.length - baseSchedules.length - partialSchedules.length - notices.length,
       discoveryDestinations: destinations.filter(({ hasDiscoveryAdapter }) => hasDiscoveryAdapter).length,
       directDownloadDestinations: destinations.filter(({ directDownloads }) => directDownloads.length).length,
       officialScheduleLookupOnlyDestinations: destinations.filter(({ status }) => status === "official_schedule_lookup").length,

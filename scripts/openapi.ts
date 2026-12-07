@@ -24,7 +24,7 @@ import { PILOT_ROUTES } from "../src/trade-policy.ts";
 import { VERSION } from "../src/version.ts";
 import { tariffEvidenceBases } from "../src/tariff-evidence.ts";
 import { tariffSourceStatuses } from "../src/tariff-source-directory.ts";
-import { documentFormats } from "../src/tariff-source-registry.ts";
+import { documentFormats, documentRoles } from "../src/tariff-source-registry.ts";
 import { customsScopeClassifications } from "../src/destination-customs-scope.ts";
 import { tradeBlocCheckSchema } from "../src/trade-blocs.ts";
 import { transitReviewSchema } from "../src/transit-route.ts";
@@ -801,10 +801,10 @@ const doc = {
                 required: ["id", "countries", "url", "authority", "scope", "note", "access", "format"],
                 properties: {
                   id: string, countries: array(string), url: { type: "string", format: "uri" },
-                  authority: string, scope: choice("national", "customs_union"), note: string,
+                  authority: string, scope: choice("national", "customs_union", "official_reference"), note: string,
                   access: { const: "download" }, format: choice(...documentFormats),
-                  role: choice("base_schedule", "policy_notice", "policy_attachment"),
-                  expected: string, group: string, rangeRecovery: { const: true },
+                  role: choice(...documentRoles),
+                  expected: string, group: string, rangeRecovery: { const: true }, largeHtml: { const: true },
                 },
               },
             },

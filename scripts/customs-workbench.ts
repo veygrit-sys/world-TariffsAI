@@ -8,6 +8,8 @@ import { loadClassificationEvents } from "../src/classification-store.ts";
 import { prepareWorkbench, previewWorkbenchClassification, type WorkbenchOrder } from "../src/workbench.ts";
 import { parseObservationLedger, type ObservationLedger } from "../src/source-observations.ts";
 import { publishedScheduleLookup } from "./us-published-schedule.ts";
+import { destinationPublications, geographicSample, selectedRoute, workbenchCountries } from "./workbench-geography.ts";
+import { regionalCustomsProfile } from "../src/regional-customs.ts";
 import { ask } from "../src/assistant.ts";
 import { configuredEvidenceSelector } from "../src/ollama.ts";
 
@@ -76,7 +78,19 @@ const server = createServer(async (req, res) => {
     res.writeHead(403).end();
     return;
   }
-  const pathname = req.url;
+  let requestUrl: URL;
+  try {
+    requestUrl = new URL(req.url ?? "/", origin);
+  } catch {
+    res.writeHead(400).end();
+    return;
+  }
+  const { pathname, searchParams } = requestUrl;
+  const now = new Date();
+  const readOrder = async () => {
+    const route = selectedRoute(searchParams);
+    return route ? geographicSample(route, now) : JSON.parse(await readFile(path, "utf8")) as WorkbenchOrder;
+  };
   const json = (status: number, obj: unknown) => {
     res.writeHead(status, { "content-type": "application/json; charset=utf-8" }).end(JSON.stringify(obj));
   };
@@ -89,8 +103,8 @@ const server = createServer(async (req, res) => {
       res.writeHead(200, { "content-type": "text/javascript; charset=utf-8" }).end(script);
       return;
     }
-    if (req.method === "GET" && pathname?.startsWith("/api/us-published-rate?")) {
-      const query = new URL(pathname, origin).searchParams.get("code") ?? "";
+    if (req.method === "GET" && pathname === "/api/us-published-rate") {
+      const query = searchParams.get("code") ?? "";
       const feed = await observations();
       if (feed.mode === "bootstrap") {
         json(503, { error: "CURRENT_US_PUBLICATION_REQUIRED" });
@@ -106,14 +120,19 @@ const server = createServer(async (req, res) => {
       }
       return;
     }
+    if (req.method === "GET" && pathname === "/api/destinations") {
+      const feed = await observations();
+      json(200, { countries: workbenchCountries(dataset, feed.ledger, now) });
+      return;
+    }
     if (req.method === "GET" && pathname === "/api/review") {
       const [order, feed] = await Promise.all([
-        readFile(path, "utf8").then((s) => JSON.parse(s) as WorkbenchOrder),
+        readOrder(),
         observations(),
       ]);
       // The bundled observation is an offline reference. A failed online refresh cannot approve a displayed quote.
       const effective = feed.mode === "bootstrap" ? { ...order, sourceReviews: {} } : order;
-      const now = new Date();
+      const country = order.quote.plan.shipment.destinationCountry;
       json(200, {
         ...prepareWorkbench(
           effective,
@@ -125,7 +144,9 @@ const server = createServer(async (req, res) => {
           now,
         ),
         observationFeed: feed.mode,
-        sampleOrder: !values.order,
+        sampleOrder: !values.order || searchParams.has("destination"),
+        hsEdition: order.classification.context.hsEdition,
+        destinationEvidence: { ...destinationPublications(country), procedures: regionalCustomsProfile(dataset, country)?.guidance ?? [] },
       });
       return;
     }
@@ -145,7 +166,7 @@ const server = createServer(async (req, res) => {
         chunks.push(Buffer.from(chunk));
       }
       const input = JSON.parse(Buffer.concat(chunks).toString("utf8"));
-      const order: WorkbenchOrder = JSON.parse(await readFile(path, "utf8"));
+      const order = await readOrder();
       if (pathname === "/api/ask") {
         if (typeof input?.question !== "string" || !input.question.trim() || input.question.length > 600) {
           json(422, { error: "INVALID_QUESTION" });
@@ -184,8 +205,9 @@ const server = createServer(async (req, res) => {
       return;
     }
     json(404, { error: "NOT_FOUND" });
-  } catch {
-    json(422, { error: "ORDER_OR_EVIDENCE_UNAVAILABLE" });
+  } catch (error) {
+    if (error instanceof Error && error.message === "INVALID_WORKBENCH_ROUTE") json(400, { error: error.message });
+    else json(422, { error: "ORDER_OR_EVIDENCE_UNAVAILABLE" });
   }
 });
 server.headersTimeout = 10_000;

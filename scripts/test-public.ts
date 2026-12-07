@@ -5,6 +5,7 @@ const tests = [
   "tests/acquire-tariff-sources.test.ts",
   "tests/source-observations.test.ts",
   "tests/workbench.test.ts",
+  "tests/workbench-geography.test.ts",
   "tests/assistant.test.ts",
   "tests/classification.test.ts",
   "tests/classification-countries.test.ts",

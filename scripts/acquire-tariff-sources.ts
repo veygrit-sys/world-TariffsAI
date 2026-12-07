@@ -9,7 +9,7 @@ import { createGunzip } from "node:zlib";
 import {
   acquisitionCountries, discoveryCountries, inScopeCountries, isDiscoveryCountry, isSupportedDestination, officialTariffSources,
 } from "./tariff-source-registry.ts";
-import type { DiscoveryCountry, DocumentFormat, DownloadSource } from "./tariff-source-registry.ts";
+import type { DiscoveryCountry, DocumentFormat, DocumentRole, DownloadSource } from "./tariff-source-registry.ts";
 import { readSourceBody, recoverOfficialPdf, sourceMediaType } from "./tariff-range-recovery.ts";
 import { listOfficialTariffReferences } from "./tariff-source-coverage.ts";
 
@@ -17,8 +17,10 @@ type Format = DocumentFormat | "us_hts_json";
 const MiB = 1024 * 1024;
 const formats: Record<Format, { limit: number; accept: readonly string[] }> = {
   html: { limit: 8 * MiB, accept: ["text/html", "application/xhtml+xml"] },
+  html_fragment: { limit: 2 * MiB, accept: ["text/html"] },
   pdf: { limit: 100 * MiB, accept: ["application/pdf", "application/octet-stream"] },
   us_hts_json: { limit: 32 * MiB, accept: ["application/json", "application/octet-stream"] },
+  commodity_tree_json: { limit: 8 * MiB, accept: ["application/json", "text/html"] },
   json: { limit: 64 * MiB, accept: ["application/json", "text/json", "application/octet-stream"] },
   csv: { limit: 64 * MiB, accept: ["text/csv", "text/plain", "text/tab-separated-values", "application/csv",
     "application/vnd.ms-excel", "application/octet-stream"] },
@@ -41,7 +43,7 @@ const cnPdfPath = /^\/gzdt\/zhengcefabu\/20\d{4}\/P0?20\d+\.pdf$/i;
 const jpChapters = Array.from({ length: 97 }, (_, i) => i + 1).filter((chapter) => chapter !== 77);
 
 interface Asset {
-  kind: "index" | "edition" | "chapter" | "base_schedule" | "policy_notice" | "policy_attachment";
+  kind: "index" | "edition" | "chapter" | DocumentRole;
   url: string;
   sha256: string;
   byteLength: number;
@@ -193,6 +195,16 @@ async function validateBytes(path: string, format: Format, kind: Asset["kind"], 
     return null;
   }
   const body = new TextDecoder(country === "JP" ? "shift_jis" : "utf-8").decode(bytes);
+  // The Lao trade portal serves its AHTN JSON tree as text/html. Validate the actual country and chapter structure.
+  if (format === "commodity_tree_json") {
+    const tree = JSON.parse(body);
+    if (tree?.id !== "/" || tree.type !== "root" || tree.country_code !== "LA" ||
+        !Array.isArray(tree.children) || tree.children.length < 90 ||
+        !tree.children.every((c: { id?: string; country_code?: string; children?: unknown }) =>
+          c && /^\d{2}$/.test(c.id ?? "") && c.country_code === "LA" && Array.isArray(c.children)))
+      throw new Error("INVALID_OFFICIAL_COMMODITY_TREE");
+    return null;
+  }
   if (format === "json") {
     const value: unknown = JSON.parse(body);
     if (value === null || typeof value !== "object" || !Object.keys(value).length)
@@ -210,6 +222,12 @@ async function validateBytes(path: string, format: Format, kind: Asset["kind"], 
     if (/^\s*(?:<!doctype\s+html|<html\b)/i.test(body) ||
         !/^\s*(?:<\?xml[^>]+>\s*)?<(?:[a-z_][a-z0-9_.:-]*)(?:\s|[/>])/i.test(body))
       throw new Error("INVALID_OFFICIAL_XML");
+    return null;
+  }
+  if (format === "html_fragment") {
+    if (!expected || !/^\s*<div\b/i.test(body) || !/<\/div>\s*$/i.test(body) ||
+        !/<table\b/i.test(body) || !/<\/table>/i.test(body) || !body.includes(expected))
+      throw new Error("INVALID_OFFICIAL_HTML");
     return null;
   }
   const tableExpected = kind === "chapter" || (!country && expected === undefined);
@@ -235,22 +253,32 @@ async function fullSource(request: (headers: Record<string, string>) => Promise<
   const response = await request({});
   const mediaType = sourceMediaType(response);
   const length = response.headers.get("content-length");
-  if (response.status !== 200 || response.headers.has("content-range") || !accept.includes(mediaType) || !response.body ||
-      (length && Number(length) > limit)) {
+  // Some official servers add an unsolicited range to a 200 response containing the entire file.
+  // Only accept a complete identity representation, then verify its exact streamed byte length below.
+  const contentRange = response.headers.get("content-range");
+  const range = contentRange === null ? null : /^bytes 0-(\d+)\/(\d+)$/i.exec(contentRange);
+  const declaredTotal = range ? Number(range[2]) : null;
+  const invalidRange = contentRange !== null && (declaredTotal === null || !Number.isSafeInteger(declaredTotal) ||
+    declaredTotal < 1 || Number(range![1]) !== declaredTotal - 1 ||
+    (length !== null && Number(length) !== declaredTotal) ||
+    !["identity", ""].includes((response.headers.get("content-encoding") ?? "").toLowerCase()));
+  if (response.status !== 200 || invalidRange || !accept.includes(mediaType) || !response.body ||
+      (length && Number(length) > limit) || (declaredTotal !== null && declaredTotal > limit)) {
     await response.body?.cancel().catch(() => {});
     if (response.status >= 300 && response.status <= 399) throw new Error("UNEXPECTED_SOURCE_REDIRECT");
-    if (response.status === 206 || response.headers.has("content-range")) throw new Error("PARTIAL_SOURCE_RESPONSE");
+    if (response.status === 206 || invalidRange) throw new Error("PARTIAL_SOURCE_RESPONSE");
     if (response.status !== 200) throw new Error("SOURCE_HTTP_" + response.status);
-    if (length && Number(length) > limit) throw new Error("SOURCE_SIZE_LIMIT");
+    if ((length && Number(length) > limit) || (declaredTotal !== null && declaredTotal > limit)) throw new Error("SOURCE_SIZE_LIMIT");
     throw new Error("UNEXPECTED_SOURCE_MEDIA");
   }
   return { chunks: readSourceBody(response.body), mediaType,
-    expectedLength: length && !response.headers.get("content-encoding") ? Number(length) : null };
+    expectedLength: declaredTotal ?? (length && !response.headers.get("content-encoding") ? Number(length) : null) };
 }
 
 async function acquireDocument(url: URL, format: Format, kind: Asset["kind"], options: Options,
-  country?: DiscoveryCountry, expected?: string, ranged = false) {
-  const { limit, accept } = formats[format];
+  country?: DiscoveryCountry, expected?: string, ranged = false, largeHtml = false) {
+  const { accept } = formats[format];
+  const limit = format === "html" && largeHtml ? 64 * MiB : formats[format].limit;
   const request = (headers: Record<string, string>) =>
     requestOfficial(url, options, { accept: accept.join(", "), ...headers });
   const temp = resolve(options.output, ".acquire-" + randomUUID());
@@ -417,7 +445,7 @@ async function acquireCountry(country: DiscoveryCountry, options: Options, date:
 async function acquireRegisteredDocument(url: URL, source: DownloadSource, options: Options) {
   const kind = source.role ?? "base_schedule";
   if (!source.rangeRecovery)
-    return retryDocument(() => acquireDocument(url, source.format, kind, options, undefined, source.expected));
+    return retryDocument(() => acquireDocument(url, source.format, kind, options, undefined, source.expected, false, source.largeHtml));
   try {
     return await acquireDocument(url, source.format, kind, options, undefined, source.expected);
   } catch (error) {

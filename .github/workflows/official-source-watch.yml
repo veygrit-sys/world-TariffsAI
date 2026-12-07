@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: '23 */6 * * *'
   workflow_dispatch:
+    inputs:
+      full_sweep:
+        description: Check every registered destination
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths:
@@ -10,6 +15,8 @@ on:
       - 'scripts/watch-official-sources.ts'
       - 'scripts/acquire-tariff-sources.ts'
       - 'src/source-observations.ts'
+      - 'src/tariff-source-registry.ts'
+      - 'scripts/country-coverage-csv.ts'
       - 'data/official-tariff-sources.json'
 permissions:
   contents: read
@@ -43,14 +50,22 @@ jobs:
             git worktree add --detach "$RUNNER_TEMP/observations" HEAD
           fi
       - name: Fetch registered official sources and record document changes
+        env:
+          FULL_SWEEP: ${{ github.event_name == 'push' || inputs.full_sweep }}
         shell: bash
         run: |
           set -euo pipefail
           status=0
-          node scripts/watch-official-sources.ts \
+          coverage=()
+          if [[ "$FULL_SWEEP" == true ]]; then coverage+=(--all); fi
+          node scripts/watch-official-sources.ts "${coverage[@]}" \
+            --seed monitoring/observations.json \
             --state "$RUNNER_TEMP/observations/monitoring/observations.json" \
             --evidence "$RUNNER_TEMP/originals" > "$RUNNER_TEMP/source-result.tsv" || status=$?
           if [[ "$status" != 0 && "$status" != 2 ]]; then exit "$status"; fi
+          node scripts/country-coverage-csv.ts \
+            --observations "$RUNNER_TEMP/observations/monitoring/observations.json" \
+            --output "$RUNNER_TEMP/observations/monitoring/country-coverage.csv"
           cat "$RUNNER_TEMP/source-result.tsv" >> "$GITHUB_STEP_SUMMARY"
           echo "$status" > "$RUNNER_TEMP/source-status"
       - name: Save observation metadata
@@ -58,7 +73,7 @@ jobs:
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/observations"
-          git add -- monitoring/observations.json
+          git add -- monitoring/observations.json monitoring/country-coverage.csv
           if ! git diff --cached --quiet; then
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
               commit -m "Record official customs source observations"

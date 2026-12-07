@@ -21,6 +21,12 @@
     requestId = 0,
     deadlineTimer = null,
     refreshing = false;
+  const routeQuery = new URLSearchParams();
+  for (const key of ["origin", "destination"]) {
+    const value = new URLSearchParams(location.search).get(key);
+    if (value !== null) routeQuery.set(key, value);
+  }
+  const onRoute = (path) => routeQuery.size ? path + "?" + routeQuery : path;
   const statusLabels = {
     assigned: "確認済み",
     candidate_selected: "候補あり",
@@ -33,6 +39,8 @@
     manual: "手動確認",
     stale: "取得期限超過",
     unobserved: "未取得",
+    reference_only: "参考資料のみ",
+    limited_coverage: "特定品目・措置のみ",
     baseline: "初回取得",
     changed: "変更を検知",
     unchanged: "前回と同一",
@@ -88,6 +96,23 @@
     document.querySelector(".intro").innerHTML =
       `<div><div class="eyebrow">加盟店コンソール <span>/</span> <span class="mono">${textSafe(data.id)}</span></div><h1>越境注文の確認</h1><p class="subtitle">${data.sampleOrder ? "サンプル注文でエンジンを照会" : "指定した注文の照会結果"} · 輸入予定日 ${textSafe(data.paperwork.draft.importDate)}</p></div><div class="route-detail"><span class="small-label">発送国から仕向国</span><div class="route"><strong>${textSafe(data.route[0])}</strong><span class="route-line"></span><strong>${textSafe(data.route[1])}</strong></div></div>`;
   }
+  const roleLabels = {
+    base_schedule: "基本関税表", partial_schedule: "特定の品目・範囲の税表", policy_notice: "制度・手続の公表文",
+    policy_attachment: "制度改定の別表", bound_schedule: "WTO譲許税率表", nomenclature_reference: "品目分類の参考資料",
+    preferential_schedule: "条件付きの特恵税表", historical_schedule: "過去の税表・法令", territorial_scope: "関税領域の根拠",
+    customs_guidance: "通関の参考資料", statistical_reference: "関税統計", publication_index: "改定版の掲載元",
+    official_schedule_lookup: "当局の税表照会先", other_official_reference: "公的な参考資料",
+  };
+  function destinationRules() {
+    const e = data.destinationEvidence;
+    const region = e.scope ? '<p class="note">' + textSafe(e.scope) + "</p>" : "";
+    const guide = e.procedures.map(g => '<li>' + textSafe(g.textJa) + ' ' +
+      g.sourceUrls.map((u,i) => '<a href="' + textSafe(u) + '" target="_blank" rel="noopener noreferrer">根拠 ' + (i+1) + '</a>').join(' ／ ') + '</li>').join('');
+    const sources = e.publications.map(p => '<li><a href="' + textSafe(p.url) + '" target="_blank" rel="noopener noreferrer">' +
+      textSafe(p.authority) + '</a> · ' + textSafe(roleLabels[p.role] ?? p.role) + '<p>' + textSafe(p.note) + '</p></li>').join('');
+    return '<h3>仕向地の通関手続</h3>' + region + (guide ? '<ul class="events">' + guide + '</ul>' : '') +
+      '<details class="source-list"><summary>公的な照会先と適用範囲（' + e.publications.length + '件）</summary><ul class="events">' + sources + '</ul></details>';
+  }
   const choiceNames = { vacuum_double_wall: "真空二重構造" };
   function classificationFields(row, index) {
     const questions = row.attributeQuestions
@@ -103,7 +128,7 @@
       data.classification
         .map(
           (r, i) =>
-            `<div class="preview"><div class="row-split"><strong class="mono">${textSafe(r.sku)}</strong>${tag(word(r.status), r.confirmed ? "good" : "warn")}</div><p>HS6　<strong>${textSafe(r.hs6 ?? "確認中")}</strong></p>${r.questions.map((q) => `<p>${textSafe(q)}</p>`).join("")}${codes(r.reasons)}${classificationFields(r, i)}</div>`,
+            `<div class="preview"><div class="row-split"><strong class="mono">${textSafe(r.sku)}</strong>${tag(word(r.status), r.confirmed ? "good" : "warn")}</div><p>${textSafe(data.hsEdition)} ／ HS6　<strong>${textSafe(r.hs6 ?? "確認中")}</strong></p>${r.questions.map((q) => `<p>${textSafe(q)}</p>`).join("")}${codes(r.reasons)}${classificationFields(r, i)}</div>`,
         )
         .join("") + codes(data.classificationIssues)
     );
@@ -126,7 +151,7 @@
         : feedback(
             "この注文に一致する同梱の規制情報はありません。対象の規制や配送会社の引受条件を担当者に確認してください。",
           )) +
-      codes(c.missing)
+      destinationRules() + codes(c.missing)
     );
   }
   function pricesView() {
@@ -164,7 +189,7 @@
     const sources = data.references
       .map(
         (x) =>
-          `<li><strong>${textSafe(x.country)}　${textSafe(word(x.status))}</strong><br>公式版　${textSafe(x.edition ?? (x.observedAt ? "原本に版表記なし" : "未取得"))}<br>最終取得　${textSafe(dateText(x.observedAt))}<br>取得文書　${x.documentCount} 件　${x.observationResult ? textSafe(word(x.observationResult)) : ""}${x.status === "failed" ? `<br>最終試行　${textSafe(dateText(x.attemptedAt))}<br>${x.failureReasons.map(textSafe).join(" ／ ")}` : ""}<br>${x.sourceUrls.map((u, i) => `<a href="${textSafe(u)}" target="_blank" rel="noopener noreferrer">原本 ${i + 1}</a>`).join(" ／ ")}</li>`,
+          `<li><strong>${textSafe(x.country)}　${textSafe(word(x.status))}</strong><br>公式版　${textSafe(x.edition ?? (x.observedAt ? "原本に版表記なし" : "未取得"))}<br>最終取得　${textSafe(dateText(x.observedAt))}<br>直近の一式取得　${x.documentCount} 件${x.partialDocumentCount ? `<br>今回の部分取得　${x.partialDocumentCount} 件` : ""}　${x.observationResult ? textSafe(word(x.observationResult)) : ""}${x.status === "failed" ? `<br>最終試行　${textSafe(dateText(x.attemptedAt))}<br>${x.failureReasons.map(textSafe).join(" ／ ")}` : ""}<br>${x.sourceUrls.map((u, i) => `<a href="${textSafe(u)}" target="_blank" rel="noopener noreferrer">原本 ${i + 1}</a>`).join(" ／ ")}${x.partialSourceUrls.length ? "<br>" + x.partialSourceUrls.map((u, i) => `<a href="${textSafe(u)}" target="_blank" rel="noopener noreferrer">今回取得した資料 ${i + 1}</a>`).join(" ／ ") : ""}</li>`,
       )
       .join("");
     live.innerHTML = `<nav class="step-list" aria-label="エンジン照会の工程">${stages.map((s, i) => `<button type="button" class="step" data-live-tab="${i}" ${tab === i ? 'aria-current="step"' : ""}><span class="step-no">${i + 3}</span><b>${s.name}</b><small>${textSafe(texts[i])}</small></button>`).join("")}</nav>
@@ -185,7 +210,7 @@
     data = null;
     live.innerHTML = '<p role="status" class="feedback">注文と最新の根拠を照会しています。</p>';
     try {
-      const res = await fetch("/api/review", { cache: "no-store" });
+      const res = await fetch(onRoute("/api/review"), { cache: "no-store" });
       if (!res.ok) throw new Error();
       const next = await res.json();
       if (seq !== requestId || !active) return;
@@ -217,6 +242,7 @@
     document.querySelector("main > .work-grid").style.display = active ? "none" : "";
     document.querySelector("main > footer").style.display = active ? "none" : "";
     live.hidden = !active;
+    routeBar.hidden = !active;
     if (active) refresh();
     else document.querySelector(".intro").innerHTML = originalIntro;
   }
@@ -243,7 +269,7 @@
       b.disabled = true;
       out.textContent = "根拠資料を照会しています。";
       try {
-        const res = await fetch("/api/ask", {
+        const res = await fetch(onRoute("/api/ask"), {
           method: "POST",
           headers: { "content-type": "application/json" },
           body: JSON.stringify({ question }),
@@ -341,7 +367,7 @@
       out.textContent = "分類を照会しています。";
       b.disabled = true;
       try {
-        const res = await fetch("/api/classification-preview", {
+        const res = await fetch(onRoute("/api/classification-preview"), {
           method: "POST",
           headers: { "content-type": "application/json" },
           body: JSON.stringify({ itemId: row.itemId, sku: row.sku, attributes }),
@@ -360,6 +386,65 @@
         b.disabled = false;
       }
     }
+  });
+  const routeBar = document.createElement("div");
+  routeBar.className = "route-picker";
+  routeBar.innerHTML = '<button type="button" class="secondary">国・地域から配送経路を選ぶ</button>';
+  live.before(routeBar);
+  const picker = document.createElement("dialog");
+  picker.setAttribute("aria-labelledby", "route-picker-title");
+  picker.innerHTML = `<div class="modal-head"><h2 id="route-picker-title">配送経路を選ぶ</h2><button type="button" class="plain" data-close>閉じる</button></div>
+    <p id="route-country-count" class="quiet" aria-live="polite"></p><div class="formgrid">
+    <label class="field"><span>発送元</span><select id="sample-origin"></select></label>
+    <label class="field"><span>仕向地</span><select id="sample-destination"></select></label></div>
+    <label class="field"><span>仕向地を検索</span><input id="destination-search" type="search" placeholder="国名・地域名・国コード"></label>
+    <p id="route-picker-status" class="feedback" role="status"></p>
+    <div class="actions"><button type="button" class="primary" data-open-route>この経路でサンプルを開く</button><a href="/">起動時の注文に戻る</a></div>`;
+  document.body.append(picker);
+  const originSelect = picker.querySelector("#sample-origin"), destSelect = picker.querySelector("#sample-destination");
+  const search = picker.querySelector("#destination-search"), go = picker.querySelector("[data-open-route]");
+  let destinations = [];
+  function fillSelect(select, rows, preferred) {
+    select.replaceChildren(...rows.map(r => new Option(r.nameJa + " (" + r.code + ")", r.code)));
+    if (rows.some(r => r.code === preferred)) select.value = preferred;
+  }
+  function updateRouteStatus() {
+    const row = destinations.find(r => r.code === destSelect.value);
+    go.disabled = !row || !originSelect.value || originSelect.value === destSelect.value;
+    picker.querySelector("#route-picker-status").textContent = !row ? "一致する仕向地がありません。" :
+      go.disabled ? "発送元と異なる仕向地を選んでください。" :
+      row.nameJa + " ／ " + (row.monitored ? "公的資料の自動監視 · " + word(row.status) : "公的資料を個別に確認");
+  }
+  function filterDestinations(preferred) {
+    const term = search.value.normalize("NFKC").trim().toLocaleLowerCase();
+    const matches = destinations.filter(r => (r.code + " " + r.nameJa + " " + r.name).toLocaleLowerCase().includes(term));
+    fillSelect(destSelect, matches, preferred);
+    picker.querySelector("#route-country-count").textContent = destinations.length + "の国・地域から選択 ／ 検索結果 " + matches.length + "件";
+    updateRouteStatus();
+  }
+  routeBar.querySelector("button").addEventListener("click", async () => {
+    picker.showModal();
+    go.disabled = true;
+    picker.querySelector("#route-picker-status").textContent = "国・地域を読み込んでいます。";
+    try {
+      const response = await fetch("/api/destinations", { cache: "no-store" });
+      if (!response.ok) throw new Error();
+      destinations = (await response.json()).countries;
+      search.value = "";
+      fillSelect(originSelect, destinations, data?.route[0] ?? routeQuery.get("origin") ?? "JP");
+      filterDestinations(data?.route[1] ?? routeQuery.get("destination") ?? "US");
+    } catch {
+      destinations = [];
+      fillSelect(originSelect, [], ""); fillSelect(destSelect, [], "");
+      picker.querySelector("#route-picker-status").textContent = "国・地域を取得できませんでした。閉じて再度開いてください。";
+    }
+  });
+  search.addEventListener("input", () => filterDestinations(destSelect.value));
+  destSelect.addEventListener("change", updateRouteStatus);
+  originSelect.addEventListener("change", updateRouteStatus);
+  picker.querySelector("[data-close]").addEventListener("click", () => picker.close());
+  go.addEventListener("click", () => {
+    if (!go.disabled) location.assign("/?" + new URLSearchParams({ origin: originSelect.value, destination: destSelect.value }));
   });
   toggle.addEventListener("click", () => setMode(!active));
   document.addEventListener("visibilitychange", () => {

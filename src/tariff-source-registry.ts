@@ -5,9 +5,12 @@ import { readFileSync } from "node:fs";
 export const discoveryCountries = ["JP", "CN", "US"] as const;
 export type DiscoveryCountry = (typeof discoveryCountries)[number];
 
-export const documentFormats = ["html", "pdf", "json", "csv", "zip", "xlsx", "xml", "gzip"] as const;
+export const documentFormats = ["html", "html_fragment", "commodity_tree_json", "pdf", "json", "csv", "zip", "xlsx", "xml", "gzip"] as const;
 export type DocumentFormat = (typeof documentFormats)[number];
-const roles = ["base_schedule", "policy_notice", "policy_attachment"] as const;
+export const referenceDocumentRoles = ["bound_schedule", "nomenclature_reference", "preferential_schedule", "historical_schedule", "territorial_scope", "customs_guidance", "statistical_reference", "publication_index"] as const;
+export const documentRoles = ["base_schedule", "partial_schedule", "policy_notice", "policy_attachment", ...referenceDocumentRoles] as const;
+export type DocumentRole = (typeof documentRoles)[number];
+export const isReferenceDocument = (role: string) => referenceDocumentRoles.some(r => r === role);
 const scopes = ["national", "customs_union", "official_reference"] as const;
 
 interface Source {
@@ -21,10 +24,11 @@ interface Source {
 export interface DownloadSource extends Source {
   access: "download";
   format: DocumentFormat;
-  role?: (typeof roles)[number];
+  role?: DocumentRole;
   group?: string;
   expected?: string;
   rangeRecovery?: true;
+  largeHtml?: true;
 }
 export interface ReferenceSource extends Source {
   access: "reference";
@@ -71,7 +75,7 @@ export function validateOfficialTariffSources(value: unknown): OfficialTariffSou
   const groups = new Map<string, string>();
   for (const row of value) {
     if (row === null || typeof row !== "object") throw new Error("INVALID_OFFICIAL_SOURCE_ENTRY");
-    const { id, countries, url, authority, scope, note, access, format, group, expected, role, rangeRecovery } = row;
+    const { id, countries, url, authority, scope, note, access, format, group, expected, role, rangeRecovery, largeHtml } = row;
     if (typeof id !== "string" || !idPattern.test(id) || ids.has(id) ||
         !Array.isArray(countries) || !countries.length || new Set(countries).size !== countries.length ||
         countries.some((country) => (!inScope.has(country) && country !== antarcticEvidenceCountry) || country === "KP") || !isText(authority, 200) ||
@@ -79,13 +83,15 @@ export function validateOfficialTariffSources(value: unknown): OfficialTariffSou
       throw new Error("INVALID_OFFICIAL_SOURCE_ENTRY");
     const href = sourceUrl(url, access).href;
     if (access === "download") {
-      if (!hasEnumValue(documentFormats, format) || scope === "official_reference" || countries.some(isDiscoveryCountry) || countries.includes(antarcticEvidenceCountry) ||
-          (role !== undefined && !hasEnumValue(roles, role)) ||
+      if (!hasEnumValue(documentFormats, format) || (scope === "official_reference" && !isReferenceDocument(role)) || countries.some(isDiscoveryCountry) || countries.includes(antarcticEvidenceCountry) ||
+          (role !== undefined && !hasEnumValue(documentRoles, role)) ||
           (rangeRecovery !== undefined && (rangeRecovery !== true || format !== "pdf")) ||
+          (largeHtml !== undefined && (largeHtml !== true || format !== "html" || expected === undefined)) ||
           (group !== undefined && (typeof group !== "string" || !idPattern.test(group))) ||
-          (expected !== undefined && (format !== "html" || !isText(expected, 180))))
+          (format === "html_fragment" && expected === undefined) ||
+          (expected !== undefined && (!["html", "html_fragment"].includes(format) || !isText(expected, 180))))
         throw new Error("INVALID_OFFICIAL_DOWNLOAD_ENTRY");
-      const signature = JSON.stringify([format, expected ?? null, rangeRecovery ?? false]);
+      const signature = JSON.stringify([format, expected ?? null, rangeRecovery ?? false, largeHtml ?? false]);
       if (requests.has(href) && requests.get(href) !== signature)
         throw new Error("CONFLICTING_OFFICIAL_DOWNLOAD_FORMAT");
       requests.set(href, signature);
@@ -94,7 +100,7 @@ export function validateOfficialTariffSources(value: unknown): OfficialTariffSou
         if (groups.has(group) && groups.get(group) !== members) throw new Error("INCONSISTENT_OFFICIAL_SOURCE_GROUP");
         groups.set(group, members);
       }
-    } else if (access !== "reference" || format !== undefined || group !== undefined || expected !== undefined || role !== undefined || rangeRecovery !== undefined) {
+    } else if (access !== "reference" || format !== undefined || group !== undefined || expected !== undefined || role !== undefined || rangeRecovery !== undefined || largeHtml !== undefined) {
       throw new Error("INVALID_OFFICIAL_REFERENCE_ENTRY");
     }
     ids.add(id);

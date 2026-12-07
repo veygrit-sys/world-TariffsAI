@@ -2,10 +2,12 @@ import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { randomUUID } from "node:crypto";
 import { parseArgs } from "node:util";
+import { acquisitionCountries } from "../src/tariff-source-registry.ts";
 import { acquireTariffSources } from "./acquire-tariff-sources.ts";
 import {
   applyObservations,
   emptyLedger,
+  mergeObservationLedgers,
   parseObservationLedger,
   watchCountries,
 } from "../src/source-observations.ts";
@@ -13,9 +15,11 @@ import {
 const { values } = parseArgs({
   options: {
     state: { type: "string" },
+    seed: { type: "string" },
     evidence: { type: "string" },
     countries: { type: "string" },
     receipt: { type: "string" },
+    all: { type: "boolean", default: false },
   },
 });
 if (!values.state || (!values.evidence && !values.receipt))
@@ -27,12 +31,16 @@ try {
 } catch (error) {
   if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
 }
+if (values.seed) {
+  const seed = parseObservationLedger(JSON.parse(await readFile(resolve(values.seed), "utf8")));
+  previous = mergeObservationLedgers(seed, previous);
+}
 const now = new Date();
 const report = values.receipt
   ? JSON.parse(await readFile(values.receipt, "utf8"))
   : await acquireTariffSources({
       output: values.evidence!,
-      countries: values.countries?.split(",") ?? watchCountries(now, previous),
+      countries: values.all ? acquisitionCountries : values.countries?.split(",") ?? watchCountries(now, previous),
       timeoutMs: 60000,
       now,
     });
@@ -49,6 +57,7 @@ for (const row of report.results) {
       observed.result,
       observed.edition ?? "—",
       observed.documents.length,
+      observed.partialDocuments?.length ?? 0,
       observed.observedAt ?? "—",
     ].join("\t"),
   );
