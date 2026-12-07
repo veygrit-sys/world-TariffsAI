@@ -73,6 +73,22 @@ class PublicationRollout(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "hash differs"):
                     read_original(source, "0" * 64, None)
 
+    def test_range_registered_edition_requires_the_observed_original(self):
+        source = REGISTRY["mu_mra_integrated_tariff_2026"]
+        raw = b"complete PDF from the registered source"
+        digest = sha256(raw).hexdigest()
+
+        def acquire(args, **kwargs):
+            self.assertEqual(source["id"], args[args.index("--source-ids") + 1])
+            self.assertEqual("MU", args[args.index("--sources") + 1])
+            directory = Path(args[args.index("--output") + 1])
+            (directory / digest).write_bytes(raw)
+
+        with patch("operations.publications.run", side_effect=acquire):
+            self.assertEqual(raw, read_original(source, digest, None))
+            with self.assertRaisesRegex(ValueError, "hash differs"):
+                read_original(source, "0" * 64, None)
+
     def test_partial_observation_never_uses_previous_complete_hash(self):
         source = REGISTRY["uemoa_tec_2022"]
         stamp = demo.NOW.isoformat()

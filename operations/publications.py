@@ -5,7 +5,8 @@ from datetime import datetime, timezone
 from hashlib import sha256
 import json
 from pathlib import Path
-from subprocess import SubprocessError
+from subprocess import DEVNULL, SubprocessError, run
+from tempfile import TemporaryDirectory
 from zipfile import BadZipFile
 from .chapter_publications import GROUPS, group_documents, read_group
 from .feeds import (
@@ -18,7 +19,7 @@ from .feeds import (
     newer_publication_exists,
 )
 from .published_rows import parse_rows
-from .store import ROOT, require, transaction
+from .store import ROOT, require, sha, transaction
 
 # Only this reviewed mapping selects parsers. The registry supplies official URLs
 # and customs territories. Numeric columns in these editions are never quotes.
@@ -115,11 +116,24 @@ def observations(source, ledger, now):
 
 
 def read_original(source, file_hash, originals):
-    raw = (
-        (Path(originals) / (source["id"] + "." + source["format"])).read_bytes()
-        if originals
-        else download_document(source["url"], 128 * 1024 * 1024)
-    )
+    if originals:
+        raw = (Path(originals) / (source["id"] + "." + source["format"])).read_bytes()
+    elif source.get("rangeRecovery"):
+        # Use the watcher's bounded, ETag-checked range reader for these registered PDFs.
+        with TemporaryDirectory() as directory:
+            path = Path(directory) / sha(file_hash)
+            run(
+                [
+                    "node", str(ROOT / "scripts" / "acquire-tariff-sources.ts"),
+                    "--sources", source["countries"][0], "--source-ids", source["id"],
+                    "--output", directory, "--timeout-ms", "25000",
+                ],
+                check=True, stdout=DEVNULL, timeout=360,
+            )
+            require(path.is_file(), "official publication hash differs from observation")
+            raw = path.read_bytes()
+    else:
+        raw = download_document(source["url"], 128 * 1024 * 1024)
     require(sha256(raw).hexdigest() == file_hash, "official publication hash differs from observation")
     return raw
 
