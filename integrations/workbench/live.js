@@ -88,27 +88,24 @@
     document.querySelector(".intro").innerHTML =
       `<div><div class="eyebrow">加盟店コンソール <span>/</span> <span class="mono">${textSafe(data.id)}</span></div><h1>越境注文の確認</h1><p class="subtitle">${data.sampleOrder ? "サンプル注文でエンジンを照会" : "指定した注文の照会結果"} · 輸入予定日 ${textSafe(data.paperwork.draft.importDate)}</p></div><div class="route-detail"><span class="small-label">発送国から仕向国</span><div class="route"><strong>${textSafe(data.route[0])}</strong><span class="route-line"></span><strong>${textSafe(data.route[1])}</strong></div></div>`;
   }
-  function clsView() {
-    const cards = data.classification
-      .map(
-        (r) =>
-          `<div class="preview"><div class="row-split"><strong class="mono">${textSafe(r.sku)}</strong>${tag(word(r.status), r.confirmed ? "good" : "warn")}</div><p>HS6　<strong>${textSafe(r.hs6 ?? "確認中")}</strong></p>${r.questions.map((q) => `<p>${textSafe(q)}</p>`).join("")}${codes(r.reasons)}</div>`,
-      )
+  const choiceNames = { vacuum_double_wall: "真空二重構造" };
+  function classificationFields(row, index) {
+    const questions = row.attributeQuestions
+      .map((q, i) => {
+        const id = "options-" + index + "-" + i;
+        return `<label class="field"><span>${textSafe(q.label)}</span><input data-spec-key="${textSafe(q.key)}" maxlength="100" list="${id}" placeholder="仕様書で確認した値"><datalist id="${id}">${q.choices.map((v) => `<option value="${textSafe(choiceNames[v] ?? v)}">${textSafe(v)}</option>`).join("")}</datalist></label>`;
+      })
       .join("");
+    return `<details class="source-list attribute-form" data-line-index="${index}"><summary>仕様を補って候補を再照会</summary><p>仕入先の仕様書で確認した項目を入力してください。</p><div class="formgrid">${questions}</div><details class="source-list"><summary>別の属性を入力</summary><div class="formgrid"><label class="field"><span>商品台帳の属性名</span><input data-extra-key maxlength="49"></label><label class="field"><span>確認した値</span><input data-extra-value maxlength="100"></label></div></details><div class="actions"><button class="secondary" type="button" data-live="preview">候補を再照会</button></div><p class="feedback preview-response" aria-live="polite" hidden></p></details>`;
+  }
+  function clsView() {
     return (
-      cards +
-      (data.classification.length
-        ? `<details class="source-list" id="attribute-form"><summary>仕様を補って候補を再照会</summary><p>商品台帳を変更せず、入力した仕様で候補を試算します。</p><div class="formgrid">
-      ${field(
-        "live-sku",
-        "商品",
-        data.classification[0].sku,
-        data.classification.map((r) => [r.sku, r.sku]),
-      )}
-      <label class="field"><span>属性名</span><input id="live-attribute" value="insulation" maxlength="49"></label><label class="field"><span>仕様書で確認した値</span><input id="live-value" value="vacuum_double_wall" maxlength="100"></label></div>
-      <div class="actions"><button class="secondary" type="button" data-live="preview">候補を再照会</button></div><p class="feedback" id="preview-response" aria-live="polite" hidden></p></details>`
-        : "") +
-      codes(data.classificationIssues)
+      data.classification
+        .map(
+          (r, i) =>
+            `<div class="preview"><div class="row-split"><strong class="mono">${textSafe(r.sku)}</strong>${tag(word(r.status), r.confirmed ? "good" : "warn")}</div><p>HS6　<strong>${textSafe(r.hs6 ?? "確認中")}</strong></p>${r.questions.map((q) => `<p>${textSafe(q)}</p>`).join("")}${codes(r.reasons)}${classificationFields(r, i)}</div>`,
+        )
+        .join("") + codes(data.classificationIssues)
     );
   }
   function rulesView() {
@@ -319,19 +316,35 @@
       return;
     }
     if (b.dataset.live === "preview") {
-      const out = gid("preview-response");
+      const form = b.closest(".attribute-form");
+      const row = data.classification[Number(form.dataset.lineIndex)];
+      const out = form.querySelector(".preview-response");
       out.hidden = false;
+      const attributes = Object.create(null);
+      for (const field of form.querySelectorAll("[data-spec-key]")) {
+        const value = field.value.trim();
+        if (!value) continue;
+        const q = row.attributeQuestions.find((q) => q.key === field.dataset.specKey);
+        attributes[q.key] = q.choices.find((c) => choiceNames[c] === value) ?? value;
+      }
+      const key = form.querySelector("[data-extra-key]").value.trim(),
+        extra = form.querySelector("[data-extra-value]").value.trim();
+      if ((key && !extra) || (!key && extra)) {
+        out.textContent = "追加する属性名と値の両方を入力してください。";
+        return;
+      }
+      if (key) attributes[key] = extra;
+      if (!Object.keys(attributes).length) {
+        out.textContent = "仕様書で確認した値を入力してください。";
+        return;
+      }
       out.textContent = "分類を照会しています。";
       b.disabled = true;
       try {
         const res = await fetch("/api/classification-preview", {
           method: "POST",
           headers: { "content-type": "application/json" },
-          body: JSON.stringify({
-            sku: gid("live-sku").value,
-            attribute: gid("live-attribute").value,
-            value: gid("live-value").value,
-          }),
+          body: JSON.stringify({ itemId: row.itemId, sku: row.sku, attributes }),
         });
         if (!res.ok) throw new Error();
         const result = await res.json();
@@ -357,7 +370,7 @@
       active &&
       !document.hidden &&
       !refreshing &&
-      !live.querySelector("#attribute-form[open],#us-lookup[open],#customs-ask[open]")
+      !live.querySelector(".attribute-form[open],#us-lookup[open],#customs-ask[open]")
     )
       refresh();
   }, 60000);

@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { prepareWorkbench, type WorkbenchOrder } from "../src/workbench.ts";
+import { prepareWorkbench, previewWorkbenchClassification, type WorkbenchOrder } from "../src/workbench.ts";
 import { applyObservations, emptyLedger } from "../src/source-observations.ts";
 import { loadTariffCatalog } from "../src/tariffs.ts";
 import { loadClassificationCatalog } from "../src/classification-catalog.ts";
@@ -72,4 +72,33 @@ test("two legitimate order lines may reference the same SKU", () => {
   assert.equal(view.classification.length, 2);
   assert.equal(view.paperwork.draft.items.length, 2);
   assert.equal(view.pricing.total, null);
+});
+
+test("the operator can answer multiple real questions together for a single order line", () => {
+  const order = sample(),
+    product = order.classification.bindings[0]!.product;
+  delete product.attributes.material;
+  const item = inspect(order).classification[0]!;
+  assert.equal(item.itemId, "bottle");
+  const material = item.attributeQuestions.find((q) => q.key === "material")!;
+  const insulation = item.attributeQuestions.find((q) => q.key === "insulation")!;
+  assert.ok(material.choices.includes("stainless_steel"));
+  assert.ok(insulation.choices.includes("vacuum_double_wall"));
+  const preview = (input: unknown) =>
+    previewWorkbenchClassification(order, input, loadClassificationCatalog({}, data), data, now);
+  const attributes = { material: "stainless_steel", insulation: "vacuum_double_wall" };
+  assert.equal(
+    preview({ itemId: "bottle", attributes: { material: attributes.material } }).status,
+    "needs_attributes",
+  );
+  const result = preview({ itemId: "bottle", attributes });
+  assert.equal(result.hs6, "961700");
+  assert.equal(result.confirmed, false);
+  assert.equal(product.attributes.material, undefined);
+  order.quote.plan.shipment.items.push({ ...order.quote.plan.shipment.items[0]!, id: "extra" });
+  order.classification.bindings.push({ itemId: "extra", product });
+  assert.throws(() => preview({ sku: product.sku, attributes }), /ORDER_LINE_REQUIRED/);
+  assert.equal(preview({ itemId: "extra", sku: product.sku, attributes }).itemId, "extra");
+  assert.throws(() => preview({ itemId: "bottle", sku: "wrong", attributes }), /ORDER_LINE_REQUIRED/);
+  assert.throws(() => preview({ itemId: "bottle", attributes: { constructor: "x" } }), /INVALID_ATTRIBUTE/);
 });

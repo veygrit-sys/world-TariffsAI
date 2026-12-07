@@ -19,6 +19,77 @@ export interface WorkbenchOrder {
   sourceReviews: Record<string, string>;
   settlement?: Omit<ImportSettlementPlanInput, "quoteRequest" | "quoteProfile">;
 }
+/** Preview actual supplier answers together. A hypothetical specification cannot inherit a protected approval. */
+export function previewWorkbenchClassification(
+  order: WorkbenchOrder,
+  input: unknown,
+  catalog: ClassificationCatalog,
+  data: Dataset,
+  now = new Date(),
+) {
+  if (!input || typeof input !== "object") throw new Error("INVALID_ATTRIBUTE");
+  const params = input as Record<string, unknown>;
+  const fields =
+    params.attributes ?? (typeof params.attribute === "string" ? { [params.attribute]: params.value } : null);
+  if (!fields || typeof fields !== "object" || Array.isArray(fields)) throw new Error("INVALID_ATTRIBUTE");
+  const entries = Object.entries(fields);
+  if (
+    !entries.length ||
+    entries.length > 50 ||
+    entries.some(
+      ([key, value]) =>
+        !/^[a-z][a-z0-9_]{0,48}$/.test(key) ||
+        ["constructor", "prototype"].includes(key) ||
+        typeof value !== "string" ||
+        !value.trim() ||
+        value.length > 100,
+    )
+  )
+    throw new Error("INVALID_ATTRIBUTE");
+  const context = order.classification.context;
+  const shipment = order.quote.plan.shipment;
+  if (
+    shipment.veygrit?.merchantId !== order.classification.authenticatedMerchantId ||
+    shipment.veygrit.orderId !== order.quote.orderId ||
+    context.country !== shipment.destinationCountry ||
+    context.date !== shipment.importDate ||
+    context.direction !== "import"
+  )
+    throw new Error("WORKBENCH_ORDER_BINDING_MISMATCH");
+  const matches = order.classification.bindings.filter(
+    (b) =>
+      b.product.merchantId === order.classification.authenticatedMerchantId &&
+      (params.itemId !== undefined ? b.itemId === params.itemId : b.product.sku === params.sku),
+  );
+  const binding = matches[0];
+  if (
+    matches.length !== 1 ||
+    !binding ||
+    !shipment.items.some((i) => i.id === binding.itemId) ||
+    (params.sku !== undefined && params.sku !== binding.product.sku)
+  )
+    throw new Error("ORDER_LINE_REQUIRED");
+  const attributes = {
+    ...binding.product.attributes,
+    ...Object.fromEntries(entries.map(([key, value]) => [key, (value as string).trim()])),
+  };
+  const r = routeClassification(
+    { context, product: { ...binding.product, attributes } },
+    catalog,
+    [],
+    data,
+    now,
+  );
+  return {
+    sku: r.sku,
+    itemId: binding.itemId,
+    status: r.status,
+    hs6: r.selectedCandidate?.hs6 ?? null,
+    questions: r.questions.map((q) => q.question),
+    reasons: r.decisionReasons,
+    confirmed: false,
+  };
+}
 export function prepareWorkbench(
   order: WorkbenchOrder,
   data: Dataset,
@@ -151,12 +222,24 @@ export function prepareWorkbench(
     id: order.quote.orderId,
     version: shipment.veygrit.cartVersion,
     route: [shipment.originCountry, shipment.destinationCountry],
-    classification: routing.map((r) => ({
+    classification: routing.map((r, index) => ({
+      itemId: order.classification.bindings[index]!.itemId,
       sku: r.sku,
       status: r.status,
       hs6: r.assignment.hs6 ?? r.selectedCandidate?.hs6 ?? null,
       confirmed: r.classificationConfirmed,
       questions: r.questions.map((q) => q.question),
+      attributeQuestions: r.questions.map((q) => ({
+        key: q.attribute,
+        label: q.question,
+        choices: [
+          ...new Set(
+            catalog.rules
+              .filter((rule) => q.candidateRuleIds.includes(rule.id))
+              .flatMap((rule) => rule.attributeConditions[q.attribute] ?? []),
+          ),
+        ],
+      })),
       reasons: r.decisionReasons,
       sourceIds: r.selectedCandidate?.sourceIds ?? [],
     })),

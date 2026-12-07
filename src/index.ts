@@ -1,5 +1,5 @@
 export { tariffEvidence } from "./tariff-evidence.ts";
-export { prepareWorkbench } from "./workbench.ts";
+export { prepareWorkbench, previewWorkbenchClassification } from "./workbench.ts";
 export type { WorkbenchOrder } from "./workbench.ts";
 export { parseObservationLedger, sourceReadiness } from "./source-observations.ts";
 export type { ObservationLedger } from "./source-observations.ts";
