@@ -2,8 +2,8 @@
   "version": 1,
   "countries": {
     "JP": {
-      "attemptedAt": "2026-12-07T00:53:38.266Z",
-      "observedAt": "2026-12-07T00:53:38.266Z",
+      "attemptedAt": "2026-12-07T00:59:36.498Z",
+      "observedAt": "2026-12-07T00:59:36.498Z",
       "changedAt": "2026-12-07T00:27:58.299Z",
       "edition": "2026-12-03",
       "fingerprint": "f5446a6dda0cf5816ab00c934ab758c8a7d9c56b4a68bd78f25d4ec0067c2d08",
@@ -498,8 +498,8 @@
       "result": "unchanged"
     },
     "CN": {
-      "attemptedAt": "2026-12-07T00:53:38.266Z",
-      "observedAt": "2026-12-07T00:53:38.266Z",
+      "attemptedAt": "2026-12-07T00:59:36.498Z",
+      "observedAt": "2026-12-07T00:59:36.498Z",
       "changedAt": "2026-12-07T00:27:58.299Z",
       "edition": "2026",
       "fingerprint": "1614b752d9870db4dd574e06a08ddb1a44dcfdff591b07595a7b868445057eb7",
@@ -539,8 +539,8 @@
       "result": "unchanged"
     },
     "US": {
-      "attemptedAt": "2026-12-07T00:53:38.266Z",
-      "observedAt": "2026-12-07T00:53:38.266Z",
+      "attemptedAt": "2026-12-07T00:59:36.498Z",
+      "observedAt": "2026-12-07T00:59:36.498Z",
       "changedAt": "2026-12-07T00:27:58.299Z",
       "edition": "2026-revision-23",
       "fingerprint": "d306c67035adfa89ac3adf65d0a4692db7d4c718927252fa7c4024cd78cade4b",
@@ -560,23 +560,24 @@
       "result": "unchanged"
     },
     "BH": {
-      "result": "incomplete",
-      "attemptedAt": "2026-12-07T00:53:38.266Z",
-      "observedAt": null,
-      "changedAt": null,
+      "attemptedAt": "2026-12-07T00:59:36.498Z",
+      "observedAt": "2026-12-07T00:59:36.498Z",
+      "changedAt": "2026-12-07T00:59:36.498Z",
       "edition": null,
-      "fingerprint": null,
-      "documents": [],
-      "failures": [
+      "fingerprint": "9184d96157782e68e18cefd433f5bfeecdd6be6a51d20051872932d3cb9a6b09",
+      "documents": [
         {
+          "kind": "base_schedule",
           "url": "https://www.adcustoms.gov.ae/-/media/Project/ADCustom/ADCustom/Publications/GCCTarrifBook2022.pdf",
-          "reason": "SOURCE_BODY_READ_FAILED"
+          "sha256": "8e9de50c10947693a0e1a13a584da3eff8059d83cf4b2d25d9c6cb14203c02d5"
         }
-      ]
+      ],
+      "failures": [],
+      "result": "baseline"
     },
     "CY": {
-      "attemptedAt": "2026-12-07T00:53:38.266Z",
-      "observedAt": "2026-12-07T00:53:38.266Z",
+      "attemptedAt": "2026-12-07T00:59:36.498Z",
+      "observedAt": "2026-12-07T00:59:36.498Z",
       "changedAt": "2026-12-07T00:53:38.266Z",
       "edition": null,
       "fingerprint": "12c9096adec18d82c2e39ebc2641060fe436738261f00fef0cbe7b8ccd304430",
@@ -588,11 +589,11 @@
         }
       ],
       "failures": [],
-      "result": "baseline"
+      "result": "unchanged"
     },
     "GU": {
-      "attemptedAt": "2026-12-07T00:53:38.266Z",
-      "observedAt": "2026-12-07T00:53:38.266Z",
+      "attemptedAt": "2026-12-07T00:59:36.498Z",
+      "observedAt": "2026-12-07T00:59:36.498Z",
       "changedAt": "2026-12-07T00:53:38.266Z",
       "edition": null,
       "fingerprint": "239a9bea37309ff0673d3877955ebf2d793a4cd904c0f40a19da64ca84d612f9",
@@ -604,11 +605,11 @@
         }
       ],
       "failures": [],
-      "result": "baseline"
+      "result": "unchanged"
     },
     "LK": {
-      "attemptedAt": "2026-12-07T00:53:38.266Z",
-      "observedAt": "2026-12-07T00:53:38.266Z",
+      "attemptedAt": "2026-12-07T00:59:36.498Z",
+      "observedAt": "2026-12-07T00:59:36.498Z",
       "changedAt": "2026-12-07T00:53:38.266Z",
       "edition": null,
       "fingerprint": "0ed546ef56869790132d8b1f70204ae2553f319ee74bfd34d0c10717ce4a5403",
@@ -620,11 +621,11 @@
         }
       ],
       "failures": [],
-      "result": "baseline"
+      "result": "unchanged"
     },
     "NG": {
-      "attemptedAt": "2026-12-07T00:53:38.266Z",
-      "observedAt": "2026-12-07T00:53:38.266Z",
+      "attemptedAt": "2026-12-07T00:59:36.498Z",
+      "observedAt": "2026-12-07T00:59:36.498Z",
       "changedAt": "2026-12-07T00:53:38.266Z",
       "edition": null,
       "fingerprint": "b01b0088aa918d1fb40d09b9f47bb697b07faede39df24937fba4091ca1ee14e",
@@ -651,11 +652,11 @@
         }
       ],
       "failures": [],
-      "result": "baseline"
+      "result": "unchanged"
     },
     "SG": {
-      "attemptedAt": "2026-12-07T00:53:38.266Z",
-      "observedAt": "2026-12-07T00:53:38.266Z",
+      "attemptedAt": "2026-12-07T00:59:36.498Z",
+      "observedAt": "2026-12-07T00:59:36.498Z",
       "changedAt": "2026-12-07T00:53:38.266Z",
       "edition": null,
       "fingerprint": "2bd3ee46ac5b6b440ea8ccd1e79d45344dfb46b722a228eb5ea6f449a00303b5",
@@ -712,11 +713,11 @@
         }
       ],
       "failures": [],
-      "result": "baseline"
+      "result": "unchanged"
     },
     "VC": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-07T00:53:38.266Z",
+      "attemptedAt": "2026-12-07T00:59:36.498Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
