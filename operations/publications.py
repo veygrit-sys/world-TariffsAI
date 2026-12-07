@@ -8,7 +8,15 @@ from pathlib import Path
 from subprocess import SubprocessError
 from zipfile import BadZipFile
 from .chapter_publications import GROUPS, group_documents, read_group
-from .feeds import WATCH, confirm_cached_lines, download, freshness, install_lines, newer_publication_exists
+from .feeds import (
+    WATCH,
+    confirm_cached_lines,
+    download,
+    download_document,
+    freshness,
+    install_lines,
+    newer_publication_exists,
+)
 from .published_rows import parse_rows
 from .store import ROOT, require, transaction
 
@@ -110,7 +118,7 @@ def read_original(source, file_hash, originals):
     raw = (
         (Path(originals) / (source["id"] + "." + source["format"])).read_bytes()
         if originals
-        else download(source["url"], 128 * 1024 * 1024)
+        else download_document(source["url"], source["format"], 128 * 1024 * 1024)
     )
     require(sha256(raw).hexdigest() == file_hash, "official publication hash differs from observation")
     return raw

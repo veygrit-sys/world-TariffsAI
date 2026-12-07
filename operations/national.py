@@ -15,7 +15,7 @@ import tempfile
 from urllib.parse import urljoin
 from urllib.error import HTTPError
 from urllib.request import Request, build_opener
-from .feeds import WATCH, NoRedirect, confirm_cached_lines, download, freshness, install_lines
+from .feeds import WATCH, NoRedirect, confirm_cached_lines, download, download_document, freshness, install_lines
 from .store import EU, digest, require, utc
 
 
@@ -176,7 +176,7 @@ def refresh_national(db, feed, ledger):
         prev = db.execute("SELECT url,checked FROM feeds WHERE id=?", (feed,)).fetchone()
         if prev and prev["url"] == target and prev["checked"][:10] == stamp[:10]:
             return confirm_cached_lines(db, feed, stamp)
-        raw = download(target, 64 * 1024 * 1024)
+        raw = download_document(target, "csv")
         return install_lines(db, feed, "GB", target, sha256(raw).hexdigest(), gb_codes(raw, stamp[:10]), stamp)
     ledger = ledger if ledger is not None else json.loads(download(WATCH, 10 * 1024 * 1024))
     c = feed[:2]
@@ -203,7 +203,7 @@ def refresh_national(db, feed, ledger):
         prev = db.execute("SELECT hash,checked FROM feeds WHERE id=?", (feed,)).fetchone()
         if prev and prev[0] == asset["sha256"] and prev["checked"][:4] == stamp[:4]:
             return confirm_cached_lines(db, feed, stamp)
-        raw = download(asset["url"])
+        raw = download_document(asset["url"], "pdf")
         require(sha256(raw).hexdigest() == asset["sha256"], "EU publication hash mismatch")
         return install_lines(db, feed, "EU", asset["url"], asset["sha256"], eu_lines(raw, stamp[:4]), stamp)
     w = ledger["countries"][c]
@@ -246,8 +246,10 @@ def refresh_national(db, feed, ledger):
     if prev and prev[0] == identity:
         return confirm_cached_lines(db, feed, w["observedAt"])
 
+    file_format, limit_mb = ("pdf", 160) if c == "CN" else ("html", 32)
+
     def parse(v):
-        raw = download(v["url"], 160 * 1024 * 1024 if c == "CN" else 32 * 1024 * 1024)
+        raw = download_document(v["url"], file_format, limit_mb * 1024 * 1024)
         require(sha256(raw).hexdigest() == v["sha256"], "official document changed since observation")
         return jp_lines(raw, v["url"][-6:-4]) if c == "JP" else cn_lines(raw)
 
