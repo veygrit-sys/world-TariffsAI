@@ -2,8 +2,8 @@
   "version": 1,
   "countries": {
     "JP": {
-      "attemptedAt": "2026-12-07T00:27:58.299Z",
-      "observedAt": "2026-12-07T00:27:58.299Z",
+      "attemptedAt": "2026-12-07T00:53:38.266Z",
+      "observedAt": "2026-12-07T00:53:38.266Z",
       "changedAt": "2026-12-07T00:27:58.299Z",
       "edition": "2026-12-03",
       "fingerprint": "f5446a6dda0cf5816ab00c934ab758c8a7d9c56b4a68bd78f25d4ec0067c2d08",
@@ -495,11 +495,11 @@
         }
       ],
       "failures": [],
-      "result": "baseline"
+      "result": "unchanged"
     },
     "CN": {
-      "attemptedAt": "2026-12-07T00:27:58.299Z",
-      "observedAt": "2026-12-07T00:27:58.299Z",
+      "attemptedAt": "2026-12-07T00:53:38.266Z",
+      "observedAt": "2026-12-07T00:53:38.266Z",
       "changedAt": "2026-12-07T00:27:58.299Z",
       "edition": "2026",
       "fingerprint": "1614b752d9870db4dd574e06a08ddb1a44dcfdff591b07595a7b868445057eb7",
@@ -536,11 +536,11 @@
         }
       ],
       "failures": [],
-      "result": "baseline"
+      "result": "unchanged"
     },
     "US": {
-      "attemptedAt": "2026-12-07T00:27:58.299Z",
-      "observedAt": "2026-12-07T00:27:58.299Z",
+      "attemptedAt": "2026-12-07T00:53:38.266Z",
+      "observedAt": "2026-12-07T00:53:38.266Z",
       "changedAt": "2026-12-07T00:27:58.299Z",
       "edition": "2026-revision-23",
       "fingerprint": "d306c67035adfa89ac3adf65d0a4692db7d4c718927252fa7c4024cd78cade4b",
@@ -557,7 +557,177 @@
         }
       ],
       "failures": [],
+      "result": "unchanged"
+    },
+    "BH": {
+      "result": "incomplete",
+      "attemptedAt": "2026-12-07T00:53:38.266Z",
+      "observedAt": null,
+      "changedAt": null,
+      "edition": null,
+      "fingerprint": null,
+      "documents": [],
+      "failures": [
+        {
+          "url": "https://www.adcustoms.gov.ae/-/media/Project/ADCustom/ADCustom/Publications/GCCTarrifBook2022.pdf",
+          "reason": "SOURCE_BODY_READ_FAILED"
+        }
+      ]
+    },
+    "CY": {
+      "attemptedAt": "2026-12-07T00:53:38.266Z",
+      "observedAt": "2026-12-07T00:53:38.266Z",
+      "changedAt": "2026-12-07T00:53:38.266Z",
+      "edition": null,
+      "fingerprint": "12c9096adec18d82c2e39ebc2641060fe436738261f00fef0cbe7b8ccd304430",
+      "documents": [
+        {
+          "kind": "base_schedule",
+          "url": "https://www.boe.es/doue/2025/1926/L00001-01105.pdf",
+          "sha256": "a196e15eaa142907e368fa430eb4479a50b08baf27002c43a55d5905a3bc84b2"
+        }
+      ],
+      "failures": [],
       "result": "baseline"
+    },
+    "GU": {
+      "attemptedAt": "2026-12-07T00:53:38.266Z",
+      "observedAt": "2026-12-07T00:53:38.266Z",
+      "changedAt": "2026-12-07T00:53:38.266Z",
+      "edition": null,
+      "fingerprint": "239a9bea37309ff0673d3877955ebf2d793a4cd904c0f40a19da64ca84d612f9",
+      "documents": [
+        {
+          "kind": "policy_notice",
+          "url": "https://www.gao.gov/assets/gao-26-107811.pdf",
+          "sha256": "80c01a3802c3448eec64e08632547149d080198a118338b62011cf1303a3e8e9"
+        }
+      ],
+      "failures": [],
+      "result": "baseline"
+    },
+    "LK": {
+      "attemptedAt": "2026-12-07T00:53:38.266Z",
+      "observedAt": "2026-12-07T00:53:38.266Z",
+      "changedAt": "2026-12-07T00:53:38.266Z",
+      "edition": null,
+      "fingerprint": "0ed546ef56869790132d8b1f70204ae2553f319ee74bfd34d0c10717ce4a5403",
+      "documents": [
+        {
+          "kind": "base_schedule",
+          "url": "https://www.customs.gov.lk/wp-content/uploads/2026/11/Tariff-Guide-Updated-03.11.2026.zip",
+          "sha256": "7cf233d58beeec1c66d6319e6f55a72f8d5cfba1da7da8c96f29f9e788e1ed10"
+        }
+      ],
+      "failures": [],
+      "result": "baseline"
+    },
+    "NG": {
+      "attemptedAt": "2026-12-07T00:53:38.266Z",
+      "observedAt": "2026-12-07T00:53:38.266Z",
+      "changedAt": "2026-12-07T00:53:38.266Z",
+      "edition": null,
+      "fingerprint": "b01b0088aa918d1fb40d09b9f47bb697b07faede39df24937fba4091ca1ee14e",
+      "documents": [
+        {
+          "kind": "base_schedule",
+          "url": "https://cet-backend.customs.gov.ng/api/harmonized-system/tariff-lines?edition=2026&page=1&per_page=all",
+          "sha256": "7fdc2165e8827b7c7e0f7926371a67ac1e657ac4ad5ae14a129df775d8bebc0e"
+        },
+        {
+          "kind": "base_schedule",
+          "url": "https://cms.customs.gov.ng/wp-content/uploads/2026/07/CET_Tariff_v3-1.xlsx",
+          "sha256": "c060d65c68d9a5b42d6760175d5e7a180595b76b279bd11491417d7add81cf62"
+        },
+        {
+          "kind": "base_schedule",
+          "url": "https://www.douanes.ci/sites/default/files/tec/la_nomenclature_du_tec_cedeao_sh_2022_-_31-07-2023.pdf",
+          "sha256": "e4de5b1d6b9cbc9afdcda896ee6fcac444830e40f7474ffd27d95d27f0fdbbfd"
+        },
+        {
+          "kind": "policy_attachment",
+          "url": "https://cms.customs.gov.ng/wp-content/uploads/2026/07/TT-2026-CIRCULAR-NO-10-APPROVAL-FOR-THE-IMPLEMENT-OF-THE-2026-FISCAL-POLICY-MEASURES-AND-TARIFF-AMENDMENTS_0001-3-25.pdf",
+          "sha256": "d5e76bb7c464222f6354e38375cc19ae130fa49f01c9ab6268342bc1ded0e891"
+        }
+      ],
+      "failures": [],
+      "result": "baseline"
+    },
+    "SG": {
+      "attemptedAt": "2026-12-07T00:53:38.266Z",
+      "observedAt": "2026-12-07T00:53:38.266Z",
+      "changedAt": "2026-12-07T00:53:38.266Z",
+      "edition": null,
+      "fingerprint": "2bd3ee46ac5b6b440ea8ccd1e79d45344dfb46b722a228eb5ea6f449a00303b5",
+      "documents": [
+        {
+          "kind": "base_schedule",
+          "url": "https://assets.egazette.gov.sg/2022/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/483.pdf",
+          "sha256": "d25f2d4279bb36645db00332d10e1f5ae41eae00d85513b991481f681d86613d"
+        },
+        {
+          "kind": "policy_attachment",
+          "url": "https://assets.egazette.gov.sg/2022/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/1036.pdf",
+          "sha256": "76ea1007ee33140c8f615893a70577a2b5c8969cf2d0e28cd24f39b67403e694"
+        },
+        {
+          "kind": "policy_attachment",
+          "url": "https://assets.egazette.gov.sg/2022/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/789.pdf",
+          "sha256": "45859a8dede970fee026d7c8833493edb28d2e2823c65c0cb4bc767027f76a69"
+        },
+        {
+          "kind": "policy_attachment",
+          "url": "https://assets.egazette.gov.sg/2023/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/067.pdf",
+          "sha256": "2a2ba8d4e2b2aeeb7067dddf26370b788a7a7d29abd2ff9b6f1b41410cc3344c"
+        },
+        {
+          "kind": "policy_attachment",
+          "url": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/274.pdf",
+          "sha256": "a2d474ae3807fa281ab1f85db7152fc97ce96a289b8ee0212a611d76db783bcb"
+        },
+        {
+          "kind": "policy_attachment",
+          "url": "https://assets.egazette.gov.sg/2025/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/323.pdf",
+          "sha256": "4f9c54dbf9a91f13cdef1e4710bc0768c2a526b39d16ada850bd6b14938d2ba3"
+        },
+        {
+          "kind": "policy_attachment",
+          "url": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/049.pdf",
+          "sha256": "f1d488721e62aeb721bfafd98cd941b19de0f42b103b033dbbb9e590a0eaae7f"
+        },
+        {
+          "kind": "policy_attachment",
+          "url": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/067.pdf",
+          "sha256": "c4356551e13e7c3b1c8b7d33c98b99ec0a50729b2763cbb0317c1157e47e515c"
+        },
+        {
+          "kind": "policy_attachment",
+          "url": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls785.pdf",
+          "sha256": "174b2c1f4f932ae07d20a741ee3ef6784139719955df1a44cb8387e2485e2809"
+        },
+        {
+          "kind": "policy_attachment",
+          "url": "https://assets.egazette.gov.sg/2026/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/26sls809.pdf",
+          "sha256": "4516b24bb3620e773006dbe82c45f27416b251e84c347435dfce97036ecb66e2"
+        }
+      ],
+      "failures": [],
+      "result": "baseline"
+    },
+    "VC": {
+      "result": "incomplete",
+      "attemptedAt": "2026-12-07T00:53:38.266Z",
+      "observedAt": null,
+      "changedAt": null,
+      "edition": null,
+      "fingerprint": null,
+      "documents": [],
+      "failures": [
+        {
+          "url": "https://caricom.org/wp-content/uploads/CET-based-on-HS2022-Final.pdf",
+          "reason": "SOURCE_TRANSPORT_FAILED"
+        }
+      ]
     }
   }
 }
