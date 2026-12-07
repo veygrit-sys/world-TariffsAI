@@ -40,6 +40,8 @@ LABELS = [
 
 
 def sync_watch(db, ledger):
+    from .source_directory import save_observed_documents
+
     require(
         isinstance(ledger, dict) and ledger.get("version") == 1 and isinstance(ledger.get("countries"), dict),
         "invalid observation ledger",
@@ -67,7 +69,15 @@ def sync_watch(db, ledger):
                 if previous == observed:
                     require(prev["hash"] == h, "conflicting observation at the same timestamp")
                     if prev["state"] != "incomplete" or r["result"] == "incomplete":
+                        if (
+                            prev["state"] == r["result"]
+                            and not db.execute(
+                                "SELECT 1 FROM observed_documents WHERE country=? LIMIT 1", (c,)
+                            ).fetchone()
+                        ):
+                            save_observed_documents(db, c, r)
                         continue
+            save_observed_documents(db, c, r)
             if prev and prev["hash"] and h and prev["hash"] != h:
                 db.execute(
                     "INSERT OR IGNORE INTO changes VALUES(?,?,?,?,?,?)",
@@ -83,6 +93,8 @@ def destination_coverage(db, now):
     for region, feed in db.execute("SELECT DISTINCT country,feed FROM tariffs ORDER BY feed"):
         for country in EU if region == "EU" else [region]:
             indexes.setdefault(country, []).append(feed)
+    for feed, country in db.execute("SELECT feed,country FROM publication_members ORDER BY feed"):
+        indexes.setdefault(country, []).append(feed)
     coverage = {}
     for country in sorted(COUNTRIES):
         row = observations.get(country)
@@ -107,6 +119,9 @@ def run(db, asof=None, now=None):
     asof = day(asof or business_day(now))
     with transaction(db):
         f = facts(db)
+        from .holds import update_holds
+
+        update_holds(db, f["order"].values(), now)
         classification, tariffs, quotes = catalog_work(db, f, asof, now)
         changed = impact(db, f, asof)
         commerce = [dict(r) for r in db.execute("SELECT channel,id,stamp FROM channel_orders ORDER BY channel,id")]
@@ -143,7 +158,27 @@ def run(db, asof=None, now=None):
         report = {
             "merchant": db.execute("SELECT merchant FROM owner").fetchone()[0],
             "asOf": asof,
-            "feedStatus": [dict(r) for r in db.execute("SELECT id,url,checked,hash,error FROM feeds ORDER BY id")],
+            "feedStatus": [
+                dict(r) for r in db.execute("SELECT id,url,checked,hash,error FROM feeds ORDER BY id")
+            ],
+            "channelIntakes": [
+                json.loads(r[0]) for r in db.execute("SELECT body FROM channel_intakes ORDER BY channel,id")
+            ],
+            "sourceHolds": [
+                dict(r)
+                for r in db.execute(
+                    "SELECT id,country,status,observed FROM order_source_state WHERE status!='active' ORDER BY id"
+                )
+            ],
+            "sourceInbox": [
+                {
+                    **json.loads(r["body"]),
+                    "id": r["id"],
+                    "created": r["created"],
+                    "acknowledged": r["acknowledged"],
+                }
+                for r in db.execute("SELECT * FROM source_notices ORDER BY created,id")
+            ],
             "partnerDeliveries": [
                 dict(r)
                 for r in db.execute(

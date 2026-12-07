@@ -1,0 +1,1226 @@
+{
+  "checkedAt": "2026-12-07T09:44:41+00:00",
+  "watcherDestinations": 248,
+  "observationStatus": {
+    "baseline": 2,
+    "changed": 10,
+    "incomplete": 25,
+    "unchanged": 211
+  },
+  "nationalOrCommonPublicationMarkets": 135,
+  "marketsWithoutSuchAnIndex": [
+    "AD",
+    "AF",
+    "AG",
+    "AO",
+    "AS",
+    "AU",
+    "BA",
+    "BB",
+    "BL",
+    "BO",
+    "BQ",
+    "BS",
+    "BV",
+    "CA",
+    "CC",
+    "CD",
+    "CF",
+    "CG",
+    "CM",
+    "CU",
+    "CX",
+    "DJ",
+    "DM",
+    "DO",
+    "DZ",
+    "EG",
+    "EH",
+    "ER",
+    "ET",
+    "FK",
+    "FO",
+    "GA",
+    "GD",
+    "GE",
+    "GG",
+    "GI",
+    "GL",
+    "GQ",
+    "GS",
+    "GU",
+    "HM",
+    "ID",
+    "IL",
+    "IM",
+    "IN",
+    "IO",
+    "IQ",
+    "IR",
+    "JE",
+    "JO",
+    "KH",
+    "KI",
+    "KM",
+    "KN",
+    "KY",
+    "LA",
+    "LB",
+    "MA",
+    "MD",
+    "ME",
+    "MH",
+    "MK",
+    "MN",
+    "MO",
+    "MP",
+    "MR",
+    "MV",
+    "MZ",
+    "NF",
+    "NO",
+    "NP",
+    "NR",
+    "NU",
+    "PA",
+    "PH",
+    "PM",
+    "PN",
+    "PR",
+    "PS",
+    "PY",
+    "SD",
+    "SH",
+    "SJ",
+    "SM",
+    "SR",
+    "SS",
+    "SX",
+    "SY",
+    "TC",
+    "TD",
+    "TF",
+    "TH",
+    "TJ",
+    "TK",
+    "TL",
+    "TM",
+    "TN",
+    "TO",
+    "TR",
+    "TT",
+    "TV",
+    "TW",
+    "UA",
+    "UM",
+    "UZ",
+    "VA",
+    "VE",
+    "VG",
+    "VI",
+    "VN",
+    "WF",
+    "YE",
+    "ZM"
+  ],
+  "indexedEditions": 73,
+  "editionCodeRows": 628067,
+  "internationalHs2022Codes": 5613,
+  "internationalReferenceDestinations": 248,
+  "editions": [
+    {
+      "feed": "CN-TARIFF",
+      "scope": "national",
+      "markets": [
+        "CN"
+      ],
+      "codes": 8972,
+      "chapters": 96,
+      "source": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202512/P020251231607833453633.pdf",
+      "sha256": "24d18a3bdbd189b1d82cfb811487e1b75f2489222df41d0d1e301244e0301914",
+      "digestKind": "ordered_document_set",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "EU-CN",
+      "scope": "customs_union",
+      "markets": [
+        "AT",
+        "BE",
+        "BG",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "ES",
+        "FI",
+        "FR",
+        "GR",
+        "HR",
+        "HU",
+        "IE",
+        "IT",
+        "LT",
+        "LU",
+        "LV",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SE",
+        "SI",
+        "SK"
+      ],
+      "codes": 9764,
+      "chapters": 96,
+      "source": "https://www.boe.es/doue/2025/1926/L00001-01105.pdf",
+      "sha256": "a196e15eaa142907e368fa430eb4479a50b08baf27002c43a55d5905a3bc84b2",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "GB-NOMENCLATURE",
+      "scope": "national",
+      "markets": [
+        "GB"
+      ],
+      "codes": 22454,
+      "chapters": 98,
+      "source": "https://data.api.trade.gov.uk/v1/datasets/uk-tariff-2021-01-01/versions/v4.0.1677/tables/commodities-report/data?format=csv&download",
+      "sha256": "67d0d22e67acae1cf91aa4a28c47d65f6d45e7a9d5fc3d09799a95414d10eb4c",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T09:28:01+00:00",
+      "refreshError": null
+    },
+    {
+      "feed": "JP-TARIFF",
+      "scope": "national",
+      "markets": [
+        "JP"
+      ],
+      "codes": 9651,
+      "chapters": 96,
+      "source": "https://www.customs.go.jp/tariff/2026_12_03/index.htm",
+      "sha256": "23dde38ee0e8ce63c84a557daaef1ccbcd7c61a9c5a221c85bb65102abe09d67",
+      "digestKind": "ordered_document_set",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-AI",
+      "scope": "national",
+      "markets": [
+        "AI"
+      ],
+      "codes": 7338,
+      "chapters": 96,
+      "source": "https://customs.gov.ai/wp-content/uploads/2020/01/Anguilla-HS2017-Tariff-Final.pdf",
+      "sha256": "db28ed55e435227f69bb370eba03ac8f2b63bf0cdd7d62a33f2d59241f5f5f2b",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-AL",
+      "scope": "national",
+      "markets": [
+        "AL"
+      ],
+      "codes": 9699,
+      "chapters": 97,
+      "source": "https://www.dogana.gov.al/dokument/6715/nomenklatura-2026",
+      "sha256": "30d4a16cc998db4a0e6f3c95770bbdb66ce9ab8e826aa7d47fe790d902066815",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-AR",
+      "scope": "national",
+      "markets": [
+        "AR"
+      ],
+      "codes": 10437,
+      "chapters": 96,
+      "source": "https://biblioteca.afip.gob.ar/pdfp/anexo_6992944_1.pdf",
+      "sha256": "f09aed8dc1244916fa2621ba66640d613aa613513169eb0cbf28ef9b313d7be6",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-AW",
+      "scope": "national",
+      "markets": [
+        "AW"
+      ],
+      "codes": 5401,
+      "chapters": 96,
+      "source": "https://asycuda.douane.aw/documents/Tarief%20van%20invoerrechten_versie%201%20augustus%202023%20%28GS%202012%29.pdf",
+      "sha256": "ab2471aff122738ae6e6acb8571fd820db6f464b93f0b30b94170869331e223d",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-AZ",
+      "scope": "national",
+      "markets": [
+        "AZ"
+      ],
+      "codes": 11055,
+      "chapters": 96,
+      "source": "https://frameworks.e-qanun.az/37/f_37035.html",
+      "sha256": "a8b9752658678a70da7c1d9824364332d581a1551876b05fefc6966cdefe6f58",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-BD",
+      "scope": "national",
+      "markets": [
+        "BD"
+      ],
+      "codes": 7217,
+      "chapters": 96,
+      "source": "https://nbr.gov.bd/uploads/tariff_schedule/Chapter_11.pdf",
+      "sha256": "f1ac336d103d94cf9632b2b8a7c13f79ec816435d4c533abbe24ad82832abf0c",
+      "digestKind": "ordered_document_set",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-BJ",
+      "scope": "national",
+      "markets": [
+        "BJ"
+      ],
+      "codes": 6141,
+      "chapters": 96,
+      "source": "https://douanes.gouv.bj/wp-content/uploads/2024/11/BJ-Tarif-Douanier-SH2022-a-jour_2.0.pdf",
+      "sha256": "30de07bde970367c62d359aba4119d5ebae1b2f7b04b75c692dd49010d895f81",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-BM",
+      "scope": "national",
+      "markets": [
+        "BM"
+      ],
+      "codes": 5626,
+      "chapters": 97,
+      "source": "https://www.gov.bm/files/media-library/20260413/e1311751-2026_customs_tariff_act_1970_first_schedule_final_2026.03.31v1r0.pdf",
+      "sha256": "b63668946da916bc7dffd4eb0ea0dbfb6a4594e83c2b5dc1aba55f643eb3da54",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-BN",
+      "scope": "national",
+      "markets": [
+        "BN"
+      ],
+      "codes": 11257,
+      "chapters": 97,
+      "source": "https://www.customs.gov.bn/wp-content/uploads/2026/03/BDTTC-2022.pdf",
+      "sha256": "a740c17d76b29e0a9ad5686f6bd7c6db7f5672393b847816ce0979328c575045",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-BR",
+      "scope": "national",
+      "markets": [
+        "BR"
+      ],
+      "codes": 10516,
+      "chapters": 96,
+      "source": "https://www.gov.br/mdic/pt-br/assuntos/camex/estrategia-comercial/arquivos-listas/11-11-2026-anexos-i-a-x-resolucao-gecex-272-21.xlsx",
+      "sha256": "dd33ad822566d9083f210cc873d278da266425fd734a3008fc1fd27b68f948ef",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-BT",
+      "scope": "national",
+      "markets": [
+        "BT"
+      ],
+      "codes": 5865,
+      "chapters": 97,
+      "source": "https://www.drc.gov.bt/wp-content/uploads/2026/07/Bhutan-Trade-Classification-and-Tariff-Schedule_Amended-2026.pdf",
+      "sha256": "186e9df1fef0b9d540e04ebf19bcfe72d503b67eb58f994c062ecf3d59427c92",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-BZ",
+      "scope": "national",
+      "markets": [
+        "BZ"
+      ],
+      "codes": 6984,
+      "chapters": 97,
+      "source": "https://www.customs.gov.bz/tariffs_PDF/6_CHAPTER%20I_LiveAnimals.pdf",
+      "sha256": "bee1b8cb35e6e527b91f0e1aefe54790b173206d3d09191fa78ed9c07db8e540",
+      "digestKind": "ordered_document_set",
+      "checked": "2026-12-07T09:05:31.239Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-CHLI",
+      "scope": "customs_union",
+      "markets": [
+        "CH",
+        "LI"
+      ],
+      "codes": 7511,
+      "chapters": 96,
+      "source": "https://www.edec.douane.swiss/data/edecTariffMasterData_1_0.zip",
+      "sha256": "c20bbcb964037b0a26ea9a7a1267968ba3b8a6606837531744cab1c5d1e7efb1",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-CK",
+      "scope": "national",
+      "markets": [
+        "CK"
+      ],
+      "codes": 7065,
+      "chapters": 97,
+      "source": "https://www.mfem.gov.ck/_files/ugd/dbdf40_02d6ca6a6ae54d3fbd45b2d4cce2cf23.pdf",
+      "sha256": "0d3bcb1613ffd5775ea27a081bbd8f6ae538e3d1056c5e8f598fb2a782491ce4",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-CL",
+      "scope": "national",
+      "markets": [
+        "CL"
+      ],
+      "codes": 8804,
+      "chapters": 97,
+      "source": "https://www.aduana.cl/aduana/site/docs/20161230/20161230090118/arancel_aduanero_2023_version_publicada_sitio_web_secc__0_actualizada_abril_modificada_en_seccion_0___0023__dice_500.xlsx",
+      "sha256": "17daf6000af21a0a3537b9b594dd2831a29846ee7761b36ea68ef6ad52a24849",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-CO",
+      "scope": "national",
+      "markets": [
+        "CO"
+      ],
+      "codes": 7995,
+      "chapters": 97,
+      "source": "https://normograma.dian.gov.co/dian/compilacion/docs/decreto_1881_2021.htm",
+      "sha256": "992ced7ea949e161bae84715ade0af61cb1a88b6d2ed98183682357e8e8bcb36",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-CV",
+      "scope": "national",
+      "markets": [
+        "CV"
+      ],
+      "codes": 6482,
+      "chapters": 96,
+      "source": "https://www.mf.gov.cv/documents/54571/63592/PAUTA%2BADUANEIRA_2026.xlsx/7c03ad59-cf82-efbc-f965-e72d12eb35e9?download=true&t=1770725795112&version=1.0",
+      "sha256": "50d183627ed6a3361335961898882ecf4a6b73a5b224e3491f2419bac5f66c50",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-CW",
+      "scope": "national",
+      "markets": [
+        "CW"
+      ],
+      "codes": 5633,
+      "chapters": 96,
+      "source": "https://douane.cw/wp-content/uploads/2026/10/Tarief-van-Invoerrechten-versie-2017.pdf",
+      "sha256": "159b63bfc64443e49e1071eeb87d0ca718f9e93b7da7a129ca3713b1ecf5ca12",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-EAC",
+      "scope": "customs_union",
+      "markets": [
+        "BI",
+        "KE",
+        "RW",
+        "TZ",
+        "UG"
+      ],
+      "codes": 5712,
+      "chapters": 96,
+      "source": "https://www.rra.gov.rw/fileadmin/user_upload/COMMON_EXTERNAL_TARIFF__Updated_June_2025.pdf",
+      "sha256": "9d894c290304a75b2a77db3d16eabc73aa172eeb3a09a0d76668e6fc95b9af9f",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-EAEU",
+      "scope": "customs_union",
+      "markets": [
+        "AM",
+        "BY",
+        "KG",
+        "KZ",
+        "RU"
+      ],
+      "codes": 13003,
+      "chapters": 96,
+      "source": "https://eec.eaeunion.org/upload/files/catr/ett/ru.01_2022_25.04.2022.pdf",
+      "sha256": "0e0222e75fdd3e7555cc6b9062a92dd84ec6049db73fa184ca4997cc4a60bb25",
+      "digestKind": "ordered_document_set",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-EC",
+      "scope": "national",
+      "markets": [
+        "EC"
+      ],
+      "codes": 8598,
+      "chapters": 97,
+      "source": "https://www.produccion.gob.ec/wp-content/uploads/2023/03/Resolucio%CC%81n-002-2023.pdf",
+      "sha256": "7231d3443744204348b33acb7c6be7cdc43e4920d2ffba47aff87108d32dbb1d",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-ECOWAS",
+      "scope": "customs_union",
+      "markets": [
+        "BJ",
+        "CI",
+        "GH",
+        "GM",
+        "GN",
+        "GW",
+        "LR",
+        "NG",
+        "SL",
+        "SN",
+        "TG"
+      ],
+      "codes": 6138,
+      "chapters": 96,
+      "source": "https://www.douanes.ci/sites/default/files/tec/la_nomenclature_du_tec_cedeao_sh_2022_-_31-07-2023.pdf",
+      "sha256": "e4de5b1d6b9cbc9afdcda896ee6fcac444830e40f7474ffd27d95d27f0fdbbfd",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-EUTERR",
+      "scope": "customs_union",
+      "markets": [
+        "AX",
+        "GF",
+        "GP",
+        "MC",
+        "MF",
+        "MQ",
+        "RE",
+        "YT"
+      ],
+      "codes": 9764,
+      "chapters": 96,
+      "source": "https://www.boe.es/doue/2025/1926/L00001-01105.pdf",
+      "sha256": "a196e15eaa142907e368fa430eb4479a50b08baf27002c43a55d5905a3bc84b2",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-FJ",
+      "scope": "national",
+      "markets": [
+        "FJ"
+      ],
+      "codes": 6089,
+      "chapters": 97,
+      "source": "https://frcs.org.fj/files/2026/09/HS-2022-with-2026-2027-Budget-Amendments.pdf",
+      "sha256": "de8eb0fbb02418feb017cb646107d7f9515ff02e3b9d99066a6be964c8f5efff",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-FM",
+      "scope": "national",
+      "markets": [
+        "FM"
+      ],
+      "codes": 5985,
+      "chapters": 97,
+      "source": "https://dofa.gov.fm/wp-content/uploads/2025/07/FSM-HS-2017.05.01.19.xlsx",
+      "sha256": "a38a751afe4b1eb92b6b07a40d738e4b9f7ce60295b891a6cd9b9417342a535e",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-GCC",
+      "scope": "customs_union",
+      "markets": [
+        "AE",
+        "BH",
+        "KW",
+        "OM",
+        "QA",
+        "SA"
+      ],
+      "codes": 13340,
+      "chapters": 97,
+      "source": "https://www.adcustoms.gov.ae/-/media/Project/ADCustom/ADCustom/Publications/GCCTarrifBook2022.pdf",
+      "sha256": "8e9de50c10947693a0e1a13a584da3eff8059d83cf4b2d25d9c6cb14203c02d5",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-GY",
+      "scope": "national",
+      "markets": [
+        "GY"
+      ],
+      "codes": 7385,
+      "chapters": 96,
+      "source": "https://www.gra.gov.gy/wp-content/uploads/2020/12/HS-2017-version.pdf",
+      "sha256": "0c2ab5ba3196596f157cd9ff5990f0a3fb1a93f9fb3fddb25886483f2038d691",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T09:05:31.239Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-HK",
+      "scope": "statistical",
+      "markets": [
+        "HK"
+      ],
+      "codes": 7822,
+      "chapters": 97,
+      "source": "https://www.censtatd.gov.hk/en/data/stat_report/product/B2XX0023/att/B2XX00232026XXXXB0100.xlsx",
+      "sha256": "ac459eca445261f9e291120f323fedd3e14e95fc5c4af168082f641b64808d73",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-HT",
+      "scope": "national",
+      "markets": [
+        "HT"
+      ],
+      "codes": 5452,
+      "chapters": 96,
+      "source": "https://www.douane.gouv.ht/wp-content/uploads/2025/01/Tarif-NDP-SH-2022.pdf",
+      "sha256": "502d56b8295e1a35ada89c8e298704c476e3dd03ea794aa2298ffc0ac6500504",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-IS",
+      "scope": "national",
+      "markets": [
+        "IS"
+      ],
+      "codes": 9439,
+      "chapters": 98,
+      "source": "https://www.skatturinn.is/media/tollamal/TSKINN01102026.zip",
+      "sha256": "65466de4a4a4b08da025187c8f1202f307ab0469ae32cc0ffc394a2010e3d7b5",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-JM",
+      "scope": "national",
+      "markets": [
+        "JM"
+      ],
+      "codes": 10638,
+      "chapters": 97,
+      "source": "https://jca.gov.jm/wp-content/uploads/2026/11/INTEGRATED-TARIFF-BASED-ON-HS-2022-October-30-2026.pdf",
+      "sha256": "09f8d5e8167b21b870584e3957f4338b70368a751b583c99a978c023b898d736",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T09:05:31.239Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-KR",
+      "scope": "national",
+      "markets": [
+        "KR"
+      ],
+      "codes": 11326,
+      "chapters": 96,
+      "source": "https://www.data.go.kr/cmm/cmm/fileDownload.do?atchFileId=FILE_000000003613916&fileDetailSn=1",
+      "sha256": "be4450bab5dad09a6b8278371f3c078e54ac899aa098212bd09124bfd46407c4",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-LC",
+      "scope": "national",
+      "markets": [
+        "LC"
+      ],
+      "codes": 7560,
+      "chapters": 96,
+      "source": "https://exportsaintlucia.org/wp-content/uploads/2026/07/HS-2022-TARIFF.pdf",
+      "sha256": "d0c144832113a7711051e2ec873b741889634738676d99dd90b2be75ad1d851a",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T09:05:31.239Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-LK",
+      "scope": "national",
+      "markets": [
+        "LK"
+      ],
+      "codes": 7884,
+      "chapters": 95,
+      "source": "https://www.customs.gov.lk/wp-content/uploads/2026/11/Tariff-Guide-Updated-03.11.2026.zip",
+      "sha256": "7cf233d58beeec1c66d6319e6f55a72f8d5cfba1da7da8c96f29f9e788e1ed10",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-LR",
+      "scope": "national",
+      "markets": [
+        "LR"
+      ],
+      "codes": 5829,
+      "chapters": 96,
+      "source": "https://revenue.lra.gov.lr/08/TARIFF-LIBERIA-CUSTOMS-ECOWAS-CET-HS-2019.pdf",
+      "sha256": "4c14c88cb26b17e4743bb591c40f46a66466519df0f12fc7b48877d091a4609d",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-LY",
+      "scope": "national",
+      "markets": [
+        "LY"
+      ],
+      "codes": 5743,
+      "chapters": 97,
+      "source": "https://customs.gov.ly/wp-content/uploads/2023/12/%D8%A7%D9%84%D8%AA%D8%B9%D8%B1%D9%8A%D9%81%D8%A9-%D8%A7%D9%84%D8%AC%D9%85%D8%B1%D9%83%D9%8A%D8%A9-%D9%84%D8%B3%D9%86%D8%A9-2022.pdf",
+      "sha256": "84aa615b2ef8a6a4c84d46f824f40d1010e2eafd5bac0f7fc82f8cc4c51d141c",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-MG",
+      "scope": "national",
+      "markets": [
+        "MG"
+      ],
+      "codes": 6887,
+      "chapters": 97,
+      "source": "https://www.douanes.gov.mg/srcs/uploads/2026/07/TARIF-DES-DOUANES-2026-MAJ-LFR.pdf",
+      "sha256": "9f26e514d5bbbb69e3c45082b49694bb39378c983a975568a46490c02b326e5f",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-ML",
+      "scope": "national",
+      "markets": [
+        "ML"
+      ],
+      "codes": 6141,
+      "chapters": 96,
+      "source": "https://douanes.gouv.ml/system/files/douanes.gouv.ml/sites/default/files/private/TEC%20CEDEAO%20SH%2005042023.pdf",
+      "sha256": "69c0bbe5c34027af8d4712355e5d75a0d1057fcdb0ff2d9df0a2a008b5865cf3",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-MM",
+      "scope": "national",
+      "markets": [
+        "MM"
+      ],
+      "codes": 11178,
+      "chapters": 97,
+      "source": "https://customs.gov.mm/wp-content/uploads/2024/10/Customs-Tariff-of-Myanmar-2022-updated19.12.2022.pdf",
+      "sha256": "bdd56fbd9b109c11ae6becedc192bb9bfcb4f37c3831914796dc038716306209",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-MS",
+      "scope": "national",
+      "markets": [
+        "MS"
+      ],
+      "codes": 7385,
+      "chapters": 96,
+      "source": "https://mcrs.gov.ms/wp-content/uploads/2022/08/Customs-2021-Tariff-Using-2017-HS-Code-SRO-27-of-2021.pdf",
+      "sha256": "ee6adf2e6c90c4ac472a8006204b5b655bbceb149cfde3a804478243ef154a89",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T09:05:31.239Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-MU",
+      "scope": "national",
+      "markets": [
+        "MU"
+      ],
+      "codes": 6528,
+      "chapters": 97,
+      "source": "https://www.mra.mu/download/TariffInf011026.pdf",
+      "sha256": "c631ca50bfe4d5e8117983c35822af2dca858aa19285f5ce7d25de23141b035a",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-MW",
+      "scope": "national",
+      "markets": [
+        "MW"
+      ],
+      "codes": 7248,
+      "chapters": 96,
+      "source": "https://elibrary.rat.gov.mw/server/api/core/bitstreams/14cb7e4b-f747-4a59-9d20-9ae7bb1058d0/content",
+      "sha256": "c6489801cf62278fd833d8f6b3194cdf36d943b51f0af0aaead102db0f867129",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-MX",
+      "scope": "national",
+      "markets": [
+        "MX"
+      ],
+      "codes": 19690,
+      "chapters": 97,
+      "source": "https://www.snice.gob.mx/~oracle/SNICE_DOCS/FRACCIONESARANCELARIAS-LIGIE_20261014-20261014.xlsx",
+      "sha256": "3cf7a24f9cd8661176d401b6b314488d1b7f1368875d6434703821b06f6ccae6",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-MY",
+      "scope": "national",
+      "markets": [
+        "MY"
+      ],
+      "codes": 11193,
+      "chapters": 97,
+      "source": "https://www.customs.gov.my/images/06-prosedur/perintah-kastam/perintah/PUA_384.pdf",
+      "sha256": "e51c740cf95290cb71cd473596adc21ef159d1aa4f2a0282c73b4b3815beea99",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-NC",
+      "scope": "national",
+      "markets": [
+        "NC"
+      ],
+      "codes": 6371,
+      "chapters": 98,
+      "source": "https://data.gouv.nc/api/explore/v2.1/catalog/datasets/referentiel-douanier-tarif-douanier-compilation/exports/json?select=codification_statistique%2Cposition_ordre%2Cunite_supp%2Cdd%2Ctci%2Ctspa%2Ctat%2Ctap%2Ctpp%2Ctapp%2Ctgc%2Ctte%2Ctrm&where=codification_statistique+is+not+null&order_by=position_ordre",
+      "sha256": "c269f24f9138ba5f80f5d2f1ca9f843da94c5e92b9daed917bad3b38e4a37cb0",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-NG",
+      "scope": "national",
+      "markets": [
+        "NG"
+      ],
+      "codes": 6514,
+      "chapters": 98,
+      "source": "https://cms.customs.gov.ng/wp-content/uploads/2026/07/CET_Tariff_v3-1.xlsx",
+      "sha256": "c060d65c68d9a5b42d6760175d5e7a180595b76b279bd11491417d7add81cf62",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-NZ",
+      "scope": "national",
+      "markets": [
+        "NZ"
+      ],
+      "codes": 16853,
+      "chapters": 98,
+      "source": "https://www.customs.govt.nz/media/0nmaamqd/tariff.tar.gz",
+      "sha256": "c1d9b8918e461447ab19a7146b2a2ae69dc52d8b79772ae4b94b94dc150e5c43",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-PE",
+      "scope": "national",
+      "markets": [
+        "PE"
+      ],
+      "codes": 8014,
+      "chapters": 97,
+      "source": "https://www.sunat.gob.pe/legislacion/procedim/normasadua/gja-04/ctrlCambios/anexos/Arancel_2022.pdf",
+      "sha256": "f5e17dc6c96792d373623926d8d9ec440df600b27ae59abc03bd554152e6f6e3",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-PF",
+      "scope": "national",
+      "markets": [
+        "PF"
+      ],
+      "codes": 6284,
+      "chapters": 97,
+      "source": "https://www.service-public.pf/douane/wp-content/uploads/sites/18/2026/06/TAPA-2026-03.xlsx",
+      "sha256": "9fbe8148d606fb7a52aa6f4d1d08ec3be27ef842bc6397d9c9cf7e5b6391d636",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-PG",
+      "scope": "national",
+      "markets": [
+        "PG"
+      ],
+      "codes": 6103,
+      "chapters": 97,
+      "source": "https://customs.gov.pg/uploads/HS%202022%20Import%20%26%20Export%20Tariff%20Act.pdf",
+      "sha256": "fe65b98cd942d14cb79e9bece4bdc7f90db480e2d37c9ac9ccec20860c389fce",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-PK",
+      "scope": "national",
+      "markets": [
+        "PK"
+      ],
+      "codes": 7604,
+      "chapters": 96,
+      "source": "https://download1.fbr.gov.pk/Docs/20268251181330180Tariff-2026-27.pdf",
+      "sha256": "62848bdc97f16211e2528279ca2b4ebeef2689d6316557ad8c0180683e9af066",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-PW",
+      "scope": "national",
+      "markets": [
+        "PW"
+      ],
+      "codes": 5754,
+      "chapters": 96,
+      "source": "https://bcbp.pw/wp-content/uploads/2024/02/PALAU-HS2022.pdf",
+      "sha256": "84631a3f810d52b6636fbff47429ea7b0fd4dd52fdc5b2e1f01a493902087fc3",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-RS",
+      "scope": "national",
+      "markets": [
+        "RS"
+      ],
+      "codes": 10432,
+      "chapters": 96,
+      "source": "https://www.carina.rs/upload/media/2026/7/17/70031/Regulation_on_harmonization_of_the_Customs_Tariff_nomenclature_for_the_2026_consolidated.pdf",
+      "sha256": "68ad3257b230e60c1db36125de1f8d4a2e50a26936dfdbbd216253c38cf4e7ae",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-SAC",
+      "scope": "customs_union",
+      "markets": [
+        "CR",
+        "GT",
+        "HN",
+        "NI",
+        "SV"
+      ],
+      "codes": 7778,
+      "chapters": 96,
+      "source": "https://recepcionwebsieca.s3.ca-central-1.amazonaws.com/comunicacion/Integraci%C3%B3n%20econ%C3%B3mica/%C3%81reas%20de%20la%20Integraci%C3%B3n%20Econ%C3%B3mica/Zona%20de%20libre%20comercio/SAC%20VII%20ENM-WORD-%20VERSION%206-AGOSTO%2025-COMPRIMIDO.pdf",
+      "sha256": "f4e3b1c77a0a80b5f76f8ae6c12cd287cf79772d1c6949a45f216c59a4ceb2b6",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-SACU",
+      "scope": "customs_union",
+      "markets": [
+        "BW",
+        "LS",
+        "NA",
+        "SZ",
+        "ZA"
+      ],
+      "codes": 8592,
+      "chapters": 98,
+      "source": "https://www.sars.gov.za/wp-content/uploads/Legal/SCEA1964/Legal-LPrim-CE-Sch1P1Chpt1-to-99-Schedule-No-1-Part-1-Chapters-1-to-99.pdf",
+      "sha256": "68e9acf6131b73a90d3dd88c3a092fa5726aa93ecb1653629a850621c1f90795",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-SB",
+      "scope": "national",
+      "markets": [
+        "SB"
+      ],
+      "codes": 6573,
+      "chapters": 98,
+      "source": "https://www.customs.gov.sb/assets/docs/hs/Gaz-No.-56-Sup-No.-21-Wednesday-31st-May-2023.pdf",
+      "sha256": "7efa017bee2095c3d80a781fc24c8d223532e32866f2fbbe96ee77bdb5106435",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-SC",
+      "scope": "national",
+      "markets": [
+        "SC"
+      ],
+      "codes": 5848,
+      "chapters": 96,
+      "source": "https://www.tradeportal.sc/wp-content/uploads/2023/12/SI-113-Customs-Management-Tariff-and-Classification-of-Goods-Regulations-2022.pdf",
+      "sha256": "605bc65193e5b16fb2f0960b56287c1a2238712a54aa2a567ac920aa8d57b693",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-SG",
+      "scope": "national",
+      "markets": [
+        "SG"
+      ],
+      "codes": 11254,
+      "chapters": 97,
+      "source": "https://assets.egazette.gov.sg/2022/Legislative%20Supplements/Subsidiary%20Legislation%20Supplement/483.pdf",
+      "sha256": "d25f2d4279bb36645db00332d10e1f5ae41eae00d85513b991481f681d86613d",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-SO",
+      "scope": "national",
+      "markets": [
+        "SO"
+      ],
+      "codes": 5472,
+      "chapters": 96,
+      "source": "https://mof.gov.so/sites/default/files/Publications/Somali_Customs_Tariff_Final.pdf",
+      "sha256": "aa9657fae9104e83e35455f19bee6c7ab3ae5073081da7735e8853e20233fbfd",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-ST",
+      "scope": "national",
+      "markets": [
+        "ST"
+      ],
+      "codes": 5585,
+      "chapters": 96,
+      "source": "https://guce.gov.st/wp-content/uploads/2023/12/Cap1.pdf",
+      "sha256": "636e96ddbd671e805412493f69f7690c98a31aaec753e95383a8837bb6935c24",
+      "digestKind": "ordered_document_set",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-TG",
+      "scope": "national",
+      "markets": [
+        "TG"
+      ],
+      "codes": 6139,
+      "chapters": 96,
+      "source": "https://anciensite.otr.tg/index.php/fr/documentation/sur-la-douane-togolaise/tarifs-des-douanes/605-tec-cedeao-actualise/file.html",
+      "sha256": "56b0e1f4fb3dbc0a806deaa2abb1b9bcd46d888bde42f2dfbdf5c080ac4a108b",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-UEMOA",
+      "scope": "customs_union",
+      "markets": [
+        "BF",
+        "BJ",
+        "CI",
+        "GW",
+        "ML",
+        "NE",
+        "SN",
+        "TG"
+      ],
+      "codes": 6140,
+      "chapters": 96,
+      "source": "https://e-docucenter.uemoa.int/sites/default/files/2024-09/Tarif-Exterieur-Commun-edocu_0.pdf",
+      "sha256": "a7ed4a0238347c3beec8972178c34d940d19106ad18a910d4862d0317d719f1c",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T09:05:31.239Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-UY",
+      "scope": "national",
+      "markets": [
+        "UY"
+      ],
+      "codes": 12250,
+      "chapters": 96,
+      "source": "https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/2025-05/Arancel%20Nacional_10%20d%C3%ADgitos_Febrero%202025%20-final.xlsx",
+      "sha256": "9ccf142e4eac73c71a8a6bfc54113a56fbb5891677f4089014fdce5273c474b8",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-VC",
+      "scope": "national",
+      "markets": [
+        "VC"
+      ],
+      "codes": 7143,
+      "chapters": 96,
+      "source": "https://customs.gov.vc/downloads/tariff-classification.pdf",
+      "sha256": "dbc3494a221839cdee6819517191debfe58e0d6d6b6729d3d564eacc828260da",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T09:05:31.239Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-VU",
+      "scope": "national",
+      "markets": [
+        "VU"
+      ],
+      "codes": 5758,
+      "chapters": 96,
+      "source": "https://vanuatucustoms.gov.vu/images/Customs_Tariff/HS2022_English_Version_Final_V4.pdf",
+      "sha256": "192d001c6723dce020370af773f6e8145fdddbb8ab1c59323499603e4d8bc4fe",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-WS",
+      "scope": "national",
+      "markets": [
+        "WS"
+      ],
+      "codes": 6035,
+      "chapters": 96,
+      "source": "https://customs.gov.ws/wp-content/uploads/2026/10/Chapter-1-10.pdf",
+      "sha256": "52bcf2e17be79fac045b1589b3b3da3ccd2b1551ca04617975b133a3a3f9d0e6",
+      "digestKind": "ordered_document_set",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-XK",
+      "scope": "national",
+      "markets": [
+        "XK"
+      ],
+      "codes": 10554,
+      "chapters": 96,
+      "source": "https://dogana.rks-gov.net/sharedfolder/ProductFiles/2026_488f89e7-9610-4161-b671-3e11c747d458.pdf",
+      "sha256": "9cf16a387da604c2bb106fd57d0eb6695a8c34c3efa415d0d4d48c80564bca12",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "PUB-ZW",
+      "scope": "national",
+      "markets": [
+        "ZW"
+      ],
+      "codes": 6386,
+      "chapters": 97,
+      "source": "https://www.zimra.co.zw/customs/classification-of-goods/tariff-handbook?download=393:download-tariff-handbook",
+      "sha256": "cd6d0c2143a55ac4354b4125b905e8318dc47814d4e938e651ae345f5f690597",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    },
+    {
+      "feed": "US-HTS",
+      "scope": "national",
+      "markets": [
+        "US"
+      ],
+      "codes": 26807,
+      "chapters": 98,
+      "source": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_23_json.json",
+      "sha256": "532e0c00ff4300e1e0844b7e4e46d38769f5e66575ad552964d73a12ceabd709",
+      "digestKind": "original_bytes",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "refreshError": null
+    }
+  ]
+}

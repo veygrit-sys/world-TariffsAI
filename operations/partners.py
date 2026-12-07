@@ -90,6 +90,12 @@ def packet_for(report, kind, subject, mode):
     if kind in ("customs", "security"):
         row = next((r for r in stages[kind] if r["id"] == subject), None)
         require(row and row["status"] == "ready_for_handoff", "reviewed filing packet required")
+        if mode == "live":
+            order_id = row["packet"]["order"]["id"]
+            require(not order_id.startswith("shopify:test:"), "test order is test-only")
+            require(
+                not any(h["id"] == order_id for h in report["sourceHolds"]), "official source hold on order"
+            )
         body = {"packet": row["packet"], "review": row["review"]}
     elif kind == "vat":
         lines = [v for v in stages["vat"]["rows"] if v["period"] == subject]

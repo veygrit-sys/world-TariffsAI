@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['operations/**', 'scripts/verify-operations.py', '.github/workflows/customs-operations.yml']
+    paths: ['operations/**', 'data/official-tariff-sources.json', 'scripts/verify-operations.py', 'scripts/check-publication-editions.py', '.github/workflows/customs-operations.yml']
 permissions:
   contents: read
 concurrency:
@@ -31,5 +31,32 @@ jobs:
         with:
           name: public-customs-operations-summary
           path: qa/operations-summary.json
+          if-no-files-found: ignore
+          retention-days: 14
+
+  editions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Install PDF and spreadsheet readers
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y poppler-utils
+          python3 -m venv "$RUNNER_TEMP/edition-readers"
+          "$RUNNER_TEMP/edition-readers/bin/pip" install openpyxl==3.1.5
+      - name: Read official originals and verify code indexes
+        run: '"$RUNNER_TEMP/edition-readers/bin/python" scripts/check-publication-editions.py ${{ matrix.shard }} qa/editions-${{ matrix.shard }}.json'
+      - name: Save publication evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: official-editions-${{ matrix.shard }}
+          path: qa/editions-${{ matrix.shard }}.json
           if-no-files-found: ignore
           retention-days: 14

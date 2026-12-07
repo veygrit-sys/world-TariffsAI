@@ -32,6 +32,7 @@ const tests = [
   "tests/import-settlement-ledger.test.ts",
   "tests/import-settlement-ledger-api.test.ts",
   "tests/invoice-reconciliation.test.ts",
+  "tests/customs-benchmark.test.ts",
   "tests/shadow-ledger.test.ts",
   "tests/live-validation.test.ts",
   "tests/live-validation-api.test.ts",

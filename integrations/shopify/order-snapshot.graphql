@@ -1,0 +1,35 @@
+query CustomsOrderSnapshot($orderId: ID!, $after: String) {
+  shop {
+    myshopifyDomain
+    plan {
+      partnerDevelopment
+    }
+  }
+  order(id: $orderId) {
+    legacyResourceId
+    test
+    updatedAt
+    cancelledAt
+    currencyCode
+    shippingAddress {
+      countryCodeV2
+    }
+    lineItems(first: 100, after: $after) {
+      pageInfo {
+        hasNextPage
+        endCursor
+      }
+      nodes {
+        id
+        sku
+        currentQuantity
+        variant {
+          inventoryItem {
+            countryCodeOfOrigin
+            harmonizedSystemCode
+          }
+        }
+      }
+    }
+  }
+}

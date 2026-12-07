@@ -37,6 +37,7 @@
     "tariff:sign-review": "node scripts/sign-tariff-review.ts",
     "tariff:source-coverage": "node scripts/tariff-source-coverage.ts",
     "tariff:pilot-cycle": "node scripts/pilot-cycle.ts",
+    "customs:benchmark": "node scripts/benchmark-customs.ts",
     "settlement:verify": "node scripts/verify-import-settlement-coverage.ts",
     "classification:import": "node scripts/classification-import.ts",
     "classification:review": "node scripts/classification-review.ts",
