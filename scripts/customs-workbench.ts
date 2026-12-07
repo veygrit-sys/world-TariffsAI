@@ -5,8 +5,7 @@ import { loadDataset } from "../src/dataset.ts";
 import { loadOperationalTariffCatalog } from "../src/tariffs.ts";
 import { loadClassificationCatalog } from "../src/classification-catalog.ts";
 import { loadClassificationEvents } from "../src/classification-store.ts";
-import { routeClassificationBatch } from "../src/classification-routing.ts";
-import { prepareWorkbench, type WorkbenchOrder } from "../src/workbench.ts";
+import { prepareWorkbench, previewWorkbenchClassification, type WorkbenchOrder } from "../src/workbench.ts";
 import { parseObservationLedger, type ObservationLedger } from "../src/source-observations.ts";
 import { publishedScheduleLookup } from "./us-published-schedule.ts";
 import { ask } from "../src/assistant.ts";
@@ -139,7 +138,7 @@ const server = createServer(async (req, res) => {
       let size = 0;
       for await (const chunk of req) {
         size += chunk.length;
-        if (size > 4096) {
+        if (size > (pathname === "/api/ask" ? 4096 : 32768)) {
           json(413, { error: "TOO_LARGE" });
           return;
         }
@@ -175,48 +174,13 @@ const server = createServer(async (req, res) => {
         });
         return;
       }
-      if (
-        !input ||
-        typeof input.sku !== "string" ||
-        typeof input.attribute !== "string" ||
-        !/^[a-z][a-z0-9_]{0,48}$/.test(input.attribute) ||
-        ["constructor", "prototype"].includes(input.attribute) ||
-        typeof input.value !== "string" ||
-        !input.value.trim() ||
-        input.value.length > 100
-      ) {
-        json(422, { error: "INVALID_ATTRIBUTE" });
-        return;
+      try {
+        json(200, previewWorkbenchClassification(order, input, catalog, dataset));
+      } catch (error) {
+        if (error instanceof Error && error.message === "ORDER_LINE_REQUIRED")
+          json(404, { error: error.message });
+        else json(422, { error: "INVALID_PRODUCT_SPECIFICATION" });
       }
-      const cls = order.classification;
-      const product = cls.bindings.find(
-        (b) => b.product.sku === input.sku && b.product.merchantId === cls.authenticatedMerchantId,
-      )?.product;
-      if (!product) {
-        json(404, { error: "UNKNOWN_SKU" });
-        return;
-      }
-      // Counterfactual specification: never transfer a previous approval or change the stored order.
-      const result = routeClassificationBatch(
-        {
-          context: cls.context,
-          products: [
-            { ...product, attributes: { ...product.attributes, [input.attribute]: input.value.trim() } },
-          ],
-        },
-        catalog,
-        [],
-        dataset,
-        new Date(),
-      ).results[0]!;
-      json(200, {
-        sku: result.sku,
-        status: result.status,
-        hs6: result.selectedCandidate?.hs6 ?? null,
-        questions: result.questions.map((q) => q.question),
-        reasons: result.decisionReasons,
-        confirmed: false,
-      });
       return;
     }
     json(404, { error: "NOT_FOUND" });
