@@ -9,7 +9,7 @@ from operations.catalog import search
 from operations.cycle import run
 from operations.holds import acknowledge, review_source
 from operations.intake import assemble_pages, shopify_snapshot
-from operations.publications import index_publication, observations, REGISTRY
+from operations.publications import index_publication, observations, read_original, REGISTRY
 from operations.store import connect
 from operations.web import api
 
@@ -61,6 +61,17 @@ class PublicationRollout(unittest.TestCase):
             self.assertEqual(
                 {"recovered", "source_unavailable"}, {n["event"] for n in cleared["sourceInbox"]}
             )
+
+    def test_original_accepts_published_representation_and_checks_hash(self):
+        raw = b"official publication"
+        digest = sha256(raw).hexdigest()
+        for source_id in ("co_dian_decreto_1881", "pk_fbr_first_schedule_2026_27", "br_mdic_gecex_272"):
+            source = REGISTRY[source_id]
+            with self.subTest(source=source_id), patch("operations.feeds.download", return_value=raw) as fetch:
+                self.assertEqual(raw, read_original(source, digest, None))
+                fetch.assert_called_once_with(source["url"], 128 * 1024 * 1024, {"Accept": "*/*"})
+                with self.assertRaisesRegex(ValueError, "hash differs"):
+                    read_original(source, "0" * 64, None)
 
     def test_partial_observation_never_uses_previous_complete_hash(self):
         source = REGISTRY["uemoa_tec_2022"]

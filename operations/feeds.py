@@ -33,6 +33,11 @@ def download(url, limit=64 * 1024 * 1024, headers=None):
     return data
 
 
+def download_document(url, limit=64 * 1024 * 1024):
+    # Ask for the published representation even when a server labels files as generic binary.
+    return download(url, limit, {"Accept": "*/*"})
+
+
 def norm(s):
     value = unicodedata.normalize("NFKD", s.casefold())
     value = "".join(c for c in value if not unicodedata.combining(c))
