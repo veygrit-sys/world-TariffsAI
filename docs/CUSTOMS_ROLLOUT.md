@@ -14,6 +14,8 @@
 
 仕向地と版の対応、出典、確認日時、SHA-256、取得したコード数、未索引の仕向地一覧を保存しています。複数原本の版ではURLと各原本ハッシュの順序付き集合をハッシュ化し、その種類を台帳に明記しています。章ごとに公表する税表は、対象仕向地で各章の取得を確認してからまとめて登録します。複数の版から取得した同じ品目番号は、版ごとの件数に含まれます。 [品目表の検証結果](../monitoring/publication-index-audit.json)・[公式観測台帳](https://github.com/veygrit-sys/world-TariffsAI/blob/official-source-watch/monitoring/observations.json)・[国連のHS共通分類](https://comtrade.un.org/en/reference-tables?table=cmd:H6)
 
+東アフリカ共同体の共通関税表は、ルワンダ歳入庁への接続に失敗した場合、共同体事務局が公開する同じ版から再取得します。ルワンダ側で最後に確認した原本とSHA-256が一致した場合に限り、取得元URLと元の確認時刻を記録します。 [東アフリカ共同体の公表ページ](https://www.eac.int/documents/category/eac-common-external-tariff)
+
 ## 10項目の進捗
 
 | 項目 | 実行結果 | 完了に必要な証跡・次の作業 |

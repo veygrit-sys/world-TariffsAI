@@ -9,7 +9,7 @@ from operations.catalog import search
 from operations.cycle import run
 from operations.holds import acknowledge, review_source
 from operations.intake import assemble_pages, shopify_snapshot
-from operations.publications import index_publication, observations, read_original, REGISTRY
+from operations.publications import index_publication, observations, read_original, OFFICIAL_COPIES, REGISTRY
 from operations.store import connect
 from operations.web import api
 
@@ -128,6 +128,29 @@ class PublicationRollout(unittest.TestCase):
             self.assertEqual("KE", search(self.db, "KE", "960910")[0][0]["country"])
             self.assertEqual(0, search(self.db, "BI", "960910")[1])
             self.assertNotIn("PUB-EAC", [r["feed"] for r in search(self.db, "US", "96091000")[0]])
+
+    def test_official_copy_requires_original_hash_and_records_download_location(self):
+        from operations.store import utc
+
+        source = REGISTRY["eac_cet_june_2025_rra"]
+        raw = b"matching EAC publication"
+        stamp, digest = utc(), sha256(raw).hexdigest()
+        doc = {"kind": "base_schedule", "url": source["url"], "sha256": digest}
+        ledger = {"countries": {"KE": {"result": "unchanged", "observedAt": stamp, "documents": [doc]}}}
+        with patch("operations.publications.download_document", return_value=b"changed") as first:
+            with self.assertRaisesRegex(ValueError, "hash differs"):
+                index_publication(self.db, "PUB-EAC", ledger)
+            first.assert_called_once()
+        with patch("operations.publications.download_document", side_effect=[TimeoutError(), b"changed"]):
+            with self.assertRaisesRegex(ValueError, "hash differs"):
+                index_publication(self.db, "PUB-EAC", ledger)
+        with (
+            patch("operations.publications.download_document", side_effect=[TimeoutError(), raw]),
+            patch("operations.publications.parse_rows", return_value=[("96091000", "Pencils", [])]),
+        ):
+            self.assertEqual(1, index_publication(self.db, "PUB-EAC", ledger))
+            receipt = self.db.execute("SELECT url,hash,checked FROM feeds WHERE id='PUB-EAC'").fetchone()
+            self.assertEqual((OFFICIAL_COPIES[source["id"]], digest, stamp), tuple(receipt))
 
     def test_shopify_minimized_snapshot_cannot_create_live_order(self):
         db = connect(":memory:", "store-a")
