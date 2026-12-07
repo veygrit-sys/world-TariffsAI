@@ -99,6 +99,13 @@ function permittedPath(country: DiscoveryCountry, kind: Asset["kind"], path: str
   return (kind === "edition" || kind === "policy_notice") && cnNoticePath.test(path);
 }
 
+/** Validate a previously observed USITC JSON document before reading it again. */
+export function usScheduleUrl(input: string): URL {
+  const url = trustedUrl("US", input);
+  if (!permittedPath("US", "base_schedule", url.pathname)) throw new Error("SOURCE_PATH_NOT_PERMITTED");
+  return url;
+}
+
 function links(body: string, base: string, country: DiscoveryCountry) {
   return [...body.matchAll(/<a\b[^>]*\bhref\s*=\s*(?:"([^"]+)"|'([^']+)')[^>]*>([\s\S]*?)<\/a\s*>/gi)]
     .flatMap(([, double, single, content]) => {

@@ -1,0 +1,78 @@
+{
+  "profile": "pilot",
+  "classification": {
+    "authenticatedMerchantId": "example-merchant",
+    "context": {
+      "country": "US",
+      "direction": "import",
+      "date": "2026-12-07",
+      "hsEdition": "HS2022"
+    },
+    "bindings": [
+      {
+        "itemId": "bottle",
+        "product": {
+          "merchantId": "example-merchant",
+          "sku": "FL-500",
+          "revision": "1",
+          "description": "Supplier-listed stainless steel vacuum flask, 500 mL",
+          "attributes": {
+            "product_type": "vacuum_flask",
+            "material": "stainless_steel",
+            "construction": "complete_vessel",
+            "intended_use": "beverage_storage",
+            "presentation": "single_article"
+          }
+        }
+      }
+    ]
+  },
+  "quote": {
+    "orderId": "VG-2048",
+    "estimateId": "EXAMPLE-2048",
+    "loadingCountry": "JP",
+    "plan": {
+      "shipment": {
+        "originCountry": "JP",
+        "destinationCountry": "US",
+        "originZone": "standard",
+        "destinationZone": "standard",
+        "importDate": "2026-12-07",
+        "locale": "ja",
+        "currency": "USD",
+        "freight": "12.00",
+        "insurance": "0.00",
+        "items": [
+          {
+            "id": "bottle",
+            "description": "Supplier-listed stainless steel vacuum flask, 500 mL",
+            "quantity": 2,
+            "unitValue": "34.00",
+            "originCountry": "JP",
+            "goodsType": "ordinary",
+            "productIdentifier": "FL-500"
+          }
+        ],
+        "transaction": "b2c_sale",
+        "channel": "direct",
+        "transport": "air",
+        "regime": "standard",
+        "inventoryStatus": "free_circulation",
+        "sellerTaxRegistration": "unknown",
+        "consignmentScopeConfirmed": true,
+        "incoterm": "DAP",
+        "veygrit": {
+          "merchantId": "example-merchant",
+          "orderId": "VG-2048",
+          "cartVersion": "1",
+          "addressTokenRef": "demo-address",
+          "addressVersion": "1",
+          "grantRef": "demo-grant"
+        }
+      },
+      "availableDocuments": []
+    },
+    "charges": []
+  },
+  "sourceReviews": {}
+}

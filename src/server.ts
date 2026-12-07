@@ -2,7 +2,7 @@ import { createServer } from "node:http";
 import { createHandler } from "./http.ts";
 import { loadOperationalTariffCatalog } from "./tariffs.ts";
 import { loadDataset } from "./dataset.ts";
-import { OllamaEvidenceSelector } from "./ollama.ts";
+import { configuredEvidenceSelector } from "./ollama.ts";
 import { loadLiveValidationRecords } from "./live-validation.ts";
 
 const host = process.env.HOST ?? "127.0.0.1",
@@ -12,16 +12,7 @@ if (!Number.isSafeInteger(port) || port < 1 || port > 65535)
 const loopback = ["127.0.0.1", "::1"].includes(host);
 const dev = process.env.ALLOW_UNAUTHENTICATED_LOOPBACK === "true";
 if (dev && !loopback) throw new Error("UNAUTHENTICATED_MODE_REQUIRES_LOOPBACK");
-const provider = process.env.VEYGRIT_AI_PROVIDER ?? "local";
-if (!["local", "ollama"].includes(provider))
-  throw new Error("UNKNOWN_AI_PROVIDER");
-const selector =
-  provider === "ollama"
-    ? new OllamaEvidenceSelector({
-        baseUrl: process.env.OLLAMA_BASE_URL ?? "http://127.0.0.1:11434",
-        model: process.env.OLLAMA_MODEL ?? "",
-      })
-    : undefined;
+const selector = configuredEvidenceSelector();
 const dataset = loadDataset();
 const handle = createHandler({
   dataset,

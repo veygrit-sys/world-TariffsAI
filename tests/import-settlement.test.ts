@@ -12,6 +12,14 @@ import { pilotQuoteShipmentDigest, type PilotQuoteRequest, type PilotQuote } fro
 import { InputError } from "../src/schema.ts";
 import { loadTariffCatalog } from "../src/tariffs.ts";
 import { data, shipment } from "./helpers.ts";
+import { classificationFixtureDocument, classificationFixtureRequest } from "./fixtures/classification.ts";
+import { ClassificationCatalog } from "../src/classification-catalog.ts";
+import { proposeClassification } from "../src/classification.ts";
+import { createClassificationApproval } from "../src/classification-approvals.ts";
+import { applyClassificationAssignments } from "../src/classification-plan.ts";
+import { applyObservations, emptyLedger } from "../src/source-observations.ts";
+import { reviewImportSettlementPlan } from "../src/import-settlement-plan.ts";
+import { prepareWorkbench, type WorkbenchOrder } from "../src/workbench.ts";
 
 const testDate = "2026-11-13";
 const now = new Date("2026-11-13T02:00:00+09:00");
@@ -86,6 +94,45 @@ function draft(terms: "DAP" | "DDP"): ImportSettlementPlanInput {
     importerReview: { importerRef: "importer", brokerRef: "broker", evidenceRef: "importer-proof" },
   };
 }
+
+test("the workbench displays the reviewed DAP amount only for the accepted order and the current publication", () => {
+  const {quoteRequest, ...settlement} = draft("DAP");
+  const item = quoteRequest.plan.shipment.items[0]!;
+  const request = classificationFixtureRequest(), document = classificationFixtureDocument();
+  Object.assign(request.product, {merchantId: settlement.merchantId, description:item.description});
+  request.context.date = testDate;
+  document.sources[0]!.checkedOn = testDate;
+  Object.assign(document.rules[0]!, {hs6: item.hs6, nationalCode: "691390000", keywords:["ornament"]});
+  const catalog = new ClassificationCatalog(document,data);
+  const proposal = proposeClassification(request,catalog,data,now);
+  const approval = createClassificationApproval({
+    id:"review-example", request, requestDigest:proposal.requestDigest, ruleId:document.rules[0]!.id,
+    validFrom:testDate, validThrough:testDate, reviewedOn:testDate, reviewBy:testDate,
+    reviewerRef:"fixture-reviewer", evidenceIds:["fixture-approval"],
+  },catalog,data,now);
+  item.productIdentifier = request.product.sku;
+  const classification = {authenticatedMerchantId:settlement.merchantId,context:request.context,
+    bindings:[{itemId:item.id,product:request.product}]};
+  const assigned = applyClassificationAssignments(quoteRequest.plan,classification,catalog,[approval],data,now);
+  assert.equal(assigned.status,"classified");
+  quoteRequest.reviewedShipmentDigest=pilotQuoteShipmentDigest(assigned.plan,quoteRequest.orderId,quoteRequest.loadingCountry!);
+  const scope = reviewImportSettlementPlan({...settlement,quoteRequest:{...quoteRequest,plan:assigned.plan}},data,tariffs,now);
+  settlement.carrierAcceptance={scopeDigest:scope.scopeDigest,billTo:settlement.requestedBillTo,evidenceRef:"carrier-test",
+    acceptedAt:"2026-11-12T16:45:00.000Z",expiresAt:"2026-11-12T17:15:00.000Z"};
+  const report={startedAt:now.toISOString(),results:["JP","CN"].map(country=>({country,edition:"synthetic",
+    status:"acquired_for_review",assets:[{kind:"base_schedule",url:sourceUrl,sha256:"a".repeat(64)}],failures:[]}))};
+  const ledger=applyObservations(emptyLedger(),report);
+  const order:WorkbenchOrder={profile:"pilot",quote:quoteRequest,classification,settlement,
+    sourceReviews:Object.fromEntries(Object.entries(ledger.countries).map(([c,r])=>[c,r.fingerprint!]))};
+  const view=prepareWorkbench(order,data,tariffs,catalog,[approval],ledger,now);
+  assert.deepEqual(view.pricing.holds,[]);
+  assert.equal(view.pricing.arrival?.value,"38100");
+  assert.equal(view.pricing.expiresAt,settlement.carrierAcceptance.expiresAt);
+  order.sourceReviews.JP="b".repeat(64);
+  const held=prepareWorkbench(order,data,tariffs,catalog,[approval],ledger,now);
+  assert.equal(held.pricing.total,null);
+  assert.ok(held.pricing.holds.includes("JP_REVIEW_REQUIRED"));
+});
 async function accepted(terms: "DAP" | "DDP") {
   const input = draft(terms);
   const before = await api(planEndpoint, input);

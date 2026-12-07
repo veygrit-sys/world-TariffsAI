@@ -1,0 +1,1763 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>Veygrit Customs AI｜越境注文の確認</title>
+    <style>
+      :root {
+        --ink: #192d3b;
+        --muted: #4e6470;
+        --soft: #657a82;
+        --line: #d8e2e4;
+        --bg: #f3f6f6;
+        --sheet: #fff;
+        --teal: #00685f;
+        --deep: #00544e;
+        --tint: #e8f5f2;
+        --warn: #834714;
+        --warnbg: #fff3e3;
+        --bad: #963b3b;
+        --badbg: #faeeee;
+        --nav: #122d39;
+        --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+        --font: "Inter", "Noto Sans CJK JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font: 1rem/1.62 var(--font);
+        -webkit-text-size-adjust: 100%;
+      }
+      button,
+      input,
+      select {
+        font: inherit;
+      }
+      button,
+      select {
+        cursor: pointer;
+      }
+      button {
+        color: inherit;
+      }
+      button:disabled {
+        cursor: not-allowed;
+      }
+      a {
+        color: var(--deep);
+        text-underline-offset: 0.2em;
+      }
+      button:focus-visible,
+      a:focus-visible,
+      select:focus-visible,
+      summary:focus-visible,
+      input:focus-visible {
+        outline: 3px solid #bb690a;
+        outline-offset: 3px;
+      }
+      h1,
+      h2,
+      h3,
+      p {
+        margin: 0;
+      }
+      button {
+        border: 0;
+      }
+      .mono,
+      .money,
+      code,
+      .hs {
+        font-family: var(--mono);
+        font-variant-numeric: tabular-nums;
+      }
+      .mast {
+        background: var(--nav);
+        color: white;
+      }
+      .mast-inner,
+      .layout {
+        width: min(1220px, 100%);
+        margin: auto;
+        padding-inline: clamp(16px, 4.2vw, 56px);
+      }
+      .mast-inner {
+        min-height: 64px;
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+      .wordmark {
+        display: flex;
+        align-items: baseline;
+        gap: 12px;
+        line-height: 1;
+        white-space: nowrap;
+      }
+      .wordmark b {
+        font-family: Inter, Arial, sans-serif;
+        font-size: 1.48rem;
+        letter-spacing: -0.065em;
+      }
+      .wordmark span {
+        border-left: 1px solid #58717b;
+        padding-left: 12px;
+        font:
+          500 0.99rem/1.15 Inter,
+          Arial,
+          sans-serif;
+        letter-spacing: 0.01em;
+        color: #e0ecec;
+      }
+      .sample-label {
+        font-size: 0.77rem;
+        border: 1px solid #526c76;
+        border-radius: 4px;
+        padding: 2px 7px;
+        white-space: nowrap;
+        color: #e0eeee;
+      }
+      .top-link {
+        margin-left: auto;
+        background: transparent;
+        color: #e2efef;
+        font-size: 0.89rem;
+        font-weight: 600;
+        padding: 7px 0;
+      }
+      .top-link:hover,
+      .sub-link:hover {
+        text-decoration: underline;
+      }
+      .layout {
+        padding-block: 36px 16px;
+      }
+      .intro {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 25px;
+      }
+      .eyebrow,
+      .overline,
+      .small-label {
+        font-size: 0.8rem;
+        color: var(--muted);
+        font-weight: 600;
+      }
+      .eyebrow {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .eyebrow > span:first-child,
+      .divider {
+        color: #819498;
+      }
+      .eyebrow .mono {
+        font-weight: 500;
+      }
+      .intro h1 {
+        font-size: clamp(1.8rem, 4vw, 2.7rem);
+        letter-spacing: -0.055em;
+        line-height: 1.27;
+        margin: 7px 0;
+      }
+      .subtitle {
+        color: var(--muted);
+        font-size: 0.94rem;
+      }
+      .divider {
+        margin: 0 5px;
+      }
+      .route-detail {
+        text-align: right;
+      }
+      .route {
+        display: flex;
+        align-items: center;
+        gap: 11px;
+        justify-content: flex-end;
+        margin-top: 2px;
+      }
+      .route strong {
+        font-size: 1.04rem;
+      }
+      .route small {
+        font: normal 0.8rem var(--mono);
+        color: var(--muted);
+      }
+      .route-line {
+        position: relative;
+        width: 40px;
+        height: 1px;
+        background: #72918f;
+      }
+      .route-line:before,
+      .route-line:after {
+        content: "";
+        position: absolute;
+        width: 5px;
+        height: 5px;
+        border: 1px solid #527773;
+        background: var(--bg);
+        border-radius: 50%;
+        top: -3px;
+      }
+      .route-line:before {
+        left: 0;
+      }
+      .route-line:after {
+        right: 0;
+        background: #527773;
+      }
+      .step-list {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        margin: 26px 0 20px;
+        border-radius: 10px;
+        border: 1px solid var(--line);
+        overflow: hidden;
+        background: var(--sheet);
+      }
+      .step {
+        background: white;
+        border-right: 1px solid var(--line);
+        padding: 13px 14px;
+        text-align: left;
+        display: grid;
+        align-items: center;
+        column-gap: 10px;
+        grid-template-columns: auto 1fr;
+        min-height: 64px;
+        position: relative;
+      }
+      .step:last-child {
+        border: 0;
+      }
+      .step:hover {
+        background: #f3f8f7;
+      }
+      .step[aria-current="step"] {
+        background: #e4f2ef;
+        box-shadow: inset 0 -3px var(--teal);
+      }
+      .step:focus-visible {
+        outline-offset: -4px;
+      }
+      .step-no {
+        border: 1px solid #c4d1d2;
+        color: var(--muted);
+        font: 600 0.89rem var(--mono);
+        width: 26px;
+        height: 26px;
+        display: grid;
+        place-content: center;
+        border-radius: 6px;
+        grid-row: span 2;
+      }
+      .step[aria-current="step"] .step-no {
+        background: var(--teal);
+        color: white;
+        border-color: var(--teal);
+      }
+      .step b {
+        font-size: 0.95rem;
+        line-height: 1.25;
+      }
+      .step small {
+        font-size: 0.77rem;
+        line-height: 1.35;
+        color: var(--muted);
+      }
+      .work-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(236px, 0.43fr);
+        gap: 20px;
+        align-items: start;
+      }
+      .panel {
+        background: var(--sheet);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        min-width: 0;
+      }
+      .main-panel {
+        padding: clamp(17px, 2.8vw, 32px);
+      }
+      .panel-heading,
+      .assistant-heading,
+      .modal-head,
+      .row-split {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      .panel-heading {
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 18px;
+        margin-bottom: 20px;
+      }
+      .panel-heading h2,
+      .modal-head h2 {
+        font-size: clamp(1.32rem, 2.25vw, 1.68rem);
+        letter-spacing: -0.045em;
+        line-height: 1.35;
+        margin-top: 3px;
+      }
+      .panel-heading h2:focus {
+        outline: none;
+      }
+      .overline {
+        color: var(--teal);
+        font-size: 0.79rem;
+      }
+      .pill {
+        display: inline-block;
+        padding: 3px 9px;
+        border-radius: 5px;
+        white-space: nowrap;
+        font-weight: 650;
+        font-size: 0.8rem;
+        background: #eaf0f2;
+        color: #435b67;
+      }
+      .pill.good {
+        background: var(--tint);
+        color: var(--deep);
+      }
+      .pill.warn {
+        background: var(--warnbg);
+        color: var(--warn);
+      }
+      .pill.bad {
+        background: var(--badbg);
+        color: var(--bad);
+      }
+      .section-title {
+        font-size: 1.05rem;
+        letter-spacing: -0.02em;
+        margin: 19px 0 9px;
+      }
+      .note,
+      .feedback {
+        background: #f2f7f7;
+        border-left: 3px solid #69938d;
+        border-radius: 0 6px 6px 0;
+        padding: 11px 13px;
+        font-size: 0.93rem;
+        color: #344e57;
+      }
+      .note strong,
+      .feedback strong {
+        color: var(--ink);
+      }
+      .feedback {
+        margin-top: 13px;
+      }
+      .feedback.warn {
+        background: var(--warnbg);
+        border-color: #b87329;
+        color: #74461a;
+      }
+      .feedback.bad {
+        background: var(--badbg);
+        border-color: #af5252;
+        color: #733636;
+      }
+      .quiet,
+      .meta {
+        color: var(--muted);
+      }
+      .quiet {
+        font-size: 0.91rem;
+      }
+      .meta {
+        font-size: 0.8rem;
+      }
+      .formgrid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px 16px;
+        margin-top: 15px;
+      }
+      .field {
+        min-width: 0;
+        display: block;
+        margin-top: 13px;
+      }
+      .formgrid .field {
+        margin: 0;
+      }
+      .field > span {
+        display: block;
+        font-weight: 650;
+        font-size: 0.9rem;
+        margin-bottom: 5px;
+      }
+      .select-wrap {
+        display: block;
+        position: relative;
+      }
+      .select-wrap:after {
+        content: "";
+        position: absolute;
+        right: 14px;
+        top: calc(50% - 5px);
+        width: 7px;
+        height: 7px;
+        transform: rotate(45deg);
+        border: solid var(--muted);
+        border-width: 0 1.5px 1.5px 0;
+        pointer-events: none;
+      }
+      select {
+        width: 100%;
+        border: 1px solid #aebfc2;
+        border-radius: 6px;
+        appearance: none;
+        background: white;
+        color: var(--ink);
+        padding: 9px 32px 9px 11px;
+        min-height: 44px;
+        font-size: 0.94rem;
+      }
+      .facts {
+        margin: 10px 0 0;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        border-top: 1px solid var(--line);
+      }
+      .facts div {
+        padding: 9px 8px 9px 0;
+        border-bottom: 1px solid var(--line);
+        min-width: 0;
+      }
+      .facts dt,
+      .bill dt {
+        color: var(--muted);
+        font-size: 0.84rem;
+      }
+      .facts dd,
+      .bill dd {
+        margin: 1px 0 0;
+        font-size: 0.96rem;
+      }
+      .class-result {
+        margin: 15px 0 0;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 15px;
+        background: #edf7f4;
+        border-radius: 7px;
+        gap: 13px;
+      }
+      .hs {
+        font-weight: 650;
+        font-size: 1.42rem;
+        color: var(--deep);
+        letter-spacing: 0.02em;
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: center;
+        margin-top: 21px;
+      }
+      .primary,
+      .secondary,
+      .plain,
+      .sub-link {
+        min-height: 42px;
+        border-radius: 6px;
+        font-weight: 650;
+        font-size: 0.93rem;
+      }
+      .primary,
+      .secondary {
+        padding: 9px 16px;
+      }
+      .primary {
+        background: var(--teal);
+        color: white;
+      }
+      .primary:hover {
+        background: var(--deep);
+      }
+      .primary:disabled {
+        background: #e2e8e9;
+        color: #536773;
+      }
+      .secondary {
+        background: white;
+        border: 1px solid #b9c9cb;
+      }
+      .secondary:hover,
+      .plain:hover {
+        background: #f0f6f5;
+      }
+      .plain,
+      .sub-link {
+        background: transparent;
+        color: var(--deep);
+        padding: 7px 8px;
+      }
+      .sub-link {
+        font-size: 0.86rem;
+      }
+      .check-list {
+        margin: 13px 0 0;
+        padding: 0;
+        list-style: none;
+        border-top: 1px solid var(--line);
+      }
+      .check-list li {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        padding: 9px 0;
+        border-bottom: 1px solid var(--line);
+        font-size: 0.92rem;
+      }
+      .check-list li span:first-child {
+        font-weight: 550;
+      }
+      aside {
+        display: grid;
+        gap: 14px;
+      }
+      .assistant-panel,
+      .log-panel {
+        padding: 18px 19px;
+      }
+      .assistant-panel {
+        border-top: 3px solid #4f8880;
+      }
+      .assistant-heading {
+        justify-content: flex-start;
+        gap: 10px;
+        margin-bottom: 14px;
+      }
+      .assistant-heading h2 {
+        font-size: 1.05rem;
+      }
+      .ai-label {
+        background: var(--nav);
+        color: #d9f0ea;
+        border-radius: 5px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        height: 28px;
+        width: 29px;
+        font: 650 0.83rem var(--mono);
+      }
+      .assistant-panel .reason {
+        font-size: 0.98rem;
+        font-weight: 650;
+        line-height: 1.6;
+      }
+      .assistant-panel .details-text {
+        margin-top: 7px;
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+      .audit-meta {
+        border-top: 1px solid var(--line);
+        padding-top: 12px;
+        margin-top: 14px;
+      }
+      .audit-meta .small-label {
+        display: block;
+        margin-bottom: 2px;
+      }
+      .qa-button {
+        background: #eef6f4;
+        border: 1px solid #cadfda;
+        border-radius: 6px;
+        padding: 8px 10px;
+        color: var(--deep);
+        font-size: 0.86rem;
+        font-weight: 600;
+        max-width: 100%;
+        text-align: left;
+      }
+      .qa-answer {
+        padding: 8px 0 0;
+        font-size: 0.9rem;
+      }
+      .log-panel summary,
+      .source-list summary {
+        cursor: pointer;
+        font-weight: 650;
+        font-size: 0.94rem;
+      }
+      .count {
+        border-radius: 4px;
+        background: #edf2f2;
+        font: 500 0.8rem var(--mono);
+        padding: 2px 6px;
+        margin-left: 4px;
+      }
+      .events {
+        margin: 12px 0 0;
+        padding: 0;
+        list-style: none;
+      }
+      .events li {
+        padding: 8px 0;
+        border-top: 1px solid var(--line);
+        font-size: 0.87rem;
+      }
+      .events time {
+        display: block;
+        color: var(--soft);
+        font-size: 0.75rem;
+      }
+      .source-list {
+        margin: 16px 0 2px;
+        background: #f5f8f8;
+        border-radius: 6px;
+        padding: 9px 13px;
+      }
+      .source-list p,
+      .source-list ul {
+        margin: 8px 0 4px;
+        font-size: 0.89rem;
+      }
+      .source-list ul {
+        padding-inline-start: 19px;
+      }
+      .totals {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        border: 1px solid #b7d2cc;
+        border-radius: 8px;
+        overflow: hidden;
+        margin: 16px 0 11px;
+        background: #edf6f4;
+      }
+      .totals > div {
+        padding: 13px;
+      }
+      .totals > div + div {
+        border-left: 1px solid #c8dfda;
+      }
+      .totals strong {
+        display: block;
+        font-family: var(--mono);
+        font-size: clamp(1.2rem, 2.4vw, 1.7rem);
+        color: var(--deep);
+        white-space: normal;
+      }
+      .totals span {
+        font-size: 0.84rem;
+        color: #315a55;
+      }
+      .bill {
+        margin: 6px 0;
+      }
+      .bill div {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 14px;
+        padding: 6px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .bill dd {
+        text-align: right;
+        overflow-wrap: anywhere;
+      }
+      .bill .money {
+        white-space: nowrap;
+      }
+      .bill .sum dt,
+      .bill .sum dd {
+        font-weight: 700;
+        color: var(--ink);
+      }
+      .preview {
+        padding: 16px;
+        background: #f7f9f9;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        margin-top: 14px;
+      }
+      .preview h3 {
+        font-size: 1.08rem;
+        margin-bottom: 7px;
+      }
+      .preview p {
+        font-size: 0.92rem;
+      }
+      .preview .doc-no {
+        color: var(--muted);
+        font: 500 0.82rem var(--mono);
+      }
+      .doc-record {
+        margin: 12px 0 0;
+        padding: 10px 12px;
+        background: #f1f6f5;
+        border-radius: 6px;
+        font-size: 0.84rem;
+      }
+      .section-sep {
+        border: 0;
+        border-top: 1px solid var(--line);
+        margin: 17px 0;
+      }
+      .modal-head {
+        margin-bottom: 14px;
+      }
+      .modal-head h2 {
+        font-size: 1.35rem;
+      }
+      .modal-head button {
+        white-space: nowrap;
+      }
+      dialog {
+        width: min(560px, calc(100% - 24px));
+        max-height: 83vh;
+        overflow-y: auto;
+        border: 1px solid var(--line);
+        padding: 20px;
+        border-radius: 12px;
+        color: var(--ink);
+        box-shadow: 0 16px 65px #102c3a33;
+      }
+      dialog::backdrop {
+        background: #16303875;
+      }
+      dialog code {
+        overflow-wrap: anywhere;
+        font-size: 0.83rem;
+      }
+      dialog ul {
+        padding-left: 20px;
+      }
+      dialog li {
+        margin: 8px 0;
+        font-size: 0.93rem;
+      }
+      footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        font-size: 0.8rem;
+        color: var(--muted);
+        padding: 13px 0;
+      }
+      footer button {
+        white-space: nowrap;
+      }
+      .sr-only,
+      .skip:not(:focus) {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+      }
+      .skip:focus {
+        position: fixed;
+        z-index: 5;
+        top: 6px;
+        left: 6px;
+        background: white;
+        padding: 8px;
+      }
+      @media (max-width: 830px) {
+        .layout {
+          padding-block-start: 26px;
+        }
+        .work-grid {
+          grid-template-columns: minmax(0, 1fr) minmax(205px, 0.45fr);
+          gap: 12px;
+        }
+        .step {
+          padding: 11px 9px;
+          column-gap: 7px;
+        }
+        .assistant-panel,
+        .log-panel {
+          padding: 14px;
+        }
+        .step b {
+          font-size: 0.85rem;
+        }
+      }
+      @media (max-width: 680px) {
+        .mast-inner {
+          min-height: 54px;
+          gap: 8px;
+        }
+        .wordmark {
+          gap: 8px;
+        }
+        .wordmark b {
+          font-size: 1.28rem;
+        }
+        .wordmark span {
+          padding-left: 8px;
+          font-size: 0.87rem;
+        }
+        .sample-label {
+          font-size: 0.69rem;
+          padding: 1px 5px;
+        }
+        .top-link {
+          font-size: 0.8rem;
+        }
+        .layout {
+          padding-block-start: 22px;
+        }
+        .intro {
+          gap: 8px;
+          align-items: flex-end;
+        }
+        .route-detail {
+          flex-shrink: 0;
+        }
+        .route {
+          gap: 4px;
+        }
+        .route-line {
+          width: 14px;
+        }
+        .route small {
+          display: none;
+        }
+        .route strong {
+          font-size: 0.85rem;
+        }
+        .small-label {
+          font-size: 0.74rem;
+        }
+        .eyebrow {
+          font-size: 0.74rem;
+          gap: 6px;
+        }
+        .subtitle {
+          font-size: 0.81rem;
+        }
+        .step-list {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          margin: 17px 0 13px;
+        }
+        .step {
+          min-height: 54px;
+          padding: 9px 11px;
+        }
+        .step:nth-child(2) {
+          border-right: 0;
+        }
+        .step:nth-child(-n + 2) {
+          border-bottom: 1px solid var(--line);
+        }
+        .step-no {
+          width: 24px;
+          height: 24px;
+        }
+        .work-grid {
+          grid-template-columns: 1fr;
+        }
+        .panel-heading {
+          padding-bottom: 12px;
+          margin-bottom: 14px;
+        }
+        .formgrid {
+          gap: 10px;
+        }
+        .primary,
+        .secondary {
+          padding: 9px 13px;
+        }
+        .main-panel {
+          padding: 17px;
+        }
+        .assistant-panel,
+        .log-panel {
+          padding: 15px;
+        }
+        .intro h1 {
+          font-size: 1.65rem;
+        }
+        .actions {
+          margin-top: 16px;
+        }
+        .facts {
+          margin-top: 8px;
+        }
+        footer {
+          align-items: flex-start;
+        }
+        .sub-link {
+          min-height: 36px;
+        }
+      }
+      @media (max-width: 385px) {
+        .mast-inner,
+        .layout {
+          padding-inline: 12px;
+        }
+        .route-detail .small-label {
+          display: none;
+        }
+        .intro {
+          align-items: center;
+        }
+        .subtitle {
+          max-width: 215px;
+        }
+        .formgrid {
+          grid-template-columns: 1fr;
+        }
+        .class-result {
+          align-items: flex-start;
+          flex-direction: column;
+          gap: 3px;
+        }
+        .panel-heading {
+          gap: 6px;
+        }
+        .totals > div {
+          padding: 9px;
+        }
+        .main-panel {
+          padding: 14px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          scroll-behavior: auto !important;
+        }
+      }
+      [hidden] {
+        display: none !important;
+      }
+      .field input {
+        font: inherit;
+        color: var(--ink);
+        background: var(--sheet);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 10px;
+        width: 100%;
+        min-width: 0;
+      }
+      .field input:focus-visible {
+        outline: 2px solid var(--teal);
+        outline-offset: 2px;
+      }
+      .published-line {
+        overflow-wrap: anywhere;
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#workspace">作業画面へ移動</a>
+    <header class="mast">
+      <div class="mast-inner">
+        <div class="wordmark" aria-label="Veygrit Customs AI"><b>Veygrit</b><span>Customs AI</span></div>
+        <span class="sample-label">操作見本</span>
+        <button class="top-link" type="button" data-action="design">設計と参照先</button>
+      </div>
+    </header>
+    <main class="layout" id="workspace">
+      <div class="intro">
+        <div>
+          <div class="eyebrow">加盟店コンソール <span>/</span> 注文 <span class="mono">VG-2048</span></div>
+          <h1>越境注文の確認</h1>
+          <p class="subtitle">
+            ステンレス製飲料ボトル <span class="divider">/</span> SKU <span class="mono">FL-500</span>
+          </p>
+        </div>
+        <div class="route-detail">
+          <span class="small-label">配送経路</span>
+          <div class="route">
+            <strong>日本 <small>JP</small></strong
+            ><span class="route-line" aria-label="から"></span><strong>米国 <small>US</small></strong>
+          </div>
+        </div>
+      </div>
+      <div class="step-list" id="step-list" role="navigation" aria-label="確認する工程"></div>
+      <div class="work-grid">
+        <section class="panel main-panel" aria-labelledby="stage-title">
+          <div class="panel-heading">
+            <div>
+              <div class="overline" id="stage-context"></div>
+              <h2 id="stage-title" tabindex="-1"></h2>
+            </div>
+            <div id="stage-state"></div>
+          </div>
+          <div id="stage-body"></div>
+        </section>
+        <aside aria-label="担当と根拠">
+          <section class="panel assistant-panel">
+            <div class="assistant-heading">
+              <span class="ai-label" aria-hidden="true">AI</span>
+              <h2>判断の根拠</h2>
+            </div>
+            <div id="assistant-body"></div>
+          </section>
+          <details class="panel log-panel" id="history">
+            <summary>操作履歴 <span id="log-count" class="count">0</span></summary>
+            <div id="activity"></div>
+          </details>
+        </aside>
+      </div>
+      <footer>
+        <span>架空の注文・費用・受付記録を使う操作見本です。</span
+        ><button type="button" class="sub-link" data-action="reset">最初から試す</button>
+      </footer>
+      <noscript
+        >この操作見本は、JavaScriptを有効にしたブラウザで開いてください。商品分類、配送条件の確認、見積作成、通関書類の準備の順に操作します。</noscript
+      >
+    </main>
+    <dialog id="modal" aria-labelledby="modal-title">
+      <div class="modal-head">
+        <h2 id="modal-title"></h2>
+        <button type="button" class="plain" data-action="close">閉じる</button>
+      </div>
+      <div id="modal-content"></div>
+    </dialog>
+    <div class="sr-only" id="announcement" aria-live="polite" role="status"></div>
+    <script>
+      "use strict";
+
+      const gid = (id) => document.getElementById(id);
+      const sourceLinks = {
+        routing: [
+          "分類例と追加質問",
+          "https://github.com/veygrit-sys/world-TariffsAI/blob/main/docs/HS_CLASSIFICATION_ROUTING.md",
+        ],
+        tariff: ["米国国際貿易委員会のHTS", "https://hts.usitc.gov/"],
+        rules: ["米国税関の分類照会事例", "https://rulings.cbp.gov/ruling/N224817"],
+        invoice: [
+          "米国向けインボイスの記載事項（19 CFR 141.86）",
+          "https://www.law.cornell.edu/cfr/text/19/141.86",
+        ],
+        api: [
+          "Veygrit Customs AI の公開API",
+          "https://github.com/veygrit-sys/world-TariffsAI/blob/main/README.md",
+        ],
+        pilot: [
+          "日中米の実注文検証仕様",
+          "https://github.com/veygrit-sys/world-TariffsAI/blob/main/docs/PILOT_LIVE_VALIDATION.md",
+        ],
+      };
+      const stages = [
+        { name: "商品分類", title: "商品の仕様を確認", owner: "商品担当", question: "なぜ断熱構造を聞くの？" },
+        {
+          name: "規制・配送",
+          title: "この経路の条件を確認",
+          owner: "加盟店・通関担当",
+          question: "住所を確認しただけで送れる？",
+        },
+        {
+          name: "費用見積もり",
+          title: "支払いの内訳を確認",
+          owner: "加盟店・購入者",
+          question: "受取時に負担するのは誰？",
+        },
+        {
+          name: "通関書類",
+          title: "書類の承認と引き渡し",
+          owner: "発行者・通関担当",
+          question: "引き渡した後はどうなる？",
+        },
+      ];
+      const fixture = { unit: 3400, freight: 1200, dutyPerItem: 175, addedPerItem: 125, carrierFee: 400 };
+      const fmt = (cents) =>
+        new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" }).format(cents / 100);
+      const link = (key) =>
+        `<a href="${sourceLinks[key][1]}" target="_blank" rel="noopener noreferrer">${sourceLinks[key][0]}</a>`;
+      const escapeHtml = (value) =>
+        String(value).replace(
+          /[&<>"']/g,
+          (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[ch],
+        );
+      const tag = (label, tone = "") => `<span class="pill ${tone}">${escapeHtml(label)}</span>`;
+      const primary = (action, label, disabled = false) =>
+        `<button type="button" class="primary" data-action="${action}" ${disabled ? "disabled" : ""}>${label}</button>`;
+      const secondary = (action, label) =>
+        `<button type="button" class="secondary" data-action="${action}">${label}</button>`;
+      const actions = (...items) => `<div class="actions">${items.join("")}</div>`;
+      const facts = (entries) =>
+        `<dl class="facts">${entries.map(([k, v]) => `<div><dt>${escapeHtml(k)}</dt><dd>${escapeHtml(v)}</dd></div>`).join("")}</dl>`;
+      const feedback = (message, tone = "warn") => `<p class="feedback ${tone}">${message}</p>`;
+      const field = (id, label, current, choices) =>
+        `<label for="${id}" class="field"><span>${label}</span><span class="select-wrap"><select id="${id}" data-field="${id}">${choices.map(([value, name]) => `<option value="${escapeHtml(value)}" ${String(current) === String(value) ? "selected" : ""}>${escapeHtml(name)}</option>`).join("")}</select></span></label>`;
+      const engineRecord = "HS-US-DEMO";
+      function initialState() {
+        return {
+          step: 0,
+          version: 1,
+          insulation: "unknown",
+          classApproved: false,
+          rule: "valid",
+          carrier: "accepted",
+          routeApproved: false,
+          quantity: 2,
+          terms: "DAP",
+          fee: "ready",
+          billing: "ok",
+          quote: null,
+          document: null,
+          quoteSequence: 0,
+          documentSequence: 0,
+          history: [],
+          submitted: [],
+        };
+      }
+      let model = initialState();
+      let explanationOpen = false;
+      let returnFocus = null;
+      const rememberAction = (message) => {
+        model.history.unshift({
+          label: message,
+          version: model.version,
+          time: new Date().toLocaleTimeString("ja-JP", { hour: "2-digit", minute: "2-digit" }),
+        });
+        gid("announcement").textContent = message;
+      };
+      function changeInput(stage) {
+        model.version += 1;
+        if (stage === 0) model.classApproved = false;
+        if (stage <= 1) model.routeApproved = false;
+        model.quote = null;
+        model.document = null;
+      }
+      function routeVerdict() {
+        if (model.carrier === "excluded")
+          return {
+            ok: false,
+            label: "配送対象外",
+            tone: "bad",
+            reason: "試験用配送サービスの引受対象外です。見積もりと引き渡しを保留します。",
+          };
+        if (model.rule !== "valid")
+          return {
+            ok: false,
+            label: "要確認",
+            tone: "warn",
+            reason:
+              model.rule === "expired"
+                ? "規制照合記録の期限が切れています。通関担当に新しい根拠を依頼します。"
+                : "規制を照合できる根拠が不足しています。通関担当の回答を待ちます。",
+          };
+        if (model.carrier !== "accepted")
+          return {
+            ok: false,
+            label: "回答待ち",
+            tone: "warn",
+            reason: "配送会社の引受回答を待っています。住所の確認結果だけでは受付を判断できません。",
+          };
+        return {
+          ok: true,
+          label: "照合可能",
+          tone: "good",
+          reason: "試験用の規制照合記録と配送会社の引受回答が、この商品と配送経路に一致しています。",
+        };
+      }
+      function quoteBlocker() {
+        if (!model.classApproved) return "先に商品分類の確認記録を反映してください。";
+        if (!model.routeApproved) return "先に規制と配送条件の確認記録を反映してください。";
+        if (model.fee === "expired")
+          return "対象日の費用根拠が期限切れです。新しい根拠を取得するまで総額は保留です。";
+        if (model.fee === "missing") return "配送会社の手数料が未取得です。費用明細に「確認中」を表示します。";
+        if (model.billing !== "ok")
+          return "配送会社の請求先が確認できていません。購入時と受取時への配分を保留します。";
+        return "";
+      }
+      function amounts() {
+        const items = fixture.unit * model.quantity;
+        const regularDuty = fixture.dutyPerItem * model.quantity;
+        const additionalDuty = fixture.addedPerItem * model.quantity;
+        const atImport = regularDuty + additionalDuty + fixture.carrierFee;
+        return {
+          items,
+          freight: fixture.freight,
+          regularDuty,
+          additionalDuty,
+          carrierFee: fixture.carrierFee,
+          importTax: 0,
+          atImport,
+          total: items + fixture.freight + atImport,
+          now: items + fixture.freight + (model.terms === "DDP" ? atImport : 0),
+          arrival: model.terms === "DAP" ? atImport : 0,
+        };
+      }
+      const docLabels = {
+        draft: "下書き",
+        approved: "発行者承認済み",
+        sent: "受付回答待ち",
+        returned: "差し戻し",
+        received: "担当者受付済み",
+      };
+      function stepStates() {
+        const route = routeVerdict();
+        const classification = model.classApproved
+          ? ["確認済み", "good"]
+          : model.insulation === "vacuum"
+            ? ["候補あり", "good"]
+            : model.insulation === "single"
+              ? ["担当確認", "warn"]
+              : ["仕様待ち", "warn"];
+        const shipping = !model.classApproved
+          ? ["分類待ち", ""]
+          : model.routeApproved
+            ? ["条件確認済み", "good"]
+            : !route.ok
+              ? [route.label, route.tone]
+              : ["照合待ち", ""];
+        const estimate = !model.routeApproved
+          ? ["条件確認待ち", ""]
+          : model.quote
+            ? ["見積作成済み", "good"]
+            : quoteBlocker()
+              ? ["見積保留", "warn"]
+              : ["作成可能", ""];
+        const doc = model.document;
+        const paperwork = !model.quote
+          ? ["見積待ち", ""]
+          : doc
+            ? [
+                docLabels[doc.status],
+                doc.status === "returned" ? "warn" : doc.status === "received" ? "good" : "",
+              ]
+            : ["作成可能", ""];
+        return [classification, shipping, estimate, paperwork];
+      }
+      function renderNav(status) {
+        gid("step-list").innerHTML = stages
+          .map(
+            (s, i) =>
+              `<button type="button" class="step" data-stage="${i}" ${i === model.step ? 'aria-current="step"' : ""}><span class="step-no">${i + 3}</span><b>${s.name}</b><small>${status[i][0]}</small></button>`,
+          )
+          .join("");
+      }
+      function gating(message, index) {
+        return `<p class="note">${message}</p>${actions(primary("goto-" + index, "「" + stages[index].name + "」を開く"))}`;
+      }
+      function classificationView() {
+        const selected = model.insulation;
+        let result = "";
+        if (selected === "vacuum") {
+          result = `<div class="class-result"><div><div class="small-label">HS6 候補</div><div class="hs">9617.00</div></div><div class="quiet">真空断熱容器・完成品<br>米国輸入向けの参考分類</div></div>`;
+          result += model.classApproved
+            ? feedback("試験用の担当者記録を反映しました。HS6候補と米国細分の確認記録を別に保存します。", "")
+            : feedback("候補は1件です。商品仕様と米国細分について、担当者の確認記録を反映してください。");
+        } else if (selected === "single") {
+          result = feedback(
+            "単層構造は、この真空容器の分類例の対象外です。別の分類を通関担当に確認してください。",
+          );
+        } else {
+          result = feedback("断熱構造が未入力です。仕入先仕様書の記載を選ぶと、分類候補を絞り込めます。");
+        }
+        return `<p class="note"><strong>商品名だけでは断熱構造を確認できません。</strong><br>仕入先の仕様書をもとに、未入力の項目を補ってください。</p>
+    ${facts([
+      ["確認済みの商品仕様", "飲料保存用・完成品単体"],
+      ["材質・容量", "ステンレス鋼・500 mL"],
+      ["原産国／発送国", "日本／日本"],
+      ["仕向地・輸入区分", "米国通常領域・通常B2C"],
+    ])}
+    ${field("insulation", "仕様書に記載された断熱構造", selected, [
+      ["unknown", "未確認"],
+      ["vacuum", "真空二重構造"],
+      ["single", "単層構造（真空ではない）"],
+    ])}
+    ${result}
+    <details class="source-list"><summary>商品分類の根拠と担当者</summary><p>公開実装に収録された米国向け真空ボトルの事例を再現しています。事例の参照日は2026年11月19日です。商品名・容量だけから分類を承認することはできません。</p><p>この見本で反映する担当者の承認は架空の記録 <code>HS-US-DEMO</code> です。実取引では有効な米国税番と承認を照合します。</p><p>${link("routing")} · ${link("tariff")}</p></details>
+    ${model.classApproved ? actions(primary("goto-1", "規制・配送の確認へ")) : actions(primary("approve-class", "担当者の確認記録を反映", selected !== "vacuum"))}`;
+      }
+      function checks(rows) {
+        return `<ul class="check-list">${rows.map(([k, v, t]) => `<li><span>${k}</span>${tag(v, t)}</li>`).join("")}</ul>`;
+      }
+      function complianceView() {
+        if (!model.classApproved)
+          return gating("分類の確認後に、同じ商品の輸出入規制と配送サービスの引受条件を照合します。", 0);
+        const outcome = routeVerdict();
+        const controls = `<details class="source-list" id="rule-scenarios"><summary>試験用の回答を切り替える</summary><div class="formgrid">
+    ${field("rule", "通関担当の規制照合記録", model.rule, [
+      ["valid", "有効・対象商品と一致"],
+      ["missing", "資料不足"],
+      ["expired", "期限切れ"],
+    ])}
+    ${field("carrier", "配送会社の引受回答", model.carrier, [
+      ["accepted", "対象経路を引受可能"],
+      ["pending", "回答待ち"],
+      ["excluded", "このサービスは対象外"],
+    ])}
+    </div><p>通関担当と配送会社から届く回答を再現します。</p></details>`;
+        return `<p class="note"><strong>日本発・米国着の一般貨物</strong><br>商品、原産国、仕向地、配送サービスに一致する記録を照合します。</p>
+    ${checks([
+      ["住所利用許可・税関領域", "確認済み", "good"],
+      [
+        "商品・当事者の規制照合",
+        model.rule === "valid" ? "試験記録あり" : model.rule === "expired" ? "期限切れ" : "資料不足",
+        model.rule === "valid" ? "good" : "warn",
+      ],
+      [
+        "国際宅配便の引受条件",
+        model.carrier === "accepted"
+          ? "引受回答あり"
+          : model.carrier === "excluded"
+            ? "配送対象外"
+            : "回答待ち",
+        model.carrier === "accepted" ? "good" : model.carrier === "excluded" ? "bad" : "warn",
+      ],
+    ])}
+    ${feedback(outcome.reason, outcome.ok ? "" : outcome.tone)}${controls}
+    ${model.routeApproved ? actions(primary("goto-2", "費用見積もりへ")) : actions(primary("approve-route", "照合結果を反映", !outcome.ok))}
+    <p class="meta" style="margin-top:10px">配送会社と通関担当の試験記録を使用しています。</p>`;
+      }
+      function billRows(rows) {
+        return `<dl class="bill">${rows.map(([k, v, total]) => `<div class="${total ? "sum" : ""}"><dt>${k}</dt><dd class="money">${v}</dd></div>`).join("")}</dl>`;
+      }
+      function quoteLines() {
+        const a = amounts(),
+          expired = model.fee === "expired";
+        const pending = "確認中";
+        return billRows([
+          ["商品代（USD 34.00 × " + model.quantity + "）", fmt(a.items)],
+          ["国際送料", fmt(a.freight)],
+          ["基本関税（試験額）", expired ? pending : fmt(a.regularDuty)],
+          ["追加関税（試験額）", expired ? pending : fmt(a.additionalDuty)],
+          ["輸入時のその他の税（試験額）", expired ? pending : fmt(a.importTax)],
+          ["配送会社の通関手数料", model.fee === "ready" ? fmt(a.carrierFee) : pending],
+          ["購入者の総負担見込み", quoteBlocker() ? pending : fmt(a.total), true],
+        ]);
+      }
+      function quoteView() {
+        if (!model.classApproved) return gating("見積対象となる商品分類を先に確認します。", 0);
+        if (!model.routeApproved) return gating("送付条件の確認後に、配送会社の費用と請求先を照合します。", 1);
+        const blocker = quoteBlocker(),
+          q = model.quote;
+        const form = `<div class="formgrid">${field("terms", "配送条件", model.terms, [
+          ["DAP", "DAP · 受取時に購入者が負担"],
+          ["DDP", "DDP · 輸入時は販売者へ請求"],
+        ])}
+    ${field(
+      "quantity",
+      "注文数量",
+      model.quantity,
+      Array.from({ length: 5 }, (_, i) => [i + 1, i + 1 + " 個"]),
+    )}</div>`;
+        const switcher = `<details class="source-list" id="price-scenarios"><summary>費用の根拠と請求先を切り替える</summary><div class="formgrid">
+    ${field("fee", "試験用の費用根拠", model.fee, [
+      ["ready", "全費目の根拠あり"],
+      ["missing", "配送会社手数料が未取得"],
+      ["expired", "税と手数料の根拠が期限切れ"],
+    ])}
+    ${field("billing", "配送会社の請求先回答", model.billing, [
+      ["ok", "契約上の請求先を確認済み"],
+      ["pending", "請求先の回答待ち"],
+    ])}</div>
+    <p>この例は商品1個につき基本関税 $1.75、追加関税 $1.25、その他の輸入税 $0.00、注文単位の手数料 $4.00 とする架空の費用記録です。実際の税率・料金は適用日と契約によって変わります。</p></details>`;
+        const amountsPanel = q
+          ? `<section class="preview" aria-label="購入者向け表示"><div class="row-split"><h3>購入者に見える金額</h3><span class="doc-no">${q.id}</span></div><div class="totals"><div><span>購入時のお支払い</span><strong id="pay-now">${fmt(q.now)}</strong></div><div><span>受取時の見込み</span><strong id="pay-arrival">${fmt(q.arrival)}</strong></div></div><p>${q.terms === "DDP" ? "この注文では店舗が購入時に輸入費用相当を預かり、配送会社は店舗に請求します。" : "この注文では購入時に商品代と送料を支払い、輸入費用は受取時に購入者が負担します。"}</p></section>`
+          : "";
+        return `<p class="note"><strong>購入者と受取人が同じ注文です。</strong><br>USD建ての試験用費用から、購入時と受取時の負担額を計算します。</p>${form}${switcher}
+    <h3 class="section-title">見積明細 <span class="meta">USD</span></h3>${quoteLines()}${amountsPanel}
+    ${blocker ? feedback(blocker) : ""}${q ? actions(primary("goto-3", "通関書類の準備へ")) : actions(primary("create-quote", "見積もりを作成", Boolean(blocker)))}`;
+      }
+      function snapshotRecord(d) {
+        return {
+          id: d.id,
+          version: d.version,
+          quoteId: d.quoteId,
+          description: d.description,
+          status: d.status,
+          quantity: d.quantity,
+          terms: d.terms,
+          goods: d.goods,
+          previous: d.previous,
+        };
+      }
+      function documentPreview(d) {
+        return `<article class="preview"><div class="row-split"><h3>Commercial invoice</h3><span class="doc-no">${d.id}</span></div>
+    <p lang="en">${escapeHtml(d.description)}</p>${facts([
+      ["発行者", "Veygrit デモ販売店（日本）"],
+      ["輸入者参照", "米国・試験用本人情報を別管理"],
+      ["数量／原産国", d.quantity + " 個／日本"],
+      ["商品取引額／条件", fmt(d.goods) + " USD ／ " + d.terms],
+      ["分類参照", "HS6 9617.00 · " + engineRecord],
+      ["参照見積／注文版", d.quoteId + " ／ v" + d.version],
+    ])}
+    <p class="meta" style="margin-top:10px">書類項目の抜粋。本人情報と委任情報は権限を持つ担当者が別経路で照合します。</p></article>`;
+      }
+      function documentsView() {
+        if (!model.classApproved) return gating("通関書類に使う商品仕様と分類を先に確認します。", 0);
+        if (!model.routeApproved) return gating("書類の対象となる商品・配送経路を確認します。", 1);
+        if (!model.quote)
+          return gating("書類を対応する注文・見積もりの版にひも付けるため、見積もりを先に保存します。", 2);
+        const d = model.document;
+        if (!d)
+          return `<p class="note"><strong>インボイスを注文データから準備します。</strong><br>売主、輸入者参照、品名、数量、取引額、原産国、費用条件を取り込み、発行者の確認に回します。</p>
+    ${checks([
+      ["商業インボイス", "下書きが必要", "warn"],
+      ["商品仕様書の参照", "登録済み", "good"],
+      ["原産地証明書", "この例は特恵申請なし", ""],
+    ])}
+    ${actions(primary("draft", "インボイスの下書きを作成"))}`;
+        let notice,
+          buttons = "";
+        if (d.status === "draft") {
+          notice = "発行者が商品の記載・取引額・対象注文を確認します。";
+          buttons = primary("approve-doc", "発行者としてこの版を承認");
+        }
+        if (d.status === "approved") {
+          notice = "発行者の承認を記録しました。通関担当への引き渡しを試せます。";
+          buttons = primary("handoff", "引き渡しを模擬");
+        }
+        if (d.status === "sent") {
+          notice = "引き渡しを記録しました。通関担当からの受付または差し戻しの回答を試してください。";
+          buttons = primary("accept-doc", "受付回答を模擬") + secondary("return-doc", "差し戻しを模擬");
+        }
+        if (d.status === "returned") {
+          notice =
+            "試験用の差し戻し理由は「英文の商品説明に容量を追記してください」です。元の版を保持したまま新しい下書きを作れます。";
+          buttons = primary("revise-doc", "容量を追記した改訂版を作成");
+        }
+        if (d.status === "received") {
+          notice = "通関担当による書類受付を記録しました。税関への申告と通関許可は、後続の別の記録です。";
+          buttons = secondary("history", "操作履歴を確認");
+        }
+        return `${feedback(notice, d.status === "returned" ? "warn" : "")}${documentPreview(d)}${d.previous ? `<p class="doc-record">訂正元 <code>${d.previous}</code> ／ 訂正内容：英文品名に 500 mL を追記</p>` : ""}
+    ${actions(buttons)}<details class="source-list"><summary>引き渡しの記録と提出先</summary><p>デモ通関窓口への送付単位は、注文ID・見積ID・書類版・発行者の承認です。記録済みの版は「操作履歴」で確認できます。</p><p>${link("invoice")}</p></details>`;
+      }
+
+      function explainStage() {
+        switch (model.step) {
+          case 0:
+            if (model.insulation === "unknown")
+              return [
+                "候補を絞るには、断熱構造の確認が必要です。",
+                "材質・用途・完成品であることは商品台帳で確認済みです。残りの属性を商品担当に質問します。",
+                "仕入先仕様書・米国向け分類例",
+                "名称に「保温」とあっても真空構造とは限りません。対応する仕入先仕様書の値を確認してから、分類例と照合します。",
+              ];
+            if (model.insulation === "single")
+              return [
+                "この事例の分類を使えません。",
+                "単層構造の商品については、別の出典を使って担当者が調べます。",
+                "商品分類の手動確認",
+                "単層構造を真空容器として扱う根拠がありません。この操作見本では別のコードを推測せず、担当者へ戻します。",
+              ];
+            return [
+              model.classApproved ? "対象商品の確認記録を反映済みです。" : "条件の合うHS6候補が1件あります。",
+              "米国の国内細分、適用日、承認者の記録を、国際共通の6桁候補と分けて扱います。",
+              "公開実装の分類例・模擬レビュー",
+              "素材と構造、完成品、飲料用、単品という属性がそろうと、この参照例は9617.00を提示します。単一候補でも承認は別に必要です。",
+            ];
+          case 1: {
+            if (!model.classApproved)
+              return [
+                "商品分類の確認を待っています。",
+                "同じ商品・同じ版を使って照合します。",
+                "商品担当の確認記録",
+                "住所が確認できても、商品や配送サービスの取扱条件は別途確認が必要です。",
+              ];
+            const r = routeVerdict();
+            return [
+              r.reason,
+              "誰の確認が必要かを記録し、未解決の条件がある間は見積もりを保留します。",
+              "デモ通関担当・デモ配送会社",
+              "住所トークンからは許可された仕向地域だけを参照します。商品の規制照合と、指定サービスでの配送会社の引受回答が別々に必要です。",
+            ];
+          }
+          case 2: {
+            const blocker = quoteBlocker();
+            const answer =
+              model.terms === "DAP"
+                ? "今回のDAP例では、受取人を兼ねる購入者が輸入時の費用を支払います。"
+                : "今回のDDP例では、購入時に店舗が相当額を預かり、配送会社は輸入時に店舗に請求します。";
+            return [
+              blocker || "費目と請求先の対応を説明できます。",
+              "見積もりは商品代、送料、税、通関手数料を費目別に合算します。数量や条件を変えると新しい見積もりが必要です。",
+              "注文と契約の架空の費用明細",
+              blocker ? blocker + " 金額や負担者がそろってから支払見込みを提示します。" : answer,
+            ];
+          }
+          default: {
+            const d = model.document;
+            const status = d ? docLabels[d.status] : "作成前";
+            return [
+              "書類の現在の状態は「" + status + "」です。",
+              "AIが下書きと不足項目を用意し、発行者が記載内容を承認します。通関担当から届く回答も別の記録として残します。",
+              "注文・見積もり・発行者承認・受付回答",
+              d?.status === "returned"
+                ? "容量の追記依頼が届いた設定です。改訂版を作り、発行者の再承認を経て引き渡します。"
+                : "引き渡し、担当者の受付、税関への申告、通関許可は別の出来事です。ここでは担当者からの受付または差し戻しまでを模擬します。",
+            ];
+          }
+        }
+      }
+      function renderAssistant() {
+        const [reason, body, evidence, answer] = explainStage();
+        gid("assistant-body").innerHTML =
+          `<p class="reason">${escapeHtml(reason)}</p><p class="details-text">${escapeHtml(body)}</p><p class="audit-meta"><span class="small-label">参照する記録</span><span class="quiet">${escapeHtml(evidence)}</span></p>
+    <div style="margin-top:13px"><button type="button" class="qa-button" aria-controls="qa-answer" aria-expanded="${explanationOpen}" data-action="explain">${stages[model.step].question}</button></div>
+    <p class="qa-answer" id="qa-answer" ${explanationOpen ? "" : "hidden"}>${escapeHtml(answer)}</p>`;
+      }
+      function renderHistory() {
+        gid("log-count").textContent = String(model.history.length);
+        const notes = model.history
+          .map((x) => `<li><time>${x.time} · 注文 v${x.version}</time>${escapeHtml(x.label)}</li>`)
+          .join("");
+        const records = model.submitted
+          .map(
+            (d) =>
+              `<li><strong>${d.id} · ${docLabels[d.status]}</strong><br>${escapeHtml(d.description)}<br>${d.quantity} 個 · ${d.terms} · 商品 ${fmt(d.goods)} · ${d.quoteId}</li>`,
+          )
+          .join("");
+        gid("activity").innerHTML =
+          (notes
+            ? `<ul class="events">${notes}</ul>`
+            : '<p class="quiet">操作すると、この注文の確認記録が追加されます。</p>') +
+          (records ? `<h3 class="section-title">引き渡し済みの版</h3><ul class="events">${records}</ul>` : "");
+      }
+      function render() {
+        const previousOpen = {};
+        document.querySelectorAll("#stage-body details[id]").forEach((d) => {
+          previousOpen[d.id] = d.open;
+        });
+        const status = stepStates(),
+          step = model.step;
+        renderNav(status);
+        gid("stage-context").textContent = "工程 " + (step + 3) + " ／ " + stages[step].owner;
+        gid("stage-title").textContent = stages[step].title;
+        gid("stage-state").innerHTML = tag(status[step][0], status[step][1]);
+        gid("stage-body").innerHTML = [classificationView, complianceView, quoteView, documentsView][step]();
+        for (const [id, open] of Object.entries(previousOpen)) {
+          const el = gid(id);
+          if (el) el.open = open;
+        }
+        renderAssistant();
+        renderHistory();
+      }
+      function navigate(step) {
+        if (!Number.isInteger(step) || step < 0 || step >= stages.length) return;
+        model.step = step;
+        explanationOpen = false;
+        render();
+        gid("stage-title").focus({ preventScroll: true });
+        if (window.matchMedia("(max-width:680px)").matches) gid("step-list").scrollIntoView({ block: "start" });
+      }
+      function setModal(title, html) {
+        returnFocus = document.activeElement;
+        gid("modal-title").textContent = title;
+        gid("modal-content").innerHTML = html;
+        if (!gid("modal").open) gid("modal").showModal();
+      }
+      const modal = gid("modal");
+      modal.addEventListener("close", () => {
+        if (returnFocus?.isConnected) returnFocus.focus({ preventScroll: true });
+      });
+      modal.addEventListener("click", (e) => {
+        if (e.target !== modal) return;
+        const b = modal.getBoundingClientRect();
+        if (e.clientX < b.left || e.clientX > b.right || e.clientY < b.top || e.clientY > b.bottom)
+          modal.close();
+      });
+      function displayDesign() {
+        setModal(
+          "設計と参照先",
+          `<p>1つの注文の中に、商品分類、規制・配送、見積もり、書類の4工程を置く設計です。</p>
+    <h3 class="section-title">既存APIと接続先</h3>
+    <ul><li><strong>商品分類</strong>　<code>/v1/classification/propose</code> と <code>/v1/classification/route</code> で候補・質問・人の確認が必要な商品を取得します。</li>
+    <li><strong>規制・配送</strong>　<code>/v1/customs/plan</code> の確認事項に、通関担当・配送会社の有効な照合記録を組み合わせます。</li>
+    <li><strong>費用見積もり</strong>　<code>/v1/pilot/quote</code> と <code>/v1/import-settlement/plan</code> で費用根拠と請求先を照合します。</li>
+    <li><strong>通関書類</strong>　注文・見積もりから下書きを作り、別途接続する文書管理と通関業者窓口で、版・発行者承認・受領を管理します。</li></ul>
+    <p class="note">このファイルは、同梱事例と条件分岐で画面を動かします。実運用では加盟店のサーバーからAPI・税表・契約先に接続します。住所原文や本人確認書類はAIに渡しません。</p>
+    <p class="quiet" style="margin-top:11px">${link("api")} · ${link("routing")} · ${link("pilot")} · ${link("tariff")} · ${link("invoice")}</p>`,
+        );
+      }
+      function makeDocument(previous = "") {
+        const q = model.quote;
+        model.documentSequence += 1;
+        model.document = {
+          id: "INV-" + String(model.documentSequence).padStart(3, "0"),
+          version: model.version,
+          quoteId: q.id,
+          description: previous
+            ? "Stainless steel vacuum drinking bottle, 500 mL"
+            : "Stainless steel vacuum drinking bottle",
+          previous,
+          status: "draft",
+          quantity: q.quantity,
+          terms: q.terms,
+          goods: q.items,
+        };
+      }
+      function recordSubmission(status) {
+        const d = model.document;
+        const i = model.submitted.findIndex((x) => x.id === d.id);
+        if (i < 0) model.submitted.unshift(snapshotRecord(d));
+        else model.submitted[i] = { ...model.submitted[i], status };
+      }
+      const inputStage = { insulation: 0, rule: 1, carrier: 1, terms: 2, quantity: 2, fee: 2, billing: 2 };
+      const inputLabel = {
+        insulation: "断熱構造",
+        rule: "規制照合記録",
+        carrier: "配送引受回答",
+        terms: "配送条件",
+        quantity: "注文数量",
+        fee: "費用根拠",
+        billing: "請求先回答",
+      };
+      document.addEventListener("change", (event) => {
+        const input = event.target;
+        if (!(input instanceof HTMLSelectElement) || !Object.hasOwn(inputStage, input.id)) return;
+        const key = input.id,
+          next = key === "quantity" ? Number(input.value) : input.value;
+        if (next === model[key]) return;
+        const hadQuote = Boolean(model.quote),
+          hadDoc = Boolean(model.document);
+        model[key] = next;
+        changeInput(inputStage[key]);
+        explanationOpen = false;
+        const labelText = input.selectedOptions[0].textContent;
+        rememberAction(
+          inputLabel[key] +
+            "を「" +
+            labelText +
+            "」に変更。" +
+            (hadDoc || hadQuote ? "関連する見積もり・書類は再確認。" : ""),
+        );
+        render();
+        gid(key)?.focus({ preventScroll: true });
+      });
+      document.addEventListener("click", (event) => {
+        const button = event.target.closest("button");
+        if (!button || button.disabled) return;
+        if (button.hasAttribute("data-stage")) {
+          navigate(Number(button.dataset.stage));
+          return;
+        }
+        const action = button.dataset.action;
+        if (!action) return;
+        if (action.startsWith("goto-")) {
+          navigate(Number(action.slice(5)));
+          return;
+        }
+        if (action === "explain") {
+          explanationOpen = !explanationOpen;
+          renderAssistant();
+          document.querySelector('[data-action="explain"]').focus({ preventScroll: true });
+          return;
+        }
+        if (action === "design") {
+          displayDesign();
+          return;
+        }
+        if (action === "close") {
+          modal.close();
+          return;
+        }
+        if (action === "reset") {
+          setModal(
+            "操作見本を初期状態に戻す",
+            "<p>このタブの試験用の入力、見積もり、引き渡し履歴を消去して、商品分類から始めます。</p>" +
+              actions(primary("reset-confirm", "初期状態に戻す"), secondary("close", "今の状態を続ける")),
+          );
+          return;
+        }
+        if (action === "reset-confirm") {
+          modal.close();
+          model = initialState();
+          explanationOpen = false;
+          gid("history").open = false;
+          navigate(0);
+          return;
+        }
+        if (action === "history") {
+          gid("history").open = true;
+          gid("history").querySelector("summary").focus();
+          return;
+        }
+        const doc = model.document;
+        switch (action) {
+          case "approve-class":
+            if (model.classApproved || model.insulation !== "vacuum") return;
+            model.classApproved = true;
+            rememberAction("分類担当の試験用確認記録 " + engineRecord + " を反映。");
+            break;
+          case "approve-route":
+            if (!model.classApproved || model.routeApproved || !routeVerdict().ok) return;
+            model.routeApproved = true;
+            rememberAction("対象商品と経路に一致する規制・配送の試験記録を照合。");
+            break;
+          case "create-quote":
+            if (model.quote || quoteBlocker()) return;
+            model.quoteSequence += 1;
+            model.quote = {
+              ...amounts(),
+              id: "Q-" + String(model.quoteSequence).padStart(3, "0"),
+              version: model.version,
+              terms: model.terms,
+              quantity: model.quantity,
+            };
+            rememberAction(
+              model.quote.id + " の見積もりを作成（" + model.terms + "・" + model.quantity + "個）。",
+            );
+            break;
+          case "draft":
+            if (!model.quote || doc) return;
+            makeDocument();
+            rememberAction(model.document.id + " のインボイス下書きを作成。");
+            break;
+          case "approve-doc":
+            if (!doc || doc.status !== "draft" || doc.quoteId !== model.quote?.id) return;
+            doc.status = "approved";
+            rememberAction(doc.id + " の発行者承認を記録。");
+            break;
+          case "handoff":
+            if (!doc || doc.status !== "approved" || doc.quoteId !== model.quote?.id) return;
+            doc.status = "sent";
+            recordSubmission("sent");
+            rememberAction(doc.id + " をデモ通関担当に引き渡し。受付回答待ち。");
+            break;
+          case "accept-doc":
+          case "return-doc":
+            if (!doc || doc.status !== "sent") return;
+            doc.status = action === "accept-doc" ? "received" : "returned";
+            recordSubmission(doc.status);
+            rememberAction(
+              doc.id +
+                (doc.status === "received" ? " の模擬受付を記録。" : " が差し戻し。英文品名の容量を追記。"),
+            );
+            break;
+          case "revise-doc":
+            if (!doc || doc.status !== "returned" || !model.quote) return;
+            makeDocument(doc.id);
+            rememberAction(doc.id + " を訂正した " + model.document.id + " を作成。発行者の再承認待ち。");
+            break;
+          default:
+            return;
+        }
+        render();
+        const nextPrimary = document.querySelector(
+          "#stage-body .primary:not(:disabled), #stage-body .secondary",
+        );
+        if (nextPrimary) nextPrimary.focus({ preventScroll: true });
+      });
+      render();
+    </script>
+  </body>
+</html>

@@ -1,4 +1,8 @@
 export { tariffEvidence } from "./tariff-evidence.ts";
+export { prepareWorkbench } from "./workbench.ts";
+export type { WorkbenchOrder } from "./workbench.ts";
+export { parseObservationLedger, sourceReadiness } from "./source-observations.ts";
+export type { ObservationLedger } from "./source-observations.ts";
 export type { TariffEvidence } from "./tariff-evidence.ts";
 export { assess, EU_COUNTRIES } from "./engine.ts";
 export { ask, classify, detectIntent } from "./assistant.ts";

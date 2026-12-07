@@ -125,3 +125,13 @@ export class OllamaEvidenceSelector implements EvidenceSelector {
     return selected.evidenceIds as string[];
   }
 }
+/** Use the same local evidence selection configuration for the API and operator workbench. */
+export function configuredEvidenceSelector(env: NodeJS.ProcessEnv = process.env) {
+  const provider = env.VEYGRIT_AI_PROVIDER ?? "local";
+  if (provider === "local") return undefined;
+  if (provider !== "ollama") throw new Error("UNKNOWN_AI_PROVIDER");
+  return new OllamaEvidenceSelector({
+    baseUrl: env.OLLAMA_BASE_URL ?? "http://127.0.0.1:11434",
+    model: env.OLLAMA_MODEL ?? "",
+  });
+}

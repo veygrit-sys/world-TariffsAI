@@ -40,7 +40,9 @@
     "settlement:verify": "node scripts/verify-import-settlement-coverage.ts",
     "classification:import": "node scripts/classification-import.ts",
     "classification:review": "node scripts/classification-review.ts",
-    "classification:rollout": "node scripts/classification-rollout.ts"
+    "classification:rollout": "node scripts/classification-rollout.ts",
+    "workbench": "node scripts/customs-workbench.ts",
+    "tariff:watch": "node scripts/watch-official-sources.ts"
   },
   "devDependencies": {
     "@types/node": "24.10.0",

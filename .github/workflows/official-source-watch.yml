@@ -1,0 +1,70 @@
+name: Observe official customs publications
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/official-source-watch.yml'
+      - 'scripts/watch-official-sources.ts'
+      - 'scripts/acquire-tariff-sources.ts'
+      - 'src/source-observations.ts'
+      - 'data/official-tariff-sources.json'
+permissions:
+  contents: read
+concurrency:
+  group: official-source-watch
+  cancel-in-progress: false
+jobs:
+  observe:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: 24.22.1
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: Read previous source observations
+        shell: bash
+        run: |
+          set -euo pipefail
+          ref=refs/heads/official-source-watch
+          remote=$(git ls-remote --heads origin "$ref")
+          if [[ -n "$remote" ]]; then
+            git fetch --depth=1 origin "$ref"
+            git worktree add --detach "$RUNNER_TEMP/observations" FETCH_HEAD
+          else
+            git worktree add --detach "$RUNNER_TEMP/observations" HEAD
+          fi
+      - name: Fetch registered official sources and record document changes
+        shell: bash
+        run: |
+          set -euo pipefail
+          status=0
+          node scripts/watch-official-sources.ts \
+            --state "$RUNNER_TEMP/observations/monitoring/observations.json" \
+            --evidence "$RUNNER_TEMP/originals" > "$RUNNER_TEMP/source-result.tsv" || status=$?
+          if [[ "$status" != 0 && "$status" != 2 ]]; then exit "$status"; fi
+          cat "$RUNNER_TEMP/source-result.tsv" >> "$GITHUB_STEP_SUMMARY"
+          echo "$status" > "$RUNNER_TEMP/source-status"
+      - name: Save observation metadata
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/observations"
+          git add -- monitoring/observations.json
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m "Record official customs source observations"
+            git push origin HEAD:refs/heads/official-source-watch
+          fi
+          if [[ "$(cat "$RUNNER_TEMP/source-status")" != 0 ]]; then
+            echo "Some official sources need review. The last complete document set was retained." >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
