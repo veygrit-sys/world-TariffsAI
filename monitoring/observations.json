@@ -727,7 +727,7 @@
     },
     "VC": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-07T03:35:03.360Z",
+      "attemptedAt": "2026-12-07T09:05:31.239Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -753,7 +753,7 @@
       "failures": [
         {
           "url": "https://caricom.org/wp-content/uploads/CET-based-on-HS2022-Final.pdf",
-          "reason": "SOURCE_TRANSPORT_FAILED"
+          "reason": "SOURCE_HTTP_503"
         }
       ]
     },
@@ -791,7 +791,7 @@
     },
     "AG": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-07T03:35:03.360Z",
+      "attemptedAt": "2026-12-07T09:05:31.239Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -807,7 +807,7 @@
       "failures": [
         {
           "url": "https://caricom.org/wp-content/uploads/CET-based-on-HS2022-Final.pdf",
-          "reason": "SOURCE_TRANSPORT_FAILED"
+          "reason": "SOURCE_HTTP_503"
         }
       ]
     },
@@ -1911,7 +1911,7 @@
     },
     "BB": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-07T03:35:03.360Z",
+      "attemptedAt": "2026-12-07T09:05:31.239Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -1927,7 +1927,7 @@
       "failures": [
         {
           "url": "https://caricom.org/wp-content/uploads/CET-based-on-HS2022-Final.pdf",
-          "reason": "SOURCE_TRANSPORT_FAILED"
+          "reason": "SOURCE_HTTP_503"
         }
       ]
     },
@@ -3199,7 +3199,7 @@
     },
     "BZ": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-07T03:35:03.360Z",
+      "attemptedAt": "2026-12-07T09:05:31.239Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -3705,7 +3705,7 @@
       "failures": [
         {
           "url": "https://caricom.org/wp-content/uploads/CET-based-on-HS2022-Final.pdf",
-          "reason": "SOURCE_TRANSPORT_FAILED"
+          "reason": "SOURCE_HTTP_503"
         }
       ]
     },
@@ -3748,7 +3748,7 @@
     },
     "CF": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-07T03:35:03.360Z",
+      "attemptedAt": "2026-12-07T09:05:31.239Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -3764,13 +3764,13 @@
       "failures": [
         {
           "url": "https://douanes.ga/med/pdf/tarif-des-douanes-de-la-cemac-version-originale-pdf-210608020644.pdf",
-          "reason": "SOURCE_TRANSPORT_FAILED"
+          "reason": "SOURCE_HTTP_503"
         }
       ]
     },
     "CG": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-07T03:35:03.360Z",
+      "attemptedAt": "2026-12-07T09:05:31.239Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -3786,7 +3786,7 @@
       "failures": [
         {
           "url": "https://douanes.ga/med/pdf/tarif-des-douanes-de-la-cemac-version-originale-pdf-210608020644.pdf",
-          "reason": "SOURCE_TRANSPORT_FAILED"
+          "reason": "SOURCE_HTTP_503"
         }
       ]
     },
@@ -3866,7 +3866,7 @@
     },
     "CM": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-07T03:35:03.360Z",
+      "attemptedAt": "2026-12-07T09:05:31.239Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -3882,7 +3882,7 @@
       "failures": [
         {
           "url": "https://douanes.ga/med/pdf/tarif-des-douanes-de-la-cemac-version-originale-pdf-210608020644.pdf",
-          "reason": "SOURCE_TRANSPORT_FAILED"
+          "reason": "SOURCE_HTTP_503"
         }
       ]
     },
@@ -4067,7 +4067,7 @@
     },
     "DM": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-07T03:35:03.360Z",
+      "attemptedAt": "2026-12-07T09:05:31.239Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -4083,7 +4083,7 @@
       "failures": [
         {
           "url": "https://caricom.org/wp-content/uploads/CET-based-on-HS2022-Final.pdf",
-          "reason": "SOURCE_TRANSPORT_FAILED"
+          "reason": "SOURCE_HTTP_503"
         }
       ]
     },
@@ -4315,7 +4315,7 @@
     },
     "GA": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-07T03:35:03.360Z",
+      "attemptedAt": "2026-12-07T09:05:31.239Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -4331,7 +4331,7 @@
       "failures": [
         {
           "url": "https://douanes.ga/med/pdf/tarif-des-douanes-de-la-cemac-version-originale-pdf-210608020644.pdf",
-          "reason": "SOURCE_TRANSPORT_FAILED"
+          "reason": "SOURCE_HTTP_503"
         }
       ]
     },
@@ -4358,7 +4358,7 @@
     },
     "GD": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-07T03:35:03.360Z",
+      "attemptedAt": "2026-12-07T09:05:31.239Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -4374,7 +4374,7 @@
       "failures": [
         {
           "url": "https://caricom.org/wp-content/uploads/CET-based-on-HS2022-Final.pdf",
-          "reason": "SOURCE_TRANSPORT_FAILED"
+          "reason": "SOURCE_HTTP_503"
         }
       ]
     },
@@ -4444,7 +4444,7 @@
     },
     "GQ": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-07T03:35:03.360Z",
+      "attemptedAt": "2026-12-07T09:05:31.239Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -4460,7 +4460,7 @@
       "failures": [
         {
           "url": "https://douanes.ga/med/pdf/tarif-des-douanes-de-la-cemac-version-originale-pdf-210608020644.pdf",
-          "reason": "SOURCE_TRANSPORT_FAILED"
+          "reason": "SOURCE_HTTP_503"
         }
       ]
     },
@@ -4545,7 +4545,7 @@
     },
     "GY": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-07T03:35:03.360Z",
+      "attemptedAt": "2026-12-07T09:05:31.239Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -4571,7 +4571,7 @@
       "failures": [
         {
           "url": "https://caricom.org/wp-content/uploads/CET-based-on-HS2022-Final.pdf",
-          "reason": "SOURCE_TRANSPORT_FAILED"
+          "reason": "SOURCE_HTTP_503"
         }
       ]
     },
@@ -4770,7 +4770,7 @@
     },
     "IL": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-07T03:35:03.360Z",
+      "attemptedAt": "2026-12-07T09:05:31.239Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -4780,7 +4780,7 @@
         {
           "kind": "customs_guidance",
           "url": "https://www.trade.gov/country-commercial-guides/israel-import-requirements-and-documentation",
-          "sha256": "5901a2ec4ea57c77ba83ddf51b1ed0e9d5812d0f715a91fb3c5b64be6d0352e4"
+          "sha256": "a70fab20e6d6b83db84714c07715a4a1d1761dd3b7aa770f37f271fb0b2291b4"
         }
       ],
       "failures": [
@@ -4875,7 +4875,7 @@
     },
     "JM": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-07T03:35:03.360Z",
+      "attemptedAt": "2026-12-07T09:05:31.239Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -4896,7 +4896,7 @@
       "failures": [
         {
           "url": "https://caricom.org/wp-content/uploads/CET-based-on-HS2022-Final.pdf",
-          "reason": "SOURCE_TRANSPORT_FAILED"
+          "reason": "SOURCE_HTTP_503"
         }
       ]
     },
@@ -5451,7 +5451,7 @@
     },
     "KN": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-07T03:35:03.360Z",
+      "attemptedAt": "2026-12-07T09:05:31.239Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -5467,7 +5467,7 @@
       "failures": [
         {
           "url": "https://caricom.org/wp-content/uploads/CET-based-on-HS2022-Final.pdf",
-          "reason": "SOURCE_TRANSPORT_FAILED"
+          "reason": "SOURCE_HTTP_503"
         }
       ]
     },
@@ -6017,7 +6017,7 @@
     },
     "LC": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-07T03:35:03.360Z",
+      "attemptedAt": "2026-12-07T09:05:31.239Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -6038,7 +6038,7 @@
       "failures": [
         {
           "url": "https://caricom.org/wp-content/uploads/CET-based-on-HS2022-Final.pdf",
-          "reason": "SOURCE_TRANSPORT_FAILED"
+          "reason": "SOURCE_HTTP_503"
         }
       ]
     },
@@ -6345,7 +6345,7 @@
     },
     "MS": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-07T03:35:03.360Z",
+      "attemptedAt": "2026-12-07T09:05:31.239Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -6371,7 +6371,7 @@
       "failures": [
         {
           "url": "https://caricom.org/wp-content/uploads/CET-based-on-HS2022-Final.pdf",
-          "reason": "SOURCE_TRANSPORT_FAILED"
+          "reason": "SOURCE_HTTP_503"
         }
       ]
     },
@@ -6556,7 +6556,7 @@
     },
     "NE": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-07T03:35:03.360Z",
+      "attemptedAt": "2026-12-07T09:05:31.239Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -6572,7 +6572,7 @@
       "failures": [
         {
           "url": "https://www.douanes.gouv.ne/web/Tarif-niger-sh-2022.pdf",
-          "reason": "SOURCE_TRANSPORT_FAILED"
+          "reason": "SOURCE_HTTP_503"
         }
       ]
     },
@@ -7738,7 +7738,7 @@
     },
     "SR": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-07T03:35:03.360Z",
+      "attemptedAt": "2026-12-07T09:05:31.239Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -7754,7 +7754,7 @@
       "failures": [
         {
           "url": "https://caricom.org/wp-content/uploads/CET-based-on-HS2022-Final.pdf",
-          "reason": "SOURCE_TRANSPORT_FAILED"
+          "reason": "SOURCE_HTTP_503"
         }
       ]
     },
@@ -8304,7 +8304,7 @@
     },
     "TD": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-07T03:35:03.360Z",
+      "attemptedAt": "2026-12-07T09:05:31.239Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -8320,7 +8320,7 @@
       "failures": [
         {
           "url": "https://douanes.ga/med/pdf/tarif-des-douanes-de-la-cemac-version-originale-pdf-210608020644.pdf",
-          "reason": "SOURCE_TRANSPORT_FAILED"
+          "reason": "SOURCE_HTTP_503"
         }
       ]
     },
@@ -8394,7 +8394,7 @@
     },
     "TL": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-07T03:35:03.360Z",
+      "attemptedAt": "2026-12-07T09:05:31.239Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -8410,13 +8410,13 @@
       "failures": [
         {
           "url": "https://customs.gov.tl/tariff-finder/",
-          "reason": "SOURCE_TRANSPORT_FAILED"
+          "reason": "SOURCE_HTTP_503"
         }
       ]
     },
     "TO": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-07T08:38:47.771Z",
+      "attemptedAt": "2026-12-07T09:05:31.239Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -8504,7 +8504,7 @@
     },
     "TT": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-07T03:35:03.360Z",
+      "attemptedAt": "2026-12-07T09:05:31.239Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -8520,7 +8520,7 @@
       "failures": [
         {
           "url": "https://caricom.org/wp-content/uploads/CET-based-on-HS2022-Final.pdf",
-          "reason": "SOURCE_TRANSPORT_FAILED"
+          "reason": "SOURCE_HTTP_503"
         }
       ]
     },
@@ -8542,7 +8542,7 @@
     },
     "TW": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-07T03:35:03.360Z",
+      "attemptedAt": "2026-12-07T09:05:31.239Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -8552,13 +8552,13 @@
         {
           "kind": "customs_guidance",
           "url": "https://www.trade.gov/country-commercial-guides/taiwan-import-requirements-and-documentation",
-          "sha256": "4a581e9520fdc7f60bfebb284f0e95b51181a3f72cd001d05564242f33dc02c7"
+          "sha256": "2e001eedb73b2cbd57c57b86d28b78bac028312ba1bd1e93bd619a10d2336bd7"
         }
       ],
       "failures": [
         {
           "url": "https://opendata.customs.gov.tw/data/80871/csv.csv",
-          "reason": "SOURCE_TRANSPORT_FAILED"
+          "reason": "SOURCE_HTTP_503"
         }
       ]
     },
@@ -8856,7 +8856,7 @@
     },
     "ZM": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-07T03:35:03.360Z",
+      "attemptedAt": "2026-12-07T09:05:31.239Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -8872,7 +8872,7 @@
       "failures": [
         {
           "url": "https://www.zra.org.zm/wp-content/uploads/2025/05/National-Tariff-Book-May-2025.pdf",
-          "reason": "SOURCE_TRANSPORT_FAILED"
+          "reason": "SOURCE_HTTP_503"
         }
       ]
     },
