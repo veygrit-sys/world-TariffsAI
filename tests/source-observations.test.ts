@@ -91,6 +91,23 @@ test("the weekly rotation covers every registered downloadable destination", () 
   for (const [country, count] of all) assert.equal(count, ["JP", "CN", "US"].includes(country) ? 28 : 1);
 });
 
+test("failed and missed publications are retried without delaying the normal rotation", () => {
+  const time = hour(8 * 24),
+    due = watchCountries(time);
+  const candidates = acquisitionCountries.filter((c) => c !== "KP" && !due.includes(c)).slice(0, 6);
+  let prior = emptyLedger();
+  for (const [i, country] of candidates.entries()) {
+    const row = { ...sample, country };
+    prior = applyObservations(
+      prior,
+      receipt(i === 5 ? 8 * 24 - 1 : i, i === 1 ? row : { ...row, status: "incomplete", assets: [] }),
+    );
+  }
+  const combined = watchCountries(time, prior);
+  assert.deepEqual(combined, [...due, ...candidates.slice(0, 3)]);
+  assert.ok(!combined.includes(candidates[5]!));
+});
+
 test("US lookup binds the official bytes, preserves empty rate cells, and refuses stale or substituted sources", async (t) => {
   const original = [
     { htsno: "9617.00", description: "Synthetic heading", general: "", special: "", other: "" },

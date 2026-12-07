@@ -38,6 +38,8 @@ npm run workbench
 
 運転状況は [Actionsの取得履歴](https://github.com/veygrit-sys/world-TariffsAI/actions/workflows/official-source-watch.yml)、版・取得日時・原本は [更新台帳](https://github.com/veygrit-sys/world-TariffsAI/blob/official-source-watch/monitoring/observations.json) で確認できます。定時起動や原本の更新は発行機関・GitHub側の遅延の影響を受けます。公開版の署名済み品目税表への反映は[既存の審査・署名手順](TARIFF_UPDATE_OPERATIONS.md)を使います。
 
+週次対象で取得に失敗した仕向地、または前回の成功から7日を過ぎた仕向地は再取得の対象です。定時巡回に加え、各回で最終試行が古いものから最大3件を再照会します。取得できない仕向地には画面上で最終試行と失敗理由が表示されます。
+
 ## 加盟店データでの照会
 
 サーバーはループバックで起動します。サンプルを複製し、信頼できる加盟店側の注文・商品・承認情報を読み込ませます。注文や配送契約のファイルは非公開領域で管理します。

@@ -32,8 +32,8 @@ const report = values.receipt
   ? JSON.parse(await readFile(values.receipt, "utf8"))
   : await acquireTariffSources({
       output: values.evidence!,
-      countries: values.countries?.split(",") ?? watchCountries(now),
-      timeoutMs: 20000,
+      countries: values.countries?.split(",") ?? watchCountries(now, previous),
+      timeoutMs: 60000,
       now,
     });
 const next = applyObservations(previous, report);
