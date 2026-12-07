@@ -1,0 +1,563 @@
+{
+  "version": 1,
+  "countries": {
+    "JP": {
+      "attemptedAt": "2026-12-07T00:27:58.299Z",
+      "observedAt": "2026-12-07T00:27:58.299Z",
+      "changedAt": "2026-12-07T00:27:58.299Z",
+      "edition": "2026-12-03",
+      "fingerprint": "f5446a6dda0cf5816ab00c934ab758c8a7d9c56b4a68bd78f25d4ec0067c2d08",
+      "documents": [
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_01.htm",
+          "sha256": "5c2776809342b4f8809ecfb9ebb341c93bb7df1a22220d37662df28c9da3c13a"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_02.htm",
+          "sha256": "00b2a3d1c84096ffbd34df2c4bbb60606cca6afa73ab3ac2dd37577e1b773b5c"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_03.htm",
+          "sha256": "c5afd037ff65f6d5ccc26db21afb545f8f56a3fb1cc5aa9da2c0457e1f64f656"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_04.htm",
+          "sha256": "ca36c2c4b3cc12eaeaf12ee94e3992610fbd06e912157a5a3f2e417b5bf7c093"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_05.htm",
+          "sha256": "9754c3a6de4cbb18dc3d1fe1da9d3f118a7daa9ca926164ee0a2ba3000f361b9"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_06.htm",
+          "sha256": "83417a92a3132921f5368e07e798fe96a371fe725350faa4905f4ae8533b52a6"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_07.htm",
+          "sha256": "7647ad35d4738b318b3b838987b64bb29c61140c2103e42f703223f89f4604d2"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_08.htm",
+          "sha256": "339da8f38185965bc543963270e2a2d470d59e7f639a890c9beae4a41ec5ee30"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_09.htm",
+          "sha256": "705f931c95b85fbd0cbce50c7b4044a3277346a557bf4b53ca34efc1cf31922d"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_10.htm",
+          "sha256": "123cbdf22086cf7283ece6ffaa611b4b6c235406c5551b2c3b80bd71602abc2c"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_11.htm",
+          "sha256": "eb7c14f2fd3d5004d1f31fe67ebaff09e3223e015fec857dbfb673fad9790b0c"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_12.htm",
+          "sha256": "d209e229771074f08f0851d4da686a0c5b145d3b37acc70f6b321843932c8dee"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_13.htm",
+          "sha256": "9b8e9748b69d2824d53871ebeef6b09b6f4252bd1f397b9c50ca682ed29c2635"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_14.htm",
+          "sha256": "1193b3c7338ad7b05d8190975f2af33dfb3909a026fed6b7f13ac13fdab706bc"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_15.htm",
+          "sha256": "bc6a048165bb141518beee6bbec60ff8d79c65942eb590456d191a94ab6d3906"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_16.htm",
+          "sha256": "397315be8dd3f5930b711601027598ea8c027216ff2ce05a90ee565f00b006c2"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_17.htm",
+          "sha256": "6cf32e4d6f664fc213ba2f52e5765d5616a05d3abe79de859e56cca15e5e8ad3"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_18.htm",
+          "sha256": "299401a358e8891450322879ad60d53bfd64a1ee78e4df958f004e805beb2163"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_19.htm",
+          "sha256": "3e5868404ca89c8916212d87655fc190357b43f59ef71d2840fac492fa0c3533"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_20.htm",
+          "sha256": "51f769ec4658107ce935799ee2829149c75cc89b09120c0c7ed799608eb72e1e"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_21.htm",
+          "sha256": "4ccf0695f379771996c72a9b1ffaa9fcba13ae5f4641dd003214773cbeae83be"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_22.htm",
+          "sha256": "cce0cda0d77f9d2fb82e70e0757d05900f18943a405ac6e26dff14a451be0bda"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_23.htm",
+          "sha256": "2ad65f17a22e9ddffe204621558377434ffc1c8384ff2ce5af829ea25ef37cee"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_24.htm",
+          "sha256": "cbc08a185271ab0d224e52d9e0682dfdf276257946687458ef87a1f87451afb5"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_25.htm",
+          "sha256": "80e618bb088b5f4f5fd00ec3da0dce98aad29440fe82820768f13a68658c8bc9"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_26.htm",
+          "sha256": "bef1781e9d3c86712b633d01a099b0af603b9c872a81e3be7cdbe05d0dc33328"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_27.htm",
+          "sha256": "f0d17943ddb245ed416b0e0948d40d321b9de3f06f1c6cc34495cda684f8cb76"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_28.htm",
+          "sha256": "c589de73cbe1723401a5fdd23fe51145646d40daa7a65f52fa931ed657f44f91"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_29.htm",
+          "sha256": "67e3e2f53165b4dd279e21a9e23b3bded13146b47519d9d7c083719c99d59788"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_30.htm",
+          "sha256": "c499a7a1ec8a64b24f482469fb13a503d99ea70f6ecc3c81f78d877fab25519e"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_31.htm",
+          "sha256": "d279364ae52bc9a98c6ef9b66a5fbc60cfc73c492808e17e92525589d6da50bd"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_32.htm",
+          "sha256": "7509f92256828d295d39f80d74a311b64ef4a64ded8612c30acc76e3637a4293"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_33.htm",
+          "sha256": "6bc23db562c38ed3f531626ed606b9ba4a4c065e160ec94567a269576d2a6e5c"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_34.htm",
+          "sha256": "9830a32339e6522419ad85de2b21413fabac58b3891e84f479c7cf883111aa84"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_35.htm",
+          "sha256": "c1cebb0db80b1b6975a4d1689a545f7eb9bf1bfafc978baf0d9c1e11ada3a8bd"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_36.htm",
+          "sha256": "732f23a28ea5a90621f4fd27ed01dcd101fa884e454dadc509e8a1987b30a0c6"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_37.htm",
+          "sha256": "76edc1fa894f2b88bac37b0edabea4201fdd8f560b93ecca48faf430775df212"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_38.htm",
+          "sha256": "1b17bc37acb544bff0e386cab801e57fa25ef487de14bb23c081b1d7b187e8ed"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_39.htm",
+          "sha256": "50d39cd121ab2aab4ad46ed90e4901c620b087d63504514e987835c3c1492e42"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_40.htm",
+          "sha256": "1a827072a1dfbce88378647ac4d856df12379b5970e6273f2e5d01349ac8a004"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_41.htm",
+          "sha256": "dd8f1ca58aeb6d3ef4538182c9f38898ee76452144c26b6b58b31cbc87c3cfde"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_42.htm",
+          "sha256": "a0853f73c52120029d8de90844a7ae9383888ab28e16a5bc3496d0d3e71a4baa"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_43.htm",
+          "sha256": "1493d65c6816843921f17be89ab76c78ecc898cc90ff22c4c4b4653da5f5cc7b"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_44.htm",
+          "sha256": "9147bd0ad10b06d7fd7f92c297c1efea5017af88007ec7428e2d61b75a7e7ab6"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_45.htm",
+          "sha256": "5c18bc14c07916c1f9b88edd4ac135b6ca1e0350abc8f1052e02e7f3fa7d75e8"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_46.htm",
+          "sha256": "d0b7e4c961fd5c8eeb93cc9844c376720dc99f71accea76444b1b971b47db660"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_47.htm",
+          "sha256": "a14f9cd57e67e12549055da47dee3afb9fd71f6b1b39b1066a7185d5c57bc520"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_48.htm",
+          "sha256": "e918b72a78579f537e92f5f0d5b47da7dd5a205e2ba25ce502384d186f289e02"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_49.htm",
+          "sha256": "710f8ee9c543c27ddc229ba1fda62f518454fa63e3fe19274decc1090e98ada9"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_50.htm",
+          "sha256": "11229f8f5a853a9083e2b96be82e56026db6a6bed0f6799d72ef5649610cbb36"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_51.htm",
+          "sha256": "840b45732da6bb281272e7cf179220cab342aac4c3e164e6dbc08038774ca855"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_52.htm",
+          "sha256": "4c97a8bb52324ce06b5ae987adbeacfc0bfb7d9eb874e109026747eb7665be07"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_53.htm",
+          "sha256": "8dd1dd839ac5505115d130a2abfabb20cae9d952602dfb388c3f637139e8432a"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_54.htm",
+          "sha256": "2b1b87db56ed9e7ac10d8ff0c9be110f0d32ad5cf493ef6e7b164f38ed278ac7"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_55.htm",
+          "sha256": "7141371b389aa48ae1bea40be99f0ea7aa85b317e45a0f58bf9727abaa83b03e"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_56.htm",
+          "sha256": "0ce4408042aa841ff56d413e8600c2b53f644c5696f4af68370327ce26bf4de9"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_57.htm",
+          "sha256": "de944173c0eed5d324d53fd8194d763530f46f284227b8927f74e47f06e25779"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_58.htm",
+          "sha256": "4dc10ffbc5ea7240404509643e99aa8b0a00700e9e1daaaef508ba96fcf0e7de"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_59.htm",
+          "sha256": "0ac768a471ef099306c55c8aea7b701805b14a55105cb9937068762ccc18c732"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_60.htm",
+          "sha256": "3680b31e157924ba85545bd4362716c80437f89a5071e135eac04ea1b6f4fa4c"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_61.htm",
+          "sha256": "69adda90427ef0e7de2388c2b5f9631f8bed376b965f2be8a760b2056de65c62"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_62.htm",
+          "sha256": "e6dd42de7599d8899011168140dc22eb1d934630e3e76cea7e4f987e0d7d974e"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_63.htm",
+          "sha256": "ea89bf382175e2d07202b494d758ce49d7a98906e28e599ee8cd0028f055e4ec"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_64.htm",
+          "sha256": "78325f86ad2c983345d9804359221259ec9fbc32ecdee04901c5e1b596f2a0f0"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_65.htm",
+          "sha256": "9f643ee32242f06d5656c2c68919bce9c6cf43458c6c7041884918421bf44e34"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_66.htm",
+          "sha256": "cf409c83d9091d2f52fa99bcae5cd9bde07813c2555ceafc47e723d38c1db201"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_67.htm",
+          "sha256": "8638e26281a891fcd40004924a7e261398bb686347e391f89c17a0355f9a8d92"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_68.htm",
+          "sha256": "8f8eab47c673b35122479751dcdb71234d98ecc6677c34073cadb4c918f4451d"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_69.htm",
+          "sha256": "577283708bfa05370be1712e8b2a2a90372fcdf0010d677037db03d2b5dd331c"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_70.htm",
+          "sha256": "d1929812e6faa08aca38acdf1ca88374ef324e8636dee525ff774d6821b5b0ef"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_71.htm",
+          "sha256": "1c392887ac68f5b2b105672021ab23f3d2d290902d7619236c3f04d5a1afcc3b"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_72.htm",
+          "sha256": "a3790d9a0de12d9be002b0bea8c0d2a6c59fb79902f0095f160821d9f3090d05"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_73.htm",
+          "sha256": "a24ef6c4c21df4107c01eb3f4f648321e25a8923cd3e15c43a39dd5e301e54d6"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_74.htm",
+          "sha256": "b47807309e4cc597a0eedc46cf32d27d991b757f2894471dbed30f63ecff518a"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_75.htm",
+          "sha256": "6080d7fe167900e275e5bb57d61efeccf4af621846c69b747dc72f5b991edcd0"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_76.htm",
+          "sha256": "7034fa4ce93652e56852e123692ac2150eca7afe8a0eb9df0782085410ec26e9"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_78.htm",
+          "sha256": "7d83b288096c9d412102cc541c144f64643295062218492ff81d85c2860794eb"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_79.htm",
+          "sha256": "d4416d2a60a0a9736cf8a54b1dbaf790eed354a09085c0f56029eaa838ee4959"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_80.htm",
+          "sha256": "417b4d671581afc2e8f540aa80c156c02bde79ee787cc1f5538c4736a6545545"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_81.htm",
+          "sha256": "43f40d00baa2ab1fde5984e697997653cfd304572468e0584a5673be802f9d84"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_82.htm",
+          "sha256": "9e5b31c7f5635b56fbf1ef3699acd9738787a51d27415a133a468e9d5dcb08f2"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_83.htm",
+          "sha256": "5a38352d0fe888a83ec19c9b8f87214145533c5b9cdc65ec510143dba868bf6d"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_84.htm",
+          "sha256": "61c14ba7d1c227cdd4379446277fda040e2511552f5fcfb1abfb6ffd0f976d99"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_85.htm",
+          "sha256": "00092a9d9d8f6f5b55b123911b0f6407aef2b5c6ae27424e57ef28f8492a9c0f"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_86.htm",
+          "sha256": "25ffc165be892ff682b76336ef4142f6e185388871580cce2678fca111d45036"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_87.htm",
+          "sha256": "6fb2719ebeec0aa325d421b8ea49092571fffa49565d029fe06521ca8b19a78c"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_88.htm",
+          "sha256": "b8f0013220f4607c46842bd75192192197531be9d29df839a8fb6903a60d188a"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_89.htm",
+          "sha256": "3fa821145e142dc8fd6c87f340e92cac03127eb1d545869b981a7cb794edeb46"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_90.htm",
+          "sha256": "ee670d4c72064c0a77a7cb92203a5ccced2a98ee4d3631dcc0f8f4caa28e9002"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_91.htm",
+          "sha256": "80d8eda78886976b417ba807641a47fd2bb2f60b17128aa654ff78d11f6eb246"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_92.htm",
+          "sha256": "f27264c6263d9f7a262a34a9b1ee65df804e011b63235b677a15eda9dad0461f"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_93.htm",
+          "sha256": "80b5a4174fb2ee68aaf92cd57b69a5e4c08f94b646abf6be1e8493bae0108f1e"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_94.htm",
+          "sha256": "f911f46a2496c265cd264592d786e665c994c8f62251ac081f9aa1452ffcb5b4"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_95.htm",
+          "sha256": "ba9c9f7e4444dcd39873c4a908156bbc4309beb46a6f6dd31cb7fe3a5dbcaeee"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_96.htm",
+          "sha256": "3c732859c4dc544f305aa2ce501db394a551fd1b4e6db58494cc05d1a1263c6e"
+        },
+        {
+          "kind": "chapter",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_97.htm",
+          "sha256": "4e799e5c85705e0bfbb60210c0cdc1f79029cdaeb2cbc0fe0e9c727f4380f1e0"
+        },
+        {
+          "kind": "edition",
+          "url": "https://www.customs.go.jp/tariff/2026_12_03/index.htm",
+          "sha256": "e6d837a096e8256a67fac25a3f8b7b7b2eb416857eaa36591a3f6630bc6c4a67"
+        }
+      ],
+      "failures": [],
+      "result": "baseline"
+    },
+    "CN": {
+      "attemptedAt": "2026-12-07T00:27:58.299Z",
+      "observedAt": "2026-12-07T00:27:58.299Z",
+      "changedAt": "2026-12-07T00:27:58.299Z",
+      "edition": "2026",
+      "fingerprint": "1614b752d9870db4dd574e06a08ddb1a44dcfdff591b07595a7b868445057eb7",
+      "documents": [
+        {
+          "kind": "base_schedule",
+          "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202512/P020251231607833453633.pdf",
+          "sha256": "76af4db0b3af966ef4f95f4ffc6b4b2e34f1a95ef47f68e7299670a18b337d57"
+        },
+        {
+          "kind": "edition",
+          "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202512/t20251231_3981044.htm",
+          "sha256": "d725cb7df35275e5739c6e21916e1df39a220b49ef36026a08c9e143cc0545f2"
+        },
+        {
+          "kind": "policy_notice",
+          "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202602/t20260227_3984176.htm",
+          "sha256": "06abc68360006cd5e6369cb77d0e46fbc1021c35140bf7658fd39c57aebb7d1e"
+        },
+        {
+          "kind": "policy_notice",
+          "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202603/t20260326_3986134.htm",
+          "sha256": "57f5670a80a500a9661d4059f1a8639a9087946a584a76222753db5f9f1cccbf"
+        },
+        {
+          "kind": "policy_notice",
+          "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202604/t20260428_3988616.htm",
+          "sha256": "4a534c28a924e7871c04d8e8aea87cb0073fb70039b5b25124fd42d26e7bd036"
+        },
+        {
+          "kind": "policy_notice",
+          "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202611/t20261109_4004260.htm",
+          "sha256": "a23ddb580dfac5b4fc984b8ede60a6bebdc2be541f6eecfe8b2390e5c47b5ba8"
+        }
+      ],
+      "failures": [],
+      "result": "baseline"
+    },
+    "US": {
+      "attemptedAt": "2026-12-07T00:27:58.299Z",
+      "observedAt": "2026-12-07T00:27:58.299Z",
+      "changedAt": "2026-12-07T00:27:58.299Z",
+      "edition": "2026-revision-23",
+      "fingerprint": "d306c67035adfa89ac3adf65d0a4692db7d4c718927252fa7c4024cd78cade4b",
+      "documents": [
+        {
+          "kind": "base_schedule",
+          "url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_23_json.json",
+          "sha256": "532e0c00ff4300e1e0844b7e4e46d38769f5e66575ad552964d73a12ceabd709"
+        },
+        {
+          "kind": "policy_attachment",
+          "url": "https://hts.usitc.gov/reststop/file?release=2026HTSRev23&filename=Chapter%2099",
+          "sha256": "294e4a2d5957271a6b40f06f555839c804023d3702d82b9a6c59bb244e33d60b"
+        }
+      ],
+      "failures": [],
+      "result": "baseline"
+    }
+  }
+}
