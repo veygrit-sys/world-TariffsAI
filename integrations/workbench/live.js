@@ -167,7 +167,7 @@
     const sources = data.references
       .map(
         (x) =>
-          `<li><strong>${textSafe(x.country)}　${textSafe(word(x.status))}</strong><br>公式版　${textSafe(x.edition)}<br>最終取得　${textSafe(dateText(x.observedAt))}<br>取得文書　${x.documentCount} 件　${x.observationResult ? textSafe(word(x.observationResult)) : ""}<br>${x.sourceUrls.map((u, i) => `<a href="${textSafe(u)}" target="_blank" rel="noopener noreferrer">原本 ${i + 1}</a>`).join(" ／ ")}</li>`,
+          `<li><strong>${textSafe(x.country)}　${textSafe(word(x.status))}</strong><br>公式版　${textSafe(x.edition ?? (x.observedAt ? "原本に版表記なし" : "未取得"))}<br>最終取得　${textSafe(dateText(x.observedAt))}<br>取得文書　${x.documentCount} 件　${x.observationResult ? textSafe(word(x.observationResult)) : ""}${x.status === "failed" ? `<br>最終試行　${textSafe(dateText(x.attemptedAt))}<br>${x.failureReasons.map(textSafe).join(" ／ ")}` : ""}<br>${x.sourceUrls.map((u, i) => `<a href="${textSafe(u)}" target="_blank" rel="noopener noreferrer">原本 ${i + 1}</a>`).join(" ／ ")}</li>`,
       )
       .join("");
     live.innerHTML = `<nav class="step-list" aria-label="エンジン照会の工程">${stages.map((s, i) => `<button type="button" class="step" data-live-tab="${i}" ${tab === i ? 'aria-current="step"' : ""}><span class="step-no">${i + 3}</span><b>${s.name}</b><small>${textSafe(texts[i])}</small></button>`).join("")}</nav>

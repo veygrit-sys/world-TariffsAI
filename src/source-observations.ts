@@ -34,11 +34,26 @@ const digest = (value: string) => createHash("sha256").update(value).digest("hex
 const timeOk = (s: unknown): s is string =>
   typeof s === "string" && Number.isFinite(Date.parse(s)) && new Date(s).toISOString() === s;
 
-// Four six-hour slots a day. Each remaining registered destination is visited once per week.
-export function watchCountries(now: Date): string[] {
+// The weekly rotation continues even when a publisher repeatedly fails. Retry the oldest outstanding records first.
+export function watchCountries(now: Date, previous: ObservationLedger = emptyLedger()): string[] {
   const slot = Math.floor(now.getTime() / epochSlot) % 28;
   const rotating = acquisitionCountries.filter((c) => c !== "KP" && !major.has(c));
-  return [...major, ...rotating.filter((_, i) => i % 28 === slot)];
+  const due = new Set([...major, ...rotating.filter((_, i) => i % 28 === slot)]);
+  const retries = rotating
+    .filter((country) => {
+      const row = previous.countries[country];
+      if (!row || due.has(country) || now.getTime() - Date.parse(row.attemptedAt) < epochSlot / 2) return false;
+      return (
+        row.result === "incomplete" ||
+        (row.observedAt !== null && now.getTime() - Date.parse(row.observedAt) >= 7 * 24 * 3_600_000)
+      );
+    })
+    .sort(
+      (a, b) =>
+        previous.countries[a]!.attemptedAt.localeCompare(previous.countries[b]!.attemptedAt) ||
+        a.localeCompare(b),
+    );
+  return [...due, ...retries.slice(0, 3)];
 }
 
 function documentList(assets: readonly ObservedAsset[]): ObservedAsset[] {
@@ -174,6 +189,7 @@ export function sourceReadiness(
     attemptedAt: row?.attemptedAt ?? null,
     changedAt: row?.changedAt ?? null,
     observationResult: row?.result ?? null,
+    failureReasons: [...new Set(row?.failures.map((f) => f.reason) ?? [])],
     edition: row?.edition ?? null,
     fingerprint: row?.fingerprint ?? null,
     documentCount: row?.documents.length ?? 0,
