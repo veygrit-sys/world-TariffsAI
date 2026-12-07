@@ -16,16 +16,6 @@ WATCH = "https://raw.githubusercontent.com/veygrit-sys/world-TariffsAI/official-
 UK = "https://www.trade-tariff.service.gov.uk/uk/api/commodities/"
 COMTRADE = "https://comtradeapi.un.org/public/v1/preview/C/A/HS"
 
-DOCUMENT_MEDIA_TYPES = {
-    "csv": "text/csv",
-    "gzip": "application/gzip",
-    "html": "text/html",
-    "json": "application/json",
-    "pdf": "application/pdf",
-    "xlsx": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-    "zip": "application/zip",
-}
-
 
 class NoRedirect(HTTPRedirectHandler):
     def redirect_request(self, *args):
@@ -43,9 +33,9 @@ def download(url, limit=64 * 1024 * 1024, headers=None):
     return data
 
 
-def download_document(url, file_format, limit=64 * 1024 * 1024):
-    media_type = DOCUMENT_MEDIA_TYPES.get(file_format, "application/octet-stream")
-    return download(url, limit, {"Accept": f"{media_type}, */*;q=0.1"})
+def download_document(url, limit=64 * 1024 * 1024):
+    # Ask for the published representation even when a server labels files as generic binary.
+    return download(url, limit, {"Accept": "*/*"})
 
 
 def norm(s):

@@ -118,7 +118,7 @@ def read_original(source, file_hash, originals):
     raw = (
         (Path(originals) / (source["id"] + "." + source["format"])).read_bytes()
         if originals
-        else download_document(source["url"], source["format"], 128 * 1024 * 1024)
+        else download_document(source["url"], 128 * 1024 * 1024)
     )
     require(sha256(raw).hexdigest() == file_hash, "official publication hash differs from observation")
     return raw

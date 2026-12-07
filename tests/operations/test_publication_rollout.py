@@ -62,21 +62,14 @@ class PublicationRollout(unittest.TestCase):
                 {"recovered", "source_unavailable"}, {n["event"] for n in cleared["sourceInbox"]}
             )
 
-    def test_original_requests_declared_format_and_checks_hash(self):
+    def test_original_accepts_published_representation_and_checks_hash(self):
         raw = b"official publication"
         digest = sha256(raw).hexdigest()
-        cases = {
-            "co_dian_decreto_1881": "text/html",
-            "pk_fbr_first_schedule_2026_27": "application/pdf",
-            "br_mdic_gecex_272": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-        }
-        for source_id, media_type in cases.items():
+        for source_id in ("co_dian_decreto_1881", "pk_fbr_first_schedule_2026_27", "br_mdic_gecex_272"):
             source = REGISTRY[source_id]
             with self.subTest(source=source_id), patch("operations.feeds.download", return_value=raw) as fetch:
                 self.assertEqual(raw, read_original(source, digest, None))
-                fetch.assert_called_once_with(
-                    source["url"], 128 * 1024 * 1024, {"Accept": media_type + ", */*;q=0.1"}
-                )
+                fetch.assert_called_once_with(source["url"], 128 * 1024 * 1024, {"Accept": "*/*"})
                 with self.assertRaisesRegex(ValueError, "hash differs"):
                     read_original(source, "0" * 64, None)
 
