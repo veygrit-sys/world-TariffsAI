@@ -1,0 +1,15 @@
+<div class="veygrit-cart-duty" {{ block.shopify_attributes }} data-proxy="/apps/veygrit-customs/cart-estimate">
+  <label for="veygrit-country-{{ block.id }}">仕向地（国コード）</label>
+  <input id="veygrit-country-{{ block.id }}" data-destination value="{{ localization.country.iso_code | escape }}" maxlength="2" size="3">
+  <button type="button" data-estimate>関税の目安を確認</button>
+  <p role="status" aria-live="polite" data-result></p>
+</div>
+{% schema %}
+{
+  "name": "関税の目安",
+  "target": "section",
+  "enabled_on": { "templates": ["cart"] },
+  "javascript": "veygrit-cart-duty.js",
+  "settings": []
+}
+{% endschema %}

@@ -1,3 +1,7 @@
+import { execFile } from "node:child_process";
+import { promisify } from "node:util";
+import { fileURLToPath } from "node:url";
+import { resolve } from "node:path";
 import { createServer } from "node:http";
 import { readFile } from "node:fs/promises";
 import { parseArgs } from "node:util";
@@ -17,11 +21,26 @@ const root = new URL("../", import.meta.url);
 const { values } = parseArgs({
   options: {
     order: { type: "string" },
+    "operations-db": { type: "string" },
+    "operations-merchant": { type: "string" },
     observations: { type: "string" },
     originals: { type: "string" },
     port: { type: "string", default: "3018" },
   },
 });
+if (Boolean(values["operations-db"]) !== Boolean(values["operations-merchant"])) throw new Error("OPERATIONS_MERCHANT_AND_DB_REQUIRED");
+const execute = promisify(execFile);
+const operationsScope = values["operations-db"] && values["operations-merchant"]
+  ? ["--db", resolve(values["operations-db"]), "--merchant", values["operations-merchant"]] : [];
+function executeWithInput(input: Buffer): Promise<string> {
+  return new Promise((resolveOutput, reject) => {
+    const child = execFile("python3", ["-m", "operations.preview", ...operationsScope, "--path", "/api/operations/import"],
+      {cwd: fileURLToPath(root), timeout: 30000, maxBuffer: 1024 * 1024},
+      (error, stdout) => error ? reject(error) : resolveOutput(stdout));
+    child.stdin?.on("error", reject);
+    child.stdin?.end(input);
+  });
+}
 const lookupUsPublication = publishedScheduleLookup(values.originals);
 const port = Number(values.port);
 if (!Number.isInteger(port) || port < 1 || port > 65535) throw new Error("INVALID_PORT");
@@ -62,7 +81,7 @@ async function observations() {
 const page = (await readFile(new URL("integrations/workbench/index.html", root), "utf8")).replace(
   "</body>",
   '<script src="/live.js"></script></body>',
-);
+).replace('<button class="top-link"', '<a class="top-link" href="/operations">通関業務</a><button class="top-link"');
 const script = await readFile(new URL("integrations/workbench/live.js", root));
 const server = createServer(async (req, res) => {
   const authority = new Set(["127.0.0.1:" + port, "localhost:" + port]);
@@ -95,6 +114,35 @@ const server = createServer(async (req, res) => {
     res.writeHead(status, { "content-type": "application/json; charset=utf-8" }).end(JSON.stringify(obj));
   };
   try {
+    if (req.method === "GET" && (pathname === "/operations" || pathname === "/operations.js")) {
+      const js = pathname.endsWith(".js");
+      const file = new URL(js ? "integrations/workbench/operations.js" : "integrations/workbench/operations.html", root);
+      res.writeHead(200, {"content-type": js ? "text/javascript; charset=utf-8" : "text/html; charset=utf-8"}).end(await readFile(file));
+      return;
+    }
+    if (req.method === "POST" && pathname === "/api/operations/import") {
+      if (!operationsScope.length || req.headers.origin !== origin || req.headers["content-type"]?.split(";")[0] !== "application/json") {
+        json(403, { error: "LOCAL_OPERATIONS_WORKSPACE_REQUIRED" }); return;
+      }
+      const parts: Buffer[] = [];
+      let size = 0;
+      for await (const part of req) {
+        const bytes = Buffer.from(part);
+        size += bytes.length;
+        if (size > 1024 * 1024) { json(413, {error:"MANIFEST_TOO_LARGE"}); return; }
+        parts.push(bytes);
+      }
+      const result = await executeWithInput(Buffer.concat(parts));
+      json(200, JSON.parse(result));
+      return;
+    }
+    if (req.method === "GET" && (pathname === "/api/operations" || pathname === "/api/operations/catalog")) {
+      const { stdout } = await execute("python3", ["-m", "operations.preview", ...operationsScope, "--path", pathname, "--query", searchParams.toString()], {
+        cwd: fileURLToPath(root), timeout: 30000, maxBuffer: 16 * 1024 * 1024,
+      });
+      json(200, JSON.parse(stdout));
+      return;
+    }
     if (req.method === "GET" && pathname === "/") {
       res.writeHead(200, { "content-type": "text/html; charset=utf-8" }).end(page);
       return;

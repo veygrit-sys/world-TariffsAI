@@ -1,0 +1,60 @@
+{
+  "checkedAt": "2026-12-07T08:31:06+00:00",
+  "sourceResults": {
+    "US-HTS": {
+      "rows": 26807,
+      "url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_23_json.json",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "hash": "532e0c00ff4300e1e0844b7e4e46d38769f5e66575ad552964d73a12ceabd709"
+    },
+    "JP-TARIFF": {
+      "rows": 9651,
+      "url": "https://www.customs.go.jp/tariff/2026_12_03/index.htm",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "hash": "23dde38ee0e8ce63c84a557daaef1ccbcd7c61a9c5a221c85bb65102abe09d67"
+    },
+    "CN-TARIFF": {
+      "rows": 8972,
+      "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202512/P020251231607833453633.pdf",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "hash": "24d18a3bdbd189b1d82cfb811487e1b75f2489222df41d0d1e301244e0301914"
+    },
+    "EU-CN": {
+      "rows": 9764,
+      "url": "https://www.boe.es/doue/2025/1926/L00001-01105.pdf",
+      "checked": "2026-12-07T03:35:03.360Z",
+      "hash": "a196e15eaa142907e368fa430eb4479a50b08baf27002c43a55d5905a3bc84b2"
+    },
+    "GB-NOMENCLATURE": {
+      "rows": 22454,
+      "url": "https://data.api.trade.gov.uk/v1/datasets/uk-tariff-2021-01-01/versions/v4.0.1677/tables/commodities-report/data?format=csv&download",
+      "checked": "2026-12-07T08:34:22+00:00",
+      "hash": "67d0d22e67acae1cf91aa4a28c47d65f6d45e7a9d5fc3d09799a95414d10eb4c"
+    },
+    "GB-9609101000": {
+      "rows": 1,
+      "url": "https://www.trade-tariff.service.gov.uk/uk/api/commodities/9609101000",
+      "checked": "2026-12-07T08:34:29+00:00",
+      "hash": "e5210226d9ef5d27652f567a21406cc3294fa6de074f193afe7c2abaf24dce8f"
+    },
+    "US-CSL": {
+      "rows": 56971,
+      "url": "https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.json",
+      "checked": "2026-12-07T08:34:34+00:00",
+      "hash": "00c35238c07558a1b368ff78723ce917e14692294244ef6710b66467863257a0"
+    },
+    "UN-Comtrade": {
+      "rows": 1,
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&reporterCode=392&partnerCode=842&cmdCode=TOTAL&flowCode=X&partner2Code=0&customsCode=C00&motCode=0&maxRecords=1"
+    }
+  },
+  "errors": [],
+  "watchedCountries": 248,
+  "observationResults": {
+    "baseline": 1,
+    "changed": 10,
+    "incomplete": 27,
+    "unchanged": 210
+  },
+  "sampleStages": 15
+}

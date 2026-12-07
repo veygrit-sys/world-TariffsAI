@@ -703,6 +703,14 @@ export class TariffCatalog {
     );
   }
 
+  /** A private operator can index a dated standard-territory national publication after the ordinary pack checks. */
+  nationalScheduleForOperations(country: string, date: string) {
+    const source = this.#snapshots.find(({ metadata }) => metadata.countries.includes(country) &&
+      metadata.zone === "standard" && !metadata.role && metadata.scope === "national_schedule" && coversDate(metadata, date));
+    if (!source) return null;
+    return { snapshot: source.metadata, lines: Array.from(this.#read(source).exact.values()).flat() };
+  }
+
   lookup(input: unknown): TariffLookupResult {
     const request = parseTariffLookup(input);
     const code = request.code.replace(/[. -]/g, "");

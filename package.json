@@ -29,7 +29,7 @@
     "data:review": "node scripts/review.ts",
     "openapi": "node scripts/openapi.ts",
     "check": "npm run typecheck && npm run test:full && npm run data:check",
-    "check:public": "npm run typecheck && npm test && npm run data:check",
+    "check:public": "npm run typecheck && npm test && npm run data:check && npm run test:operations",
     "build": "tsc --project tsconfig.build.json",
     "tariff:import": "node scripts/tariffs/import.ts",
     "tariff:verify-update": "node scripts/verify-tariff-update.ts",
@@ -42,7 +42,9 @@
     "classification:review": "node scripts/classification-review.ts",
     "classification:rollout": "node scripts/classification-rollout.ts",
     "workbench": "node scripts/customs-workbench.ts",
-    "tariff:watch": "node scripts/watch-official-sources.ts"
+    "tariff:watch": "node scripts/watch-official-sources.ts",
+    "operations": "python3 -m operations.cli",
+    "test:operations": "python3 -m unittest discover -s tests/operations -p \"test_*.py\""
   },
   "devDependencies": {
     "@types/node": "24.10.0",
@@ -59,6 +61,7 @@
     "licenses",
     "SECURITY.md",
     "THIRD_PARTY_NOTICES.md",
-    "LICENSE"
+    "LICENSE",
+    "operations"
   ]
 }
