@@ -172,6 +172,20 @@
     "format": "pdf"
   },
   {
+    "id": "ar_ita_import_requirements",
+    "countries": [
+      "AR"
+    ],
+    "url": "https://www.trade.gov/country-commercial-guides/argentina-import-requirements-and-documentation",
+    "access": "download",
+    "authority": "United States Department of Commerce, International Trade Administration",
+    "scope": "official_reference",
+    "note": "Destination import documentation guide for US exporters. Independent procedural reference when the national publication is unavailable. Confirm the shipment origin, import date and applicable legal requirements.",
+    "format": "html",
+    "role": "customs_guidance",
+    "expected": "Argentina - Import Requirements and Documentation"
+  },
+  {
     "id": "as_code_import_duty_and_excise_reference",
     "countries": [
       "AS"
@@ -1507,6 +1521,21 @@
     "note": "Official national tariff framework and Cabinet Decision No. 500. Review the current consolidated annex and all applicable amendments."
   },
   {
+    "id": "az_decision_500_tariff",
+    "countries": [
+      "AZ"
+    ],
+    "url": "https://frameworks.e-qanun.az/37/f_37035.html",
+    "access": "download",
+    "authority": "Ministry of Justice of the Republic of Azerbaijan, e-Qanun",
+    "scope": "national",
+    "note": "Official consolidated Cabinet Decision 500, national goods nomenclature and import and export duties. Check the relevant amendment, commodity, origin and effective date.",
+    "format": "html",
+    "role": "base_schedule",
+    "largeHtml": true,
+    "expected": "0901"
+  },
+  {
     "id": "az_tariff_amendment_311",
     "countries": [
       "AZ"
@@ -1527,6 +1556,20 @@
     "authority": "Azerbaijan official legislative database",
     "scope": "national",
     "note": "Cabinet Decision No. 500 of 17 November 2017 approves the national goods nomenclature and import and export duty schedules. Use the legal database viewer to consult the relevant annex, amendments and effective dates for the import date."
+  },
+  {
+    "id": "ba_ita_import_guidance",
+    "countries": [
+      "BA"
+    ],
+    "url": "https://www.trade.gov/country-commercial-guides/bosnia-and-herzegovina-import-requirements-and-documentation",
+    "access": "download",
+    "authority": "United States Department of Commerce, International Trade Administration",
+    "scope": "official_reference",
+    "note": "Country Commercial Guide for US exporters. Describes destination procedures or tariff structure; origin-specific US treatment cannot be transferred to other consignments.",
+    "format": "html",
+    "role": "customs_guidance",
+    "expected": "Bosnia and Herzegovina - Import Requirements and Documentation"
   },
   {
     "id": "ba_tariff_2026",
@@ -2953,6 +2996,20 @@
     "authority": "Ministerio de Economía y Finanzas Públicas de Bolivia",
     "scope": "national",
     "note": "Official national tariff annual download index and revision notices."
+  },
+  {
+    "id": "bq_belastingdienst_invoer",
+    "countries": [
+      "BQ"
+    ],
+    "url": "https://www.belastingdienst-cn.nl/onderwerpen/douanezaken-bedrijven/invoerbelastingen-bedrijven",
+    "access": "download",
+    "authority": "Belastingdienst Caribisch Nederland",
+    "scope": "national",
+    "note": "Business import taxation for the Caribbean Netherlands, including algemene bestedingsbelasting and excise. Verify the particular island and transaction.",
+    "format": "html",
+    "role": "policy_notice",
+    "expected": "Invoerbelastingen"
   },
   {
     "id": "bq_customs_bes_import_tax",
@@ -4399,6 +4456,45 @@
     "format": "pdf"
   },
   {
+    "id": "caricom_revised_treaty_registered",
+    "countries": [
+      "AG",
+      "BB",
+      "BZ",
+      "DM",
+      "GD",
+      "GY",
+      "JM",
+      "KN",
+      "LC",
+      "MS",
+      "SR",
+      "TT",
+      "VC"
+    ],
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%202259/v2259.pdf",
+    "access": "download",
+    "authority": "CARICOM, deposited in the United Nations Treaty Series",
+    "scope": "official_reference",
+    "note": "Revised Treaty of Chaguaramas, UNTS vol. 2259, including the common external tariff framework, derogations and rules of origin. This treaty cannot substitute for the HS 2022 tariff lines.",
+    "format": "pdf",
+    "role": "territorial_scope"
+  },
+  {
+    "id": "cd_dgda_import_clearance",
+    "countries": [
+      "CD"
+    ],
+    "url": "https://douane.gouv.cd/les-procedures-douanieres/les-procedures-de-dedouanement-a-limportation-en-rdc%EF%BF%BC/",
+    "access": "download",
+    "authority": "Direction générale des douanes et accises, RD Congo",
+    "scope": "national",
+    "note": "Administrative stages of import clearance, assessment and payment of duties and taxes. No general tariff-line rates.",
+    "format": "html",
+    "role": "policy_notice",
+    "expected": "Liquidation"
+  },
+  {
     "id": "cd_dgda_import_procedures",
     "countries": [
       "CD"
@@ -4408,6 +4504,19 @@
     "authority": "Direction générale des douanes et accises, République démocratique du Congo",
     "scope": "official_reference",
     "note": "National import tariff, classification and advance ruling guidance. Verify the country-specific schedule and EAC implementation."
+  },
+  {
+    "id": "cd_wto_certified_schedule_1801",
+    "countries": [
+      "CD"
+    ],
+    "url": "https://goods-schedules.wto.org/system/files/procedure/2026-06/1801-02-FR.pdf",
+    "access": "download",
+    "authority": "World Trade Organization",
+    "scope": "official_reference",
+    "note": "Certified WTO schedule WT/Let/1801. Bound commitments and classification reference. Applied duties, special measures and transactional taxes require the importing authority.",
+    "format": "pdf",
+    "role": "bound_schedule"
   },
   {
     "id": "cemac_customs_archived_tec",
@@ -4426,6 +4535,24 @@
     "note": "January 2009 historical CEMAC tariff nomenclature covering the six named members. Verify replacement schedules and national implementation, including Cameroon's harmonized ECCAS-CEMAC tariff from 2026.",
     "format": "pdf",
     "role": "base_schedule"
+  },
+  {
+    "id": "cemac_wto_trade_policy_review_2023",
+    "countries": [
+      "CF",
+      "CG",
+      "CM",
+      "GA",
+      "GQ",
+      "TD"
+    ],
+    "url": "https://www.wto.org/english/tratop_e/tpr_e/s445-01_e.pdf",
+    "access": "download",
+    "authority": "World Trade Organization Secretariat",
+    "scope": "official_reference",
+    "note": "WT/TPR/S/445, regional trade-policy review of CEMAC and its common external tariff. Equatorial Guinea is covered here only by the regional institutional context. Verify national exceptions and current rates.",
+    "format": "pdf",
+    "role": "customs_guidance"
   },
   {
     "id": "ch_li_edec_tariff_master_data",
@@ -4537,6 +4664,21 @@
     "expected": "DECRETO 1881 DE 2021"
   },
   {
+    "id": "crown_dependencies_uk_090122",
+    "countries": [
+      "GG",
+      "IM",
+      "JE"
+    ],
+    "url": "https://www.trade-tariff.service.gov.uk/api/v2/commodities/0901220000",
+    "access": "download",
+    "authority": "HM Revenue and Customs, UK Trade Tariff",
+    "scope": "customs_union",
+    "note": "UK common-tariff commodity 0901220000 for the Crown Dependencies under their customs arrangements. This is one commodity; local taxes and reliefs require separate verification.",
+    "format": "json",
+    "role": "partial_schedule"
+  },
+  {
     "id": "cu_2026_consolidated_noncommercial_tariff",
     "countries": [
       "CU"
@@ -4558,6 +4700,19 @@
     "note": "Official regional database publishes national import tariff queries by item for ALADI members including Cuba and Venezuela. Select the correct market and review the tariff source and update date before use.",
     "scope": "national",
     "access": "reference"
+  },
+  {
+    "id": "cu_wto_certified_schedule_1599",
+    "countries": [
+      "CU"
+    ],
+    "url": "https://goods-schedules.wto.org/system/files/procedure/2023-02/1599-02-ES.pdf",
+    "access": "download",
+    "authority": "World Trade Organization",
+    "scope": "official_reference",
+    "note": "Certified WTO schedule WT/Let/1599. Bound commitments and classification reference. Applied duties, special measures and transactional taxes require the importing authority.",
+    "format": "pdf",
+    "role": "bound_schedule"
   },
   {
     "id": "cv_dnre_pauta_2026",
@@ -4680,6 +4835,33 @@
     "authority": "Dirección General de Aduanas de la República Dominicana",
     "scope": "national",
     "note": "Official tariff-line search. Individual results are available through the SIREVUCE query interface."
+  },
+  {
+    "id": "dz_finance_2017_selected_measures",
+    "countries": [
+      "DZ"
+    ],
+    "url": "https://www.joradp.dz/FTP/jo-francais/2016/F2016077.pdf",
+    "access": "download",
+    "authority": "Journal officiel de la République algérienne",
+    "scope": "national",
+    "note": "Published finance-law measures for selected tariff lines in the 2017 edition. Historical evidence; confirm the operative Algerian tariff and amendments.",
+    "format": "pdf",
+    "role": "historical_schedule"
+  },
+  {
+    "id": "dz_ita_import_requirements",
+    "countries": [
+      "DZ"
+    ],
+    "url": "https://www.trade.gov/country-commercial-guides/algeria-import-requirements-and-documentation",
+    "access": "download",
+    "authority": "United States Department of Commerce, International Trade Administration",
+    "scope": "official_reference",
+    "note": "Destination import documentation guide for US exporters. Independent procedural reference when the national publication is unavailable. Confirm the shipment origin, import date and applicable legal requirements.",
+    "format": "html",
+    "role": "customs_guidance",
+    "expected": "Algeria - Import Requirements and Documentation"
   },
   {
     "id": "dz_tarif_douanier",
@@ -6515,6 +6697,30 @@
     "note": "Paginated commodity classification and tariff details; check decree amendments in the Egyptian Customs legislation register."
   },
   {
+    "id": "eh_eu_origin_territorial_scope",
+    "countries": [
+      "EH"
+    ],
+    "url": "https://data.consilium.europa.eu/doc/document/ST-15473-2024-INIT/en/pdf",
+    "access": "reference",
+    "authority": "Council of the European Union",
+    "scope": "official_reference",
+    "note": "Council document ST 15473/24 discusses the EU judgment on origin labelling of certain Western Saharan products imported into the EU. It is not an inbound Western Saharan tariff. Confirm the competent authority, route and applicable regime for imports into EH."
+  },
+  {
+    "id": "eh_guergarate_industrial_imports",
+    "countries": [
+      "EH"
+    ],
+    "url": "https://www.mcinet.gov.ma/sites/default/files/avis%20aux%20imporatteurs.GUERGARATE-1%20Fr.pdf",
+    "access": "download",
+    "authority": "Moroccan Ministry of Industry and Trade, Guergarate crossing",
+    "scope": "official_reference",
+    "note": "Published notice on electronic conformity checks for industrial products declared at the Guergarate crossing, from 17 February 2020. Does not establish a general tariff, sovereignty or the competent authority for other routes into Western Sahara.",
+    "format": "pdf",
+    "role": "customs_guidance"
+  },
+  {
     "id": "er_gazette_customs_tariff_52_2001",
     "countries": [
       "ER"
@@ -6548,6 +6754,20 @@
     "authority": "Ethiopian Customs Commission",
     "scope": "official_reference",
     "note": "Customs tariff search and tax simulator. Interactive government lookup."
+  },
+  {
+    "id": "et_ita_import_guidance",
+    "countries": [
+      "ET"
+    ],
+    "url": "https://www.trade.gov/country-commercial-guides/ethiopia-import-tariffs",
+    "access": "download",
+    "authority": "United States Department of Commerce, International Trade Administration",
+    "scope": "official_reference",
+    "note": "Country Commercial Guide for US exporters. Describes destination procedures or tariff structure; origin-specific US treatment cannot be transferred to other consignments.",
+    "format": "html",
+    "role": "customs_guidance",
+    "expected": "Ethiopia - Import Tariffs"
   },
   {
     "id": "eu_cct_2026",
@@ -6589,6 +6809,90 @@
     "group": "eu_common_customs_tariff"
   },
   {
+    "id": "eu_cct_2026_customs_territories",
+    "countries": [
+      "AX",
+      "GF",
+      "GP",
+      "MC",
+      "MF",
+      "MQ",
+      "RE",
+      "YT"
+    ],
+    "url": "https://www.boe.es/doue/2025/1926/L00001-01105.pdf",
+    "access": "download",
+    "authority": "Official Journal of the European Union, published by Spain’s Agencia Estatal Boletín Oficial del Estado",
+    "scope": "customs_union",
+    "note": "The 2026 common customs tariff applies in these EU customs territories or, for Monaco, under its customs arrangement. Confirm actual location, subsequent TARIC measures and territorial VAT, excise and local taxes separately.",
+    "format": "pdf",
+    "role": "base_schedule"
+  },
+  {
+    "id": "eu_cct_2026_partial_unions",
+    "countries": [
+      "AD",
+      "SM"
+    ],
+    "url": "https://www.boe.es/doue/2025/1926/L00001-01105.pdf",
+    "access": "download",
+    "authority": "Official Journal of the European Union, published by Spain’s Agencia Estatal Boletín Oficial del Estado",
+    "scope": "customs_union",
+    "note": "EU customs-union baseline for Andorra (HS chapters 25–97) and San Marino (coal and steel exception). Determine product and territorial scope and later measures before using any tariff line.",
+    "format": "pdf",
+    "role": "partial_schedule"
+  },
+  {
+    "id": "eu_cct_2027_advance_publication",
+    "countries": [
+      "AD",
+      "AT",
+      "AX",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GF",
+      "GP",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MC",
+      "MF",
+      "MQ",
+      "MT",
+      "NL",
+      "PL",
+      "PT",
+      "RE",
+      "RO",
+      "SE",
+      "SI",
+      "SK",
+      "SM",
+      "YT"
+    ],
+    "url": "https://taxation-customs.ec.europa.eu/news/commission-publishes-2027-version-combined-nomenclature-2026-10-30_en",
+    "access": "download",
+    "authority": "European Commission, DG Taxation and Customs Union",
+    "scope": "official_reference",
+    "note": "Publication of the 2027 Combined Nomenclature under Implementing Regulation (EU) 2026/2163, to apply from 1 January 2027. Local taxes and special customs-union scopes remain subject to individual review.",
+    "format": "html",
+    "role": "publication_index",
+    "expected": "2026/2163"
+  },
+  {
     "id": "eu_cct_2027_notice",
     "countries": [
       "AT",
@@ -6624,6 +6928,56 @@
     "authority": "European Commission, Directorate-General for Taxation and Customs Union",
     "scope": "official_reference",
     "note": "Announced annual edition under Implementing Regulation (EU) 2026/2163. Application starts 2027-01-01."
+  },
+  {
+    "id": "eu_combined_nomenclature_updates",
+    "countries": [
+      "AD",
+      "AT",
+      "AX",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GF",
+      "GP",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MC",
+      "MF",
+      "MQ",
+      "MT",
+      "NL",
+      "PL",
+      "PT",
+      "RE",
+      "RO",
+      "SE",
+      "SI",
+      "SK",
+      "SM",
+      "YT"
+    ],
+    "url": "https://taxation-customs.ec.europa.eu/customs/common-customs-tariff-cct/tariff-classification-goods/combined-nomenclature_en",
+    "access": "download",
+    "authority": "European Commission, DG Taxation and Customs Union",
+    "scope": "official_reference",
+    "note": "Standing Combined Nomenclature publication page. Monitor changes to the annual edition links and review their application dates.",
+    "format": "html",
+    "role": "publication_index",
+    "expected": "Combined Nomenclature"
   },
   {
     "id": "eu_taric_consultation",
@@ -6809,6 +7163,20 @@
     "note": "Official Faroese goods classification and customs tariff query. Verify local charges, import conditions and trade agreement eligibility."
   },
   {
+    "id": "fo_taks_chapter_09",
+    "countries": [
+      "FO"
+    ],
+    "url": "https://voruskra.taks.fo/en/Chapters/Details/09",
+    "access": "download",
+    "authority": "TAKS, Faroese Tax and Customs Authority",
+    "scope": "national",
+    "note": "National tariff chapter 09 and its commodity headings. Other chapters and applicable duties must be looked up separately.",
+    "format": "html",
+    "role": "nomenclature_reference",
+    "expected": "0901"
+  },
+  {
     "id": "fr_douane_dom_import_tax",
     "countries": [
       "GF",
@@ -6987,6 +7355,19 @@
     "note": "UK–Crown Dependencies customs union tariff lookup for qualifying imports from outside the union. Confirm the dependency-specific customs treatment, exceptions and local VAT or GST separately."
   },
   {
+    "id": "gg_uk_customs_arrangement",
+    "countries": [
+      "GG"
+    ],
+    "url": "https://assets.publishing.service.gov.uk/media/5bfbe6aaed915d11aa497a29/Guernsey-UK_Customs_Arrangement_final.pdf",
+    "access": "download",
+    "authority": "Governments of the United Kingdom and Guernsey",
+    "scope": "official_reference",
+    "note": "Published customs arrangement with Guernsey. Check its legal extent and local tax provisions.",
+    "format": "pdf",
+    "role": "territorial_scope"
+  },
+  {
     "id": "gh_gra_hs_lookup",
     "countries": [
       "GH"
@@ -6996,6 +7377,20 @@
     "authority": "Ghana Revenue Authority (GRA)",
     "scope": "official_reference",
     "note": "Ghana customs HS lookup with import duty, VAT and selected levies. Use the national rules and official updates to confirm date and applicability."
+  },
+  {
+    "id": "gi_customs_chapter_09",
+    "countries": [
+      "GI"
+    ],
+    "url": "https://www.hmcustoms.gov.gi/portal/services/tariff/print.jsf?c=09",
+    "access": "download",
+    "authority": "HM Customs Gibraltar",
+    "scope": "national",
+    "note": "Gibraltar tariff chapter 09 product-code hierarchy. Territorial rates and later measures require separate review.",
+    "format": "html",
+    "role": "nomenclature_reference",
+    "expected": "0901"
   },
   {
     "id": "gi_eu_taric_lookup",
@@ -7018,6 +7413,20 @@
     "authority": "Government of Greenland, Nalunaarutit",
     "scope": "national",
     "note": "Official consolidated Greenland import charges law No. 40 of 17 July 2024, with commodity categories and rates. Check subsequent amendments and the charge type."
+  },
+  {
+    "id": "gl_import_charges_2024",
+    "countries": [
+      "GL"
+    ],
+    "url": "https://nalunaarutit.gl/groenlandsk-lovgivning/2024/selvstyrets-lovbekendtgoerelse-nr-40-af-17_07_2024?sc_lang=da",
+    "access": "download",
+    "authority": "Government of Greenland, official legislation",
+    "scope": "national",
+    "note": "Consolidated Greenland import-charge law no. 40 of 17 July 2024 for specified goods. Check rates in force and later measures.",
+    "format": "html",
+    "role": "partial_schedule",
+    "expected": "landstingslov"
   },
   {
     "id": "gm_customs_implementation",
@@ -7319,6 +7728,33 @@
     "role": "base_schedule"
   },
   {
+    "id": "il_ita_import_documents",
+    "countries": [
+      "IL"
+    ],
+    "url": "https://www.trade.gov/country-commercial-guides/israel-import-requirements-and-documentation",
+    "access": "download",
+    "authority": "United States Department of Commerce, International Trade Administration",
+    "scope": "official_reference",
+    "note": "US exporter reference on destination import documentation. Check origin-specific and product-specific requirements with the importing authority.",
+    "format": "html",
+    "role": "customs_guidance",
+    "expected": "Israel - Import Requirements and Documentation"
+  },
+  {
+    "id": "im_uk_customs_arrangement",
+    "countries": [
+      "IM"
+    ],
+    "url": "https://assets.publishing.service.gov.uk/media/5bfbe6b6e5274a0fb775cc9c/IoM-UK_Customs_Arrangement_final_PDF.pdf",
+    "access": "download",
+    "authority": "Governments of the United Kingdom and the Isle of Man",
+    "scope": "official_reference",
+    "note": "Published customs arrangement with the Isle of Man. Check its legal extent and local tax provisions.",
+    "format": "pdf",
+    "role": "territorial_scope"
+  },
+  {
     "id": "in_cbic_tariff_index",
     "countries": [
       "IN"
@@ -7339,6 +7775,19 @@
     "authority": "Central Board of Indirect Taxes and Customs, Government of India",
     "scope": "national",
     "note": "Official Trade Guide on Imports commodity-code and duty enquiry. Confirm the applicable tariff notifications and any additional measures."
+  },
+  {
+    "id": "in_union_budget_2026_customs_annex",
+    "countries": [
+      "IN"
+    ],
+    "url": "https://www.indiabudget.gov.in/doc/cen/dojstru1.pdf",
+    "access": "download",
+    "authority": "Government of India, Union Budget and Central Board of Indirect Taxes and Customs",
+    "scope": "national",
+    "note": "2026 budget customs annex describing changes for selected goods with specific commencement dates. Consult the implementing notifications and operative tariff.",
+    "format": "pdf",
+    "role": "policy_notice"
   },
   {
     "id": "io_current_treaty_status_uk_parliament",
@@ -7400,6 +7849,19 @@
     "note": "Official customs tariff law and schedules of rate changes available from the Ministry."
   },
   {
+    "id": "iq_law_22_2010_tariff",
+    "countries": [
+      "IQ"
+    ],
+    "url": "https://www.mof.gov.iq/api/download/920",
+    "access": "download",
+    "authority": "Iraqi Ministry of Finance",
+    "scope": "national",
+    "note": "Customs Tariff Law 22 of 2010, part one. Historical legal and nomenclature reference.",
+    "format": "pdf",
+    "role": "historical_schedule"
+  },
+  {
     "id": "ir_eaeu_fta_tariff_commitments",
     "countries": [
       "IR"
@@ -7447,6 +7909,19 @@
     "note": "Official current and archived tariff keys by effective date, with associated change notices and supplementary environmental fee tables."
   },
   {
+    "id": "je_uk_customs_arrangement",
+    "countries": [
+      "JE"
+    ],
+    "url": "https://assets.publishing.service.gov.uk/media/5bfbe69fed915d11965a192f/Jersey-UK_Customs_Arrangement_final.pdf",
+    "access": "download",
+    "authority": "Governments of the United Kingdom and Jersey",
+    "scope": "official_reference",
+    "note": "Published customs arrangement with Jersey. Check its legal extent and local tax provisions.",
+    "format": "pdf",
+    "role": "territorial_scope"
+  },
+  {
     "id": "jm_jca_integrated_tariff_20261030",
     "countries": [
       "JM"
@@ -7468,6 +7943,33 @@
     "authority": "Jordan Customs",
     "scope": "national",
     "note": "Official integrated customs tariff. The English landing page points to the Arabic tariff search."
+  },
+  {
+    "id": "jo_ita_import_guidance",
+    "countries": [
+      "JO"
+    ],
+    "url": "https://www.trade.gov/country-commercial-guides/jordan-import-tariffs",
+    "access": "download",
+    "authority": "United States Department of Commerce, International Trade Administration",
+    "scope": "official_reference",
+    "note": "Country Commercial Guide for US exporters. Describes destination procedures or tariff structure; origin-specific US treatment cannot be transferred to other consignments.",
+    "format": "html",
+    "role": "customs_guidance",
+    "expected": "Jordan -  Import Tariffs"
+  },
+  {
+    "id": "kh_gdce_hs2022_implementation",
+    "countries": [
+      "KH"
+    ],
+    "url": "https://www.wto.org/english/tratop_e/markacc_e/session2_cambodia.pdf",
+    "access": "download",
+    "authority": "Cambodian General Department of Customs and Excise, WCO–WTO workshop",
+    "scope": "official_reference",
+    "note": "Cambodian customs presentation on implementing HS 2022. Scope is nomenclature and transition, not item-level applied rates.",
+    "format": "pdf",
+    "role": "nomenclature_reference"
   },
   {
     "id": "kh_ntr_commodity",
@@ -7596,6 +8098,19 @@
     "format": "pdf"
   },
   {
+    "id": "la_ahtn_commodity_tree",
+    "countries": [
+      "LA"
+    ],
+    "url": "https://www.laotradeportal.gov.la/en-gb/site/full-tree",
+    "access": "download",
+    "authority": "Lao PDR Ministry of Industry and Commerce",
+    "scope": "national",
+    "note": "National trade portal commodity tree returns AHTN headings and descriptions. Duty treatment is an independent lookup.",
+    "format": "commodity_tree_json",
+    "role": "nomenclature_reference"
+  },
+  {
     "id": "la_trade_portal_tariff",
     "countries": [
       "LA"
@@ -7616,6 +8131,20 @@
     "authority": "Lebanese Customs",
     "scope": "national",
     "note": "Integrated tariff tables by chapter, including duty and VAT; separate verification is needed for restrictions and amendments."
+  },
+  {
+    "id": "lb_ita_import_guidance",
+    "countries": [
+      "LB"
+    ],
+    "url": "https://www.trade.gov/country-commercial-guides/lebanon-import-tariffs",
+    "access": "download",
+    "authority": "United States Department of Commerce, International Trade Administration",
+    "scope": "official_reference",
+    "note": "Country Commercial Guide for US exporters. Describes destination procedures or tariff structure; origin-specific US treatment cannot be transferred to other consignments.",
+    "format": "html",
+    "role": "customs_guidance",
+    "expected": "Lebanon - Import Tariffs"
   },
   {
     "id": "lc_customs_order_151_2025",
@@ -7712,6 +8241,34 @@
     "note": "Government entry point for Customs' ADIL portal with duties, taxes, mandatory documents and preferential measures."
   },
   {
+    "id": "ma_ita_import_guidance",
+    "countries": [
+      "MA"
+    ],
+    "url": "https://www.trade.gov/country-commercial-guides/morocco-import-tariffs",
+    "access": "download",
+    "authority": "United States Department of Commerce, International Trade Administration",
+    "scope": "official_reference",
+    "note": "Country Commercial Guide for US exporters. Describes destination procedures or tariff structure; origin-specific US treatment cannot be transferred to other consignments.",
+    "format": "html",
+    "role": "customs_guidance",
+    "expected": "Morocco - Import Tariffs"
+  },
+  {
+    "id": "md_ecommerce_rules_nov_2026",
+    "countries": [
+      "MD"
+    ],
+    "url": "https://customs.gov.md/ro/articles/noi-reguli-de-taxare-incepand-cu-1-noiembrie-2026-4160-ro",
+    "access": "download",
+    "authority": "Customs Service of the Republic of Moldova",
+    "scope": "national",
+    "note": "Public guidance on the changes from 1 November 2026. Check the category of goods, transaction, date and applicable exemptions.",
+    "format": "html",
+    "role": "policy_notice",
+    "expected": "Noi reguli de taxare"
+  },
+  {
     "id": "md_ecommerce_tax_guidance",
     "countries": [
       "MD"
@@ -7745,6 +8302,19 @@
     "note": "Official TARIM integrated customs tariff search by tariff position. Confirm the operative version and national measures for the import date."
   },
   {
+    "id": "me_2026_tariff_enactment",
+    "countries": [
+      "ME"
+    ],
+    "url": "https://wapi.gov.me/download/c9ad2bc2-dfc4-4107-9fea-585c792b81af?version=1.0",
+    "access": "download",
+    "authority": "Government of Montenegro",
+    "scope": "national",
+    "note": "Regulation adopting the 2026 customs tariff. The adoption document alone does not contain a transaction-specific rate.",
+    "format": "pdf",
+    "role": "policy_notice"
+  },
+  {
     "id": "me_taricg",
     "countries": [
       "ME"
@@ -7754,6 +8324,20 @@
     "authority": "Montenegro Customs Administration",
     "scope": "official_reference",
     "note": "Integrated customs tariff query for national rates, measures and supplementary classifications. Verify date, origin and legal decisions."
+  },
+  {
+    "id": "me_taricg_0901",
+    "countries": [
+      "ME"
+    ],
+    "url": "https://taric.carina.co.me/TariCG/public/Browse.jsp?pindent=0&ptarifa=0901000000",
+    "access": "download",
+    "authority": "Customs Administration of Montenegro",
+    "scope": "national",
+    "note": "TARICG heading 0901 and its subdivisions. Product descriptions only.",
+    "format": "html",
+    "role": "nomenclature_reference",
+    "expected": "0901"
   },
   {
     "id": "me_tariff_regulation_2026",
@@ -8047,6 +8631,19 @@
     "rangeRecovery": true
   },
   {
+    "id": "mu_wto_tariff_profile",
+    "countries": [
+      "MU"
+    ],
+    "url": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/MU_E.pdf",
+    "access": "download",
+    "authority": "World Trade Organization, ITC and UN Trade and Development",
+    "scope": "official_reference",
+    "note": "Country tariff profile showing reported trade and tariff statistics by period and product group. Averages and bound values cannot price an individual shipment.",
+    "format": "pdf",
+    "role": "statistical_reference"
+  },
+  {
     "id": "mv_customs_current_tariff_search",
     "countries": [
       "MV"
@@ -8164,6 +8761,20 @@
     "authority": "Royal Malaysian Customs Department",
     "scope": "official_reference",
     "note": "Official HS code and tariff query."
+  },
+  {
+    "id": "my_ita_import_requirements",
+    "countries": [
+      "MY"
+    ],
+    "url": "https://www.trade.gov/country-commercial-guides/malaysia-import-requirements-and-documentation",
+    "access": "download",
+    "authority": "United States Department of Commerce, International Trade Administration",
+    "scope": "official_reference",
+    "note": "Destination import documentation guide for US exporters. Independent procedural reference when the national publication is unavailable. Confirm the shipment origin, import date and applicable legal requirements.",
+    "format": "html",
+    "role": "customs_guidance",
+    "expected": "Malaysia - Import Requirements and Documentation"
   },
   {
     "id": "mz_at_lei_8_2025",
@@ -8381,6 +8992,20 @@
     "note": "Official national integrated tariff publication index."
   },
   {
+    "id": "np_ita_import_documents",
+    "countries": [
+      "NP"
+    ],
+    "url": "https://www.trade.gov/country-commercial-guides/nepal-import-requirements-and-documentation",
+    "access": "download",
+    "authority": "United States Department of Commerce, International Trade Administration",
+    "scope": "official_reference",
+    "note": "US exporter reference on destination import documentation. Check origin-specific and product-specific requirements with the importing authority.",
+    "format": "html",
+    "role": "customs_guidance",
+    "expected": "Nepal - Import Requirements and Documentation"
+  },
+  {
     "id": "nr_customs_tariff_amendment_2024",
     "countries": [
       "NR"
@@ -8510,6 +9135,19 @@
     "authority": "Autoridad Nacional de Aduanas de Panamá",
     "scope": "national",
     "note": "Official interactive national import tariff and amendment lookup."
+  },
+  {
+    "id": "pa_gaceta_30546",
+    "countries": [
+      "PA"
+    ],
+    "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2026/06/30546/GacetaNo_30546_20260615.pdf",
+    "access": "download",
+    "authority": "Gaceta Oficial de la República de Panamá",
+    "scope": "national",
+    "note": "Official Gazette 30546 of 15 June 2026 contains Cabinet Decree 7 concerning the tariff. Confirm affected goods, commencement and subsequent amendments.",
+    "format": "pdf",
+    "role": "policy_notice"
   },
   {
     "id": "pa_gaceta_decreto7_2026",
@@ -8664,6 +9302,19 @@
     "note": "Official local customs tariff instruments and amendments index. Consult the applicable date and product code."
   },
   {
+    "id": "pm_tarif_deliberation_301",
+    "countries": [
+      "PM"
+    ],
+    "url": "https://www.douane975.fr/wp-content/uploads/2023/01/Annexe-deliberation-301-2022-tarif_douane-2022-.pdf",
+    "access": "download",
+    "authority": "Service des douanes de Saint-Pierre-et-Miquelon",
+    "scope": "national",
+    "note": "Territorial tariff annex to deliberation 301 of 20 December 2022, applicable from 1 January 2023. Inspect later amendments.",
+    "format": "pdf",
+    "role": "historical_schedule"
+  },
+  {
     "id": "pn_gov_uk_import_controls",
     "countries": [
       "PN"
@@ -8708,6 +9359,20 @@
     "authority": "Palestinian Official Gazette Bureau",
     "scope": "official_reference",
     "note": "Historical customs legislation describes tariff publication and application. Verify the relevant crossing, implementing rules and tariff schedule for the transaction."
+  },
+  {
+    "id": "ps_ita_import_guidance",
+    "countries": [
+      "PS"
+    ],
+    "url": "https://www.trade.gov/country-commercial-guides/west-bank-and-gaza-import-tariffs",
+    "access": "download",
+    "authority": "United States Department of Commerce, International Trade Administration",
+    "scope": "official_reference",
+    "note": "Country Commercial Guide for US exporters. Describes destination procedures or tariff structure; origin-specific US treatment cannot be transferred to other consignments.",
+    "format": "html",
+    "role": "customs_guidance",
+    "expected": "West Bank and Gaza - Import Tariffs"
   },
   {
     "id": "ps_palestinian_autonomy_tariff_lookup",
@@ -8767,6 +9432,19 @@
     "note": "Official national tariff compilation and supporting legal decrees. The ministry identifies its compilation as informational."
   },
   {
+    "id": "py_wto_tariff_profile",
+    "countries": [
+      "PY"
+    ],
+    "url": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/PY_E.pdf",
+    "access": "download",
+    "authority": "World Trade Organization, ITC and UN Trade and Development",
+    "scope": "official_reference",
+    "note": "Country tariff profile showing reported trade and tariff statistics by period and product group. Averages and bound values cannot price an individual shipment.",
+    "format": "pdf",
+    "role": "statistical_reference"
+  },
+  {
     "id": "qa_tariff_amendments",
     "countries": [
       "QA"
@@ -8787,6 +9465,20 @@
     "authority": "Qatar General Authority of Customs",
     "scope": "national",
     "note": "Published integrated tariff schedule PDF. This endpoint returned a gateway error in direct testing; check the authority's executive decisions for 2026 amendments."
+  },
+  {
+    "id": "rs_ita_import_requirements",
+    "countries": [
+      "RS"
+    ],
+    "url": "https://www.trade.gov/country-commercial-guides/serbia-import-requirements-and-documentation",
+    "access": "download",
+    "authority": "United States Department of Commerce, International Trade Administration",
+    "scope": "official_reference",
+    "note": "Destination import documentation guide for US exporters. Independent procedural reference when the national publication is unavailable. Confirm the shipment origin, import date and applicable legal requirements.",
+    "format": "html",
+    "role": "customs_guidance",
+    "expected": "Serbia - Import Requirements and Documentation"
   },
   {
     "id": "rs_tariff_2026_consolidated",
@@ -8910,6 +9602,20 @@
     "authority": "Sudan Customs",
     "scope": "official_reference",
     "note": "Official import procedures identify the tariff annex to the Customs Law and relevant clearance documents."
+  },
+  {
+    "id": "sd_douanes_import_procedure",
+    "countries": [
+      "SD"
+    ],
+    "url": "https://web.customs.gov.sd/%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D8%B1%D8%A7%D8%AF-%D9%88%D8%A7%D9%84%D8%AA%D8%B5%D8%AF%D9%8A%D8%B1/%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%A7%D8%B1%D8%AF/",
+    "access": "download",
+    "authority": "Sudan Customs Authority",
+    "scope": "national",
+    "note": "Published Sudanese import-clearance procedures and supporting documents. Rates depend on the applicable tariff.",
+    "format": "html",
+    "role": "policy_notice",
+    "expected": "إجراءات الوارد"
   },
   {
     "id": "sg_customs_duties_order",
@@ -9160,6 +9866,19 @@
     "authority": "East African Community",
     "scope": "customs_union",
     "note": "Regional Common External Tariff schedule for reviewing applicable trade with South Sudan. Confirm national implementation, entry point and effective amendments before using rates."
+  },
+  {
+    "id": "ss_eac_tfta_concessions",
+    "countries": [
+      "SS"
+    ],
+    "url": "https://www.eac.int/documents?controller=download&file=e4164a25-729c-4642-8f22-2c6ea656f463&name=EAC+Vol.+AT+1+NO.+12+MAY+2026.pdf.pdf&task=download.file",
+    "access": "download",
+    "authority": "East African Community Gazette",
+    "scope": "official_reference",
+    "note": "May 2026 published TFTA tariff concessions mentioning South Sudan. Confirm partner, originating status, tariff quotas and commencement for the goods.",
+    "format": "pdf",
+    "role": "preferential_schedule"
   },
   {
     "id": "ss_revenue_ecustoms",
@@ -10611,6 +11330,19 @@
     "access": "reference"
   },
   {
+    "id": "sy_decree_188_2026_annex",
+    "countries": [
+      "SY"
+    ],
+    "url": "https://cdn.sananews.sy/2026/10/%D9%85%D8%B1%D8%B3%D9%88%D9%85-%D8%B1%D9%82%D9%85-188.pdf",
+    "access": "download",
+    "authority": "Syrian Presidency, published by the Syrian Arab News Agency",
+    "scope": "national",
+    "note": "Annex to Decree 188 of 2026 changing specified tariff lines. The document covers the annexed products only.",
+    "format": "pdf",
+    "role": "policy_attachment"
+  },
+  {
     "id": "sy_presidency_tariff_amendments_decree_188",
     "countries": [
       "SY"
@@ -10642,6 +11374,19 @@
     "authority": "Turks and Caicos Islands Customs Department",
     "scope": "national",
     "note": "Official tariff finder linked from the government trade portal."
+  },
+  {
+    "id": "tc_tariff_order_2010",
+    "countries": [
+      "TC"
+    ],
+    "url": "https://customs.gov.tc/webuploads/currdoc/CustomTariffs%20%282010%29.pdf",
+    "access": "download",
+    "authority": "Government of the Turks and Caicos Islands",
+    "scope": "national",
+    "note": "Customs Tariff (General) Order 2010. Check the subsequent territorial tariff orders and amendments.",
+    "format": "pdf",
+    "role": "historical_schedule"
   },
   {
     "id": "tf_austral_access_and_mooring",
@@ -10712,6 +11457,20 @@
     "authority": "Thai Customs Department",
     "scope": "official_reference",
     "note": "Official tariff service and legal instrument index."
+  },
+  {
+    "id": "th_ita_import_guidance",
+    "countries": [
+      "TH"
+    ],
+    "url": "https://www.trade.gov/country-commercial-guides/thailand-import-tariffs",
+    "access": "download",
+    "authority": "United States Department of Commerce, International Trade Administration",
+    "scope": "official_reference",
+    "note": "Country Commercial Guide for US exporters. Describes destination procedures or tariff structure; origin-specific US treatment cannot be transferred to other consignments.",
+    "format": "html",
+    "role": "customs_guidance",
+    "expected": "Thailand - Import Tariffs"
   },
   {
     "id": "tj_adlia_470_amendment_567",
@@ -10789,6 +11548,19 @@
     "note": "Tokelau Customs Rules. Check currently applicable import charges and requirements."
   },
   {
+    "id": "tk_nso_customs_declarations",
+    "countries": [
+      "TK"
+    ],
+    "url": "https://www.tokelau.org.nz/site/tokelau/files/TokelauNSO/IMTS-Appendix1_Charlie-Trade-Proposal%20to%20establish%20IMTS.pdf",
+    "access": "download",
+    "authority": "Government of Tokelau, National Statistics Office",
+    "scope": "official_reference",
+    "note": "Government report describes the Customs Rules and use of import declarations in Tokelau. Procedural background only; verify current tariff notices independently.",
+    "format": "pdf",
+    "role": "customs_guidance"
+  },
+  {
     "id": "tk_pco_customs_regulations_duty_schedule",
     "countries": [
       "TK"
@@ -10813,6 +11585,19 @@
     "expected": "Rate (%)"
   },
   {
+    "id": "tl_wto_tariff_profile",
+    "countries": [
+      "TL"
+    ],
+    "url": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/TL_E.pdf",
+    "access": "download",
+    "authority": "World Trade Organization, ITC and UN Trade and Development",
+    "scope": "official_reference",
+    "note": "Country tariff profile showing reported trade and tariff statistics by period and product group. Averages and bound values cannot price an individual shipment.",
+    "format": "pdf",
+    "role": "statistical_reference"
+  },
+  {
     "id": "tm_customs_import_duties",
     "countries": [
       "TM"
@@ -10822,6 +11607,33 @@
     "authority": "Turkmenistan State Customs Service",
     "scope": "official_reference",
     "note": "Official published duty list and applicable rates for covered goods. Confirm relevant language and tariff line."
+  },
+  {
+    "id": "tm_national_nomenclature_book",
+    "countries": [
+      "TM"
+    ],
+    "url": "https://customs.gov.tm/pdf/nomenclature.pdf",
+    "access": "download",
+    "authority": "State Customs Service of Turkmenistan",
+    "scope": "national",
+    "note": "Published commodity nomenclature and interpretative structure. Verify the current national code and applicable rate separately.",
+    "format": "pdf",
+    "role": "nomenclature_reference"
+  },
+  {
+    "id": "tn_douane_coffee_090111",
+    "countries": [
+      "TN"
+    ],
+    "url": "https://www.douane.gov.tn/tarifwebnew/getresultat.php?chap=09&choix=2&sel=09011100000",
+    "access": "download",
+    "authority": "Direction générale des douanes tunisiennes",
+    "scope": "national",
+    "note": "Tarif Web item 09011100000 only, including item description and tax treatment. Other lines and product-specific conditions require individual lookup.",
+    "format": "html_fragment",
+    "role": "partial_schedule",
+    "expected": "09011100000"
   },
   {
     "id": "tn_tarif_web_2026",
@@ -11093,6 +11905,20 @@
     "format": "csv"
   },
   {
+    "id": "tw_ita_import_documents",
+    "countries": [
+      "TW"
+    ],
+    "url": "https://www.trade.gov/country-commercial-guides/taiwan-import-requirements-and-documentation",
+    "access": "download",
+    "authority": "United States Department of Commerce, International Trade Administration",
+    "scope": "official_reference",
+    "note": "US exporter reference on destination import documentation. Check origin-specific and product-specific requirements with the importing authority.",
+    "format": "html",
+    "role": "customs_guidance",
+    "expected": "Taiwan - Import Requirements and Documentation"
+  },
+  {
     "id": "ua_tariff_01_49",
     "countries": [
       "UA"
@@ -11113,6 +11939,19 @@
     "authority": "Verkhovna Rada of Ukraine",
     "scope": "national",
     "note": "Official Customs Tariff Act No. 2697-IX import duty schedule, chapters 50–97. Consult the legislative portal and confirm the version and amendments applicable on the import date."
+  },
+  {
+    "id": "ua_uktzed_2022_official",
+    "countries": [
+      "UA"
+    ],
+    "url": "https://stat.gov.ua/sites/default/files/2023-06/%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0%20%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%84%D1%96%D0%BA%D0%B0%D1%86%D1%96%D1%8F%20%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D1%96%D0%B2%20%D0%B7%D0%BE%D0%B2%D0%BD%D1%96%D1%88%D0%BD%D1%8C%D0%BE%D0%B5%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D1%96%D1%87%D0%BD%D0%BE%D1%97%20%D0%B4%D1%96%D1%8F%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%96%20%D0%A3%D0%9A%D0%A2%20%D0%97%D0%95%D0%94_2022.pdf",
+    "access": "download",
+    "authority": "State Statistics Service of Ukraine",
+    "scope": "national",
+    "note": "Ukrainian Classification of Goods for Foreign Economic Activity, UKT ZED 2022. Descriptions and codes; verify effective applied rates with the Ukrainian customs authority.",
+    "format": "pdf",
+    "role": "nomenclature_reference"
   },
   {
     "id": "uemoa_tec_2022",
@@ -11216,6 +12055,20 @@
     "note": "Official 2025 annual CFR edition, 32 CFR 935.152. Wake Island requires an island permit for commercial activities conducted for profit and for specified hazardous material or waste activities. Confirm the recipient's island approval and the carrier's delivery arrangements."
   },
   {
+    "id": "us_gao_territorial_scope",
+    "countries": [
+      "AS",
+      "PR"
+    ],
+    "url": "https://www.gao.gov/assets/gao-26-107811.pdf",
+    "access": "download",
+    "authority": "United States Government Accountability Office",
+    "scope": "official_reference",
+    "note": "Report GAO-26-107811 distinguishes the federal customs territory, including Puerto Rico, from American Samoa with its separate customs regime. Evidence for territory selection only.",
+    "format": "pdf",
+    "role": "territorial_scope"
+  },
+  {
     "id": "us_pacific_territories_gao",
     "countries": [
       "AS",
@@ -11260,6 +12113,20 @@
     "authority": "National Legislation Database of the Republic of Uzbekistan",
     "scope": "official_reference",
     "note": "National statutory import duties, subject to amendments and exceptions."
+  },
+  {
+    "id": "uz_pp3818_tariff",
+    "countries": [
+      "UZ"
+    ],
+    "url": "https://lex.uz/docs/3802363",
+    "access": "download",
+    "authority": "Republic of Uzbekistan, LexUZ national legal database",
+    "scope": "national",
+    "note": "Published and amended PP-3818 and annexes governing rates on specified import lines. Verify the legal version and rate for the date and good.",
+    "format": "html",
+    "role": "partial_schedule",
+    "expected": "0901"
   },
   {
     "id": "va_lateran_treaty_import_transit",
@@ -11309,6 +12176,32 @@
     "scope": "national",
     "note": "Published national tariff classification table. Review current live integrated tariff, charges and tax treatment.",
     "format": "pdf"
+  },
+  {
+    "id": "ve_wto_1994_schedule_rectification",
+    "countries": [
+      "VE"
+    ],
+    "url": "https://goods-schedules.wto.org/system/files/WTO_import/DVD/Venezuela%2C%20Bolivarian%20Republic%20of/3_Rectifications%20-%20Modifications/GRS11_E.pdf",
+    "access": "download",
+    "authority": "World Trade Organization, Venezuelan submission",
+    "scope": "official_reference",
+    "note": "G/RS/11, a September 1994 communication concerning Schedule LXXXVI. Historical context only; confirm the current Venezuelan tariff.",
+    "format": "pdf",
+    "role": "historical_schedule"
+  },
+  {
+    "id": "ve_wto_tariff_profile",
+    "countries": [
+      "VE"
+    ],
+    "url": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/VE_E.pdf",
+    "access": "download",
+    "authority": "World Trade Organization, ITC and UN Trade and Development",
+    "scope": "official_reference",
+    "note": "Country tariff profile showing reported trade and tariff statistics by period and product group. Averages and bound values cannot price an individual shipment.",
+    "format": "pdf",
+    "role": "statistical_reference"
   },
   {
     "id": "vg_laws_customs_management",
@@ -11454,11 +12347,39 @@
     "access": "reference"
   },
   {
+    "id": "wf_prefecture_import_formalities",
+    "countries": [
+      "WF"
+    ],
+    "url": "https://www.wallis-et-futuna.gouv.fr/Demarches/Formalites-douanieres",
+    "access": "download",
+    "authority": "Préfecture de Wallis-et-Futuna",
+    "scope": "national",
+    "note": "Territorial customs formalities and postal relief conditions. The guidance distinguishes private and business consignments and requires case-specific verification.",
+    "format": "html",
+    "role": "policy_notice",
+    "expected": "FRANCHISES POSTALES"
+  },
+  {
+    "id": "ws_current_tariffs_publication",
+    "countries": [
+      "WS"
+    ],
+    "url": "https://customs.gov.ws/tariffs-rates/",
+    "access": "download",
+    "authority": "Samoa Ministry of Customs",
+    "scope": "official_reference",
+    "note": "Official tariff publication and download directory, including all chapter files, implementation notices and concessions. Changes to the listing trigger a new review.",
+    "format": "html",
+    "role": "publication_index",
+    "expected": "Chapter-1-10.pdf"
+  },
+  {
     "id": "ws_customs_tariff_11_20",
     "countries": [
       "WS"
     ],
-    "url": "https://customs.gov.ws/wp-content/uploads/2022/09/Chapter-11-20.pdf",
+    "url": "https://customs.gov.ws/wp-content/uploads/2026/10/Chapter-11-20.pdf",
     "access": "download",
     "authority": "Samoa Ministry of Customs",
     "scope": "national",
@@ -11471,7 +12392,7 @@
     "countries": [
       "WS"
     ],
-    "url": "https://customs.gov.ws/wp-content/uploads/2022/09/Chapter-1-10.pdf",
+    "url": "https://customs.gov.ws/wp-content/uploads/2026/10/Chapter-1-10.pdf",
     "access": "download",
     "authority": "Samoa Ministry of Customs",
     "scope": "national",
@@ -11484,7 +12405,7 @@
     "countries": [
       "WS"
     ],
-    "url": "https://customs.gov.ws/wp-content/uploads/2024/04/Customs-Tariff-Amendment-Act-2022-Eng-version.pdf",
+    "url": "https://customs.gov.ws/wp-content/uploads/2026/09/Customs-Tariff-Amendment-Act-2022-Eng-version.pdf",
     "access": "download",
     "authority": "Samoa Ministry of Customs",
     "scope": "national",
@@ -11498,7 +12419,7 @@
     "countries": [
       "WS"
     ],
-    "url": "https://customs.gov.ws/wp-content/uploads/2022/09/Chapter-21-30.pdf",
+    "url": "https://customs.gov.ws/wp-content/uploads/2026/10/Chapter-21-30.pdf",
     "access": "download",
     "authority": "Samoa Ministry of Customs",
     "scope": "national",
@@ -11511,7 +12432,7 @@
     "countries": [
       "WS"
     ],
-    "url": "https://customs.gov.ws/wp-content/uploads/2022/09/Chapter-31-49.pdf",
+    "url": "https://customs.gov.ws/wp-content/uploads/2026/10/Chapter-31-49.pdf",
     "access": "download",
     "authority": "Samoa Ministry of Customs",
     "scope": "national",
@@ -11524,7 +12445,7 @@
     "countries": [
       "WS"
     ],
-    "url": "https://customs.gov.ws/wp-content/uploads/2022/09/Chapter-50-60.pdf",
+    "url": "https://customs.gov.ws/wp-content/uploads/2026/10/Chapter-50-60.pdf",
     "access": "download",
     "authority": "Samoa Ministry of Customs",
     "scope": "national",
@@ -11537,7 +12458,7 @@
     "countries": [
       "WS"
     ],
-    "url": "https://customs.gov.ws/wp-content/uploads/2022/09/Chapter-61-74.pdf",
+    "url": "https://customs.gov.ws/wp-content/uploads/2026/10/Chapter-61-74.pdf",
     "access": "download",
     "authority": "Samoa Ministry of Customs",
     "scope": "national",
@@ -11550,7 +12471,7 @@
     "countries": [
       "WS"
     ],
-    "url": "https://customs.gov.ws/wp-content/uploads/2022/09/Chapter-75-80.pdf",
+    "url": "https://customs.gov.ws/wp-content/uploads/2026/10/Chapter-75-80.pdf",
     "access": "download",
     "authority": "Samoa Ministry of Customs",
     "scope": "national",
@@ -11563,7 +12484,7 @@
     "countries": [
       "WS"
     ],
-    "url": "https://customs.gov.ws/wp-content/uploads/2022/09/Chapter-81-84.pdf",
+    "url": "https://customs.gov.ws/wp-content/uploads/2026/10/Chapter-81-84.pdf",
     "access": "download",
     "authority": "Samoa Ministry of Customs",
     "scope": "national",
@@ -11576,7 +12497,7 @@
     "countries": [
       "WS"
     ],
-    "url": "https://customs.gov.ws/wp-content/uploads/2022/09/Chapter-85.pdf",
+    "url": "https://customs.gov.ws/wp-content/uploads/2026/10/Chapter-85.pdf",
     "access": "download",
     "authority": "Samoa Ministry of Customs",
     "scope": "national",
@@ -11589,7 +12510,7 @@
     "countries": [
       "WS"
     ],
-    "url": "https://customs.gov.ws/wp-content/uploads/2022/09/Chapter-86-89.pdf",
+    "url": "https://customs.gov.ws/wp-content/uploads/2026/10/Chapter-86-89.pdf",
     "access": "download",
     "authority": "Samoa Ministry of Customs",
     "scope": "national",
@@ -11602,7 +12523,7 @@
     "countries": [
       "WS"
     ],
-    "url": "https://customs.gov.ws/wp-content/uploads/2022/09/Chapter-90-93.pdf",
+    "url": "https://customs.gov.ws/wp-content/uploads/2026/10/Chapter-90-93.pdf",
     "access": "download",
     "authority": "Samoa Ministry of Customs",
     "scope": "national",
@@ -11615,7 +12536,7 @@
     "countries": [
       "WS"
     ],
-    "url": "https://customs.gov.ws/wp-content/uploads/2022/09/Chapter-94-97.pdf",
+    "url": "https://customs.gov.ws/wp-content/uploads/2026/10/Chapter-94-97.pdf",
     "access": "download",
     "authority": "Samoa Ministry of Customs",
     "scope": "national",
@@ -11645,6 +12566,19 @@
     "scope": "national",
     "note": "Integrated Tariff of Kosovo version 2026-01-01. XK is the existing application code for this customs jurisdiction. Verify later amendments and origin conditions.",
     "format": "pdf"
+  },
+  {
+    "id": "ye_wto_certified_schedule_1807",
+    "countries": [
+      "YE"
+    ],
+    "url": "https://goods-schedules.wto.org/system/files/procedure/2026-07/1807-02-EN.pdf",
+    "access": "download",
+    "authority": "World Trade Organization",
+    "scope": "official_reference",
+    "note": "Certified WTO schedule WT/Let/1807. Bound commitments and classification reference. Applied duties, special measures and transactional taxes require the importing authority.",
+    "format": "pdf",
+    "role": "bound_schedule"
   },
   {
     "id": "ye_wto_goods_schedule",
@@ -11753,6 +12687,19 @@
     "authority": "Zambia Revenue Authority (ZRA)",
     "scope": "national",
     "note": "Official national customs and excise tariff book, January 2026 edition. Published text is identifiable, but direct acquisition currently returns HTTP 503. Check applicable amendments before use."
+  },
+  {
+    "id": "zw_wto_tariff_profile",
+    "countries": [
+      "ZW"
+    ],
+    "url": "https://www.wto.org/english/res_e/statis_e/daily_update_e/tariff_profiles/ZW_E.pdf",
+    "access": "download",
+    "authority": "World Trade Organization, ITC and UN Trade and Development",
+    "scope": "official_reference",
+    "note": "Country tariff profile showing reported trade and tariff statistics by period and product group. Averages and bound values cannot price an individual shipment.",
+    "format": "pdf",
+    "role": "statistical_reference"
   },
   {
     "id": "zw_zimra_tariff_si203_2022",

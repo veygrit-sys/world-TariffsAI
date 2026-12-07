@@ -84,6 +84,14 @@ interface DestinationSourceCoverage {
   customsScope?: NonNullable<ReturnType<typeof destinationCustomsScope>>;
 }
 
+export function publicationCoverage(coverage: Pick<DestinationSourceCoverage, "hasDiscoveryAdapter" | "directDownloads">) {
+  const sources = coverage.directDownloads;
+  if (coverage.hasDiscoveryAdapter || sources.some(s => !s.role || s.role === "base_schedule")) return "base_schedule";
+  if (sources.some(s => s.role === "partial_schedule")) return "partial_schedule";
+  if (sources.some(s => s.role === "policy_notice" || s.role === "policy_attachment")) return "policy_only";
+  return sources.length ? "reference_only" : "manual";
+}
+
 export function sourceCoverageForCountry(country: string): DestinationSourceCoverage {
   if (!acquisitionScopeCountries.has(country) && country !== antarcticEvidenceCountry) {
     return { country, status: "excluded" as const, hasDiscoveryAdapter: false, directDownloads: [], references: [] };

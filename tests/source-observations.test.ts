@@ -7,6 +7,7 @@ import test from "node:test";
 import {
   applyObservations,
   emptyLedger,
+  mergeObservationLedgers,
   parseObservationLedger,
   sourceReadiness,
   watchCountries,
@@ -83,12 +84,12 @@ test("a partial acquisition retains the last good document but immediately holds
   assert.throws(() => applyObservations(first, receipt(3, { ...sample, country: "KP" })), /COUNTRY/);
 });
 
-test("the weekly rotation covers every registered downloadable destination", () => {
+test("the daily rotation covers every registered downloadable destination", () => {
   const all = new Map<string, number>();
-  for (let i = 0; i < 28; i++)
+  for (let i = 0; i < 4; i++)
     for (const country of watchCountries(hour(i * 6))) all.set(country, (all.get(country) ?? 0) + 1);
   assert.deepEqual([...all.keys()].sort(), acquisitionCountries.filter((c) => c !== "KP").sort());
-  for (const [country, count] of all) assert.equal(count, ["JP", "CN", "US"].includes(country) ? 28 : 1);
+  for (const [country, count] of all) assert.equal(count, ["JP", "CN", "US"].includes(country) ? 4 : 1);
 });
 
 test("failed and missed publications are retried without delaying the normal rotation", () => {
@@ -146,4 +147,48 @@ test("US lookup binds the official bytes, preserves empty rate cells, and refuse
   );
   await assert.rejects(publishedScheduleLookup(dir)("961700", malicious, hour(1)), /NOT_PERMITTED/);
   await assert.rejects(lookup("961700", malicious, hour(1)), /NOT_PERMITTED/);
+});
+
+test("an incomplete attempt exposes available material separately and rejects a filtered receipt as a country baseline", () => {
+  const partial = applyObservations(emptyLedger(), receipt(0, { ...sample, status: "incomplete",
+    failures: [{ url: sample.assets[1]!.url, reason: "SOURCE_HTTP_503" }] }));
+  const info = sourceReadiness(partial, "US", undefined, hour(0));
+  assert.equal(info.status, "failed");
+  assert.equal(info.partialDocumentCount, 1);
+  assert.deepEqual(info.partialSourceUrls, [sample.assets[1]!.url]);
+  assert.equal(info.documentCount, 0);
+  assert.equal(info.fingerprint, null);
+  const good = applyObservations(partial, receipt(1, sample));
+  assert.equal(sourceReadiness(good, "US", undefined, hour(1)).partialDocumentCount, 0);
+  assert.throws(() => applyObservations(partial, { ...receipt(1, sample), selectedSourceIds: ["one_chapter"] }), /FULL_COUNTRY_RECEIPT_REQUIRED/);
+});
+
+test("a matching hash for guidance, historical material or a single item never satisfies country-wide readiness", () => {
+  for (const [kind, status] of Object.entries({
+    nomenclature_reference: "reference_only", territorial_scope: "reference_only", bound_schedule: "reference_only",
+    preferential_schedule: "reference_only", historical_schedule: "reference_only", customs_guidance: "reference_only",
+    statistical_reference: "reference_only", publication_index: "reference_only", partial_schedule: "limited_coverage",
+    policy_notice: "limited_coverage", policy_attachment: "limited_coverage",
+  })) {
+    const row = { ...sample, assets: [{ ...sample.assets[1]!, kind }] };
+    const first = applyObservations(emptyLedger(), receipt(0, row));
+    assert.equal(sourceReadiness(first, "US", first.countries.US!.fingerprint!, hour(1)).status, status);
+  }
+});
+
+test("daily sources become stale at 36 hours even with a previously approved fingerprint", () => {
+  const ledger = applyObservations(emptyLedger(), receipt(0, { ...sample, country: "FR" }));
+  const hash = ledger.countries.FR!.fingerprint!;
+  assert.equal(sourceReadiness(ledger, "FR", hash, hour(35)).status, "current");
+  assert.equal(sourceReadiness(ledger, "FR", hash, hour(36)).status, "stale");
+});
+
+test("a newer failed monitor can retain an independently verified bootstrap without approving the country", () => {
+  const seed = applyObservations(emptyLedger(), receipt(0, sample));
+  const later = applyObservations(emptyLedger(), receipt(1, { ...sample, assets: [], status: "incomplete" }));
+  const merged = mergeObservationLedgers(seed, later);
+  assert.equal(merged.countries.US!.attemptedAt, hour(1).toISOString());
+  assert.equal(merged.countries.US!.fingerprint, seed.countries.US!.fingerprint);
+  assert.equal(sourceReadiness(merged, "US", seed.countries.US!.fingerprint!, hour(2)).status, "failed");
+  assert.deepEqual(mergeObservationLedgers(later, seed), merged);
 });

@@ -4971,7 +4971,8 @@
                           "scope": {
                             "enum": [
                               "national",
-                              "customs_union"
+                              "customs_union",
+                              "official_reference"
                             ]
                           },
                           "note": {
@@ -4983,6 +4984,8 @@
                           "format": {
                             "enum": [
                               "html",
+                              "html_fragment",
+                              "commodity_tree_json",
                               "pdf",
                               "json",
                               "csv",
@@ -4995,8 +4998,17 @@
                           "role": {
                             "enum": [
                               "base_schedule",
+                              "partial_schedule",
                               "policy_notice",
-                              "policy_attachment"
+                              "policy_attachment",
+                              "bound_schedule",
+                              "nomenclature_reference",
+                              "preferential_schedule",
+                              "historical_schedule",
+                              "territorial_scope",
+                              "customs_guidance",
+                              "statistical_reference",
+                              "publication_index"
                             ]
                           },
                           "expected": {
@@ -5006,6 +5018,9 @@
                             "type": "string"
                           },
                           "rangeRecovery": {
+                            "const": true
+                          },
+                          "largeHtml": {
                             "const": true
                           }
                         }

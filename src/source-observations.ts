@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto";
-import { discoveryCountries, acquisitionCountries } from "./tariff-source-registry.ts";
+import { discoveryCountries, acquisitionCountries, isReferenceDocument } from "./tariff-source-registry.ts";
 
 export interface ObservedAsset {
   kind: string;
@@ -21,6 +21,8 @@ export interface Observation {
   edition: string | null;
   fingerprint: string | null;
   documents: ObservedAsset[];
+  /** Documents from the latest incomplete attempt, never used in the approved fingerprint. */
+  partialDocuments?: ObservedAsset[];
   failures: { url: string; reason: string }[];
 }
 export interface ObservationLedger {
@@ -29,23 +31,24 @@ export interface ObservationLedger {
 }
 export const emptyLedger = (): ObservationLedger => ({ version: 1, countries: {} });
 const epochSlot = 6 * 3_600_000;
+const dailySlots = 4;
 const major = new Set<string>(discoveryCountries);
 const digest = (value: string) => createHash("sha256").update(value).digest("hex");
 const timeOk = (s: unknown): s is string =>
   typeof s === "string" && Number.isFinite(Date.parse(s)) && new Date(s).toISOString() === s;
 
-// The weekly rotation continues even when a publisher repeatedly fails. Retry the oldest outstanding records first.
+// The daily rotation continues even when a publisher repeatedly fails. Retry the oldest outstanding records first.
 export function watchCountries(now: Date, previous: ObservationLedger = emptyLedger()): string[] {
-  const slot = Math.floor(now.getTime() / epochSlot) % 28;
+  const slot = Math.floor(now.getTime() / epochSlot) % dailySlots;
   const rotating = acquisitionCountries.filter((c) => c !== "KP" && !major.has(c));
-  const due = new Set([...major, ...rotating.filter((_, i) => i % 28 === slot)]);
+  const due = new Set([...major, ...rotating.filter((_, i) => i % dailySlots === slot)]);
   const retries = rotating
     .filter((country) => {
       const row = previous.countries[country];
       if (!row || due.has(country) || now.getTime() - Date.parse(row.attemptedAt) < epochSlot / 2) return false;
       return (
         row.result === "incomplete" ||
-        (row.observedAt !== null && now.getTime() - Date.parse(row.observedAt) >= 7 * 24 * 3_600_000)
+        (row.observedAt !== null && now.getTime() - Date.parse(row.observedAt) >= dailySlots * epochSlot)
       );
     })
     .sort(
@@ -113,14 +116,40 @@ export function parseObservationLedger(input: unknown): ObservationLedger {
       row.fingerprint !== observationFingerprint(row.edition, row.documents)
     )
       throw new Error("INVALID_OBSERVATION_DIGEST");
+    if (row.partialDocuments !== undefined) {
+      if (row.result !== "incomplete" || !Array.isArray(row.partialDocuments)) throw new Error("INVALID_PARTIAL_OBSERVATION");
+      documentList(row.partialDocuments);
+    }
   }
   return data;
 }
 
+/** Seed a running monitor with verified history while retaining a later failed attempt and its hold. */
+export function mergeObservationLedgers(seed: ObservationLedger, saved: ObservationLedger): ObservationLedger {
+  const result = structuredClone(parseObservationLedger(seed));
+  for (const [country, other] of Object.entries(parseObservationLedger(saved).countries)) {
+    const prior = result.countries[country];
+    if (!prior) {
+      result.countries[country] = structuredClone(other);
+      continue;
+    }
+    const latest = other.attemptedAt >= prior.attemptedAt ? other : prior;
+    const best = (other.observedAt ?? "") >= (prior.observedAt ?? "") ? other : prior;
+    result.countries[country] = structuredClone(latest);
+    if ((latest.result === "incomplete" || latest.result === "manual") && best.observedAt &&
+        (!latest.observedAt || best.observedAt > latest.observedAt)) {
+      Object.assign(result.countries[country]!, { observedAt: best.observedAt, changedAt: best.changedAt,
+        fingerprint: best.fingerprint, edition: best.edition, documents: structuredClone(best.documents) });
+    }
+  }
+  return parseObservationLedger(result);
+}
+
 export function applyObservations(
   previous: ObservationLedger,
-  report: { startedAt: string; results: readonly AcquisitionResult[] },
+  report: { startedAt: string; results: readonly AcquisitionResult[]; selectedSourceIds?: readonly string[] },
 ): ObservationLedger {
+  if (report.selectedSourceIds !== undefined) throw new Error("FULL_COUNTRY_RECEIPT_REQUIRED");
   const next = structuredClone(parseObservationLedger(previous));
   const when = report.startedAt;
   if (!timeOk(when)) throw new Error("INVALID_OBSERVATION_TIME");
@@ -139,6 +168,7 @@ export function applyObservations(
         edition: prior?.edition ?? null,
         fingerprint: prior?.fingerprint ?? null,
         documents: prior?.documents ?? [],
+        ...(item.status === "incomplete" && files.length ? { partialDocuments: files } : {}),
         failures: item.failures.map(({ url, reason }) => ({ url, reason })),
       };
       continue;
@@ -167,9 +197,9 @@ export function sourceReadiness(
   now: Date,
 ) {
   const row = ledger.countries[country];
-  const maxAge = major.has(country) ? 2 * epochSlot : 8 * 24 * 3_600_000;
+  const maxAge = major.has(country) ? 2 * epochSlot : 6 * epochSlot;
   const cutoff = row?.observedAt ? Date.parse(row.observedAt) + maxAge : null;
-  let status: "unobserved" | "manual" | "failed" | "stale" | "review_required" | "current";
+  let status: "unobserved" | "manual" | "failed" | "stale" | "limited_coverage" | "reference_only" | "review_required" | "current";
   if (!row) status = "unobserved";
   else if (row.result === "manual") status = "manual";
   else if (row.result === "incomplete") status = "failed";
@@ -180,6 +210,9 @@ export function sourceReadiness(
     now.getTime() >= cutoff
   )
     status = "stale";
+  else if (row.documents.every((d) => isReferenceDocument(d.kind))) status = "reference_only";
+  else if (row.documents.every((d) => isReferenceDocument(d.kind) || ["partial_schedule", "policy_notice", "policy_attachment"].includes(d.kind)))
+    status = "limited_coverage";
   else if (!reviewedHash || row.fingerprint !== reviewedHash) status = "review_required";
   else status = "current";
   return {
@@ -193,9 +226,11 @@ export function sourceReadiness(
     edition: row?.edition ?? null,
     fingerprint: row?.fingerprint ?? null,
     documentCount: row?.documents.length ?? 0,
+    partialDocumentCount: row?.partialDocuments?.length ?? 0,
+    partialSourceUrls: row?.partialDocuments?.slice(0, 3).map(d => d.url) ?? [],
     sourceUrls:
       row?.documents
-        .filter((d) => ["edition", "base_schedule", "policy_attachment", "policy_notice"].includes(d.kind))
+        .filter((d) => d.kind !== "chapter")
         .slice(0, 3)
         .map((d) => d.url) ?? [],
     expiresAt: cutoff === null ? null : new Date(cutoff).toISOString(),
