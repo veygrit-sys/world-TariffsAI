@@ -2,8 +2,8 @@
   "version": 1,
   "countries": {
     "JP": {
-      "attemptedAt": "2026-12-10T03:23:40.201Z",
-      "observedAt": "2026-12-10T03:23:40.201Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T00:27:58.299Z",
       "edition": "2026-12-03",
       "fingerprint": "f5446a6dda0cf5816ab00c934ab758c8a7d9c56b4a68bd78f25d4ec0067c2d08",
@@ -498,7 +498,8 @@
       "result": "unchanged"
     },
     "CN": {
-      "attemptedAt": "2026-12-10T03:23:40.201Z",
+      "result": "incomplete",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
       "observedAt": "2026-12-10T03:23:40.201Z",
       "changedAt": "2026-12-07T00:27:58.299Z",
       "edition": "2026",
@@ -535,12 +536,43 @@
           "sha256": "a23ddb580dfac5b4fc984b8ede60a6bebdc2be541f6eecfe8b2390e5c47b5ba8"
         }
       ],
-      "failures": [],
-      "result": "unchanged"
+      "partialDocuments": [
+        {
+          "kind": "base_schedule",
+          "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202512/P020251231607833453633.pdf",
+          "sha256": "76af4db0b3af966ef4f95f4ffc6b4b2e34f1a95ef47f68e7299670a18b337d57"
+        },
+        {
+          "kind": "edition",
+          "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202512/t20251231_3981044.htm",
+          "sha256": "d725cb7df35275e5739c6e21916e1df39a220b49ef36026a08c9e143cc0545f2"
+        },
+        {
+          "kind": "policy_notice",
+          "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202602/t20260227_3984176.htm",
+          "sha256": "06abc68360006cd5e6369cb77d0e46fbc1021c35140bf7658fd39c57aebb7d1e"
+        },
+        {
+          "kind": "policy_notice",
+          "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202604/t20260428_3988616.htm",
+          "sha256": "4a534c28a924e7871c04d8e8aea87cb0073fb70039b5b25124fd42d26e7bd036"
+        },
+        {
+          "kind": "policy_notice",
+          "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202611/t20261109_4004260.htm",
+          "sha256": "a23ddb580dfac5b4fc984b8ede60a6bebdc2be541f6eecfe8b2390e5c47b5ba8"
+        }
+      ],
+      "failures": [
+        {
+          "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202603/t20260326_3986134.htm",
+          "reason": "SOURCE_HTTP_502"
+        }
+      ]
     },
     "US": {
-      "attemptedAt": "2026-12-10T03:23:40.201Z",
-      "observedAt": "2026-12-10T03:23:40.201Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-08T11:02:14.841Z",
       "edition": "2026-revision-24",
       "fingerprint": "6d8a97258a5620563d3cc323952a1a7ea96487a8a10299263e4d1730b7587406",
@@ -634,8 +666,8 @@
       "result": "unchanged"
     },
     "NG": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T00:53:38.266Z",
       "edition": null,
       "fingerprint": "b01b0088aa918d1fb40d09b9f47bb697b07faede39df24937fba4091ca1ee14e",
@@ -727,7 +759,7 @@
     },
     "VC": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -791,7 +823,7 @@
     },
     "AG": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -1340,8 +1372,8 @@
       "result": "unchanged"
     },
     "AO": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "6c7509d4877d5eb5c151a0fc0a785fce817a030dde1ef844c2d1391ade8f32c1",
@@ -1403,491 +1435,491 @@
       "result": "changed"
     },
     "AU": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
-      "changedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
+      "changedAt": "2026-12-10T23:11:27.259Z",
       "edition": null,
-      "fingerprint": "f83f44713e143958b4484c5a005eae588f385e91b28cfe2f528a8d185ee86b73",
+      "fingerprint": "b65db2818e12742ed0e0541f48edeb69f70f20b7c46416560e361c705d48f24e",
       "documents": [
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-i/chapter-1",
-          "sha256": "f35e3881db7bd8d282af4b4fb38685d41a6a9947e4b72f81bf70d161c314eea9"
+          "sha256": "877030b4e335dbd9ca23ac96b1694fdb852204155f36abb282db1aa77507acd0"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-i/chapter-2",
-          "sha256": "0a3d867ded18327faaf6e415f515188f9f34160bb7ba1cf273fd1d5b6b7e8a32"
+          "sha256": "6182e62f40a66b87acee13f8e14c05a41724f5d11f108850426c16a8af4668b9"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-i/chapter-3",
-          "sha256": "e3f93532b86e9ae23db47b937cb3b9f8569591b75ae30a3fdf75481245513229"
+          "sha256": "529e6960227e8db1844d21b55d9b920b42c451828bdc7baea5bd48459d9f483f"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-i/chapter-4",
-          "sha256": "ba5b0cadfb291f756486994c38267fd80683a2cf19f3cc982d0c014db7a661cf"
+          "sha256": "4511f056e8b23721628eb2867ac518527574eebdcc5f1cbc61e8570f3825c0cb"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-i/chapter-5",
-          "sha256": "a127a5d547fe015b468c92b381617699f30e46240cca4d36b318c3dd01a75c64"
+          "sha256": "a70d3b8be890d6638d8b5b582990ac29e63ed808793d7550d53398a39e09fb6e"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-ii/chapter-10",
-          "sha256": "d2db076808d6b389b3b1518415e3ccb9c6c949879bc1829a44f5726161b7db85"
+          "sha256": "2ea37c48e85670700491607e225d6ed1bb1c30599088b36d80d9852cfe147caf"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-ii/chapter-11",
-          "sha256": "9271fd311ed766d6f7ec98fe62caf91a0fa14abea4870fa325b9b027630a7adb"
+          "sha256": "cdd9f4c430931fdcf51148291448cdb710e65210cd49bcc3497553acd5184a36"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-ii/chapter-12",
-          "sha256": "67bcf882d83072a92e98d13008ba9479f21afca68f2edbcf34841b7c5073777a"
+          "sha256": "74109ad1d8ddb6396f6b171678cbc04d8b643ded7602b00aff561366d93d59a4"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-ii/chapter-13",
-          "sha256": "0956c4bd2c1d8b6de9a27b8e6940da2948a3ccf28799365d213edf050e069256"
+          "sha256": "713b3501bd02c9bdbbd3f6caba119a7e7c43b797cf405c71f6ad9334d8f5f816"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-ii/chapter-14",
-          "sha256": "c1634c8bfdbc5fa97ea66afb712fc771b5f56c3cd7fe9d2e18bc3de5c095f297"
+          "sha256": "65a26a67c49a5a019b00f2e33d27a803447d05100271b28b6282fe5f8d02f73f"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-ii/chapter-6",
-          "sha256": "5e0bdae3ff1f21b832f8e8d4e0000b6bb636ed38ab428a123aa86c209c1d859d"
+          "sha256": "e50e7ed26682d80b237172ea782c30fa59edc431a1a2ce6791707ac4349fa8bb"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-ii/chapter-7",
-          "sha256": "21e21444b71cfcf8e95629e5ab9f42f3a5f0335d09c482a0c90ce3c25b793bce"
+          "sha256": "7e826dc939cb335bc1e6b9c493346355cf314631c063351ba7f6bf25825fd5e0"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-ii/chapter-8",
-          "sha256": "174ffc77e81b98dfb0a55f093424f6d905365652714b67904d7f61f85e1e4fe2"
+          "sha256": "d135c2c94ba47f6d0bf3660c82ca9a8506667a94b712d66307303c60abf74210"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-ii/chapter-9",
-          "sha256": "5b6d44fc22736aa00f811ddb340f78c04fb7ad4702da04887dc018177f76df28"
+          "sha256": "f943683099f21a6b6a8517c7178d0ceec5aabb36ce4ba174e4b9ef0a83e45772"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-iii/chapter-15",
-          "sha256": "9d9a443bd26ff1b2d259ac8b6d24ad31dbb0b3cb7c78fb251adaa4e1fd967821"
+          "sha256": "8f306e71d8b34711ae5484257537d96bdd6d4fe46c7eba78df5fb731faedde5c"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-iv/chapter-16",
-          "sha256": "366a569b20e6e4c1512426de56e104ad448e1713f23bf45b7c67d53959b8b92e"
+          "sha256": "5e259416f4fd32629c9958f2dc13c9a466fdd2fcede5ccfe74ea4ee6652553cd"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-iv/chapter-17",
-          "sha256": "a0f6f802748b80db6b9f950a9ce5b5c533d4af4d0c1a19f82f3b0ce6191ca493"
+          "sha256": "e93fbb689d1f73b5b7094a70c6bb888be6d873ea5c3c51287b4b0f478f84ad07"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-iv/chapter-18",
-          "sha256": "c4bb40bc679823bead32e0c683ce13e9877782c32ed17fe3cfd126d1a701b88e"
+          "sha256": "89e68124baaa5e03bc6c9371b7a71e3c44e0ec507c49729824091425220b57ff"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-iv/chapter-19",
-          "sha256": "76442db7ac176bb9083b834c69f2f765df7a65f10dd7c4d89f0aa9e4c8ce0d72"
+          "sha256": "f76e0c0cd87746ab381ec267b73224f8444dd84c98adb94b18f4363222331f62"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-iv/chapter-20",
-          "sha256": "46ccff9a9d21f12f71de495df4be8025b41e8e50b145b63a7227bf3a22ccd7ce"
+          "sha256": "a10f6bd62cc35f3279188cbcd52b4302bc3c363f40ca4d9a1b27ab37078665a5"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-iv/chapter-21",
-          "sha256": "d66c5463ad589b3df0bcf5c92cfc0a2ecaa08a42037ae144784184b42ba75443"
+          "sha256": "4371223e9790447c64ae5ea452590a6725e0f0339a5e2cfd903d5dab4213d63e"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-iv/chapter-22",
-          "sha256": "a72dc805bc08c889669af83003aab59b249c3f796e09e44f75b93112a6132fcf"
+          "sha256": "a542806ec76cd9ef20f5bd3311588dced06a996bce0f7aa23257fc460835ce31"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-iv/chapter-23",
-          "sha256": "c57e056c5b2af3106a6b15f9a4f7dc56e8479fb2988b72d6c0548daa1f3934b6"
+          "sha256": "5e86019e4160d1e1b981ad27171abe5d092b7a8e3da03381ecb9445f84f703ad"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-iv/chapter-24",
-          "sha256": "7196e27c290f85e1569fca0efe53054551d4a6739729825a60e0d56a2dfef8ad"
+          "sha256": "81a8a767fe7edb51bc47dacd51c9251b92e9625b7b6f2c164876abc0ee6f3f8e"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-ix/chapter-44",
-          "sha256": "d0ab994d288709b58417a405ccfca04374e8295a1a74d371dd375aed96265210"
+          "sha256": "e0d9cda4cf867e094668ec8746afaa98d8145eabcffd63cf2ad10147de5b8922"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-ix/chapter-45",
-          "sha256": "f7655efafbdd8a47c8dac9e18c36c7df8e9bb7a9e1ba0c9ba94616102a1f4146"
+          "sha256": "478f49bbdd4a1542d6778f040ae35cffe7a2acdd690c99fa30f787929ff872a3"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-ix/chapter-46",
-          "sha256": "63f9df9934345eb67e36abca30fca7176996092589006571c99a6b77f26b2590"
+          "sha256": "931e5eafdc9c79105810cd5837b67ad4f275841b0d8b269d6403ff4b56651561"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-v/chapter-25",
-          "sha256": "2d68ef816d632480ee3d44d94811ab6214727717918c938d89df0f47cbc93d55"
+          "sha256": "c2a0d5b8e8a39b62d13ed3f52689dc17859bb81a439ac583dfdcd54d5fcb9b05"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-v/chapter-26",
-          "sha256": "a383f206d9e6a7405f86c29742cf58565e8ede8751b27b040d715496e3472b6f"
+          "sha256": "faccc39c96dd33e4c9bbf63b8e79d17f5e7c3e50b7d5281cfa1fa7c2f4ebb4c6"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-v/chapter-27",
-          "sha256": "4843aa711b2da75184b530f8a896ec81bd4be7223f44d651e34939819d8c99b3"
+          "sha256": "f6f872b17636f47219366de2c51c27f7b542d040dc032a720c9857986e2955e9"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-vi/chapter-28",
-          "sha256": "6f79e4fa1e9969b7bb4cabbaf68f206be7fecdcd0642be7debd45a4254c3bbe7"
+          "sha256": "24504bb49ee930706584b226ae122932f815605caccdd5245384c5c1fb2dea96"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-vi/chapter-29",
-          "sha256": "63a1ebe01b7d6558e87e78ad8b7b9e522b82cde1af03f15075010d2b8bfdb44e"
+          "sha256": "4b43a607180c863f4c116ff3846e9d20c192a9399e4787baf6da023fb54ae4d3"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-vi/chapter-30",
-          "sha256": "ccc687bac21af7a0909f2350efce78831bf1421ba52a7e5a34d86876f0423d64"
+          "sha256": "d333a53c06c592d2f182557582e10d64724709dd07165be70102550b0507b0b4"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-vi/chapter-31",
-          "sha256": "0fd58e2eb19e8e1780975c430426eec5f68b9f7f919e4e690192a157812c2eba"
+          "sha256": "60b15048de93ac29bbf314d88d40816651bb6eb0d99417df68ba8b44489eb6a3"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-vi/chapter-32",
-          "sha256": "62c6e2fe68f87cf1f246f10b4bfbeb343073d13210c7c63aae7cdc31509ebb1d"
+          "sha256": "1e20a59e677abfc949c37c4de2423530c76175ddb0efbf36c529e928286bd045"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-vi/chapter-33",
-          "sha256": "ecc3672f192e7379c14523b55d6e75c0ac494ff24e20c93c6ba79b256a16db20"
+          "sha256": "de3d2757026b7f7098c2e5de371452058bf6c796441d7f77bf9376c82c085127"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-vi/chapter-34",
-          "sha256": "c89b10a1fc3d00a7e1811d50c690cb7cf123c4c2b68cd555ab959d171a3de59a"
+          "sha256": "73c29b7116324ea251f91b65de07171d5e27bbfcd25d485441e80bb49eba9652"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-vi/chapter-35",
-          "sha256": "0eae728bc641686e3b68922e821e6e63b0676cc8c38220d1f313e18408bc3413"
+          "sha256": "f531c4ab72348195dc55b0d425828f93ace0b112967f5c7bb255301413cbcd65"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-vi/chapter-36",
-          "sha256": "949fa63f06353563bf3026ec1d050084fc0c68ae07e0b370789e1ae6865e1844"
+          "sha256": "3d2b09320b7ce62253cd1e76a44f4c660ada8cc939f76c087f4158ebd6e04bf5"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-vi/chapter-37",
-          "sha256": "e60e639bd30ee3b2ea561036f7654bc65f9bc73878f263fb86978df093700069"
+          "sha256": "69c74a4f14767bc292553dd477a8dc211bde069fe600d63a82c6cae51dbb3d4e"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-vi/chapter-38",
-          "sha256": "c4d6937f41ea7495433e5f68b58e17e7ba9f12ad688adc6d2108d562d5669ea0"
+          "sha256": "08efdc1534c4987292321af04477abc58fb7509b5e4a46dd6d2c338e562a4ce4"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-vii/chapter-39",
-          "sha256": "e1d256ada572e1d01f90cdf2625fc82a633667ee6f348d9770bc25a2969fe5b8"
+          "sha256": "ef38ccff2ef321fdd4d0b50e0905ef7c8591aef2a3b0590d7ab8f98a62bb85be"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-vii/chapter-40",
-          "sha256": "a438dd5e33b973216a369fb67f9e0457da06d5f05fdcd4e73234b02b52b3c799"
+          "sha256": "5baeb42c2d16dfe2f706e8c473625d76ff2d2427b26b54fb1b6d984f5ffc916e"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-viii/chapter-41",
-          "sha256": "f501fb4d29905033bcca6d0b742eb2c51a31d9ffeacc477727775b75e79bef4f"
+          "sha256": "c7f2fd550f6bbbf72fe85bdf1539ae4ec3b0fa88483299e67a5917c3ce966a83"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-viii/chapter-42",
-          "sha256": "fe6ee80b58871b10ef46dfc3f8eec6e4ebe0f555e617c9c460c5248cf53de358"
+          "sha256": "29d7892eee55e79b7a9924bb7e1253dbb15519216db8458e80426f6e183b94bd"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-viii/chapter-43",
-          "sha256": "3e5cde9e9238f2d4f1b392bc80f39e4707e3f3681cabdb26f1b5cd770de1d274"
+          "sha256": "1241c4a4d0f65938933d4e316d8ba5fbd0479ffbfc5b513991d042699338c15a"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-x/chapter-47",
-          "sha256": "aff5c6ef9391db177fd41629587db28f19e94ef2db68ad8f76703c5a5bf4627a"
+          "sha256": "fc5cc93e2ff8e21d269ac9d63f23e79cb18d1ab758024c1c719fa7c82636b0b5"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-x/chapter-48",
-          "sha256": "65e06ae1617e30c2f11f2f21b7a9b3752e14698ad5ee8c0392e1f6ba9b764d31"
+          "sha256": "4c3de6ec2511f112a019a7c61231254747327b646db143679277702edc949c13"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-x/chapter-49",
-          "sha256": "4728b8f716c396d7c7d62bbbcf99e8ab38e363e0d7deb78062ba336f03fc5141"
+          "sha256": "7d6c4ef37a2043b2f9b4000ef39c2323358a16f381db1f55a357ace4225093c1"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xi/chapter-50",
-          "sha256": "c6e162e9eedaac2058c24f563d394df1081b5cd6c2eeb74fafb3bb68a82af4cb"
+          "sha256": "499ce32f531ac23ad99ffd16cff25f759a4a3a9fcaea6b2da5e92f9c25f8e86c"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xi/chapter-51",
-          "sha256": "6ab78018cdbce7d05b7c5812a5fddb2958a481e247f98c44d3ff099124ad4466"
+          "sha256": "3ffdb36d4527d6b2b01e328c3e074ce0272790bd75a34899e6ae68958524e376"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xi/chapter-52",
-          "sha256": "4398668fbe3c73c48d98848d956d8cf3b8ed7c1bb31eaac0f1dc17d4595ffea0"
+          "sha256": "e8887093099341448e69e74d810b244da6847fcd6ddee41232b592ed8a8e3417"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xi/chapter-53",
-          "sha256": "27a54f0e697ba0c54d82d6ee508d8e95c98277ba56ecb7b791883368df030d86"
+          "sha256": "dc213d60f8ede4d6e90b4973857519433290be67283acc4d759da998702945dc"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xi/chapter-54",
-          "sha256": "918eab3af7e758e7d0a12cd09178d6d0b8df9f92a03dd14272d40edc51f41e16"
+          "sha256": "12c05eead168d593d7715ccd2ad153b73072e63771ee725cf96466c000ebe393"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xi/chapter-55",
-          "sha256": "b7f222465d493fed3822b4153a89fc0daedaca6a810de34c7457cb8f4153d880"
+          "sha256": "1ae57233919f3a8d34dce3e6c49a033b93258b8629eec1e3721fb9714190f76a"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xi/chapter-56",
-          "sha256": "4e3137278d9c94c0d4462dd214d932331567719516a93f2d955b6324d23bf886"
+          "sha256": "073b7b31d757497f9dbf65b0983f5f0d0b55d7e9b0a85f558e05706e63a244cd"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xi/chapter-57",
-          "sha256": "19f1dd6d03df66ef0631d5d0e2c388f262a5a07146d734429f7816928cd693ca"
+          "sha256": "9c79e5664df18e17bd1e960f892e95ccc0c468607adabc7a5e96255f5ac719b7"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xi/chapter-58",
-          "sha256": "6ac9984a90188664bd5e7531bd6fed9ab83620d7ee6b60b17f5c2727da8f63ac"
+          "sha256": "d1487fde840fb152d31d04b317f7ca1950baa3d43d17f0fc2aa304e2847d5705"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xi/chapter-59",
-          "sha256": "332ef1bf4423df5a3606c00ef57c6f061513843795b7a2deb575c51b89d0a4c2"
+          "sha256": "1f3d0196296e0306dfc11ce65c661a21d09eb3689fbf6cedec0e60b1b860dd19"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xi/chapter-60",
-          "sha256": "b76a7c7fa0c382ce4c0cb8c637b43fbc7fd5c92c62099c2b868795b7cde3e946"
+          "sha256": "9136b8d06d76b132dcf9810915b574008ff6afc94c66f903c374250fbec32ee4"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xi/chapter-61",
-          "sha256": "24b058d12076d218f623bc649e7bb90c4beb9312f87d4025e20620ae5bd08d86"
+          "sha256": "2a841c2bc1449f7fc8bf55c9887e72af60ba42e6f06d9c850ab4b2fd228c1dd4"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xi/chapter-62",
-          "sha256": "34638aac48d09e6dc3ecdcd8bfa7fa989458d4fc1a5908e16d7f1ad8d9943daa"
+          "sha256": "0927baf7a0915d6853210fcee8df8a6f67eefea63e21915a6871cc07c1f4941e"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xi/chapter-63",
-          "sha256": "d1366844d1127e311fe5de97d1d43f7df81a516dcd98e3072b43a016e132c6e0"
+          "sha256": "8dbc319ec98c475b7edb9833b4e3a599dea2652e01ef31a9a3fe78d140f1c383"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xii/chapter-64",
-          "sha256": "9011497d8ecdcfab5e8588c05e7a7251068862a1432630ecbe33b9b7acf23f2d"
+          "sha256": "e9ee259b645eda5e63a6649eb49985f3417bfd496de0f5bde5468477da923623"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xii/chapter-65",
-          "sha256": "327c833508100cd6eaf54f55aa9d87535a74ed03f0b880c5848e9051b25d959d"
+          "sha256": "afd2db2b635bec2cd1ed9cd62b0278e16fe7753d03c7ad5be35cbc7937ea9f0a"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xii/chapter-66",
-          "sha256": "c3824c38f9e275555547080e05e5af45ddd613e53ea956e7136bf3283b1a8005"
+          "sha256": "e719d0c44ee206c1341fd30c561394c33477fe94f4745fa49f54419f2dddb1c7"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xii/chapter-67",
-          "sha256": "c463953c695d16320e293a99909363f01893c764da4bf8dfa8528316757b9733"
+          "sha256": "bcc97645520121530bddcffd49074ab84f6c4fb8e0afcf8100ff905670e30075"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xiii/chapter-68",
-          "sha256": "a0fd6d9b9e9281d6263a79e462aaaa6a7233e2d482dd5ba5e9d6c6df89d6ad7b"
+          "sha256": "84d411f504d61be23edd3ad54a053164ed7caa927c20d70ad32100655902f2f7"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xiii/chapter-69",
-          "sha256": "a52bdc44ffeaf586c69fb0b5026ac7917c2d93db592988a03d254241bded1011"
+          "sha256": "860282cbde22ebad7539f721b57e458c6175d6450b3d14c6164db01153b224a2"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xiii/chapter-70",
-          "sha256": "2433094949a3c96b7594a14bdff42a6663118dd69c8d1bb5495045d24f603ca2"
+          "sha256": "187d2570963a2f7a6679445912444f25f0761181d5d6ca5a7c71630f24e86a2d"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xiv/chapter-71",
-          "sha256": "df996606f95a5ee148127157aee71447cefaf708b0d132e4e91b3489f7363163"
+          "sha256": "4c7e787075406b4577077debce42223d3abdeaaa054a8dc31f0d4632df9703ea"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xix/chapter-93",
-          "sha256": "1f83f2057b5f60252273dda8c994f1406de922fc3f0b0fc9da7c0c6e31c96a05"
+          "sha256": "caa8297e8549b1c283e246b4fed457240dfd6763dcb6f215bb9b87b211967c31"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xv/chapter-72",
-          "sha256": "6b855cfe852da309bb15ed65e2d9a5de6a9561900c4425b370888756ab03ee07"
+          "sha256": "575fa4fa6fe10f429cfbd18d55717b746bdd619bb496a2bc862810adc346ca5d"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xv/chapter-73",
-          "sha256": "ef67f02301e8952a4f496da5b013b6b58e27ebf7b109a2ecbbf4b94dc772ced7"
+          "sha256": "0561ab46ff98d639294eeff99ec02858dc5d1f2e0afb1b6bac7c484012ef81cf"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xv/chapter-74",
-          "sha256": "ed8e225580fa638a39b1a407328f29e9c2d83d0facaca5cc745faa1511c2bdd4"
+          "sha256": "025713cb5516c53612da21aabc039b238fa3a96027516254081d933ca4e591f8"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xv/chapter-75",
-          "sha256": "e93ae230f6f9165248aecd465d164d21302711d30018d408c369e36b40e00b5f"
+          "sha256": "03769d60eb70c5a1ad3c55de983722af768cd2c8e52134f2bba39de00f706921"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xv/chapter-76",
-          "sha256": "99c8baf415bba1b85286f0470e174c8649c88490b9149546de9104713213265a"
+          "sha256": "ff6bf31caabbb5e1ed65d8e365dd981ee331df6cdd57680b49a7e161e7cf4194"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xv/chapter-78",
-          "sha256": "485b38a6225b31f55094b43053d2578ac4ba011b455a52768d91f78e75bcb2d7"
+          "sha256": "4e747ecd9022e72cc5ee11b879c65545dda65434e9b67162b80d5102957d722d"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xv/chapter-79",
-          "sha256": "7263c216c82d01792c231408ed4256c7f3ab15fce3b43a0d96ad5b2da16c77f6"
+          "sha256": "a37c40a7933782cd336ee2014f5e24185fbd1a6ae9bdad9d97c56771aa004249"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xv/chapter-80",
-          "sha256": "0838017916f6e7a6de380c052d6371b4dd664f970676474e9a44fce8baa74fe5"
+          "sha256": "d4d84f49c00834d5448f18cb538bf4b04c86a460d5525329334ee3537c1c3c24"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xv/chapter-81",
-          "sha256": "cdbeaa9bd9f7630d9ec05c53c9d6bb2c1b43a30833542fffc3c208070ee4820e"
+          "sha256": "af80465bd7029ac22fbc00256e8dc7722e6985f4162b434d6d4c1c6652eee9fa"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xv/chapter-82",
-          "sha256": "38cce70ab416982779dc4b86c272916733144c7047574756fd7936aea075bc0b"
+          "sha256": "5f412edaf7c3068be0c600ddf235a566c6feaa1c323348dce1be7eab01ef2108"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xv/chapter-83",
-          "sha256": "a51ccfcb0cdb8aa9a7a8830851afb0eb37627e3204e661aec9bc38ca65d45ce0"
+          "sha256": "2bfd3f2264f5b6f0239275d02f6ea913c411a1fdc8f83f625df47692e88e61d3"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xvi/chapter-84",
-          "sha256": "04713cff0d2c77c5fcdc6619825649c3f06ea91606ad3b73add95212e44ec8c2"
+          "sha256": "be30b4a070891a5bb77118dbdd5a2e1268a2677c35548468877f37652d02bc66"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xvi/chapter-85",
-          "sha256": "b92f79f983da9fd25d14055efe1974aecd28e4dc3fe6a5bba80a1130de85d657"
+          "sha256": "f42659299456fc9f7807f41be2cdecd048716c0ce995c3f605e641db6ab93de1"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xvii/chapter-86",
-          "sha256": "5a344c9f15803e159344c858a3d1311f24056130d622c7ac25b8ae897b9bf132"
+          "sha256": "1060a14a4a3000935772d06e184d67facaa3e92265a1791722a02bf96479e2e5"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xvii/chapter-87",
-          "sha256": "5be624100c02dfb45e4e65c365e07f81c82734a99aec5c87d6e29620ba5dcba0"
+          "sha256": "ade654bbd1356eb972f6507f58c1607d023fcade2abdb4337fbffbd19d9248d5"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xvii/chapter-88",
-          "sha256": "29a08e4bc01b040371b29cd6e1ad774da3c0f2444d72f6f1e7e912c60dc9263d"
+          "sha256": "b68d1f3d56d0ce5d8d76fb7ca0cfce2f2d347b279873fc86a4d4abf21c7d9ec3"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xvii/chapter-89",
-          "sha256": "dd3ea86f26990bd6fd3d890274002aec3ae1698c2d4ffbed911b9c114a5b9596"
+          "sha256": "4c54d5026173c84fc5993264f0061ecd18484c514638571daff4b839ca132902"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xviii/chapter-90",
-          "sha256": "90722c979db493f7c784a8ebf47cc66d0bfce086ca6fc63ea36f793a21d86998"
+          "sha256": "c180e7305c25f62de979d83bb010cdfdb9b63843797f5a83e67e9def86c4a965"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xviii/chapter-91",
-          "sha256": "44a01f04f0be4edd25c70ec9f6119991be3e4739ab256876c58a58d3dc0189b2"
+          "sha256": "cdc3089ff6b7490aa94f8a34d7bc7fbb7a47943e8a125f6dcc71eefc9e3472a6"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xviii/chapter-92",
-          "sha256": "e1ba8c53fb58ee355a9615c205083155eefe73ea006d47162e212d58b2a645ca"
+          "sha256": "e79029b9f0258499a5da7560c05548864bd240c4012bed0fd21a9c0f517d646e"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xx/chapter-94",
-          "sha256": "07a74b39652fee2919825dbe845ea1a3aa15b4f922d17dcf8b27a512fd68d7a9"
+          "sha256": "aa2154db936ec70ac8b7056a59bb254e3a038ea187cfbacb10b33b32c9f6ac45"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xx/chapter-95",
-          "sha256": "4e3937dd787515bfdc5405d09063af15c54d246e50546a2574d6d30f14daa540"
+          "sha256": "872043ab60581554a04a122a529259a875c0e776f19c77ee54bc2f97300755bd"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xx/chapter-96",
-          "sha256": "dea90660b75c9178996e03acc1f510d52ca8ef10f5b4c11ddbd75f0f1d21285d"
+          "sha256": "fa54056bcac2633f43a8cd1c58527c997f9140c5a8eae52cb740c1279cdc1cd5"
         },
         {
           "kind": "base_schedule",
           "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-xxi/chapter-97",
-          "sha256": "974cdcd7e9955b740dd3e75961776ad67e2135957d44686f604636decf25f56d"
+          "sha256": "d22f05df913eb157ad5bffc48415b1518f9ecdde4188c6f674dfde8373607f87"
         }
       ],
       "failures": [],
@@ -2449,8 +2481,8 @@
       "result": "changed"
     },
     "BF": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "791e6c5f241f6825c78c267c6549b1e236b74b224d4674615613045056a1abf2",
@@ -2512,8 +2544,8 @@
       "result": "unchanged"
     },
     "BJ": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "bd9e29781beb507596d9b0982be8a8b6bee671e4430f45a4d2236216516c8891",
@@ -2591,8 +2623,8 @@
       "result": "unchanged"
     },
     "BO": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "ddc4237820cafd4bc2373640ffd62691f921bd8a96eebaa648b971c21c1e89de",
@@ -2654,8 +2686,8 @@
       "result": "unchanged"
     },
     "BT": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "0423bf18ca5d481e0347888a6790ad60b340ca6c473159550abf438e48362acc",
@@ -3199,7 +3231,7 @@
     },
     "BZ": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -3365,11 +3397,6 @@
           "kind": "base_schedule",
           "url": "https://www.customs.gov.bz/tariffs_PDF/26_CHAPTER%2018_COCOA%20AND%20COCOA%20PREPARATIONS.pdf",
           "sha256": "3746a8173c53d1ff724094e9b538e2379d98f381884581e5dea1a090f7bb3f16"
-        },
-        {
-          "kind": "base_schedule",
-          "url": "https://www.customs.gov.bz/tariffs_PDF/27_CHAPTER%2019_PREPARATIONS%20OF%20CEREALS%2C%20FLOUR%2C%20STARCH%20OR%20MILK%3B%20PASTRYCOOKS%E2%80%99%20PRODUCTS.pdf",
-          "sha256": "db0b5797cb68784e6c7c6f5ed42bc83f9db15b8ca13f9b183fa32b4d4fd953b5"
         },
         {
           "kind": "base_schedule",
@@ -3706,6 +3733,10 @@
         {
           "url": "https://caricom.org/wp-content/uploads/CET-based-on-HS2022-Final.pdf",
           "reason": "SOURCE_TRANSPORT_FAILED"
+        },
+        {
+          "url": "https://www.customs.gov.bz/tariffs_PDF/27_CHAPTER%2019_PREPARATIONS%20OF%20CEREALS%2C%20FLOUR%2C%20STARCH%20OR%20MILK%3B%20PASTRYCOOKS%E2%80%99%20PRODUCTS.pdf",
+          "reason": "SOURCE_HTTP_500"
         }
       ]
     },
@@ -3748,7 +3779,7 @@
     },
     "CF": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -3807,8 +3838,8 @@
       "result": "changed"
     },
     "CI": {
-      "attemptedAt": "2026-12-07T03:35:03.360Z",
-      "observedAt": "2026-12-07T03:35:03.360Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "a069a29ac0fb483a5ddfd3feece1ab3baa383dd6d01b3869d32f3fccb93a430f",
@@ -3833,8 +3864,8 @@
       "result": "unchanged"
     },
     "CK": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "2909cbbe17dbb9c1a32b7f077a063746821fe7d9848a1ff59a34f68539f6f1d5",
@@ -3892,24 +3923,24 @@
       ]
     },
     "CO": {
-      "attemptedAt": "2026-12-07T03:35:03.360Z",
-      "observedAt": "2026-12-07T03:35:03.360Z",
-      "changedAt": "2026-12-07T02:56:27.389Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
+      "changedAt": "2026-12-10T23:11:27.259Z",
       "edition": null,
-      "fingerprint": "82e80addd4b0b739271abf6b27c88e914428c65ae9b426846a1b7b9423b5ebc8",
+      "fingerprint": "bc64243b1a46c219060ddb3f7ef368ab672d5addff7ac6344624a3af794da4e3",
       "documents": [
         {
           "kind": "base_schedule",
           "url": "https://normograma.dian.gov.co/dian/compilacion/docs/decreto_1881_2021.htm",
-          "sha256": "992ced7ea949e161bae84715ade0af61cb1a88b6d2ed98183682357e8e8bcb36"
+          "sha256": "8ac2d02b54d7e39dcfa1dfe2fb53598a64c09651e380b41eb1ab84d00797342a"
         }
       ],
       "failures": [],
-      "result": "unchanged"
+      "result": "changed"
     },
     "CR": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "b521e86f43554063d2eae368c6d9680201c9b8ec736bb4e6ca18063d39ab38c5",
@@ -3956,8 +3987,8 @@
       "result": "unchanged"
     },
     "CX": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "fa823b0cef39f81b649b198744d16886d27955811d68ab53d14f7c5e7a7eaae2",
@@ -4024,8 +4055,8 @@
       "result": "unchanged"
     },
     "DJ": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "d2ee88d27d4c153f83039bd625468af09858ef5fd856583adcae6c89b3bd1bfc",
@@ -4214,11 +4245,11 @@
       "result": "changed"
     },
     "FI": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
-      "changedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
+      "changedAt": "2026-12-10T23:11:27.259Z",
       "edition": null,
-      "fingerprint": "ffb53ee8c1459a5008ab972d16a00c5d2e4e5d676839f10498d27cb05a8a5419",
+      "fingerprint": "e2f33dcde4fea27f102e6c36dff4483d6135bdcd64d9595ceaad67a96ffb152d",
       "documents": [
         {
           "kind": "base_schedule",
@@ -4228,12 +4259,12 @@
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/customs/common-customs-tariff-cct/tariff-classification-goods/combined-nomenclature_en",
-          "sha256": "d0335117e10c5e2feff7e415b8432e6418ff67c3571fcd10a7d498a910f3bf9e"
+          "sha256": "eacb093dc87ab32d83aacbd3dac4ac55c0a915403de8dc532a3adb8bc711d7f9"
         },
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/news/commission-publishes-2027-version-combined-nomenclature-2026-10-30_en",
-          "sha256": "9ddab027ac1a91e80768cbf6a4b18e06ecb8b1609a3e39a55cd7a386cef5cccc"
+          "sha256": "3f56d60c3d6dca0b13133924f2c24aa28e8bd50a0fdfea93f61353c5586901a8"
         }
       ],
       "failures": [],
@@ -4363,7 +4394,7 @@
     },
     "GD": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -4400,8 +4431,8 @@
       "result": "unchanged"
     },
     "GH": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "085cada4024db928efec08663cccd0a69b4fa361d81c159e1d726bc8803160c4",
@@ -4432,8 +4463,8 @@
       "result": "unchanged"
     },
     "GN": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "085cada4024db928efec08663cccd0a69b4fa361d81c159e1d726bc8803160c4",
@@ -4496,8 +4527,8 @@
       "result": "unchanged"
     },
     "GS": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "bc318b264d390aa0a26e6db5a2eeedaac390b8c9afe7a28e3bd64e4ee8b6fb3f",
@@ -4550,7 +4581,7 @@
     },
     "GY": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -4644,11 +4675,11 @@
       "result": "unchanged"
     },
     "HR": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
-      "changedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
+      "changedAt": "2026-12-10T23:11:27.259Z",
       "edition": null,
-      "fingerprint": "ffb53ee8c1459a5008ab972d16a00c5d2e4e5d676839f10498d27cb05a8a5419",
+      "fingerprint": "e2f33dcde4fea27f102e6c36dff4483d6135bdcd64d9595ceaad67a96ffb152d",
       "documents": [
         {
           "kind": "base_schedule",
@@ -4658,12 +4689,12 @@
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/customs/common-customs-tariff-cct/tariff-classification-goods/combined-nomenclature_en",
-          "sha256": "d0335117e10c5e2feff7e415b8432e6418ff67c3571fcd10a7d498a910f3bf9e"
+          "sha256": "eacb093dc87ab32d83aacbd3dac4ac55c0a915403de8dc532a3adb8bc711d7f9"
         },
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/news/commission-publishes-2027-version-combined-nomenclature-2026-10-30_en",
-          "sha256": "9ddab027ac1a91e80768cbf6a4b18e06ecb8b1609a3e39a55cd7a386cef5cccc"
+          "sha256": "3f56d60c3d6dca0b13133924f2c24aa28e8bd50a0fdfea93f61353c5586901a8"
         }
       ],
       "failures": [],
@@ -4748,11 +4779,11 @@
       "result": "unchanged"
     },
     "IE": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
-      "changedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
+      "changedAt": "2026-12-10T23:11:27.259Z",
       "edition": null,
-      "fingerprint": "ffb53ee8c1459a5008ab972d16a00c5d2e4e5d676839f10498d27cb05a8a5419",
+      "fingerprint": "e2f33dcde4fea27f102e6c36dff4483d6135bdcd64d9595ceaad67a96ffb152d",
       "documents": [
         {
           "kind": "base_schedule",
@@ -4762,12 +4793,12 @@
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/customs/common-customs-tariff-cct/tariff-classification-goods/combined-nomenclature_en",
-          "sha256": "d0335117e10c5e2feff7e415b8432e6418ff67c3571fcd10a7d498a910f3bf9e"
+          "sha256": "eacb093dc87ab32d83aacbd3dac4ac55c0a915403de8dc532a3adb8bc711d7f9"
         },
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/news/commission-publishes-2027-version-combined-nomenclature-2026-10-30_en",
-          "sha256": "9ddab027ac1a91e80768cbf6a4b18e06ecb8b1609a3e39a55cd7a386cef5cccc"
+          "sha256": "3f56d60c3d6dca0b13133924f2c24aa28e8bd50a0fdfea93f61353c5586901a8"
         }
       ],
       "failures": [],
@@ -4800,8 +4831,8 @@
       ]
     },
     "IO": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "ffe78f7b11a16e73afd3dc18bd1aad9ed0f6d01bbd4a52730f0b39b8ebb8c6de",
@@ -4853,11 +4884,11 @@
       "result": "unchanged"
     },
     "IT": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
-      "changedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
+      "changedAt": "2026-12-10T23:11:27.259Z",
       "edition": null,
-      "fingerprint": "ffb53ee8c1459a5008ab972d16a00c5d2e4e5d676839f10498d27cb05a8a5419",
+      "fingerprint": "e2f33dcde4fea27f102e6c36dff4483d6135bdcd64d9595ceaad67a96ffb152d",
       "documents": [
         {
           "kind": "base_schedule",
@@ -4867,12 +4898,12 @@
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/customs/common-customs-tariff-cct/tariff-classification-goods/combined-nomenclature_en",
-          "sha256": "d0335117e10c5e2feff7e415b8432e6418ff67c3571fcd10a7d498a910f3bf9e"
+          "sha256": "eacb093dc87ab32d83aacbd3dac4ac55c0a915403de8dc532a3adb8bc711d7f9"
         },
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/news/commission-publishes-2027-version-combined-nomenclature-2026-10-30_en",
-          "sha256": "9ddab027ac1a91e80768cbf6a4b18e06ecb8b1609a3e39a55cd7a386cef5cccc"
+          "sha256": "3f56d60c3d6dca0b13133924f2c24aa28e8bd50a0fdfea93f61353c5586901a8"
         }
       ],
       "failures": [],
@@ -4906,8 +4937,8 @@
       ]
     },
     "KE": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "223bc3034c26685ea1dac6a00e928e4f67c3c24f37b3e0564ebdd9568bcec0c6",
@@ -5439,8 +5470,8 @@
       "result": "unchanged"
     },
     "KM": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "6791aa84561b1324a7549b04f71ef076898c5f7b14965d2a3385a7dafb06f656",
@@ -5509,8 +5540,8 @@
       "result": "unchanged"
     },
     "KY": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "423617a08b1ca158e75c23cf46d82acc5da9580e7a930d70d4ba7ded188b4c12",
@@ -6022,7 +6053,7 @@
     },
     "LC": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -6085,8 +6116,8 @@
       "result": "unchanged"
     },
     "LS": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "1e0caf3fafe50ab6faaf0178aafd7c6fdf87fe6e2f416b158d13612606409efb",
@@ -6179,8 +6210,8 @@
       "result": "unchanged"
     },
     "LY": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "e41380bc43a67647ee2cd0bc87af26edcd7bb283e31c0b61a69880de210558c6",
@@ -6227,8 +6258,8 @@
       "result": "unchanged"
     },
     "MK": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "36ac1e0ca46238be2cedf017da1d12753e14a291297b27013722599d3367a102",
@@ -6296,11 +6327,11 @@
       "result": "unchanged"
     },
     "MO": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
-      "changedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
+      "changedAt": "2026-12-10T23:11:27.259Z",
       "edition": null,
-      "fingerprint": "929a057c7be378c9271aa228f61d7ef177408b34fdad94ca0590651f162ea91e",
+      "fingerprint": "8291004def5b692098a468b400026b5bd9fe3aeee9e1735156516039290036d5",
       "documents": [
         {
           "kind": "base_schedule",
@@ -6310,7 +6341,7 @@
         {
           "kind": "base_schedule",
           "url": "https://www.ipim.gov.mo/en/invest-here/foreign-trade",
-          "sha256": "4a366bbbb482e9ced775f65eac223d653f9e0634cc0d8d89a7fc1d65b5bfb7fa"
+          "sha256": "86e3326e5665c4cfa223587366d67f08870347692131fbb5b67ac1355707bf73"
         }
       ],
       "failures": [],
@@ -6350,7 +6381,7 @@
     },
     "MS": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -6444,8 +6475,8 @@
       "result": "unchanged"
     },
     "MW": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "b364664ce00a2f9a173395bef99d879505e1ee5e328cf0f98a859e1144508f5e",
@@ -6528,8 +6559,8 @@
       "result": "unchanged"
     },
     "NA": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "1e0caf3fafe50ab6faaf0178aafd7c6fdf87fe6e2f416b158d13612606409efb",
@@ -6656,11 +6687,11 @@
       "result": "unchanged"
     },
     "NP": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
-      "changedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
+      "changedAt": "2026-12-10T23:11:27.259Z",
       "edition": null,
-      "fingerprint": "3d3f9f67a110f2a715201d076ce78b8fe500b02bc7b989d34a5b0c53ab1a435a",
+      "fingerprint": "ec245d6d36e9987bb8ce728169df44cfdfa3ba0c11ccb82b1d8db062c7a615e0",
       "documents": [
         {
           "kind": "base_schedule",
@@ -6670,7 +6701,7 @@
         {
           "kind": "customs_guidance",
           "url": "https://www.trade.gov/country-commercial-guides/nepal-import-requirements-and-documentation",
-          "sha256": "e8f8131647395b6486222fe56df8912a0139f4502685fc82719730f79157dabd"
+          "sha256": "0bb1bbc00ccae1df556558b2ad89715a916430dffceb13a4824d8c3ca128b2c3"
         }
       ],
       "failures": [],
@@ -6730,8 +6761,8 @@
       "result": "unchanged"
     },
     "OM": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "fc8b86540d90d34521daf2194b0f3973acfdd15bb8cac24e75c80f667bd63a7f",
@@ -6793,8 +6824,8 @@
       "result": "unchanged"
     },
     "PG": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "00f33923fcba44f721441414838a4fd439aff8ad261f1c37e37c3fe4551c71d8",
@@ -6883,11 +6914,11 @@
       "result": "unchanged"
     },
     "PT": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
-      "changedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
+      "changedAt": "2026-12-10T23:11:27.259Z",
       "edition": null,
-      "fingerprint": "ffb53ee8c1459a5008ab972d16a00c5d2e4e5d676839f10498d27cb05a8a5419",
+      "fingerprint": "e2f33dcde4fea27f102e6c36dff4483d6135bdcd64d9595ceaad67a96ffb152d",
       "documents": [
         {
           "kind": "base_schedule",
@@ -6897,12 +6928,12 @@
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/customs/common-customs-tariff-cct/tariff-classification-goods/combined-nomenclature_en",
-          "sha256": "d0335117e10c5e2feff7e415b8432e6418ff67c3571fcd10a7d498a910f3bf9e"
+          "sha256": "eacb093dc87ab32d83aacbd3dac4ac55c0a915403de8dc532a3adb8bc711d7f9"
         },
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/news/commission-publishes-2027-version-combined-nomenclature-2026-10-30_en",
-          "sha256": "9ddab027ac1a91e80768cbf6a4b18e06ecb8b1609a3e39a55cd7a386cef5cccc"
+          "sha256": "3f56d60c3d6dca0b13133924f2c24aa28e8bd50a0fdfea93f61353c5586901a8"
         }
       ],
       "failures": [],
@@ -7517,8 +7548,8 @@
       "result": "unchanged"
     },
     "RW": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "223bc3034c26685ea1dac6a00e928e4f67c3c24f37b3e0564ebdd9568bcec0c6",
@@ -7633,11 +7664,11 @@
       "result": "unchanged"
     },
     "SI": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
-      "changedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
+      "changedAt": "2026-12-10T23:11:27.259Z",
       "edition": null,
-      "fingerprint": "ffb53ee8c1459a5008ab972d16a00c5d2e4e5d676839f10498d27cb05a8a5419",
+      "fingerprint": "e2f33dcde4fea27f102e6c36dff4483d6135bdcd64d9595ceaad67a96ffb152d",
       "documents": [
         {
           "kind": "base_schedule",
@@ -7647,12 +7678,12 @@
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/customs/common-customs-tariff-cct/tariff-classification-goods/combined-nomenclature_en",
-          "sha256": "d0335117e10c5e2feff7e415b8432e6418ff67c3571fcd10a7d498a910f3bf9e"
+          "sha256": "eacb093dc87ab32d83aacbd3dac4ac55c0a915403de8dc532a3adb8bc711d7f9"
         },
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/news/commission-publishes-2027-version-combined-nomenclature-2026-10-30_en",
-          "sha256": "9ddab027ac1a91e80768cbf6a4b18e06ecb8b1609a3e39a55cd7a386cef5cccc"
+          "sha256": "3f56d60c3d6dca0b13133924f2c24aa28e8bd50a0fdfea93f61353c5586901a8"
         }
       ],
       "failures": [],
@@ -8342,8 +8373,8 @@
       ]
     },
     "TF": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "549c771eecda63894d85aec5d8fb61a3b133007b70df1db8c160deba4ea6d2fa",
@@ -8432,7 +8463,7 @@
     },
     "TO": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -8558,7 +8589,7 @@
     },
     "TW": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -8568,7 +8599,7 @@
         {
           "kind": "customs_guidance",
           "url": "https://www.trade.gov/country-commercial-guides/taiwan-import-requirements-and-documentation",
-          "sha256": "971d295d28cb963e1c731830038594bbc27d0415ddabfa75558d324a6dc73c43"
+          "sha256": "0fc81980ea2ad2617778065ce1a91830fc1e8b2ef759f47f36163d5c92ae9049"
         }
       ],
       "failures": [
@@ -8621,8 +8652,8 @@
       "result": "unchanged"
     },
     "UM": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "cbfcee5cb670eca5eccbe899fed1920db5cb5ae96183688b53969b84bd298bbc",
@@ -8711,8 +8742,8 @@
       "result": "unchanged"
     },
     "VN": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "5b49165c3a02ea72a4bdc0cb54424c5a800d3f9c4396c26983bff5eea3fdbe4e",
@@ -8829,8 +8860,8 @@
       "result": "unchanged"
     },
     "XK": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "282b57d12b35733e7c1ece33f8403f0ee9c9f83df746d73707498d3dc4091de3",
@@ -8872,7 +8903,7 @@
     },
     "ZM": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -8998,16 +9029,16 @@
       "result": "changed"
     },
     "BA": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
-      "changedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
+      "changedAt": "2026-12-10T23:11:27.259Z",
       "edition": null,
-      "fingerprint": "def0d075fcbff8f255c5f333fbf3c65799afb5711b31cbd1c75c49b32c0eac72",
+      "fingerprint": "f8dd84b28c090ce2e3b14237c38a9df64fa050903532b953fdc1c1be0b5e0754",
       "documents": [
         {
           "kind": "customs_guidance",
           "url": "https://www.trade.gov/country-commercial-guides/bosnia-and-herzegovina-import-requirements-and-documentation",
-          "sha256": "2d091c2aae920d53527300de7d91ff8f199fe3a8d4465d6a7b076b93d1588ed1"
+          "sha256": "a0cecef15f0ba0b524fd7345408e763f1e76088c8a46672a7920b3f28294a79a"
         }
       ],
       "failures": [],
@@ -9030,11 +9061,11 @@
       "result": "changed"
     },
     "CD": {
-      "attemptedAt": "2026-12-07T03:35:03.360Z",
-      "observedAt": "2026-12-07T03:35:03.360Z",
-      "changedAt": "2026-12-07T03:12:09.893Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
+      "changedAt": "2026-12-10T23:11:27.259Z",
       "edition": null,
-      "fingerprint": "eb79de35733986eccaf06a891fb39c3dc2a5005bb9d2b7c25bde1fc839cc09be",
+      "fingerprint": "c6b0e04ed3cf1045bc7a20dc929f10459d49f460191b07f2207320508a2f3ddd",
       "documents": [
         {
           "kind": "bound_schedule",
@@ -9044,11 +9075,11 @@
         {
           "kind": "policy_notice",
           "url": "https://douane.gouv.cd/les-procedures-douanieres/les-procedures-de-dedouanement-a-limportation-en-rdc%EF%BF%BC/",
-          "sha256": "e1d6563e30f9f9e8d20114684e403d5ad7b61f380d45992aae2dcf94b0472a9a"
+          "sha256": "35b44e81f004ac0d4f0f65af2ddcbc3a63999cfb23972d5f0f6aef2a8399f36f"
         }
       ],
       "failures": [],
-      "result": "unchanged"
+      "result": "changed"
     },
     "CU": {
       "attemptedAt": "2026-12-10T03:23:40.201Z",
@@ -9067,7 +9098,8 @@
       "result": "unchanged"
     },
     "DZ": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
+      "result": "incomplete",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
       "observedAt": "2026-12-08T23:38:49.737Z",
       "changedAt": "2026-12-08T23:38:49.737Z",
       "edition": null,
@@ -9084,8 +9116,19 @@
           "sha256": "178a05e48c16a6ae4ade03321d441b51e746fc0c0a7c79f2a6f1715ce95f7b3a"
         }
       ],
-      "failures": [],
-      "result": "changed"
+      "partialDocuments": [
+        {
+          "kind": "customs_guidance",
+          "url": "https://www.trade.gov/country-commercial-guides/algeria-import-requirements-and-documentation",
+          "sha256": "72098c2bbaa742c46c55970d948afa71ed43775ccdf539960d195c37ab358803"
+        }
+      ],
+      "failures": [
+        {
+          "url": "https://www.joradp.dz/FTP/jo-francais/2016/F2016077.pdf",
+          "reason": "SOURCE_TRANSPORT_FAILED"
+        }
+      ]
     },
     "ET": {
       "attemptedAt": "2026-12-07T03:35:03.360Z",
@@ -9104,8 +9147,8 @@
       "result": "unchanged"
     },
     "FO": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T03:12:09.893Z",
       "edition": null,
       "fingerprint": "fa7cd97806b8581d2f69b1cf7275be07d404afa5a30a2e9a89e215833250b91e",
@@ -9426,17 +9469,16 @@
       "result": "unchanged"
     },
     "ME": {
-      "result": "incomplete",
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-07T03:41:30.038Z",
-      "changedAt": "2026-12-07T03:41:30.038Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
+      "changedAt": "2026-12-10T23:11:27.259Z",
       "edition": null,
-      "fingerprint": "615d84172684ab5f31bd0f50dc3e198764c5eb0f777292cbdb751cda2343a602",
+      "fingerprint": "e7e333d6bc44bf7b6af9bc52e0902b206a3f5e465847d26526e5d18d5853c3fb",
       "documents": [
         {
           "kind": "nomenclature_reference",
           "url": "https://taric.carina.co.me/TariCG/public/Browse.jsp?pindent=0&ptarifa=0901000000",
-          "sha256": "26eb22b298aeb01f21faeae93ae5c1f42199f4b31b185d72339da9d2bc7e461c"
+          "sha256": "409642888b38b4e0b37f56e8f238317991a796046f03e1eaabf9e7d74d58a319"
         },
         {
           "kind": "policy_notice",
@@ -9444,19 +9486,8 @@
           "sha256": "444d1d2f3f2cf1f6e98a87d08d51c6a7affd11871f1f7b8b75af724addd2edcb"
         }
       ],
-      "partialDocuments": [
-        {
-          "kind": "nomenclature_reference",
-          "url": "https://taric.carina.co.me/TariCG/public/Browse.jsp?pindent=0&ptarifa=0901000000",
-          "sha256": "128bcdcad9ec2243ddae9c057121b8f279566fc33a00d9575786e920f2fb1d27"
-        }
-      ],
-      "failures": [
-        {
-          "url": "https://wapi.gov.me/download/c9ad2bc2-dfc4-4107-9fea-585c792b81af?version=1.0",
-          "reason": "SOURCE_TRANSPORT_FAILED"
-        }
-      ]
+      "failures": [],
+      "result": "changed"
     },
     "MF": {
       "attemptedAt": "2026-12-10T03:23:40.201Z",
@@ -9527,8 +9558,8 @@
       "result": "unchanged"
     },
     "PM": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T03:12:09.893Z",
       "edition": null,
       "fingerprint": "c6f8b0ec35eef3bbd85085ed12029eab202111b2b80bc2a98689c93b1b50abff",
@@ -9575,11 +9606,11 @@
       "result": "unchanged"
     },
     "RE": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
-      "changedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
+      "changedAt": "2026-12-10T23:11:27.259Z",
       "edition": null,
-      "fingerprint": "ffb53ee8c1459a5008ab972d16a00c5d2e4e5d676839f10498d27cb05a8a5419",
+      "fingerprint": "e2f33dcde4fea27f102e6c36dff4483d6135bdcd64d9595ceaad67a96ffb152d",
       "documents": [
         {
           "kind": "base_schedule",
@@ -9589,39 +9620,39 @@
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/customs/common-customs-tariff-cct/tariff-classification-goods/combined-nomenclature_en",
-          "sha256": "d0335117e10c5e2feff7e415b8432e6418ff67c3571fcd10a7d498a910f3bf9e"
+          "sha256": "eacb093dc87ab32d83aacbd3dac4ac55c0a915403de8dc532a3adb8bc711d7f9"
         },
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/news/commission-publishes-2027-version-combined-nomenclature-2026-10-30_en",
-          "sha256": "9ddab027ac1a91e80768cbf6a4b18e06ecb8b1609a3e39a55cd7a386cef5cccc"
+          "sha256": "3f56d60c3d6dca0b13133924f2c24aa28e8bd50a0fdfea93f61353c5586901a8"
         }
       ],
       "failures": [],
       "result": "changed"
     },
     "SD": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
-      "changedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
+      "changedAt": "2026-12-10T23:11:27.259Z",
       "edition": null,
-      "fingerprint": "db46b7ef30ca846df845cfe0ec8dd50430733c4fcc331d383102dfe4007f354c",
+      "fingerprint": "d5ab192a04228bc812fe5a69830fdb2bc0c8f8abb1d2cef7d8ca805ce2add602",
       "documents": [
         {
           "kind": "policy_notice",
           "url": "https://web.customs.gov.sd/%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D8%B1%D8%A7%D8%AF-%D9%88%D8%A7%D9%84%D8%AA%D8%B5%D8%AF%D9%8A%D8%B1/%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%A7%D8%B1%D8%AF/",
-          "sha256": "b39828fa0afbfb8574407811646e4cd0e476319c40982e8645b4b72896e30114"
+          "sha256": "b98b58c4e4fb831dfef05ddfec969e9f13c58cf192841eadd558bb1b934ed23e"
         }
       ],
       "failures": [],
       "result": "changed"
     },
     "SM": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
-      "changedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
+      "changedAt": "2026-12-10T23:11:27.259Z",
       "edition": null,
-      "fingerprint": "04f16abb1937b4a3b4866f78c53307f26011050fa0775c2700d96128bcb5c78f",
+      "fingerprint": "cff8cf537b4b5d1c09804475baad5b253e71adfacd2f92665a630a5c2e17b7f9",
       "documents": [
         {
           "kind": "partial_schedule",
@@ -9631,20 +9662,20 @@
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/customs/common-customs-tariff-cct/tariff-classification-goods/combined-nomenclature_en",
-          "sha256": "d0335117e10c5e2feff7e415b8432e6418ff67c3571fcd10a7d498a910f3bf9e"
+          "sha256": "eacb093dc87ab32d83aacbd3dac4ac55c0a915403de8dc532a3adb8bc711d7f9"
         },
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/news/commission-publishes-2027-version-combined-nomenclature-2026-10-30_en",
-          "sha256": "9ddab027ac1a91e80768cbf6a4b18e06ecb8b1609a3e39a55cd7a386cef5cccc"
+          "sha256": "3f56d60c3d6dca0b13133924f2c24aa28e8bd50a0fdfea93f61353c5586901a8"
         }
       ],
       "failures": [],
       "result": "changed"
     },
     "SS": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T03:12:09.893Z",
       "edition": null,
       "fingerprint": "a352a55bc0b5f1c2e98f1e4fdcbaa62495a37c09d9ee9a92a3ac4e2d8b081a79",
@@ -9659,8 +9690,8 @@
       "result": "unchanged"
     },
     "SY": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T03:12:09.893Z",
       "edition": null,
       "fingerprint": "bb25ebc93e479ed5fa3f09bd54f5320464f44609b65f3269fce67f1e0f34c252",
@@ -9707,8 +9738,8 @@
       "result": "changed"
     },
     "TK": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T03:12:09.893Z",
       "edition": null,
       "fingerprint": "3cdb70be3790fcd3c66c24f4ac121b90a82a36b81313aa2917431dfa7f4b6359",
@@ -9845,8 +9876,8 @@
       "result": "changed"
     },
     "EH": {
-      "attemptedAt": "2026-12-08T23:38:49.737Z",
-      "observedAt": "2026-12-08T23:38:49.737Z",
+      "attemptedAt": "2026-12-10T23:11:27.259Z",
+      "observedAt": "2026-12-10T23:11:27.259Z",
       "changedAt": "2026-12-07T03:19:49.471Z",
       "edition": null,
       "fingerprint": "bc6978034cf5a3e20dd2d1a4ef343ffce9c8cb528236f32a7bf494eac45a5fdd",
