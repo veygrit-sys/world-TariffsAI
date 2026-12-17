@@ -2,8 +2,8 @@
   "version": 1,
   "countries": {
     "JP": {
-      "attemptedAt": "2026-12-16T21:15:31.726Z",
-      "observedAt": "2026-12-16T21:15:31.726Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T00:27:58.299Z",
       "edition": "2026-12-03",
       "fingerprint": "f5446a6dda0cf5816ab00c934ab758c8a7d9c56b4a68bd78f25d4ec0067c2d08",
@@ -498,8 +498,8 @@
       "result": "unchanged"
     },
     "CN": {
-      "attemptedAt": "2026-12-16T21:15:31.726Z",
-      "observedAt": "2026-12-16T21:15:31.726Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T00:27:58.299Z",
       "edition": "2026",
       "fingerprint": "1614b752d9870db4dd574e06a08ddb1a44dcfdff591b07595a7b868445057eb7",
@@ -539,8 +539,8 @@
       "result": "unchanged"
     },
     "US": {
-      "attemptedAt": "2026-12-16T21:15:31.726Z",
-      "observedAt": "2026-12-16T21:15:31.726Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-08T11:02:14.841Z",
       "edition": "2026-revision-24",
       "fingerprint": "6d8a97258a5620563d3cc323952a1a7ea96487a8a10299263e4d1730b7587406",
@@ -560,8 +560,8 @@
       "result": "unchanged"
     },
     "BH": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T00:59:36.498Z",
       "edition": null,
       "fingerprint": "9184d96157782e68e18cefd433f5bfeecdd6be6a51d20051872932d3cb9a6b09",
@@ -602,8 +602,8 @@
       "result": "changed"
     },
     "GU": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T00:53:38.266Z",
       "edition": null,
       "fingerprint": "239a9bea37309ff0673d3877955ebf2d793a4cd904c0f40a19da64ca84d612f9",
@@ -618,8 +618,8 @@
       "result": "unchanged"
     },
     "LK": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T00:53:38.266Z",
       "edition": null,
       "fingerprint": "0ed546ef56869790132d8b1f70204ae2553f319ee74bfd34d0c10717ce4a5403",
@@ -665,8 +665,8 @@
       "result": "unchanged"
     },
     "SG": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T00:53:38.266Z",
       "edition": null,
       "fingerprint": "2bd3ee46ac5b6b440ea8ccd1e79d45344dfb46b722a228eb5ea6f449a00303b5",
@@ -758,8 +758,8 @@
       ]
     },
     "AE": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "9184d96157782e68e18cefd433f5bfeecdd6be6a51d20051872932d3cb9a6b09",
@@ -828,8 +828,8 @@
       "result": "unchanged"
     },
     "AL": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "76646785c3b2a3956e1592a859d49f331154c7d5e5ea50d0fcfd5851f8031c87",
@@ -1932,8 +1932,8 @@
       ]
     },
     "BD": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "4612f7f55db16e433798d3fba5a4ab28ec59fd4440070d3882adbb38237cb13d",
@@ -2538,8 +2538,8 @@
       "result": "unchanged"
     },
     "BL": {
-      "attemptedAt": "2026-12-13T04:43:20.621Z",
-      "observedAt": "2026-12-13T04:43:20.621Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "066c66e9e902ee77184f779b82a1f9c555437b8293ab70da4d2c14f0fb4078a9",
@@ -2554,8 +2554,8 @@
       "result": "unchanged"
     },
     "BM": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "9d338bd3e094284d1aa4743b39a0b625445e2dc5033680d1169c59e7d270791b",
@@ -2612,8 +2612,8 @@
       "result": "unchanged"
     },
     "BR": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "6f1519e88099e1c7eb1a9f4e8216539234e06e7ae5b60b8b4da3b11149c05bf0",
@@ -2670,8 +2670,8 @@
       "result": "unchanged"
     },
     "BV": {
-      "attemptedAt": "2026-12-13T04:43:20.621Z",
-      "observedAt": "2026-12-13T04:43:20.621Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "69345a98715f1b066f778ab5ba86577222cbf0278cde624830467dd75665dee8",
@@ -2686,8 +2686,8 @@
       "result": "unchanged"
     },
     "BW": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "1e0caf3fafe50ab6faaf0178aafd7c6fdf87fe6e2f416b158d13612606409efb",
@@ -3742,8 +3742,8 @@
       ]
     },
     "CC": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "fa823b0cef39f81b649b198744d16886d27955811d68ab53d14f7c5e7a7eaae2",
@@ -3800,16 +3800,16 @@
       "result": "baseline"
     },
     "CH": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
-      "changedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
+      "changedAt": "2026-12-17T06:11:20.537Z",
       "edition": null,
-      "fingerprint": "6ddbc5b5f855c2306996c9e8a62a449920e3addd69ef30e683a9d68e37f6307f",
+      "fingerprint": "174feb7b63a554cbd4009525cdb5a2d21449245c10bb3ecf1629a1e99609f719",
       "documents": [
         {
           "kind": "base_schedule",
           "url": "https://www.edec.douane.swiss/data/edecTariffMasterData_1_0.zip",
-          "sha256": "33d919b2fb2fee2dbba4c9f5abd00a0588fe054e548c18c9cb0ce29f850a6bf4"
+          "sha256": "1a0eb57e09e9ac54b832e3d2ad57c365bda8b629da7d508a01b3e00046362184"
         }
       ],
       "failures": [],
@@ -3879,8 +3879,8 @@
       ]
     },
     "CM": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-16T08:43:19.090Z",
       "edition": null,
       "fingerprint": "6d71c7a7809573e2eaf4a40ef179409be0cb2475aeeebd85feb4e836bb22fa7f",
@@ -3897,7 +3897,7 @@
         }
       ],
       "failures": [],
-      "result": "baseline"
+      "result": "unchanged"
     },
     "CO": {
       "attemptedAt": "2026-12-15T14:12:42.885Z",
@@ -3933,7 +3933,7 @@
     },
     "CV": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
       "observedAt": "2026-12-09T11:43:49.951Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
@@ -3985,11 +3985,11 @@
       "result": "unchanged"
     },
     "CZ": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
-      "changedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
+      "changedAt": "2026-12-17T06:11:20.537Z",
       "edition": null,
-      "fingerprint": "5aaed484a6ff1c045d68cf75213fc08145ed9d34f72f0e688c03d245795a21c7",
+      "fingerprint": "cae23de13464035d8dbff55f3891fb15befd5bf388acf2b061e570cc71d39380",
       "documents": [
         {
           "kind": "base_schedule",
@@ -3999,12 +3999,12 @@
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/customs/common-customs-tariff-cct/tariff-classification-goods/combined-nomenclature_en",
-          "sha256": "e7d579051d834cc212a054ac0889e416555f9d72af3db84b0386c43b77d485ae"
+          "sha256": "7d5b876f697b9a6df80d66e2e30df6ba51721bcc0a24b8a5736a7f4c95846a1e"
         },
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/news/commission-publishes-2027-version-combined-nomenclature-2026-10-30_en",
-          "sha256": "bb373292d433f61269859776b19831793a90c2bf585cfbaf6592abedc078eeee"
+          "sha256": "a8a06a2e109d7782eaf405c0f742f9d43af3f537112705a1d1789f31fee5b4b8"
         }
       ],
       "failures": [],
@@ -4085,7 +4085,7 @@
     },
     "DM": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -4143,11 +4143,11 @@
       "result": "unchanged"
     },
     "EE": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
-      "changedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
+      "changedAt": "2026-12-17T06:11:20.537Z",
       "edition": null,
-      "fingerprint": "5aaed484a6ff1c045d68cf75213fc08145ed9d34f72f0e688c03d245795a21c7",
+      "fingerprint": "cae23de13464035d8dbff55f3891fb15befd5bf388acf2b061e570cc71d39380",
       "documents": [
         {
           "kind": "base_schedule",
@@ -4157,12 +4157,12 @@
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/customs/common-customs-tariff-cct/tariff-classification-goods/combined-nomenclature_en",
-          "sha256": "e7d579051d834cc212a054ac0889e416555f9d72af3db84b0386c43b77d485ae"
+          "sha256": "7d5b876f697b9a6df80d66e2e30df6ba51721bcc0a24b8a5736a7f4c95846a1e"
         },
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/news/commission-publishes-2027-version-combined-nomenclature-2026-10-30_en",
-          "sha256": "bb373292d433f61269859776b19831793a90c2bf585cfbaf6592abedc078eeee"
+          "sha256": "a8a06a2e109d7782eaf405c0f742f9d43af3f537112705a1d1789f31fee5b4b8"
         }
       ],
       "failures": [],
@@ -4201,11 +4201,11 @@
       "result": "unchanged"
     },
     "ES": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
-      "changedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
+      "changedAt": "2026-12-17T06:11:20.537Z",
       "edition": null,
-      "fingerprint": "5aaed484a6ff1c045d68cf75213fc08145ed9d34f72f0e688c03d245795a21c7",
+      "fingerprint": "cae23de13464035d8dbff55f3891fb15befd5bf388acf2b061e570cc71d39380",
       "documents": [
         {
           "kind": "base_schedule",
@@ -4215,12 +4215,12 @@
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/customs/common-customs-tariff-cct/tariff-classification-goods/combined-nomenclature_en",
-          "sha256": "e7d579051d834cc212a054ac0889e416555f9d72af3db84b0386c43b77d485ae"
+          "sha256": "7d5b876f697b9a6df80d66e2e30df6ba51721bcc0a24b8a5736a7f4c95846a1e"
         },
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/news/commission-publishes-2027-version-combined-nomenclature-2026-10-30_en",
-          "sha256": "bb373292d433f61269859776b19831793a90c2bf585cfbaf6592abedc078eeee"
+          "sha256": "a8a06a2e109d7782eaf405c0f742f9d43af3f537112705a1d1789f31fee5b4b8"
         }
       ],
       "failures": [],
@@ -4269,8 +4269,8 @@
       "result": "unchanged"
     },
     "FK": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "55cb3992b7ae368948a234c9900792ca1f4347368da38d0e3f651fa0bfc8f085",
@@ -4332,8 +4332,8 @@
       "result": "changed"
     },
     "GA": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-16T08:43:19.090Z",
       "edition": null,
       "fingerprint": "6d71c7a7809573e2eaf4a40ef179409be0cb2475aeeebd85feb4e836bb22fa7f",
@@ -4350,7 +4350,7 @@
         }
       ],
       "failures": [],
-      "result": "baseline"
+      "result": "unchanged"
     },
     "GB": {
       "attemptedAt": "2026-12-15T14:12:42.885Z",
@@ -4460,8 +4460,8 @@
       "result": "unchanged"
     },
     "GQ": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-16T08:43:19.090Z",
       "edition": null,
       "fingerprint": "6d71c7a7809573e2eaf4a40ef179409be0cb2475aeeebd85feb4e836bb22fa7f",
@@ -4478,7 +4478,7 @@
         }
       ],
       "failures": [],
-      "result": "baseline"
+      "result": "unchanged"
     },
     "GR": {
       "attemptedAt": "2026-12-15T14:12:42.885Z",
@@ -4618,8 +4618,8 @@
       "result": "unchanged"
     },
     "HM": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "737423c73ab79674d7c7e914ba945ea7fde1a14d7e726b9eeee37bf8d5b030cf",
@@ -4697,11 +4697,11 @@
       "result": "unchanged"
     },
     "HU": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
-      "changedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
+      "changedAt": "2026-12-17T06:11:20.537Z",
       "edition": null,
-      "fingerprint": "5aaed484a6ff1c045d68cf75213fc08145ed9d34f72f0e688c03d245795a21c7",
+      "fingerprint": "cae23de13464035d8dbff55f3891fb15befd5bf388acf2b061e570cc71d39380",
       "documents": [
         {
           "kind": "base_schedule",
@@ -4711,12 +4711,12 @@
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/customs/common-customs-tariff-cct/tariff-classification-goods/combined-nomenclature_en",
-          "sha256": "e7d579051d834cc212a054ac0889e416555f9d72af3db84b0386c43b77d485ae"
+          "sha256": "7d5b876f697b9a6df80d66e2e30df6ba51721bcc0a24b8a5736a7f4c95846a1e"
         },
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/news/commission-publishes-2027-version-combined-nomenclature-2026-10-30_en",
-          "sha256": "bb373292d433f61269859776b19831793a90c2bf585cfbaf6592abedc078eeee"
+          "sha256": "a8a06a2e109d7782eaf405c0f742f9d43af3f537112705a1d1789f31fee5b4b8"
         }
       ],
       "failures": [],
@@ -4832,8 +4832,8 @@
       "result": "unchanged"
     },
     "IR": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "0c08c3de46713840ac31a2baa82f07e41cf5f27e829d489602e46f469e51561d",
@@ -4891,7 +4891,7 @@
     },
     "JM": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -5493,8 +5493,8 @@
       ]
     },
     "KR": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "1951ba1ba083a8bf65d2ef09990be4998761d735942cfdc8017947ca21b19342",
@@ -6148,11 +6148,11 @@
       "result": "changed"
     },
     "LU": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
-      "changedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
+      "changedAt": "2026-12-17T06:11:20.537Z",
       "edition": null,
-      "fingerprint": "5aaed484a6ff1c045d68cf75213fc08145ed9d34f72f0e688c03d245795a21c7",
+      "fingerprint": "cae23de13464035d8dbff55f3891fb15befd5bf388acf2b061e570cc71d39380",
       "documents": [
         {
           "kind": "base_schedule",
@@ -6162,12 +6162,12 @@
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/customs/common-customs-tariff-cct/tariff-classification-goods/combined-nomenclature_en",
-          "sha256": "e7d579051d834cc212a054ac0889e416555f9d72af3db84b0386c43b77d485ae"
+          "sha256": "7d5b876f697b9a6df80d66e2e30df6ba51721bcc0a24b8a5736a7f4c95846a1e"
         },
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/news/commission-publishes-2027-version-combined-nomenclature-2026-10-30_en",
-          "sha256": "bb373292d433f61269859776b19831793a90c2bf585cfbaf6592abedc078eeee"
+          "sha256": "a8a06a2e109d7782eaf405c0f742f9d43af3f537112705a1d1789f31fee5b4b8"
         }
       ],
       "failures": [],
@@ -6216,7 +6216,8 @@
       "result": "unchanged"
     },
     "MG": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
+      "result": "incomplete",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
       "observedAt": "2026-12-16T08:43:19.090Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
@@ -6228,8 +6229,12 @@
           "sha256": "9f26e514d5bbbb69e3c45082b49694bb39378c983a975568a46490c02b326e5f"
         }
       ],
-      "failures": [],
-      "result": "unchanged"
+      "failures": [
+        {
+          "url": "https://www.douanes.gov.mg/srcs/uploads/2026/07/TARIF-DES-DOUANES-2026-MAJ-LFR.pdf",
+          "reason": "SOURCE_TRANSPORT_FAILED"
+        }
+      ]
     },
     "MH": {
       "attemptedAt": "2026-12-15T14:12:42.885Z",
@@ -6285,8 +6290,8 @@
       "result": "unchanged"
     },
     "MM": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "2d804ab9e033bfb3c910b8cf0777e0082c5804933971bc7f35f80e65b88b9e3a",
@@ -6428,8 +6433,8 @@
       "result": "changed"
     },
     "MU": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T03:17:11.556Z",
       "edition": null,
       "fingerprint": "d11b6853f591050660265b0d630f34e90924aaded81f86ac6e89a618767cf5bd",
@@ -6502,11 +6507,11 @@
       "result": "unchanged"
     },
     "MY": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
-      "changedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
+      "changedAt": "2026-12-17T06:11:20.537Z",
       "edition": null,
-      "fingerprint": "723ab6e282e79645fd9171fb2a6ec6d69137cf311536a13bbc85855c1c748d38",
+      "fingerprint": "810df6ea32d1496abf93bc28dd61ab8441129d8d0faff13d370cc982d4c6e0e2",
       "documents": [
         {
           "kind": "base_schedule",
@@ -6516,7 +6521,7 @@
         {
           "kind": "customs_guidance",
           "url": "https://www.trade.gov/country-commercial-guides/malaysia-import-requirements-and-documentation",
-          "sha256": "f1591e78ea11a294cdedccfee3ad04f2baa90440a09fec806ea3084777335c39"
+          "sha256": "677d8f27009e10a490f7f767000e91799e2335736bddcf792a29b912abff0849"
         }
       ],
       "failures": [],
@@ -6582,7 +6587,7 @@
     },
     "NE": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -6635,11 +6640,11 @@
       "result": "unchanged"
     },
     "NL": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
-      "changedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
+      "changedAt": "2026-12-17T06:11:20.537Z",
       "edition": null,
-      "fingerprint": "5aaed484a6ff1c045d68cf75213fc08145ed9d34f72f0e688c03d245795a21c7",
+      "fingerprint": "cae23de13464035d8dbff55f3891fb15befd5bf388acf2b061e570cc71d39380",
       "documents": [
         {
           "kind": "base_schedule",
@@ -6649,12 +6654,12 @@
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/customs/common-customs-tariff-cct/tariff-classification-goods/combined-nomenclature_en",
-          "sha256": "e7d579051d834cc212a054ac0889e416555f9d72af3db84b0386c43b77d485ae"
+          "sha256": "7d5b876f697b9a6df80d66e2e30df6ba51721bcc0a24b8a5736a7f4c95846a1e"
         },
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/news/commission-publishes-2027-version-combined-nomenclature-2026-10-30_en",
-          "sha256": "bb373292d433f61269859776b19831793a90c2bf585cfbaf6592abedc078eeee"
+          "sha256": "a8a06a2e109d7782eaf405c0f742f9d43af3f537112705a1d1789f31fee5b4b8"
         }
       ],
       "failures": [],
@@ -6714,7 +6719,8 @@
       "result": "unchanged"
     },
     "NU": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
+      "result": "incomplete",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
       "observedAt": "2026-12-16T08:43:19.090Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
@@ -6731,8 +6737,19 @@
           "sha256": "699957633bb88a865291504e86615d75cf52c35c29bb19bfef7e720ce6f89456"
         }
       ],
-      "failures": [],
-      "result": "unchanged"
+      "partialDocuments": [
+        {
+          "kind": "policy_attachment",
+          "url": "https://www.mfat.govt.nz/assets/Trade-agreements/PACER-Plus/PACER-Plus-schedule-of-commitments-on-tariffs-for-Niue-HS2012.pdf",
+          "sha256": "699957633bb88a865291504e86615d75cf52c35c29bb19bfef7e720ce6f89456"
+        }
+      ],
+      "failures": [
+        {
+          "url": "https://www.gov.nu/media/pages/gazette/6495ffa8bc-1779240085/niue-government-gazette-volume-3-part-1-jan_june_2025.pdf",
+          "reason": "SOURCE_HTTP_403"
+        }
+      ]
     },
     "NZ": {
       "attemptedAt": "2026-12-15T14:12:42.885Z",
@@ -6772,8 +6789,8 @@
       "result": "unchanged"
     },
     "PE": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "b6f9d89a4704652a9494a731570e411fdc44b021b048b609686d519a0280feb8",
@@ -6846,8 +6863,8 @@
       "result": "unchanged"
     },
     "PK": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "a154125261932c5ea1a0c41d253dee04a91894ac9860bd68591900951c02359d",
@@ -6946,8 +6963,8 @@
       "result": "unchanged"
     },
     "PY": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T03:35:03.360Z",
       "edition": null,
       "fingerprint": "67e350cf505db4874f507cceb201a5de2dc8d4fa640ac6b5cb0a5564c53db402",
@@ -7009,11 +7026,11 @@
       "result": "changed"
     },
     "RS": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
-      "changedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
+      "changedAt": "2026-12-17T06:11:20.537Z",
       "edition": null,
-      "fingerprint": "865c45c440a63b8aeb38dd0423146b542a4a9d8bfb34be9d4fb0886939f66821",
+      "fingerprint": "4b632bd4ce46254dea6172ff5120c9c5ddc9dafae1acf7792c6fd7a90206091b",
       "documents": [
         {
           "kind": "base_schedule",
@@ -7023,7 +7040,7 @@
         {
           "kind": "customs_guidance",
           "url": "https://www.trade.gov/country-commercial-guides/serbia-import-requirements-and-documentation",
-          "sha256": "4d54267eae31b44a615134ca2c1147e769b9da1d120f15dc1b01be1cdafe69c8"
+          "sha256": "b4dd0bf3482039e2a4b2cc6b69d7401ce392bad0605e17cb611e3f8f241d048c"
         }
       ],
       "failures": [],
@@ -7580,8 +7597,8 @@
       ]
     },
     "SB": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "f7e7e31a024530a068f2a9a0d21dd7e3042e364f29defaf35949b63ce0fb0e3a",
@@ -7696,11 +7713,11 @@
       "result": "changed"
     },
     "SK": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
-      "changedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
+      "changedAt": "2026-12-17T06:11:20.537Z",
       "edition": null,
-      "fingerprint": "5aaed484a6ff1c045d68cf75213fc08145ed9d34f72f0e688c03d245795a21c7",
+      "fingerprint": "cae23de13464035d8dbff55f3891fb15befd5bf388acf2b061e570cc71d39380",
       "documents": [
         {
           "kind": "base_schedule",
@@ -7710,12 +7727,12 @@
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/customs/common-customs-tariff-cct/tariff-classification-goods/combined-nomenclature_en",
-          "sha256": "e7d579051d834cc212a054ac0889e416555f9d72af3db84b0386c43b77d485ae"
+          "sha256": "7d5b876f697b9a6df80d66e2e30df6ba51721bcc0a24b8a5736a7f4c95846a1e"
         },
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/news/commission-publishes-2027-version-combined-nomenclature-2026-10-30_en",
-          "sha256": "bb373292d433f61269859776b19831793a90c2bf585cfbaf6592abedc078eeee"
+          "sha256": "a8a06a2e109d7782eaf405c0f742f9d43af3f537112705a1d1789f31fee5b4b8"
         }
       ],
       "failures": [],
@@ -7759,8 +7776,8 @@
       "result": "unchanged"
     },
     "SO": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "36333a48980d09d57ff512122cb4af3bc32fb50fe077b973284512b6463e051f",
@@ -8293,8 +8310,8 @@
       "result": "unchanged"
     },
     "SV": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "b521e86f43554063d2eae368c6d9680201c9b8ec736bb4e6ca18063d39ab38c5",
@@ -8557,7 +8574,7 @@
     },
     "TT": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
       "observedAt": null,
       "changedAt": null,
       "edition": null,
@@ -8711,8 +8728,8 @@
       "result": "unchanged"
     },
     "VG": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T02:56:27.389Z",
       "edition": null,
       "fingerprint": "8ea0e68355f24b5b9c3d8bc99f0335ad1fe2c6aea822fa5cceeab94c7a79827a",
@@ -8977,8 +8994,8 @@
       "result": "changed"
     },
     "AS": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T03:12:09.893Z",
       "edition": null,
       "fingerprint": "5c1891d44708188cda1208987dd0833b876213c625f988379d2c6c9ec3964c17",
@@ -8993,11 +9010,11 @@
       "result": "unchanged"
     },
     "AX": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
-      "changedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
+      "changedAt": "2026-12-17T06:11:20.537Z",
       "edition": null,
-      "fingerprint": "5aaed484a6ff1c045d68cf75213fc08145ed9d34f72f0e688c03d245795a21c7",
+      "fingerprint": "cae23de13464035d8dbff55f3891fb15befd5bf388acf2b061e570cc71d39380",
       "documents": [
         {
           "kind": "base_schedule",
@@ -9007,12 +9024,12 @@
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/customs/common-customs-tariff-cct/tariff-classification-goods/combined-nomenclature_en",
-          "sha256": "e7d579051d834cc212a054ac0889e416555f9d72af3db84b0386c43b77d485ae"
+          "sha256": "7d5b876f697b9a6df80d66e2e30df6ba51721bcc0a24b8a5736a7f4c95846a1e"
         },
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/news/commission-publishes-2027-version-combined-nomenclature-2026-10-30_en",
-          "sha256": "bb373292d433f61269859776b19831793a90c2bf585cfbaf6592abedc078eeee"
+          "sha256": "a8a06a2e109d7782eaf405c0f742f9d43af3f537112705a1d1789f31fee5b4b8"
         }
       ],
       "failures": [],
@@ -9051,16 +9068,16 @@
       "result": "changed"
     },
     "BQ": {
-      "attemptedAt": "2026-12-13T04:43:20.621Z",
-      "observedAt": "2026-12-13T04:43:20.621Z",
-      "changedAt": "2026-12-13T04:43:20.621Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
+      "changedAt": "2026-12-17T06:11:20.537Z",
       "edition": null,
-      "fingerprint": "9a484dfa4d7ea23a2a35cb839f1508c95a8939d4050fcde1798ece62733b679e",
+      "fingerprint": "5b50cace0ad390ec4b66c0726e19ca10bbfb671fd365dade705fa548b423718b",
       "documents": [
         {
           "kind": "policy_notice",
           "url": "https://www.belastingdienst-cn.nl/onderwerpen/douanezaken-bedrijven/invoerbelastingen-bedrijven",
-          "sha256": "f03177ccfeb3f8260a096a3e3585197f524b4e86721d84879ee294690aec7ca7"
+          "sha256": "38660268cdbf1cbe37b2d79900ed0f54546c9e7636fb3e049a31b4b39ba0b152"
         }
       ],
       "failures": [],
@@ -9157,11 +9174,11 @@
       "result": "unchanged"
     },
     "GF": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
-      "changedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
+      "changedAt": "2026-12-17T06:11:20.537Z",
       "edition": null,
-      "fingerprint": "5aaed484a6ff1c045d68cf75213fc08145ed9d34f72f0e688c03d245795a21c7",
+      "fingerprint": "cae23de13464035d8dbff55f3891fb15befd5bf388acf2b061e570cc71d39380",
       "documents": [
         {
           "kind": "base_schedule",
@@ -9171,12 +9188,12 @@
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/customs/common-customs-tariff-cct/tariff-classification-goods/combined-nomenclature_en",
-          "sha256": "e7d579051d834cc212a054ac0889e416555f9d72af3db84b0386c43b77d485ae"
+          "sha256": "7d5b876f697b9a6df80d66e2e30df6ba51721bcc0a24b8a5736a7f4c95846a1e"
         },
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/news/commission-publishes-2027-version-combined-nomenclature-2026-10-30_en",
-          "sha256": "bb373292d433f61269859776b19831793a90c2bf585cfbaf6592abedc078eeee"
+          "sha256": "a8a06a2e109d7782eaf405c0f742f9d43af3f537112705a1d1789f31fee5b4b8"
         }
       ],
       "failures": [],
@@ -9220,8 +9237,8 @@
       "result": "changed"
     },
     "GL": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T03:12:09.893Z",
       "edition": null,
       "fingerprint": "0a170525f4d6196d46e2c75a5559f520dd898934388c4f98de193d99efc9bb6d",
@@ -9262,8 +9279,8 @@
       "result": "changed"
     },
     "IM": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-16T08:43:19.090Z",
       "edition": null,
       "fingerprint": "0e588ad20a261001e452e44b134fab3a506e7f944802c8889fb87e6df9f54426",
@@ -9280,7 +9297,7 @@
         }
       ],
       "failures": [],
-      "result": "changed"
+      "result": "unchanged"
     },
     "IN": {
       "attemptedAt": "2026-12-15T14:12:42.885Z",
@@ -9352,8 +9369,8 @@
       "result": "changed"
     },
     "KH": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T03:12:09.893Z",
       "edition": null,
       "fingerprint": "4387c579afb697f50ae9d575bbbfc534ee71a25e0e79cbdd3c795930813d2bb3",
@@ -9369,7 +9386,7 @@
     },
     "LA": {
       "result": "incomplete",
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
       "observedAt": "2026-12-07T03:41:30.038Z",
       "changedAt": "2026-12-07T03:17:11.556Z",
       "edition": null,
@@ -9421,11 +9438,11 @@
       "result": "changed"
     },
     "MC": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
-      "changedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
+      "changedAt": "2026-12-17T06:11:20.537Z",
       "edition": null,
-      "fingerprint": "5aaed484a6ff1c045d68cf75213fc08145ed9d34f72f0e688c03d245795a21c7",
+      "fingerprint": "cae23de13464035d8dbff55f3891fb15befd5bf388acf2b061e570cc71d39380",
       "documents": [
         {
           "kind": "base_schedule",
@@ -9435,12 +9452,12 @@
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/customs/common-customs-tariff-cct/tariff-classification-goods/combined-nomenclature_en",
-          "sha256": "e7d579051d834cc212a054ac0889e416555f9d72af3db84b0386c43b77d485ae"
+          "sha256": "7d5b876f697b9a6df80d66e2e30df6ba51721bcc0a24b8a5736a7f4c95846a1e"
         },
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/news/commission-publishes-2027-version-combined-nomenclature-2026-10-30_en",
-          "sha256": "bb373292d433f61269859776b19831793a90c2bf585cfbaf6592abedc078eeee"
+          "sha256": "a8a06a2e109d7782eaf405c0f742f9d43af3f537112705a1d1789f31fee5b4b8"
         }
       ],
       "failures": [],
@@ -9510,11 +9527,11 @@
       "result": "changed"
     },
     "MQ": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
-      "changedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
+      "changedAt": "2026-12-17T06:11:20.537Z",
       "edition": null,
-      "fingerprint": "5aaed484a6ff1c045d68cf75213fc08145ed9d34f72f0e688c03d245795a21c7",
+      "fingerprint": "cae23de13464035d8dbff55f3891fb15befd5bf388acf2b061e570cc71d39380",
       "documents": [
         {
           "kind": "base_schedule",
@@ -9524,12 +9541,12 @@
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/customs/common-customs-tariff-cct/tariff-classification-goods/combined-nomenclature_en",
-          "sha256": "e7d579051d834cc212a054ac0889e416555f9d72af3db84b0386c43b77d485ae"
+          "sha256": "7d5b876f697b9a6df80d66e2e30df6ba51721bcc0a24b8a5736a7f4c95846a1e"
         },
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/news/commission-publishes-2027-version-combined-nomenclature-2026-10-30_en",
-          "sha256": "bb373292d433f61269859776b19831793a90c2bf585cfbaf6592abedc078eeee"
+          "sha256": "a8a06a2e109d7782eaf405c0f742f9d43af3f537112705a1d1789f31fee5b4b8"
         }
       ],
       "failures": [],
@@ -9568,8 +9585,8 @@
       "result": "unchanged"
     },
     "PR": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T03:12:09.893Z",
       "edition": null,
       "fingerprint": "5c1891d44708188cda1208987dd0833b876213c625f988379d2c6c9ec3964c17",
@@ -9705,7 +9722,8 @@
       ]
     },
     "TC": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
+      "result": "incomplete",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
       "observedAt": "2026-12-16T08:43:19.090Z",
       "changedAt": "2026-12-07T03:12:09.893Z",
       "edition": null,
@@ -9717,20 +9735,24 @@
           "sha256": "2a8eeaabffa3adf404e0476f0723baee6d93c1961905b4cc30a71d58ae645e69"
         }
       ],
-      "failures": [],
-      "result": "unchanged"
+      "failures": [
+        {
+          "url": "https://customs.gov.tc/webuploads/currdoc/CustomTariffs%20%282010%29.pdf",
+          "reason": "SOURCE_HTTP_404"
+        }
+      ]
     },
     "TH": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
-      "changedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
+      "changedAt": "2026-12-17T06:11:20.537Z",
       "edition": null,
-      "fingerprint": "2e723857fb81bd7ffb8295967df728444dcb35412330b6e8869ceacd52d44603",
+      "fingerprint": "e26c0a3227d8a2e80b156ddc778036ad4a83d0a1d6d0d9d93892052b8b32185e",
       "documents": [
         {
           "kind": "customs_guidance",
           "url": "https://www.trade.gov/country-commercial-guides/thailand-import-tariffs",
-          "sha256": "66314a8b43cda7d770dff378230f5c6cb7bf9719d3f4329cfcdae8e7a9ac6aa8"
+          "sha256": "bb2eb7f8b12459c82e3fde9f5db952e0b402419524ef05600696fd19ac662814"
         }
       ],
       "failures": [],
@@ -9753,8 +9775,8 @@
       "result": "unchanged"
     },
     "TM": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T03:12:09.893Z",
       "edition": null,
       "fingerprint": "f5b360ce75803feddbd4cb9e4b30d0d490410e6c9f5e36213c6b7983e4513e73",
@@ -9785,8 +9807,8 @@
       "result": "unchanged"
     },
     "UA": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T03:12:09.893Z",
       "edition": null,
       "fingerprint": "f0e95e7c81deda3763373562f75a6ca52187a4e90e87f36391f1773b795b789d",
@@ -9801,24 +9823,24 @@
       "result": "unchanged"
     },
     "UZ": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
-      "changedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
+      "changedAt": "2026-12-17T06:11:20.537Z",
       "edition": null,
-      "fingerprint": "cbd6da56305ee75dfc80e133777f42f00fd9245d71a96c36dadcbbaf2788e614",
+      "fingerprint": "495db01144f473b8cf45b5d43ae0a48de6a493ceec773d53761480981d28e1d4",
       "documents": [
         {
           "kind": "partial_schedule",
           "url": "https://lex.uz/docs/3802363",
-          "sha256": "63bd1328bd5eb9707376f077dd68bb191303d0e7cf37c43a0c151f4e27fb2dd5"
+          "sha256": "9b54ff9881f8914ac6e080571083449191fa0f3cb86b11c575caa03f9c5b2176"
         }
       ],
       "failures": [],
       "result": "changed"
     },
     "WF": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
       "changedAt": "2026-12-07T03:12:09.893Z",
       "edition": null,
       "fingerprint": "eb10039e44388011e0d84e103faa7fd44ea0254646f5b253898058ebe9b76e65",
@@ -9849,11 +9871,11 @@
       "result": "unchanged"
     },
     "YT": {
-      "attemptedAt": "2026-12-16T08:43:19.090Z",
-      "observedAt": "2026-12-16T08:43:19.090Z",
-      "changedAt": "2026-12-16T08:43:19.090Z",
+      "attemptedAt": "2026-12-17T06:11:20.537Z",
+      "observedAt": "2026-12-17T06:11:20.537Z",
+      "changedAt": "2026-12-17T06:11:20.537Z",
       "edition": null,
-      "fingerprint": "5aaed484a6ff1c045d68cf75213fc08145ed9d34f72f0e688c03d245795a21c7",
+      "fingerprint": "cae23de13464035d8dbff55f3891fb15befd5bf388acf2b061e570cc71d39380",
       "documents": [
         {
           "kind": "base_schedule",
@@ -9863,12 +9885,12 @@
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/customs/common-customs-tariff-cct/tariff-classification-goods/combined-nomenclature_en",
-          "sha256": "e7d579051d834cc212a054ac0889e416555f9d72af3db84b0386c43b77d485ae"
+          "sha256": "7d5b876f697b9a6df80d66e2e30df6ba51721bcc0a24b8a5736a7f4c95846a1e"
         },
         {
           "kind": "publication_index",
           "url": "https://taxation-customs.ec.europa.eu/news/commission-publishes-2027-version-combined-nomenclature-2026-10-30_en",
-          "sha256": "bb373292d433f61269859776b19831793a90c2bf585cfbaf6592abedc078eeee"
+          "sha256": "a8a06a2e109d7782eaf405c0f742f9d43af3f537112705a1d1789f31fee5b4b8"
         }
       ],
       "failures": [],
