@@ -1,0 +1,39 @@
+name: Research formal verification
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Lean smoke check
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
+          sh /tmp/elan-init.sh -y --default-toolchain none
+          "$HOME/.elan/bin/elan" toolchain install leanprover/lean4:v4.30.0
+          printf 'theorem smoke (a b : Nat) (h : a = b) : b = a := h.symm\n' > /tmp/ResearchSmoke.lean
+          "$HOME/.elan/bin/lean" +leanprover/lean4:v4.30.0 /tmp/ResearchSmoke.lean
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: SAT and SMT smoke check
+        run: |
+          python -m pip install z3-solver==4.13.3.0
+          python - <<'PY'
+          from z3 import Bool, Int, Solver, Not, sat, unsat
+          x = Bool("x")
+          s = Solver()
+          s.add(x)
+          assert s.check() == sat
+          s.add(Not(x))
+          assert s.check() == unsat
+          t = Int("t")
+          s = Solver()
+          s.add(t >= 5, t < 5)
+          assert s.check() == unsat
+          PY
