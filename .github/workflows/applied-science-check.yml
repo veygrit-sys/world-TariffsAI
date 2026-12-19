@@ -1,0 +1,20 @@
+name: Applied science dependency check
+# Scope: PubChem, GHS, UN dangerous goods transport recommendations, ECHA: regulatory reference candidates only
+# Review licenses and pin resolved versions before production or reproducible experiments.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  dependencies:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install scoped packages
+        run: |
+          python -m pip install --retries 2 --timeout 30 pint
+          python -m pip check
+          python -m pip freeze
