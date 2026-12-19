@@ -1,0 +1,46 @@
+name: Research numerical and independent verification
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install research libraries
+        run: python -m pip install --retries 2 --timeout 30 hypothesis sympy ortools cvc5 numpy scipy networkx
+      - name: Independent smoke tests
+        run: |
+          python - <<'PY'
+          from hypothesis import given, strategies as st
+          import sympy as s
+          import numpy as np
+          from scipy.linalg import norm
+          import networkx as nx
+          import cvc5
+          from ortools.sat.python import cp_model
+          @given(st.integers(), st.integers())
+          def test(a,b):
+              assert a+b == b+a
+          test()
+          x=s.Symbol("x")
+          assert s.expand((x+1)**2)==x*x+2*x+1
+          assert norm(np.array([3.,4.]))==5
+          assert nx.shortest_path_length(nx.path_graph(4),0,3)==3
+          solver=cvc5.Solver()
+          solver.assertFormula(solver.mkBoolean(False))
+          assert solver.checkSat().isUnsat()
+          m=cp_model.CpModel()
+          v=m.NewBoolVar("v")
+          m.Add(v==1)
+          assert cp_model.CpSolver().Solve(m) in (cp_model.OPTIMAL,cp_model.FEASIBLE)
+          PY
+      - name: Record installed versions
+        run: python -m pip freeze
