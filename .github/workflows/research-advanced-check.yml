@@ -1,0 +1,64 @@
+name: Advanced research tools
+on:
+  workflow_dispatch:
+    inputs:
+      profile:
+        description: Tool group to install and smoke-test
+        type: choice
+        options:
+          - data
+          - tensor
+          - optimization
+          - formal
+          - algebra
+        default: data
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install and test selected profile
+        env:
+          PROFILE: ${{ inputs.profile }}
+        run: |
+          set -eu
+          case "$PROFILE" in
+            data)
+              python -m pip install polars duckdb shapely geopandas
+              python -c 'import polars,duckdb,shapely,geopandas; assert duckdb.sql("select 1").fetchone()==(1,)'
+              ;;
+            tensor)
+              python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+              python -m pip install jax tensorly
+              python -c 'import torch,jax.numpy as j,tensorly; assert torch.ones(2).sum().item()==2 and float(j.ones(2).sum())==2'
+              ;;
+            optimization)
+              python -m pip install cvxpy python-sat pysmt z3-solver
+              python -c 'import cvxpy,pysmt,z3; from pysat.solvers import Solver; s=Solver(bootstrap_with=[[1],[-1]]); assert not s.solve(); s.delete()'
+              ;;
+            formal)
+              curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan.sh
+              sh /tmp/elan.sh -y --default-toolchain none
+              export PATH="$HOME/.elan/bin:$PATH"
+              cd /tmp
+              elan toolchain install leanprover/lean4:v4.30.0
+              lake +leanprover/lean4:v4.30.0 new ResearchMath math
+              cd ResearchMath
+              lake exe cache get
+              printf 'import Mathlib\nexample : (2 : Nat) + 2 = 4 := by norm_num\n' > Smoke.lean
+              lake env lean Smoke.lean
+              curl -fsSL https://github.com/tlaplus/tlaplus/releases/download/v1.8.0/tla2tools.jar -o /tmp/tla2tools.jar
+              java -cp /tmp/tla2tools.jar tlc2.TLC -help
+              ;;
+            algebra)
+              docker run --rm sagemath/sagemath:10.6 sage -c 'assert GF(7)(3)^2 == 2'
+              ;;
+          esac
