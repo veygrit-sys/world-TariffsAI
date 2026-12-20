@@ -1,0 +1,26 @@
+{
+  "text": {
+    "source": "classification-countries fixture only",
+    "uniqueDescriptions": 141,
+    "task": "hs",
+    "metric": "top3",
+    "denominator": 664,
+    "value": 0.7349397590361446,
+    "target": 0.97,
+    "thresholdMet": false,
+    "reviewCandidate": false,
+    "released": false
+  },
+  "attributes": {
+    "source": "classification-countries fixture only",
+    "uniqueDescriptions": 141,
+    "task": "hs",
+    "metric": "top3",
+    "denominator": 664,
+    "value": 0.8253012048192772,
+    "target": 0.97,
+    "thresholdMet": false,
+    "reviewCandidate": false,
+    "released": false
+  }
+}

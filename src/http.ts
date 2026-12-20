@@ -1,3 +1,4 @@
+import { tradeReview } from "./trade-review.ts";
 import { createHash, timingSafeEqual, randomUUID } from "node:crypto";
 import type { Dataset, EvidenceSelector } from "./types.ts";
 import { assess } from "./engine.ts";
@@ -234,6 +235,12 @@ export function createHandler(options: HandlerOptions) {
         if (request.method !== "POST")
           throw new HttpError(405, "METHOD_NOT_ALLOWED");
         return reply(200, tariffs.lookup(await body(request)), id);
+      }
+      if (path === "/v1/trade/review") {
+        if (request.method !== "POST") throw new HttpError(405,"METHOD_NOT_ALLOWED");
+        const result = await tradeReview(await body(request));
+        if(result.status!==200) throw new HttpError(result.status,result.status===422?"INVALID_TRADE_INPUT":"TRADE_UNAVAILABLE");
+        return reply(200,result.data,id);
       }
       if (path === "/v1/checkout/preview") {
         if (request.method !== "POST")

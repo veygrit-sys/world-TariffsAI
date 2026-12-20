@@ -1,0 +1,1656 @@
+{
+  "asOf": "2026-12-21",
+  "cldr": "49",
+  "countries": {
+    "AD": [
+      "EUR"
+    ],
+    "AE": [
+      "AED"
+    ],
+    "AF": [
+      "AFN"
+    ],
+    "AG": [
+      "XCD"
+    ],
+    "AI": [
+      "XCD"
+    ],
+    "AL": [
+      "ALL"
+    ],
+    "AM": [
+      "AMD"
+    ],
+    "AO": [
+      "AOA"
+    ],
+    "AQ": [],
+    "AR": [
+      "ARS"
+    ],
+    "AS": [
+      "USD"
+    ],
+    "AT": [
+      "EUR"
+    ],
+    "AU": [
+      "AUD"
+    ],
+    "AW": [
+      "AWG"
+    ],
+    "AX": [
+      "EUR"
+    ],
+    "AZ": [
+      "AZN"
+    ],
+    "BA": [
+      "BAM"
+    ],
+    "BB": [
+      "BBD"
+    ],
+    "BD": [
+      "BDT"
+    ],
+    "BE": [
+      "EUR"
+    ],
+    "BF": [
+      "XOF"
+    ],
+    "BG": [
+      "EUR"
+    ],
+    "BH": [
+      "BHD"
+    ],
+    "BI": [
+      "BIF"
+    ],
+    "BJ": [
+      "XOF"
+    ],
+    "BL": [
+      "EUR"
+    ],
+    "BM": [
+      "BMD"
+    ],
+    "BN": [
+      "BND"
+    ],
+    "BO": [
+      "BOB"
+    ],
+    "BQ": [
+      "USD"
+    ],
+    "BR": [
+      "BRL"
+    ],
+    "BS": [
+      "BSD"
+    ],
+    "BT": [
+      "BTN",
+      "INR"
+    ],
+    "BV": [
+      "NOK"
+    ],
+    "BW": [
+      "BWP"
+    ],
+    "BY": [
+      "BYN"
+    ],
+    "BZ": [
+      "BZD"
+    ],
+    "CA": [
+      "CAD"
+    ],
+    "CC": [
+      "AUD"
+    ],
+    "CD": [
+      "CDF"
+    ],
+    "CF": [
+      "XAF"
+    ],
+    "CG": [
+      "XAF"
+    ],
+    "CH": [
+      "CHF"
+    ],
+    "CI": [
+      "XOF"
+    ],
+    "CK": [
+      "NZD"
+    ],
+    "CL": [
+      "CLP"
+    ],
+    "CM": [
+      "XAF"
+    ],
+    "CN": [
+      "CNY"
+    ],
+    "CO": [
+      "COP"
+    ],
+    "CR": [
+      "CRC"
+    ],
+    "CU": [
+      "CUP"
+    ],
+    "CV": [
+      "CVE"
+    ],
+    "CW": [
+      "XCG"
+    ],
+    "CX": [
+      "AUD"
+    ],
+    "CY": [
+      "EUR"
+    ],
+    "CZ": [
+      "CZK"
+    ],
+    "DE": [
+      "EUR"
+    ],
+    "DJ": [
+      "DJF"
+    ],
+    "DK": [
+      "DKK"
+    ],
+    "DM": [
+      "XCD"
+    ],
+    "DO": [
+      "DOP"
+    ],
+    "DZ": [
+      "DZD"
+    ],
+    "EC": [
+      "USD"
+    ],
+    "EE": [
+      "EUR"
+    ],
+    "EG": [
+      "EGP"
+    ],
+    "EH": [
+      "MAD"
+    ],
+    "ER": [
+      "ERN"
+    ],
+    "ES": [
+      "EUR"
+    ],
+    "ET": [
+      "ETB"
+    ],
+    "FI": [
+      "EUR"
+    ],
+    "FJ": [
+      "FJD"
+    ],
+    "FK": [
+      "FKP"
+    ],
+    "FM": [
+      "USD"
+    ],
+    "FO": [
+      "DKK"
+    ],
+    "FR": [
+      "EUR"
+    ],
+    "GA": [
+      "XAF"
+    ],
+    "GB": [
+      "GBP"
+    ],
+    "GD": [
+      "XCD"
+    ],
+    "GE": [
+      "GEL"
+    ],
+    "GF": [
+      "EUR"
+    ],
+    "GG": [
+      "GBP"
+    ],
+    "GH": [
+      "GHS"
+    ],
+    "GI": [
+      "GIP"
+    ],
+    "GL": [
+      "DKK"
+    ],
+    "GM": [
+      "GMD"
+    ],
+    "GN": [
+      "GNF"
+    ],
+    "GP": [
+      "EUR"
+    ],
+    "GQ": [
+      "XAF"
+    ],
+    "GR": [
+      "EUR"
+    ],
+    "GS": [
+      "GBP"
+    ],
+    "GT": [
+      "GTQ"
+    ],
+    "GU": [
+      "USD"
+    ],
+    "GW": [
+      "XOF"
+    ],
+    "GY": [
+      "GYD"
+    ],
+    "HK": [
+      "HKD"
+    ],
+    "HM": [
+      "AUD"
+    ],
+    "HN": [
+      "HNL"
+    ],
+    "HR": [
+      "EUR"
+    ],
+    "HT": [
+      "HTG",
+      "USD"
+    ],
+    "HU": [
+      "HUF"
+    ],
+    "ID": [
+      "IDR"
+    ],
+    "IE": [
+      "EUR"
+    ],
+    "IL": [
+      "ILS"
+    ],
+    "IM": [
+      "GBP"
+    ],
+    "IN": [
+      "INR"
+    ],
+    "IO": [
+      "USD"
+    ],
+    "IQ": [
+      "IQD"
+    ],
+    "IR": [
+      "IRR"
+    ],
+    "IS": [
+      "ISK"
+    ],
+    "IT": [
+      "EUR"
+    ],
+    "JE": [
+      "GBP"
+    ],
+    "JM": [
+      "JMD"
+    ],
+    "JO": [
+      "JOD"
+    ],
+    "JP": [
+      "JPY"
+    ],
+    "KE": [
+      "KES"
+    ],
+    "KG": [
+      "KGS"
+    ],
+    "KH": [
+      "KHR"
+    ],
+    "KI": [
+      "AUD"
+    ],
+    "KM": [
+      "KMF"
+    ],
+    "KN": [
+      "XCD"
+    ],
+    "KP": [
+      "KPW"
+    ],
+    "KR": [
+      "KRW"
+    ],
+    "KW": [
+      "KWD"
+    ],
+    "KY": [
+      "KYD"
+    ],
+    "KZ": [
+      "KZT"
+    ],
+    "LA": [
+      "LAK"
+    ],
+    "LB": [
+      "LBP"
+    ],
+    "LC": [
+      "XCD"
+    ],
+    "LI": [
+      "CHF"
+    ],
+    "LK": [
+      "LKR"
+    ],
+    "LR": [
+      "LRD"
+    ],
+    "LS": [
+      "ZAR",
+      "LSL"
+    ],
+    "LT": [
+      "EUR"
+    ],
+    "LU": [
+      "EUR"
+    ],
+    "LV": [
+      "EUR"
+    ],
+    "LY": [
+      "LYD"
+    ],
+    "MA": [
+      "MAD"
+    ],
+    "MC": [
+      "EUR"
+    ],
+    "MD": [
+      "MDL"
+    ],
+    "ME": [
+      "EUR"
+    ],
+    "MF": [
+      "EUR"
+    ],
+    "MG": [
+      "MGA"
+    ],
+    "MH": [
+      "USD"
+    ],
+    "MK": [
+      "MKD"
+    ],
+    "ML": [
+      "XOF"
+    ],
+    "MM": [
+      "MMK"
+    ],
+    "MN": [
+      "MNT"
+    ],
+    "MO": [
+      "MOP"
+    ],
+    "MP": [
+      "USD"
+    ],
+    "MQ": [
+      "EUR"
+    ],
+    "MR": [
+      "MRU"
+    ],
+    "MS": [
+      "XCD"
+    ],
+    "MT": [
+      "EUR"
+    ],
+    "MU": [
+      "MUR"
+    ],
+    "MV": [
+      "MVR"
+    ],
+    "MW": [
+      "MWK"
+    ],
+    "MX": [
+      "MXN"
+    ],
+    "MY": [
+      "MYR"
+    ],
+    "MZ": [
+      "MZN"
+    ],
+    "NA": [
+      "NAD",
+      "ZAR"
+    ],
+    "NC": [
+      "XPF"
+    ],
+    "NE": [
+      "XOF"
+    ],
+    "NF": [
+      "AUD"
+    ],
+    "NG": [
+      "NGN"
+    ],
+    "NI": [
+      "NIO"
+    ],
+    "NL": [
+      "EUR"
+    ],
+    "NO": [
+      "NOK"
+    ],
+    "NP": [
+      "NPR"
+    ],
+    "NR": [
+      "AUD"
+    ],
+    "NU": [
+      "NZD"
+    ],
+    "NZ": [
+      "NZD"
+    ],
+    "OM": [
+      "OMR"
+    ],
+    "PA": [
+      "PAB",
+      "USD"
+    ],
+    "PE": [
+      "PEN"
+    ],
+    "PF": [
+      "XPF"
+    ],
+    "PG": [
+      "PGK"
+    ],
+    "PH": [
+      "PHP"
+    ],
+    "PK": [
+      "PKR"
+    ],
+    "PL": [
+      "PLN"
+    ],
+    "PM": [
+      "EUR"
+    ],
+    "PN": [
+      "NZD"
+    ],
+    "PR": [
+      "USD"
+    ],
+    "PS": [
+      "ILS",
+      "JOD"
+    ],
+    "PT": [
+      "EUR"
+    ],
+    "PW": [
+      "USD"
+    ],
+    "PY": [
+      "PYG"
+    ],
+    "QA": [
+      "QAR"
+    ],
+    "RE": [
+      "EUR"
+    ],
+    "RO": [
+      "RON"
+    ],
+    "RS": [
+      "RSD"
+    ],
+    "RU": [
+      "RUB"
+    ],
+    "RW": [
+      "RWF"
+    ],
+    "SA": [
+      "SAR"
+    ],
+    "SB": [
+      "SBD"
+    ],
+    "SC": [
+      "SCR"
+    ],
+    "SD": [
+      "SDG"
+    ],
+    "SE": [
+      "SEK"
+    ],
+    "SG": [
+      "SGD"
+    ],
+    "SH": [
+      "SHP"
+    ],
+    "SI": [
+      "EUR"
+    ],
+    "SJ": [
+      "NOK"
+    ],
+    "SK": [
+      "EUR"
+    ],
+    "SL": [
+      "SLE"
+    ],
+    "SM": [
+      "EUR"
+    ],
+    "SN": [
+      "XOF"
+    ],
+    "SO": [
+      "SOS"
+    ],
+    "SR": [
+      "SRD"
+    ],
+    "SS": [
+      "SSP"
+    ],
+    "ST": [
+      "STN"
+    ],
+    "SV": [
+      "USD"
+    ],
+    "SX": [
+      "XCG"
+    ],
+    "SY": [
+      "SYP"
+    ],
+    "SZ": [
+      "SZL"
+    ],
+    "TC": [
+      "USD"
+    ],
+    "TD": [
+      "XAF"
+    ],
+    "TF": [
+      "EUR"
+    ],
+    "TG": [
+      "XOF"
+    ],
+    "TH": [
+      "THB"
+    ],
+    "TJ": [
+      "TJS"
+    ],
+    "TK": [
+      "NZD"
+    ],
+    "TL": [
+      "USD"
+    ],
+    "TM": [
+      "TMT"
+    ],
+    "TN": [
+      "TND"
+    ],
+    "TO": [
+      "TOP"
+    ],
+    "TR": [
+      "TRY"
+    ],
+    "TT": [
+      "TTD"
+    ],
+    "TV": [
+      "AUD"
+    ],
+    "TW": [
+      "TWD"
+    ],
+    "TZ": [
+      "TZS"
+    ],
+    "UA": [
+      "UAH"
+    ],
+    "UG": [
+      "UGX"
+    ],
+    "UM": [
+      "USD"
+    ],
+    "US": [
+      "USD"
+    ],
+    "UY": [
+      "UYU"
+    ],
+    "UZ": [
+      "UZS"
+    ],
+    "VA": [
+      "EUR"
+    ],
+    "VC": [
+      "XCD"
+    ],
+    "VE": [
+      "VES"
+    ],
+    "VG": [
+      "USD"
+    ],
+    "VI": [
+      "USD"
+    ],
+    "VN": [
+      "VND"
+    ],
+    "VU": [
+      "VUV"
+    ],
+    "WF": [
+      "XPF"
+    ],
+    "WS": [
+      "WST"
+    ],
+    "YE": [
+      "YER"
+    ],
+    "YT": [
+      "EUR"
+    ],
+    "ZA": [
+      "ZAR"
+    ],
+    "ZM": [
+      "ZMW"
+    ],
+    "ZW": [
+      "ZWG",
+      "USD"
+    ]
+  },
+  "hashes": [
+    "f01b812b57fba9f31ff621bf33e7c7570a01964dbeb5be2167e94decf538c89f",
+    "33139b438657d1cee116ba737807ea71d19d6de4b90f799a09c56f0cc6a1b0ff",
+    "c187138fb1a91508056924caa7e11a63d4d579c2f34176949afa817f7ed63715"
+  ],
+  "published": "2026-09-17",
+  "units": {
+    "AED": {
+      "fund": false,
+      "number": "784",
+      "places": 2
+    },
+    "AFN": {
+      "fund": false,
+      "number": "971",
+      "places": 2
+    },
+    "ALL": {
+      "fund": false,
+      "number": "008",
+      "places": 2
+    },
+    "AMD": {
+      "fund": false,
+      "number": "051",
+      "places": 2
+    },
+    "AOA": {
+      "fund": false,
+      "number": "973",
+      "places": 2
+    },
+    "ARS": {
+      "fund": false,
+      "number": "032",
+      "places": 2
+    },
+    "AUD": {
+      "fund": false,
+      "number": "036",
+      "places": 2
+    },
+    "AWG": {
+      "fund": false,
+      "number": "533",
+      "places": 2
+    },
+    "AZN": {
+      "fund": false,
+      "number": "944",
+      "places": 2
+    },
+    "BAM": {
+      "fund": false,
+      "number": "977",
+      "places": 2
+    },
+    "BBD": {
+      "fund": false,
+      "number": "052",
+      "places": 2
+    },
+    "BDT": {
+      "fund": false,
+      "number": "050",
+      "places": 2
+    },
+    "BHD": {
+      "fund": false,
+      "number": "048",
+      "places": 3
+    },
+    "BIF": {
+      "fund": false,
+      "number": "108",
+      "places": 0
+    },
+    "BMD": {
+      "fund": false,
+      "number": "060",
+      "places": 2
+    },
+    "BND": {
+      "fund": false,
+      "number": "096",
+      "places": 2
+    },
+    "BOB": {
+      "fund": false,
+      "number": "068",
+      "places": 2
+    },
+    "BOV": {
+      "fund": true,
+      "number": "984",
+      "places": 2
+    },
+    "BRL": {
+      "fund": false,
+      "number": "986",
+      "places": 2
+    },
+    "BSD": {
+      "fund": false,
+      "number": "044",
+      "places": 2
+    },
+    "BTN": {
+      "fund": false,
+      "number": "064",
+      "places": 2
+    },
+    "BWP": {
+      "fund": false,
+      "number": "072",
+      "places": 2
+    },
+    "BYN": {
+      "fund": false,
+      "number": "933",
+      "places": 2
+    },
+    "BZD": {
+      "fund": false,
+      "number": "084",
+      "places": 2
+    },
+    "CAD": {
+      "fund": false,
+      "number": "124",
+      "places": 2
+    },
+    "CDF": {
+      "fund": false,
+      "number": "976",
+      "places": 2
+    },
+    "CHE": {
+      "fund": true,
+      "number": "947",
+      "places": 2
+    },
+    "CHF": {
+      "fund": false,
+      "number": "756",
+      "places": 2
+    },
+    "CHW": {
+      "fund": true,
+      "number": "948",
+      "places": 2
+    },
+    "CLF": {
+      "fund": true,
+      "number": "990",
+      "places": 4
+    },
+    "CLP": {
+      "fund": false,
+      "number": "152",
+      "places": 0
+    },
+    "CNY": {
+      "fund": false,
+      "number": "156",
+      "places": 2
+    },
+    "COP": {
+      "fund": false,
+      "number": "170",
+      "places": 2
+    },
+    "COU": {
+      "fund": true,
+      "number": "970",
+      "places": 2
+    },
+    "CRC": {
+      "fund": false,
+      "number": "188",
+      "places": 2
+    },
+    "CUP": {
+      "fund": false,
+      "number": "192",
+      "places": 2
+    },
+    "CVE": {
+      "fund": false,
+      "number": "132",
+      "places": 2
+    },
+    "CZK": {
+      "fund": false,
+      "number": "203",
+      "places": 2
+    },
+    "DJF": {
+      "fund": false,
+      "number": "262",
+      "places": 0
+    },
+    "DKK": {
+      "fund": false,
+      "number": "208",
+      "places": 2
+    },
+    "DOP": {
+      "fund": false,
+      "number": "214",
+      "places": 2
+    },
+    "DZD": {
+      "fund": false,
+      "number": "012",
+      "places": 2
+    },
+    "EGP": {
+      "fund": false,
+      "number": "818",
+      "places": 2
+    },
+    "ERN": {
+      "fund": false,
+      "number": "232",
+      "places": 2
+    },
+    "ETB": {
+      "fund": false,
+      "number": "230",
+      "places": 2
+    },
+    "EUR": {
+      "fund": false,
+      "number": "978",
+      "places": 2
+    },
+    "FJD": {
+      "fund": false,
+      "number": "242",
+      "places": 2
+    },
+    "FKP": {
+      "fund": false,
+      "number": "238",
+      "places": 2
+    },
+    "GBP": {
+      "fund": false,
+      "number": "826",
+      "places": 2
+    },
+    "GEL": {
+      "fund": false,
+      "number": "981",
+      "places": 2
+    },
+    "GHS": {
+      "fund": false,
+      "number": "936",
+      "places": 2
+    },
+    "GIP": {
+      "fund": false,
+      "number": "292",
+      "places": 2
+    },
+    "GMD": {
+      "fund": false,
+      "number": "270",
+      "places": 2
+    },
+    "GNF": {
+      "fund": false,
+      "number": "324",
+      "places": 0
+    },
+    "GTQ": {
+      "fund": false,
+      "number": "320",
+      "places": 2
+    },
+    "GYD": {
+      "fund": false,
+      "number": "328",
+      "places": 2
+    },
+    "HKD": {
+      "fund": false,
+      "number": "344",
+      "places": 2
+    },
+    "HNL": {
+      "fund": false,
+      "number": "340",
+      "places": 2
+    },
+    "HTG": {
+      "fund": false,
+      "number": "332",
+      "places": 2
+    },
+    "HUF": {
+      "fund": false,
+      "number": "348",
+      "places": 2
+    },
+    "IDR": {
+      "fund": false,
+      "number": "360",
+      "places": 2
+    },
+    "ILS": {
+      "fund": false,
+      "number": "376",
+      "places": 2
+    },
+    "INR": {
+      "fund": false,
+      "number": "356",
+      "places": 2
+    },
+    "IQD": {
+      "fund": false,
+      "number": "368",
+      "places": 3
+    },
+    "IRR": {
+      "fund": false,
+      "number": "364",
+      "places": 2
+    },
+    "ISK": {
+      "fund": false,
+      "number": "352",
+      "places": 0
+    },
+    "JMD": {
+      "fund": false,
+      "number": "388",
+      "places": 2
+    },
+    "JOD": {
+      "fund": false,
+      "number": "400",
+      "places": 3
+    },
+    "JPY": {
+      "fund": false,
+      "number": "392",
+      "places": 0
+    },
+    "KES": {
+      "fund": false,
+      "number": "404",
+      "places": 2
+    },
+    "KGS": {
+      "fund": false,
+      "number": "417",
+      "places": 2
+    },
+    "KHR": {
+      "fund": false,
+      "number": "116",
+      "places": 2
+    },
+    "KMF": {
+      "fund": false,
+      "number": "174",
+      "places": 0
+    },
+    "KPW": {
+      "fund": false,
+      "number": "408",
+      "places": 2
+    },
+    "KRW": {
+      "fund": false,
+      "number": "410",
+      "places": 0
+    },
+    "KWD": {
+      "fund": false,
+      "number": "414",
+      "places": 3
+    },
+    "KYD": {
+      "fund": false,
+      "number": "136",
+      "places": 2
+    },
+    "KZT": {
+      "fund": false,
+      "number": "398",
+      "places": 2
+    },
+    "LAK": {
+      "fund": false,
+      "number": "418",
+      "places": 2
+    },
+    "LBP": {
+      "fund": false,
+      "number": "422",
+      "places": 2
+    },
+    "LKR": {
+      "fund": false,
+      "number": "144",
+      "places": 2
+    },
+    "LRD": {
+      "fund": false,
+      "number": "430",
+      "places": 2
+    },
+    "LSL": {
+      "fund": false,
+      "number": "426",
+      "places": 2
+    },
+    "LYD": {
+      "fund": false,
+      "number": "434",
+      "places": 3
+    },
+    "MAD": {
+      "fund": false,
+      "number": "504",
+      "places": 2
+    },
+    "MDL": {
+      "fund": false,
+      "number": "498",
+      "places": 2
+    },
+    "MGA": {
+      "fund": false,
+      "number": "969",
+      "places": 2
+    },
+    "MKD": {
+      "fund": false,
+      "number": "807",
+      "places": 2
+    },
+    "MMK": {
+      "fund": false,
+      "number": "104",
+      "places": 2
+    },
+    "MNT": {
+      "fund": false,
+      "number": "496",
+      "places": 2
+    },
+    "MOP": {
+      "fund": false,
+      "number": "446",
+      "places": 2
+    },
+    "MRU": {
+      "fund": false,
+      "number": "929",
+      "places": 2
+    },
+    "MUR": {
+      "fund": false,
+      "number": "480",
+      "places": 2
+    },
+    "MVR": {
+      "fund": false,
+      "number": "462",
+      "places": 2
+    },
+    "MWK": {
+      "fund": false,
+      "number": "454",
+      "places": 2
+    },
+    "MXN": {
+      "fund": false,
+      "number": "484",
+      "places": 2
+    },
+    "MXV": {
+      "fund": true,
+      "number": "979",
+      "places": 2
+    },
+    "MYR": {
+      "fund": false,
+      "number": "458",
+      "places": 2
+    },
+    "MZN": {
+      "fund": false,
+      "number": "943",
+      "places": 2
+    },
+    "NAD": {
+      "fund": false,
+      "number": "516",
+      "places": 2
+    },
+    "NGN": {
+      "fund": false,
+      "number": "566",
+      "places": 2
+    },
+    "NIO": {
+      "fund": false,
+      "number": "558",
+      "places": 2
+    },
+    "NOK": {
+      "fund": false,
+      "number": "578",
+      "places": 2
+    },
+    "NPR": {
+      "fund": false,
+      "number": "524",
+      "places": 2
+    },
+    "NZD": {
+      "fund": false,
+      "number": "554",
+      "places": 2
+    },
+    "OMR": {
+      "fund": false,
+      "number": "512",
+      "places": 3
+    },
+    "PAB": {
+      "fund": false,
+      "number": "590",
+      "places": 2
+    },
+    "PEN": {
+      "fund": false,
+      "number": "604",
+      "places": 2
+    },
+    "PGK": {
+      "fund": false,
+      "number": "598",
+      "places": 2
+    },
+    "PHP": {
+      "fund": false,
+      "number": "608",
+      "places": 2
+    },
+    "PKR": {
+      "fund": false,
+      "number": "586",
+      "places": 2
+    },
+    "PLN": {
+      "fund": false,
+      "number": "985",
+      "places": 2
+    },
+    "PYG": {
+      "fund": false,
+      "number": "600",
+      "places": 0
+    },
+    "QAR": {
+      "fund": false,
+      "number": "634",
+      "places": 2
+    },
+    "RON": {
+      "fund": false,
+      "number": "946",
+      "places": 2
+    },
+    "RSD": {
+      "fund": false,
+      "number": "941",
+      "places": 2
+    },
+    "RUB": {
+      "fund": false,
+      "number": "643",
+      "places": 2
+    },
+    "RWF": {
+      "fund": false,
+      "number": "646",
+      "places": 0
+    },
+    "SAR": {
+      "fund": false,
+      "number": "682",
+      "places": 2
+    },
+    "SBD": {
+      "fund": false,
+      "number": "090",
+      "places": 2
+    },
+    "SCR": {
+      "fund": false,
+      "number": "690",
+      "places": 2
+    },
+    "SDG": {
+      "fund": false,
+      "number": "938",
+      "places": 2
+    },
+    "SEK": {
+      "fund": false,
+      "number": "752",
+      "places": 2
+    },
+    "SGD": {
+      "fund": false,
+      "number": "702",
+      "places": 2
+    },
+    "SHP": {
+      "fund": false,
+      "number": "654",
+      "places": 2
+    },
+    "SLE": {
+      "fund": false,
+      "number": "925",
+      "places": 2
+    },
+    "SOS": {
+      "fund": false,
+      "number": "706",
+      "places": 2
+    },
+    "SRD": {
+      "fund": false,
+      "number": "968",
+      "places": 2
+    },
+    "SSP": {
+      "fund": false,
+      "number": "728",
+      "places": 2
+    },
+    "STN": {
+      "fund": false,
+      "number": "930",
+      "places": 2
+    },
+    "SVC": {
+      "fund": false,
+      "number": "222",
+      "places": 2
+    },
+    "SYP": {
+      "fund": false,
+      "number": "760",
+      "places": 2
+    },
+    "SZL": {
+      "fund": false,
+      "number": "748",
+      "places": 2
+    },
+    "THB": {
+      "fund": false,
+      "number": "764",
+      "places": 2
+    },
+    "TJS": {
+      "fund": false,
+      "number": "972",
+      "places": 2
+    },
+    "TMT": {
+      "fund": false,
+      "number": "934",
+      "places": 2
+    },
+    "TND": {
+      "fund": false,
+      "number": "788",
+      "places": 3
+    },
+    "TOP": {
+      "fund": false,
+      "number": "776",
+      "places": 2
+    },
+    "TRY": {
+      "fund": false,
+      "number": "949",
+      "places": 2
+    },
+    "TTD": {
+      "fund": false,
+      "number": "780",
+      "places": 2
+    },
+    "TWD": {
+      "fund": false,
+      "number": "901",
+      "places": 2
+    },
+    "TZS": {
+      "fund": false,
+      "number": "834",
+      "places": 2
+    },
+    "UAH": {
+      "fund": false,
+      "number": "980",
+      "places": 2
+    },
+    "UGX": {
+      "fund": false,
+      "number": "800",
+      "places": 0
+    },
+    "USD": {
+      "fund": false,
+      "number": "840",
+      "places": 2
+    },
+    "USN": {
+      "fund": true,
+      "number": "997",
+      "places": 2
+    },
+    "UYI": {
+      "fund": true,
+      "number": "940",
+      "places": 0
+    },
+    "UYU": {
+      "fund": false,
+      "number": "858",
+      "places": 2
+    },
+    "UYW": {
+      "fund": true,
+      "number": "927",
+      "places": 4
+    },
+    "UZS": {
+      "fund": false,
+      "number": "860",
+      "places": 2
+    },
+    "VED": {
+      "fund": false,
+      "number": "926",
+      "places": 2
+    },
+    "VES": {
+      "fund": false,
+      "number": "928",
+      "places": 2
+    },
+    "VND": {
+      "fund": false,
+      "number": "704",
+      "places": 0
+    },
+    "VUV": {
+      "fund": false,
+      "number": "548",
+      "places": 0
+    },
+    "WST": {
+      "fund": false,
+      "number": "882",
+      "places": 2
+    },
+    "XAD": {
+      "fund": true,
+      "number": "396",
+      "places": 2
+    },
+    "XAF": {
+      "fund": false,
+      "number": "950",
+      "places": 0
+    },
+    "XAG": {
+      "fund": false,
+      "number": "961",
+      "places": null
+    },
+    "XAU": {
+      "fund": false,
+      "number": "959",
+      "places": null
+    },
+    "XBA": {
+      "fund": false,
+      "number": "955",
+      "places": null
+    },
+    "XBB": {
+      "fund": false,
+      "number": "956",
+      "places": null
+    },
+    "XBC": {
+      "fund": false,
+      "number": "957",
+      "places": null
+    },
+    "XBD": {
+      "fund": false,
+      "number": "958",
+      "places": null
+    },
+    "XCD": {
+      "fund": false,
+      "number": "951",
+      "places": 2
+    },
+    "XCG": {
+      "fund": false,
+      "number": "532",
+      "places": 2
+    },
+    "XDR": {
+      "fund": false,
+      "number": "960",
+      "places": null
+    },
+    "XOF": {
+      "fund": false,
+      "number": "952",
+      "places": 0
+    },
+    "XPD": {
+      "fund": false,
+      "number": "964",
+      "places": null
+    },
+    "XPF": {
+      "fund": false,
+      "number": "953",
+      "places": 0
+    },
+    "XPT": {
+      "fund": false,
+      "number": "962",
+      "places": null
+    },
+    "XSU": {
+      "fund": false,
+      "number": "994",
+      "places": null
+    },
+    "XTS": {
+      "fund": false,
+      "number": "963",
+      "places": null
+    },
+    "XUA": {
+      "fund": false,
+      "number": "965",
+      "places": null
+    },
+    "XXX": {
+      "fund": false,
+      "number": "999",
+      "places": null
+    },
+    "YER": {
+      "fund": false,
+      "number": "886",
+      "places": 2
+    },
+    "ZAR": {
+      "fund": false,
+      "number": "710",
+      "places": 2
+    },
+    "ZMW": {
+      "fund": false,
+      "number": "967",
+      "places": 2
+    },
+    "ZWG": {
+      "fund": false,
+      "number": "924",
+      "places": 2
+    }
+  }
+}
