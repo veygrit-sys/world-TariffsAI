@@ -53,7 +53,7 @@ export function watchCountries(now: Date, previous: ObservationLedger = emptyLed
     const age = now.getTime() - Date.parse(row.attemptedAt);
     if (age >= dailySlots * epochSlot) missed.push(country);
     else if (age >= epochSlot / 2 && row.result === "incomplete" && row.failures.length &&
-      row.failures.every(({ reason }) => /^SOURCE_(TIMEOUT|TRANSPORT_FAILED|BODY_READ_FAILED|LENGTH_MISMATCH|HTTP_5[0-9]{2})$/.test(reason)))
+      row.failures.every(({ reason }) => /^SOURCE_(TIMEOUT|TRANSPORT_FAILED|BODY_READ_FAILED|(?:RANGE_)?(?:LENGTH_MISMATCH|HTTP_5[0-9]{2}))$/.test(reason)))
       retries.push(country);
   }
   return [...due, ...missed.slice(0, Math.ceil(rotating.length / dailySlots)), ...retries.slice(0, 3)];

@@ -8749,6 +8749,7 @@
     "authority": "Royal Malaysian Customs Department / Federal Government Gazette",
     "scope": "national",
     "note": "Customs Duties Order P.U. (A) 384, statutory tariff baseline. Check amendments and current preferences.",
+    "rangeRecovery": true,
     "format": "pdf"
   },
   {
@@ -9490,6 +9491,7 @@
     "authority": "Customs Administration of Serbia",
     "scope": "national",
     "note": "Consolidated 2026 tariff regulation, Official Gazette Nos 107/25 and 45/26, containing rates under national law and FTAs. Verify later amendments and origin conditions.",
+    "rangeRecovery": true,
     "format": "pdf"
   },
   {

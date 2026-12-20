@@ -117,7 +117,7 @@ test("catch-up is bounded and distinct from transient retries and publisher revi
   for (const [i, country] of other.slice(0, cap + 1).entries())
     prior = applyObservations(prior, receipt(i / 10, { ...sample, country }));
   const reasons = ["SOURCE_HTTP_403", "SOURCE_HTTP_404", "UNEXPECTED_SOURCE_MEDIA", "SOURCE_TIMEOUT",
-    "SOURCE_HTTP_503", "SOURCE_TRANSPORT_FAILED", "SOURCE_BODY_READ_FAILED", "SOURCE_TIMEOUT"];
+    "SOURCE_HTTP_503", "SOURCE_RANGE_HTTP_502", "SOURCE_BODY_READ_FAILED", "SOURCE_TIMEOUT"];
   const failed = other.slice(cap + 1, cap + 1 + reasons.length);
   for (const [i, country] of failed.entries()) {
     prior = applyObservations(prior, receipt(i === 7 ? 47 : 30 + i, { ...sample, country,
