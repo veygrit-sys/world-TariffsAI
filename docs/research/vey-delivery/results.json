@@ -1,0 +1,14 @@
+{
+  "openapi_projection": "1.0.0-rc.31",
+  "units": 6,
+  "matrix": {
+    "cases": 8192,
+    "DENY": 7746,
+    "field_names": 6,
+    "estimate_only_plans": 4096,
+    "estimate_only_unjustified": 4094,
+    "estimate_only_field_names": 24576,
+    "REVIEW": 444,
+    "FIELDS_ONLY": 2
+  }
+}
