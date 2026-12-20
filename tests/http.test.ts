@@ -186,3 +186,30 @@ test("destination ledger accepts only a valid, singular import date and requires
   assert.equal(body.referenceDate, "2026-11-11");
   assert.equal(body.destinations.length, 249);
 });
+
+test("coverage separates registered scope from usable rules and import candidates on the JST date", async () => {
+  let time = new Date("2026-12-18T14:59:59.999Z");
+  const handle = createHandler({ dataset: data, apiKey: key, now: () => time });
+  async function read(path: string) {
+    const res = await handle(new Request("http://localhost" + path, {
+      headers: { authorization: "Bearer " + key },
+    }), peer);
+    assert.equal(res.status, 200);
+    return res.json();
+  }
+  const before = await read("/v1/coverage");
+  assert.equal(before.calculationRuleIds.length, 6);
+  assert.deepEqual(before.currentCalculationRuleIds, []);
+  assert.equal(before.importClassification.destinationsWithCandidates, 234);
+  const old = await read("/v1/sources");
+  assert.equal(old.sources.find((s: { id: string }) => s.id === "primary-jp-relief").reviewBy, "2026-12-11");
+  time = new Date("2026-12-20T15:00:00Z");
+  const after = await read("/v1/coverage");
+  assert.equal(after.reviewedOn, "2026-12-21");
+  assert.deepEqual(after.currentCalculationRuleIds, after.calculationRuleIds);
+  assert.equal(after.importClassification.destinationsWithCandidates, 0);
+  assert.equal(after.importClassification.destinationsRequiringSourceReview, 234);
+  const rollout = await read(after.importClassification.rolloutPath);
+  assert.equal(rollout.totals.byStatus.source_review_required, after.importClassification.destinationsRequiringSourceReview);
+  assert.equal(after.commerciallyAuthorisedRoutes, 0);
+});

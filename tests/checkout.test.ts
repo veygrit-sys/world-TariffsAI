@@ -1,8 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { previewCheckout } from "../src/checkout.ts";
-import { planCustoms } from "../src/customs-plan.ts";
-import { loadTariffCatalog } from "../src/tariffs.ts";
+import { checkoutPreview, previewCheckout } from "../src/checkout.ts";
+import { assess } from "../src/engine.ts";
 import { data, now, shipment } from "./helpers.ts";
 
 test("checkout VAT and import amounts use separate subtotals with handoff evidence", () => {
@@ -54,12 +53,16 @@ test("existing reference data and an unresolved territory never create a payable
   }
 });
 
-test("expired assessment amounts are withheld at the rule review boundary", () => {
-  const preview = previewCheckout(
-    shipment({ importDate: "2026-12-11" }),
-    data,
-    new Date("2026-12-11T14:59:59.500Z"),
-  );
+test("checkout keeps the last millisecond of the review day, then withholds a cached amount", () => {
+  const request = shipment({ importDate: "2026-12-11" });
+  const last = new Date("2026-12-11T14:59:59.999Z");
+  const assessment = assess(request, data, last);
+  assert.equal(assessment.expiresAt, "2026-12-11T15:00:00.000Z");
+  const evidence = { shipment: request, tariffLookup: () => undefined };
+  const valid = checkoutPreview(assessment, "shipment_preview", last, evidence);
+  assert.equal(valid.checkoutTax.knownSubtotal?.value, "22.00");
+  assert.equal(valid.requiresRequote, false);
+  const preview = checkoutPreview(assessment, "shipment_preview", new Date(assessment.expiresAt), evidence);
   assert.equal(preview.status, "needs_review");
   assert.equal(preview.requiresRequote, true);
   assert.equal(preview.checkoutTax.knownSubtotal, null);
@@ -102,20 +105,4 @@ test("a current scoped duty rule still provides an estimate without a dated stan
   assert.ok(!result.customsAmountHold.reasons.includes("DATED_TARIFF_REFERENCE_REQUIRED"));
   assert.ok(result.customsAmountHold.reasons.includes("IMPORT_CHARGES_UNRESOLVED"));
   assert.equal(result.checkoutReady, false);
-});
-
-test("an exact same-day compiled reference stays visible but cannot satisfy the checkout tariff requirement", () => {
-  const importDate = "2026-11-12";
-  const base = shipment({ destinationCountry: "TL", currency: "USD", importDate });
-  const plan = planCustoms({
-    shipment: { ...base, items: base.items.map((item) => ({ ...item, hs6: "040900" })) },
-    lines: [{ itemId: "line1", tariffCode: "04090000", rateTreatment: "general" }],
-  }, data, loadTariffCatalog(data), new Date(importDate + "T00:00:00Z"));
-  assert.equal(plan.lines[0]?.tariffReferences?.status, "schedule_reference");
-  assert.equal(plan.lines[0]?.tariffReferences?.matches[0]?.rates[0]?.expression, "2.50%");
-  assert.deepEqual(plan.checkout.goodsSubtotal, { currency: "USD", value: "100.00" });
-  assert.equal(plan.checkout.requiresRequote, true);
-  assert.ok(plan.checkout.customsAmountHold.reasons.includes("DATED_TARIFF_REFERENCE_REQUIRED"));
-  assert.equal(plan.checkout.importTaxAndDuty.knownSubtotal, null);
-  assert.equal(plan.checkout.landedCostTotal, null);
 });

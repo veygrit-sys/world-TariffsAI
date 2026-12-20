@@ -5,6 +5,7 @@ from datetime import datetime, timezone
 from hashlib import sha256
 import json
 from pathlib import Path
+import re
 from subprocess import DEVNULL, SubprocessError, run
 from tempfile import TemporaryDirectory
 from zipfile import BadZipFile
@@ -102,22 +103,66 @@ OFFICIAL_COPIES = {
 }
 
 
+def _observation_time_issue(stamp, now):
+    if not isinstance(stamp, str) or not stamp:
+        return "invalid observation time"
+    try:
+        if not freshness({"checked": stamp, "error": None}, now):
+            checked = datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+            return "future observation" if checked > now else "stale observation"
+    except (TypeError, ValueError, OverflowError):
+        return "invalid observation time"
+    return None
+
+
 def observations(source, ledger, now):
-    verified = defaultdict(dict)
+    verified, reasons = defaultdict(dict), set()
+    countries = ledger.get("countries") if isinstance(ledger, dict) else None
+    require(isinstance(countries, dict), "invalid observation ledger")
     for dest in source["countries"]:
-        row = ledger["countries"].get(dest, {})
+        row = countries.get(dest)
+        if not isinstance(row, dict):
+            reasons.add("missing observation")
+            continue
+        failures = row.get("failures", [])
+        if not isinstance(failures, list):
+            reasons.add("invalid failure list")
+            continue
         if row.get("result") == "incomplete":
+            # 'documents' belongs to an older attempt. Only this attempt's
+            # successful subset can establish membership in the edition.
             docs, stamp = row.get("partialDocuments", []), row.get("attemptedAt")
-        elif row.get("result") in ("baseline", "changed", "unchanged") and not row.get("failures"):
+        elif row.get("result") in ("baseline", "changed", "unchanged") and not failures:
             docs, stamp = row.get("documents", []), row.get("observedAt")
         else:
+            reasons.add("unusable observation")
             continue
-        if not stamp or not freshness({"checked": stamp, "error": None}, now):
+        issue = _observation_time_issue(stamp, now)
+        if issue:
+            reasons.add(issue)
             continue
+        failure = next(
+            (f for f in failures if isinstance(f, dict) and f.get("url") == source["url"]), None
+        )
+        if failure is not None:
+            reason = failure.get("reason")
+            if not isinstance(reason, str) or not re.fullmatch(r"[A-Z0-9_]{1,64}", reason):
+                reason = "source retrieval failed"
+            reasons.add(reason)
+            continue
+        if not isinstance(docs, list):
+            reasons.add("invalid document list")
+            continue
+        matched = False
         for doc in docs:
-            if doc.get("kind") == "base_schedule" and doc["url"] == source["url"]:
-                verified[doc["sha256"]][dest] = stamp
-    require(len(verified) == 1, "no fresh matching original or conflicting publication hashes")
+            if isinstance(doc, dict) and doc.get("kind") == "base_schedule" and doc.get("url") == source["url"]:
+                verified[sha(doc.get("sha256"))][dest] = stamp
+                matched = True
+        if not matched:
+            reasons.add("missing base schedule")
+    label = source.get("id", "publication")
+    require(verified, f"{label}: {', '.join(sorted(reasons))}")
+    require(len(verified) == 1, f"{label}: conflicting publication hashes")
     return next(iter(verified.items()))
 
 

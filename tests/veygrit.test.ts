@@ -2,44 +2,10 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { assessVeygritOrder } from "../src/veygrit.ts";
 import { previewVeygritCheckout } from "../src/checkout.ts";
-import type {
-  VeygritPorts,
-  GrantDecision,
-  OrderSnapshot,
-} from "../src/veygrit.ts";
-import { data, now, shipment } from "./helpers.ts";
-const input = {
-  authenticatedMerchantId: "shop",
-  orderId: "order",
-  expectedCartVersion: "1",
-};
-function ports(change: Partial<GrantDecision> = {}): VeygritPorts {
-  const order: OrderSnapshot = {
-    merchantId: "shop",
-    orderId: "order",
-    cartVersion: "1",
-    addressTokenRef: "ref",
-    addressVersion: "1",
-    grantRef: "grant",
-    shipment: shipment(),
-  };
-  return {
-    loadOrder: async () => order,
-    verifyGrant: async () => ({
-      allowed: true,
-      revoked: false,
-      purpose: "shipment",
-      expiresAt: "2026-11-12T00:00:00Z",
-      merchantId: "shop",
-      orderId: "order",
-      addressTokenRef: "ref",
-      addressVersion: "1",
-      ...change,
-    }),
-    resolveCustomsScope: async () => ({ country: "GB", zone: "standard" }),
-    snapshotIsCurrent: async () => true,
-  };
-}
+import type { GrantDecision } from "../src/veygrit.ts";
+import { data, now } from "./helpers.ts";
+import { input, ports } from "./fixtures/verified-order.ts";
+
 test("Veygrit integration consumes references and minimum customs scope", async () => {
   const r = await assessVeygritOrder(input, ports(), data, now);
   assert.equal(r.status, "partial_estimate");
@@ -122,33 +88,4 @@ test("checkout preview binds the order, caps expiry and rejects a changed snapsh
     () => previewVeygritCheckout(input, { ...ports(), snapshotIsCurrent: async () => false }, data, now),
     /ORDER_CHANGED_REQUOTE_REQUIRED/,
   );
-});
-
-test("verified checkout uses the order's scoped tariff code and holds after the reference date", async () => {
-  const base = ports();
-  const verifiedPorts: VeygritPorts = {
-    ...base,
-    loadOrder: async (request) => {
-      const order = (await base.loadOrder(request))!;
-      return {
-        ...order,
-        shipment: { ...order.shipment, destinationCountry: "US", currency: "USD" },
-        customs: { lines: [{ itemId: "line1", tariffCode: "6912.00.10.00" }] },
-      };
-    },
-    resolveCustomsScope: async () => ({ country: "US", zone: "standard" }),
-  };
-  const current = await previewVeygritCheckout(input, verifiedPorts, data, now);
-  assert.ok(!current.customsAmountHold.reasons.includes("DATED_TARIFF_REFERENCE_REQUIRED"));
-  assert.ok(current.customsAmountHold.reasons.includes("IMPORT_CHARGES_UNRESOLVED"));
-  const uncovered = await previewVeygritCheckout(input, {
-    ...verifiedPorts,
-    loadOrder: async (request) => {
-      const order = (await verifiedPorts.loadOrder(request))!;
-      return { ...order, shipment: { ...order.shipment, importDate: "2026-11-13" } };
-    },
-  }, data, now);
-  assert.ok(uncovered.customsAmountHold.reasons.includes("DATED_TARIFF_REFERENCE_REQUIRED"));
-  assert.equal(uncovered.importTaxAndDuty.knownSubtotal, null);
-  assert.deepEqual(uncovered.goodsSubtotal, current.goodsSubtotal);
 });

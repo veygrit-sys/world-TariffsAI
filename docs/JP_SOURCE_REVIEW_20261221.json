@@ -1,0 +1,65 @@
+{
+  "reviewedOn": "2026-12-21",
+  "reviewBy": "2026-12-28",
+  "timezone": "Asia/Tokyo",
+  "productionAuthorized": false,
+  "sources": [
+    {
+      "sourceId": "primary-jp-relief",
+      "url": "https://www.customs.go.jp/english/c-answer_e/imtsukan/1006_e.htm",
+      "additionalUrl": "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1006_jr.htm",
+      "sections": "税関1006 本文、判定基準（1）（2）、免税対象外の例",
+      "findingJa": "課税価格の合計が1万円以下なら原則として関税・消費税が免除される。1申告または郵便物1包装を基準とし、同一インボイスの分割申告や同一差出人・名宛人への同時期の分割郵送は合算する。革製かばんや編物製衣類など指定品は除外。酒税等は免除されない。"
+    },
+    {
+      "sourceId": "primary-jp-rates",
+      "url": "https://www.customs.go.jp/english/summary/tariff.htm",
+      "sections": "1、2(2)、Consumption Tax",
+      "findingJa": "基本税率、暫定税率、WTO・EPA税率の関係と原産地確認に関する案内に使用する。掲載の過去の平均税率や品目例から現在の適用税率を決定しない。"
+    },
+    {
+      "sourceId": "primary-jp-import-tax-calculation",
+      "url": "https://www.customs.go.jp/tetsuzuki/c-answer/pdf/FAX1111.pdf",
+      "sections": "税関1111 1頁、例A、合算後の端数処理、税率表",
+      "findingJa": "例Aの課税価格534,795円・関税率14%では関税74,700円、消費税の課税標準609,000円、国税47,500円。地方税は国税の22/78で円未満を切り捨て、最終合計で100円未満を切り捨てる。例A単独なら13,300円。原典の複数明細の合算結果とは区別する。"
+    },
+    {
+      "sourceId": "primary-jp-ordinary-duty-election",
+      "url": "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1001_jr.htm",
+      "sections": "税関1001 冒頭、関税定率法第3条の3",
+      "findingJa": "総課税価格20万円以下の一般輸入貨物・国際郵便物は除外品を除き簡易税率の対象となる。輸入者は貨物全部に一般税率の適用を希望できる。既存の通常税率試算では20万円以下はその選択の確認を要求する。"
+    },
+    {
+      "sourceId": "primary-jp-duty-rate-selection",
+      "url": "https://www.customs.go.jp/tariff/mikata/mikata2_ex.htm",
+      "sections": "税率決定までの流れ 1、2（D・E）、Q3",
+      "findingJa": "品目と原産地で税率を選定する。通常のWTO税率の比較対象は暫定税率、設定がない場合は基本税率。国別9桁の統計品目番号と適用日の税表が必要。暫定税率や低い国内税率がある場合は既存試算を保留する。"
+    },
+    {
+      "sourceId": "primary-jp-import-consumption-base",
+      "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6563.htm",
+      "sections": "国税庁No.6563 課税標準、令和8年4月1日現在",
+      "findingJa": "輸入時の消費税の課税標準には、関税課税価格に関税と消費税以外の個別消費税を加える。通常税率試算の対象は他の個別消費税がない単一明細に限る。"
+    }
+  ],
+  "rules": [
+    {
+      "id": "JP_LOW_VALUE",
+      "sourceIds": [
+        "primary-jp-relief"
+      ],
+      "currency": "JPY",
+      "threshold": "10000",
+      "decisionJa": "条件を維持する。通常のB2C輸入で合算範囲と課税価格が確認済み、全明細が通常商品かつ免税適格と確認できる場合のみ、1万円以下で関税・輸入消費税を各0円と概算する。",
+      "limitsJa": "個人用贈与の例外、販売時の消費税、物流費を含む総額は判定しない。"
+    }
+  ],
+  "additionalChecks": [
+    {
+      "url": "https://www.nta.go.jp/publication/pamph/shohi/kaisei/pdf/r08kaisei.pdf",
+      "sections": "令和8年4月 消費税法改正のお知らせ、1～3頁 Ⅱ",
+      "effectiveFrom": "2028-04-01",
+      "findingJa": "対象となる通信販売での特定少額資産の譲渡は、資産ごとの税抜対価で判定する。販売時の課税・プラットフォーム事業者の扱い・登録事業者の輸入時の特例は、適用前に別途審査する。"
+    }
+  ]
+}

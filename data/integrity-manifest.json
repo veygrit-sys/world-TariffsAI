@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-25.v13",
+  "version": "2026-12-21.v14",
   "algorithm": "sha256",
   "files": {
     "countries.json": "c9025979316b5680df9685b951ea348d86aa789d1447294c0bcf4b8fcea5064d",
@@ -7,11 +7,12 @@
     "wco-tariff-sources.json": "d484e20707e4f9df8e9e5b1f64f2ef57c058419c9637ddac2c33d767dd5e7562",
     "territory-customs.json": "68caffe4247fb6d2e11d50e00d5479c1eb9b59f236511aa162db79da36101c38",
     "supplemental-regions.json": "56049c62e0af4c2ea35b8f9874bfa31b06609be771d001cce6f2ad4ed6cf29ee",
-    "sources.json": "0876f0938e609e64b551eeee38745a3e99b8494724b28394d2695af28ebe34a8",
+    "sources.json": "0fabeed4add358275fd5e70499451298450020aaa9037f4c34305b25bb2ad5ac",
     "research-cards.json": "72cc30f0955f7baf069f669a5bafb47f389e3ae8fee62ade4ded2851d451e610",
     "research-provenance.json": "cb87de6c62bc025ff314b83b505387d63191e84fd4e75c055f53304c2d416b78",
     "knowledge.json": "ba434f76d16d958ef4a507e3ad0b6f54c69fee3de36ade638cd4e062b465e1f8",
-    "rules.json": "65f3eb274e5e15298f6f5380a9b41aea1aa75fb5ed45a37b77076b6a44790126",
+    "rules.json": "b96cd51cb326b5b8cae4b3f7b8ac680598d20889a90e2d81161f552f4208e1a3",
+    "review-history.json": "0250b3a6a2b5955331610ace22827bfc30ccc66e2ea44944b244278da9b765d1",
     "customs-asia.json": "a381404be4f5767bd549ba83fd89c80429ff7ab15d573f519bdd25a3bdf258e5",
     "customs-europe.json": "65fe91457824953a64a8e666151a3fd5026f5154c46a6769d3dcb7188c96fa64",
     "customs-americas.json": "b995a4e41e7c4688806ee62cc9fffdca3a40a78867ab2ec455e33d50fd79a86b",

@@ -133,14 +133,70 @@
     },
     "/v1/coverage": {
       "get": {
-        "summary": "Explicit coverage and limitations",
+        "summary": "Registered scope and current coverage on the assessment date in Japan",
+        "description": "calculationRuleIds includes all bundled rules. currentCalculationRuleIds requires current primary evidence. importClassification counts destinations across all recorded HS editions, without granting approval.",
         "responses": {
           "200": {
             "description": "Coverage",
             "content": {
               "application/json": {
                 "schema": {
-                  "type": "object"
+                  "type": "object",
+                  "additionalProperties": true,
+                  "required": [
+                    "reviewedOn",
+                    "calculationRuleIds",
+                    "currentCalculationRuleIds",
+                    "importClassification"
+                  ],
+                  "properties": {
+                    "reviewedOn": {
+                      "type": "string",
+                      "format": "date"
+                    },
+                    "calculationRuleIds": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "currentCalculationRuleIds": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "importClassification": {
+                      "type": "object",
+                      "required": [
+                        "catalogVersion",
+                        "hsEdition",
+                        "destinationsWithCandidates",
+                        "destinationsRequiringSourceReview",
+                        "rolloutPath"
+                      ],
+                      "properties": {
+                        "catalogVersion": {
+                          "type": "string"
+                        },
+                        "hsEdition": {
+                          "const": "all"
+                        },
+                        "destinationsWithCandidates": {
+                          "type": "integer",
+                          "minimum": 0
+                        },
+                        "destinationsRequiringSourceReview": {
+                          "type": "integer",
+                          "minimum": 0
+                        },
+                        "rolloutPath": {
+                          "type": "string"
+                        }
+                      },
+                      "additionalProperties": false
+                    }
+                  }
                 }
               }
             }

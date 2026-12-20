@@ -1,6 +1,7 @@
+import { spawnSync } from "node:child_process";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
-import { mkdtempSync, writeFileSync, rmSync } from "node:fs";
+import { mkdtempSync, readFileSync, writeFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
@@ -92,21 +93,37 @@ test("the daily rotation covers every registered downloadable destination", () =
   for (const [country, count] of all) assert.equal(count, ["JP", "CN", "US"].includes(country) ? 4 : 1);
 });
 
-test("failed and missed publications are retried without delaying the normal rotation", () => {
-  const time = hour(8 * 24),
-    due = watchCountries(time);
-  const candidates = acquisitionCountries.filter((c) => c !== "KP" && !due.includes(c)).slice(0, 6);
+test("a missed six-hour slot is recovered even if the next run has its own failures", () => {
   let prior = emptyLedger();
-  for (const [i, country] of candidates.entries()) {
-    const row = { ...sample, country };
-    prior = applyObservations(
-      prior,
-      receipt(i === 5 ? 8 * 24 - 1 : i, i === 1 ? row : { ...row, status: "incomplete", assets: [] }),
-    );
+  for (let i = 0; i < 4; i++) {
+    prior = applyObservations(prior, { startedAt: hour(i * 6).toISOString(),
+      results: watchCountries(hour(i * 6)).map(country => ({ ...sample, country })) });
   }
-  const combined = watchCountries(time, prior);
-  assert.deepEqual(combined, [...due, ...candidates.slice(0, 3)]);
-  assert.ok(!combined.includes(candidates[5]!));
+  // The slot at hour 24 did not run. At hour 30 the next regular group is due.
+  const selected = watchCountries(hour(30), prior);
+  const expected = new Set([...watchCountries(hour(24)), ...watchCountries(hour(30))]);
+  assert.equal(selected.length, expected.size);
+  assert.deepEqual(new Set(selected), expected);
+  const next = applyObservations(prior, { startedAt: hour(30).toISOString(),
+    results: selected.map(country => ({ ...sample, country })) });
+  assert.deepEqual(watchCountries(hour(36), next), watchCountries(hour(36)));
+});
+
+test("catch-up is bounded and distinct from transient retries and publisher review", () => {
+  const due = watchCountries(hour(48));
+  const other = acquisitionCountries.filter(c => c !== "KP" && !due.includes(c));
+  const cap = Math.ceil((acquisitionCountries.filter(c => c !== "KP").length - 3) / 4);
+  let prior = emptyLedger();
+  for (const [i, country] of other.slice(0, cap + 1).entries())
+    prior = applyObservations(prior, receipt(i / 10, { ...sample, country }));
+  const reasons = ["SOURCE_HTTP_403", "SOURCE_HTTP_404", "UNEXPECTED_SOURCE_MEDIA", "SOURCE_TIMEOUT",
+    "SOURCE_HTTP_503", "SOURCE_TRANSPORT_FAILED", "SOURCE_BODY_READ_FAILED", "SOURCE_TIMEOUT"];
+  const failed = other.slice(cap + 1, cap + 1 + reasons.length);
+  for (const [i, country] of failed.entries()) {
+    prior = applyObservations(prior, receipt(i === 7 ? 47 : 30 + i, { ...sample, country,
+      status: "incomplete", assets: [], failures: [{ url: sample.assets[1]!.url, reason: reasons[i]! }] }));
+  }
+  assert.deepEqual(watchCountries(hour(48), prior), [...due, ...other.slice(0, cap), ...failed.slice(3, 6)]);
 });
 
 test("US lookup binds the official bytes, preserves empty rate cells, and refuses stale or substituted sources", async (t) => {
@@ -191,4 +208,24 @@ test("a newer failed monitor can retain an independently verified bootstrap with
   assert.equal(merged.countries.US!.fingerprint, seed.countries.US!.fingerprint);
   assert.equal(sourceReadiness(merged, "US", seed.countries.US!.fingerprint!, hour(2)).status, "failed");
   assert.deepEqual(mergeObservationLedgers(later, seed), merged);
+});
+
+test("the watcher preserves its failure signal and reports affected countries even on metadata success", t => {
+  const dir = mkdtempSync(join(tmpdir(), "watch-summary-"));
+  t.after(() => rmSync(dir, { recursive: true, force: true }));
+  const file = join(dir, "report.json"), state = join(dir, "ledger.json"), summary = join(dir, "summary.md");
+  const prior = applyObservations(emptyLedger(), receipt(0, sample));
+  writeFileSync(state, JSON.stringify(prior));
+  const failures = [{ url: sample.assets[1]!.url, reason: "SOURCE_HTTP_503" }];
+  writeFileSync(file, JSON.stringify({ ...receipt(1, { ...sample, status: "incomplete", failures }),
+    status: "acquired_for_review" }));
+  const run = spawnSync(process.execPath, ["scripts/watch-official-sources.ts", "--state", state, "--receipt", file], {
+    cwd: new URL("../", import.meta.url), env: { ...process.env, GITHUB_STEP_SUMMARY: summary }, encoding: "utf8",
+  });
+  assert.equal(run.status, 2, run.stderr);
+  assert.match(run.stdout, /^US\tincomplete\t/);
+  assert.match(readFileSync(summary, "utf8"), /SOURCE_HTTP_503 \| US/);
+  const saved = parseObservationLedger(JSON.parse(readFileSync(state, "utf8")));
+  assert.equal(saved.countries.US!.fingerprint, prior.countries.US!.fingerprint);
+  assert.equal(saved.countries.US!.result, "incomplete");
 });

@@ -3,7 +3,7 @@ import addFormatsModule from "ajv-formats";
 import { importControlReferenceSchema } from "./import-controls.ts";
 import { customsFeeReferenceSchema } from "./customs-fees.ts";
 import { regionalCustomsProfileSchema } from "./regional-customs.ts";
-import type { Dataset } from "./types.ts";
+import type { Dataset, Rule, Source } from "./types.ts";
 const text = { type: "string", minLength: 1 };
 const date = { type: "string", format: "date" };
 const ids = { type: "array", minItems: 1, uniqueItems: true, items: text };
@@ -107,6 +107,11 @@ export const datasetSchema = {
   ...obj(
     {
       version: text,
+      reviewHistory: { type: "array", items: obj({
+        reviewedOn: date, previousReviewBy: date,
+        sourceIds: { type: "array", uniqueItems: true, items: text },
+        ruleIds: { type: "array", uniqueItems: true, items: text },
+      }, ["reviewedOn", "previousReviewBy", "sourceIds", "ruleIds"]) },
       countries: {
         type: "array",
         minItems: 249,
@@ -150,6 +155,25 @@ export function validateDataset(data: unknown): asserts data is Dataset {
   for (const r of d.rules)
     if (r.reviewBy < r.checkedOn || (r.validTo && r.validTo <= r.validFrom))
       throw new Error("RULE_DATE_INVALID");
+  // A later review may shorten a deadline. Walk backwards from the current
+  // records so each historical boundary is checked against its own review.
+  const seen = new Set<string>();
+  const deadlines = new Map<Source | Rule, string>();
+  for (const entry of [...(d.reviewHistory ?? [])].sort((a, b) => b.reviewedOn.localeCompare(a.reviewedOn))) {
+    if (!entry.sourceIds.length && !entry.ruleIds.length) throw new Error("EMPTY_REVIEW_HISTORY");
+    for (const [records, ids] of [[d.sources, entry.sourceIds], [d.rules, entry.ruleIds]] as const) {
+      for (const id of ids) {
+        const row = records.find(r => r.id === id);
+        const key = [entry.reviewedOn, records === d.sources ? "source" : "rule", id].join("/");
+        if (!row || seen.has(key) || ("verification" in row && row.verification !== "primary_rechecked") ||
+            row.checkedOn > entry.previousReviewBy || entry.reviewedOn < row.checkedOn ||
+            entry.reviewedOn > (deadlines.get(row) ?? row.reviewBy))
+          throw new Error("INVALID_REVIEW_HISTORY");
+        seen.add(key);
+        deadlines.set(row, entry.previousReviewBy);
+      }
+    }
+  }
   for (const c of d.cards)
     if (
       c.countries.some(

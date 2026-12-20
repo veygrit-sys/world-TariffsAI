@@ -1,6 +1,7 @@
 import { createHash } from "node:crypto";
 import { appendFileSync, readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
+import { isDeepStrictEqual } from "node:util";
 import type { DataReviewReport } from "../src/data-review.ts";
 
 export const reviewIssueMarker = "<!-- veygrit:data-review-monitor:v1 -->";
@@ -69,8 +70,10 @@ export function parseNotificationReport(value: unknown): DataReviewReport {
     if (due.some(row => deadline(row) > report.date) || today.some(row => deadline(row) !== report.date) ||
         expired.some(row => deadline(row) >= report.date) || upcoming.some(row => deadline(row) <= report.date || deadline(row) > report.warnThrough))
       throw new Error("INCONSISTENT_DATA_REVIEW_REPORT");
-    const signature = (rows: { id: string }[]) => rows.map(row => row.id + ":" + deadline(row)).sort().join("|");
-    if (signature(due) !== signature([...today, ...expired])) throw new Error("INCONSISTENT_DATA_REVIEW_REPORT");
+    const dueById = new Map(due.map(row => [row.id, row]));
+    if (due.length !== today.length + expired.length || upcoming.some(row => dueById.has(row.id)) ||
+        [...today, ...expired].some(row => !isDeepStrictEqual(row, dueById.get(row.id))))
+      throw new Error("INCONSISTENT_DATA_REVIEW_REPORT");
   };
   const reviewDate = (row: { id: string }) => (row as { id: string; reviewBy: string }).reviewBy;
   checkPartitions(report.primarySourcesDue, report.primarySourcesDueToday, report.primarySourcesExpired, report.primarySourcesUpcoming, reviewDate);
@@ -112,28 +115,56 @@ export function parseNotificationReport(value: unknown): DataReviewReport {
 }
 
 function fingerprint(report: DataReviewReport): string {
-  // Exclude the report date so an unchanged daily reminder does not post another comment.
+  // Ignore the date and ordering. A deadline moving from today to expired still
+  // changes the alert even when another warning keeps the status at "due".
+  const ordered = <T extends { id: string }>(rows: T[]) => rows.toSorted((a, b) => a.id.localeCompare(b.id));
+  const ids = (rows: { id: string }[]) => ordered(rows).map(row => row.id);
+  const today = [report.primarySourcesDueToday, report.activeRulesDueToday, report.classificationSourcesDueToday];
+  const references = report.referenceCoverage?.warnings
+    .map(row => ({ ...row, countries: row.countries.toSorted() }))
+    .sort((a, b) => a.kind.localeCompare(b.kind) || a.id.localeCompare(b.id));
   return createHash("sha256").update(JSON.stringify({ status: report.status,
-    sources: [...report.primarySourcesDue, ...report.primarySourcesUpcoming],
-    rules: [...report.activeRulesDue, ...report.activeRulesUpcoming],
-    classificationSources: [...report.classificationSourcesDue, ...report.classificationSourcesUpcoming],
+    sources: [...ordered(report.primarySourcesDue), ...ordered(report.primarySourcesUpcoming)],
+    rules: [...ordered(report.activeRulesDue), ...ordered(report.activeRulesUpcoming)],
+    classificationSources: [...ordered(report.classificationSourcesDue), ...ordered(report.classificationSourcesUpcoming)],
     classificationScope: report.classificationScope,
-    // A standing coverage alert can keep the overall status due as another source becomes due.
-    dueSources: report.primarySourcesDue.map(row => row.id), dueRules: report.activeRulesDue.map(row => row.id),
-    dueClassification: report.classificationSourcesDue.map(row => row.id), references: report.referenceCoverage?.warnings,
-    unobservedClassificationSources: report.unobservedClassificationSources,
-    unobservedSources: report.unobservedSources, unobservedRules: report.unobservedActiveRules,
+    dueSources: ids(report.primarySourcesDue), dueRules: ids(report.activeRulesDue),
+    dueClassification: ids(report.classificationSourcesDue), references,
+    unobservedClassificationSources: ordered(report.unobservedClassificationSources),
+    unobservedSources: ordered(report.unobservedSources), unobservedRules: ordered(report.unobservedActiveRules),
+    // Preserve existing fingerprints for reports with no deadlines today.
+    dueToday: today.some(rows => rows.length) ? today.map(ids) : undefined,
   })).digest("hex");
+}
+
+function deadlineTable(report: DataReviewReport): string {
+  const lines = [
+    "| Record | Expired | Due today | Upcoming | Future confirmation |",
+    "| --- | ---: | ---: | ---: | ---: |",
+    `| Primary sources | ${report.primarySourcesExpired.length} | ${report.primarySourcesDueToday.length} | ${report.primarySourcesUpcoming.length} | ${report.unobservedSources.length} |`,
+    `| Current rules | ${report.activeRulesExpired.length} | ${report.activeRulesDueToday.length} | ${report.activeRulesUpcoming.length} | ${report.unobservedActiveRules.length} |`,
+  ];
+  if (report.classificationScope === "loaded_classification_catalog_sources")
+    lines.push(`| Classification sources | ${report.classificationSourcesExpired.length} | ${report.classificationSourcesDueToday.length} | ${report.classificationSourcesUpcoming.length} | ${report.unobservedClassificationSources.length} |`);
+  if (report.referenceCoverage) {
+    for (const kind of ["customs_fee", "import_control"] as const) {
+      const rows = report.referenceCoverage.warnings.filter(row => row.kind === kind);
+      const counts = ["expired", "ends_today", "upcoming"].map(status => rows.filter(row => row.status === status).length);
+      lines.push(`| ${kind === "customs_fee" ? "Customs fees" : "Import controls"} | ${counts.join(" | ")} | — |`);
+    }
+  }
+  return lines.join("\n");
 }
 
 function issueBody(report: DataReviewReport, runUrl: string): string {
   const lines = [reviewIssueMarker, `<!-- review-fingerprint:${fingerprint(report)} -->`,
     ...(report.referenceCoverage ? [referenceMonitorMarker] : []),
     "# Customs data review", "", `Checked: ${report.date} (JST). Status: **${report.status}**.`, "",
-    `Warning window: ${report.warningDays} days. Dataset: \`${report.ruleSetVersion.replaceAll("`", "")}\`.`, ""];
+    `Warning window: ${report.warningDays} days. Dataset: \`${report.ruleSetVersion.replaceAll("`", "")}\`.`, "",
+    deadlineTable(report), ""];
   const group = (title: string, entries: { id: string; reviewBy?: string; checkedOn?: string; dueOn?: string; effectiveThrough?: string }[]) => {
     if (!entries.length) return;
-    lines.push(`## ${title}`, "");
+    lines.push(`## ${title} (${entries.length})`, "");
     for (const entry of entries.slice(0, 20))
       lines.push(`- \`${entry.id}\`: ${entry.dueOn ? "due " + entry.dueOn + " (review " + entry.reviewBy + "; catalog end " + entry.effectiveThrough + ")" : entry.reviewBy ? "review by " + entry.reviewBy : "future confirmation " + entry.checkedOn}`);
     if (entries.length > 20) lines.push(`- ${entries.length - 20} more; see the workflow report artifact.`);
@@ -226,7 +257,7 @@ export async function updateReviewIssue(
   // Notify before recording the new fingerprint, so a failed comment is retried next run.
   if (issue.state !== "closed" && !issue.body?.includes(`<!-- review-fingerprint:${fingerprint(report)} -->`))
     await request(`/issues/${issue.number}/comments`, "POST", {
-      body: `Data review changed to **${report.status}** on ${report.date} (JST). [Updated report](${options.runUrl}).`,
+      body: `[Data review](${options.runUrl}) updated on ${report.date} (JST). Status: **${report.status}**.\n\n${deadlineTable(report)}`,
     });
   await request(`/issues/${issue.number}`, "PATCH", { title, body, state: "open" });
   return { action: issue.state === "closed" ? "reopened" : "updated", issueNumber: issue.number };

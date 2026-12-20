@@ -1,4 +1,4 @@
-import { currentRule, todayJst } from "./dataset.ts";
+import { currentRule, reviewAsOf, todayJst } from "./dataset.ts";
 import { calculationRuleId } from "./engine.ts";
 import { isPublishedTariff } from "./duty-scenario.ts";
 import type { TariffCatalog, TariffRate, TariffSnapshot } from "./tariffs.ts";
@@ -99,7 +99,7 @@ const ruleCoverage: Record<string, {
   EU_TEMP_LOW_VALUE: {
     chargeKinds: ["customs_duty"],
     conditions: [
-      "Registered IOSS sale. For standard imports from November 2026, confirm distance-sale flat-duty treatment with the declarant.",
+      "Registered IOSS sale. For standard imports from 1 July 2026, confirm distance-sale flat-duty treatment with the declarant.",
       "The threshold uses aggregate intrinsic goods value. Duty uses the confirmed number of items in the customs declaration.",
     ],
   },
@@ -127,7 +127,7 @@ const ruleCoverage: Record<string, {
   NZ_LOW_VALUE: {
     chargeKinds: ["customs_duty", "sales_vat_gst", "import_vat_gst"],
     conditions: [
-      "Standard regime with aggregate goods value within the threshold.",
+      "Standard regime with aggregate goods value within the threshold. Any supplied customs value must also be confirmed and within the threshold.",
       "Checkout GST requires confirmed standard tax and seller registration. Zero import GST requires confirmed tax handoff evidence.",
     ],
   },
@@ -174,7 +174,7 @@ export function coverageLedger(
     if (!rule) continue;
     const sources = dataset.sources
       .filter(({ id }) => rule.sourceIds.includes(id))
-      .map((source) => ({ ...source }));
+      .map((source) => ({ ...reviewAsOf(dataset, source, todayJst(now)) }));
     activeRules.set(id, {
       ruleId: id,
       currency: rule.currency,

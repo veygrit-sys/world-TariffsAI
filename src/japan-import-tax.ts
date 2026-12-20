@@ -1,5 +1,5 @@
 import type { CustomsPlan } from "./customs-plan.ts";
-import { sourcesCurrent } from "./dataset.ts";
+import { reviewAsOf, sourcesCurrent, todayJst } from "./dataset.ts";
 import { minor } from "./money.ts";
 import { tariffAdValoremPercent, type TariffCatalog, type TariffMatch } from "./tariffs.ts";
 import type { CustomsPlanRequest, Dataset } from "./types.ts";
@@ -50,7 +50,7 @@ export function japanSingleLineTaxes(
 ): JapanImportTaxes | { issue: string } {
   const { shipment, lines } = request;
   if (!sourcesCurrent(data, evidenceIds, shipment.importDate, now)) return { issue: "JAPAN_CALCULATION_SOURCE_REVIEW" };
-  const sources = evidenceIds.map(id => data.sources.find(source => source.id === id)!);
+  const sources = evidenceIds.map(id => reviewAsOf(data, data.sources.find(source => source.id === id)!, todayJst(now)));
   const reviewBy = sources.map(source => source.reviewBy).sort()[0]!;
   const item = shipment.items[0];
   const line = customs.lines[0];

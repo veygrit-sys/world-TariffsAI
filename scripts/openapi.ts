@@ -583,8 +583,19 @@ const doc = {
     },
     "/v1/coverage": {
       get: {
-        summary: "Explicit coverage and limitations",
-        responses: { 200: response("Coverage"), ...errors },
+        summary: "Registered scope and current coverage on the assessment date in Japan",
+        description: "calculationRuleIds includes all bundled rules. currentCalculationRuleIds requires current primary evidence. importClassification counts destinations across all recorded HS editions, without granting approval.",
+        responses: { 200: response("Coverage", {
+          type: "object", additionalProperties: true,
+          required: ["reviewedOn", "calculationRuleIds", "currentCalculationRuleIds", "importClassification"],
+          properties: {
+            reviewedOn: date, calculationRuleIds: array(string), currentCalculationRuleIds: array(string),
+            importClassification: record({
+              catalogVersion: string, hsEdition: { const: "all" }, destinationsWithCandidates: nonNegativeInteger,
+              destinationsRequiringSourceReview: nonNegativeInteger, rolloutPath: string,
+            }),
+          },
+        }), ...errors },
       },
     },
     "/v1/sources": {

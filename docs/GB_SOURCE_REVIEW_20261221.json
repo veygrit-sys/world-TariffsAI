@@ -1,0 +1,60 @@
+{
+  "reviewedOn": "2026-12-21",
+  "timezone": "Asia/Tokyo",
+  "reviewBy": "2026-12-28",
+  "productionAuthorized": false,
+  "sources": [
+    {
+      "sourceId": "primary-gb-sale",
+      "url": "https://www.gov.uk/guidance/vat-and-overseas-goods-sold-directly-to-customers-in-the-uk",
+      "sections": "Overview, Goods that are outside the UK at the point of sale",
+      "findingJa": "販売時に英国外にある商品を英国本土へ直接販売する場合、1貨物の本体価格合計が135ポンド以下なら原則として販売時にVATを徴収する。別記の送料と保険料は閾値の判定から除き、商品価格に含まれ区別できない費用は差し引かない。"
+    },
+    {
+      "sourceId": "primary-gb-rate",
+      "url": "https://www.gov.uk/tax-on-shopping/vat-duties",
+      "sections": "VAT and duties, VAT rate table",
+      "findingJa": "標準税率は20%。軽減税率、ゼロ税率、非課税の品目もあるため、全明細で標準課税を確認する。"
+    },
+    {
+      "sourceId": "primary-gb-delivery",
+      "url": "https://www.gov.uk/guidance/vat-on-postage-delivery-and-direct-marketing-notice-70024",
+      "sections": "VAT Notice 700/24 §2.2",
+      "findingJa": "売買契約で配送が義務付けられた場合、別記の送料にも商品の課税区分を適用する。独立した配送契約は個別に確認する。"
+    },
+    {
+      "sourceId": "primary-gb-duty",
+      "url": "https://www.gov.uk/goods-sent-from-abroad/tax-and-duty",
+      "sections": "Goods worth £135 or less in total, Customs Duty if you’re in Great Britain",
+      "findingJa": "英国本土向けで物品税の対象外かつ135ポンド以下の貨物には通常関税を課さない。北アイルランド、贈答品、物品税対象品には別の条件がある。"
+    }
+  ],
+  "rules": [
+    {
+      "id": "GB_LOW_VALUE",
+      "decisionJa": "登録済み販売者による通常商品の直接B2C販売に限定し、135ポンド以下の標準課税品について、税抜商品額と同率の付随費用の合計に20%を適用する概算を維持する。販売時課税の証拠引継ぎが未確認なら輸入VATを未確定にする。",
+      "limitsJa": "本土以外の区域、王室属領からの発送、B2B、モール販売、独立した保険や配送は対象外。売買契約と付随サービスの区分は入力側で確認する。手数料や支払総額は確定しない。",
+      "sourceIds": [
+        "primary-gb-sale",
+        "primary-gb-rate",
+        "primary-gb-delivery",
+        "primary-gb-duty"
+      ],
+      "threshold": "135",
+      "currency": "GBP",
+      "vatBps": 2000
+    }
+  ],
+  "additionalChecks": [
+    {
+      "url": "https://www.gov.uk/guidance/insurance-notice-70136",
+      "sections": "VAT Notice 701/36 §§4.2–4.3",
+      "findingJa": "課税対象の商品に付随し一体で供給される保険に限り同率で計算する。任意加入や別料金など独立性の判断には契約内容の確認が必要。"
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/reforming-customs-rules-for-low-value-imports/reforming-the-customs-treatment-of-low-value-imports-into-the-uk",
+      "sections": "Policy paper, 2026-10-28, Operative date",
+      "findingJa": "少額関税免除の撤廃は財務省が規則で施行日を指定する予定。2028年10月までという発表のみで適用終了日を設定せず、次回も施行規則を確認する。"
+    }
+  ]
+}

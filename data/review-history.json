@@ -1,0 +1,70 @@
+[
+  {
+    "reviewedOn": "2026-12-21",
+    "previousReviewBy": "2026-12-02",
+    "sourceIds": [
+      "primary-eu-declaration-item",
+      "primary-eu-duty-handling-guidance",
+      "primary-eu-guidance",
+      "primary-eu-law",
+      "primary-eu-union-handling-fee",
+      "primary-us-de-minimis",
+      "primary-us-nonpostal-suspension",
+      "primary-us-postal-delayed-compliance",
+      "primary-us-postal-entry13-modification",
+      "primary-us-postal-suspension"
+    ],
+    "ruleIds": [
+      "EU_TEMP_LOW_VALUE"
+    ]
+  },
+  {
+    "reviewedOn": "2026-12-21",
+    "previousReviewBy": "2026-12-11",
+    "sourceIds": [
+      "primary-au-lvg",
+      "primary-au-post",
+      "primary-ch-assessment-bases",
+      "primary-cn-limit",
+      "primary-cn-process",
+      "primary-cn-tariff-2026",
+      "primary-eu-taric-scope",
+      "primary-gb-delivery",
+      "primary-gb-duty",
+      "primary-gb-rate",
+      "primary-gb-sale",
+      "primary-hk-cargo-clearance",
+      "primary-jp-rates",
+      "primary-jp-relief",
+      "primary-nz-border",
+      "primary-nz-sale",
+      "primary-sg-lvg",
+      "primary-sg-rate",
+      "primary-upu-postal",
+      "primary-us-hts",
+      "primary-wco-clearance",
+      "primary-wco-hs",
+      "primary-wco-origin",
+      "primary-wco-valuation",
+      "primary-wto-advance-ruling"
+    ],
+    "ruleIds": [
+      "AU_LOW_VALUE_POST",
+      "GB_LOW_VALUE",
+      "JP_LOW_VALUE",
+      "NZ_LOW_VALUE",
+      "SG_LOW_VALUE"
+    ]
+  },
+  {
+    "reviewedOn": "2026-12-21",
+    "previousReviewBy": "2026-12-25",
+    "sourceIds": [
+      "primary-jp-duty-rate-selection",
+      "primary-jp-import-consumption-base",
+      "primary-jp-import-tax-calculation",
+      "primary-jp-ordinary-duty-election"
+    ],
+    "ruleIds": []
+  }
+]

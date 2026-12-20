@@ -1,0 +1,46 @@
+{
+  "reviewedOn": "2026-12-21",
+  "timezone": "Asia/Tokyo",
+  "reviewBy": "2026-12-28",
+  "productionAuthorized": false,
+  "sources": [
+    {
+      "sourceId": "primary-sg-lvg",
+      "url": "https://www.customs.gov.sg/personal-shipment/buying-from-overseas/gst-on-low-value-goods/",
+      "sections": "When GST is Charged, Buying Multiple Low-value Goods, Import GST Relief, If GST Was Already Paid",
+      "findingJa": "空輸・郵便の通常の販売価格方式では、送料・保険・GST・関税を除く1点の価格が400 SGD以下なら、登録済みの徴収主体が販売時にGSTを徴収する。複数点の合計が400 SGDを超えても各点で判定する。徴収情報が通関時に確認できないと再徴収の可能性がある。"
+    },
+    {
+      "sourceId": "primary-sg-rate",
+      "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/consumers/consumers-importing-goods-into-singapore",
+      "sections": "When you need to pay GST, How much GST you pay",
+      "findingJa": "空輸・郵便の輸入時免税は酒・たばこを除き貨物全体のCIFが400 SGD以下の場合。販売時徴収がなく基準を超える場合は、標準課税品のCIF全額と関税の合計に9%を適用する。陸海輸送にはこの免税を適用しない。"
+    }
+  ],
+  "supportingEvidence": [
+    {
+      "url": "https://www.iras.gov.sg/media/docs/default-source/e-tax/gst-e-tax-guide_taxing-imported-low-value-goods-by-way-of-the-overseas-vendor-registration-regime_%281st-ed%29.pdf",
+      "sections": "IRAS OVR guide §§5.2–5.4, Example 1a, §§8.3–8.4, §14.2.1",
+      "findingJa": "販売時の課税標準には購入者が支払う付随送料・保険料を含める。例1aの本体395 SGDと別掲費用25 SGDでは、判定額395 SGD、課税標準420 SGDとなる。届出によって輸入価額で基準を判定する例外がある。"
+    },
+    {
+      "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/basics-of-gst/current-gst-rates",
+      "sections": "Current GST rates, Historical GST rates",
+      "findingJa": "標準税率は9%。2023年末までの8%と区別する。"
+    }
+  ],
+  "rules": [
+    {
+      "id": "SG_LOW_VALUE",
+      "sourceIds": [
+        "primary-sg-lvg",
+        "primary-sg-rate"
+      ],
+      "decisionJa": "税率・基準額を維持し、空輸・郵便の非関税一般品のB2C概算に限定して再確認。登録時の販売価格判定と未登録時の輸入CIF判定を分け、販売時徴収と証拠引継ぎが未確認の場合は登録時の輸入GSTを確定しない。",
+      "threshold": "400",
+      "currency": "SGD",
+      "vatBps": 900,
+      "limitsJa": "徴収責任者、同一貨物の範囲、税抜価格は接続側で確認する。輸入価額方式の選択、転送業者の課税、二重徴収の還付は個別審査とする。"
+    }
+  ]
+}

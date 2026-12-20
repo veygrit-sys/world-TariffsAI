@@ -21,6 +21,10 @@ const tests = [
   "tests/classification-routing-api.test.ts",
   "tests/classification-routing-approval.test.ts",
   "tests/classification-plan.test.ts",
+  "tests/checkout.test.ts",
+  "tests/import-controls.test.ts",
+  "tests/veygrit.test.ts",
+  "tests/renewal.test.ts",
   "tests/data.test.ts",
   "tests/data-review.test.ts",
   "tests/engine.test.ts",
@@ -51,7 +55,10 @@ const tests = [
   "tests/trade-policy.test.ts",
 ];
 
-const result = spawnSync(process.execPath, ["--test", "--test-concurrency=4", ...tests], {
+// Each worker loads a full catalog. Keep memory bounded on small runners.
+const concurrency = process.env.VEYGRIT_TEST_CONCURRENCY ?? "1";
+if (!/^[1-4]$/.test(concurrency)) throw new Error("INVALID_TEST_CONCURRENCY");
+const result = spawnSync(process.execPath, ["--test", "--test-concurrency=" + concurrency, ...tests], {
   cwd: new URL("../", import.meta.url),
   stdio: "inherit",
 });

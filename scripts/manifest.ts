@@ -12,6 +12,7 @@ const names = [
   "research-provenance.json",
   "knowledge.json",
   "rules.json",
+  "review-history.json",
   "customs-asia.json",
   "customs-europe.json",
   "customs-americas.json",
@@ -36,7 +37,7 @@ const files = Object.fromEntries(
 writeFileSync(
   new URL("integrity-manifest.json", dir),
   JSON.stringify(
-    { version: "2026-11-25.v13", algorithm: "sha256", files },
+    { version: "2026-12-21.v14", algorithm: "sha256", files },
     null,
     2,
   ) + "\n",

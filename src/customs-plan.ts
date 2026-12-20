@@ -1,6 +1,6 @@
 import { classify } from "./assistant.ts";
 import { checkoutPreview, type CheckoutPreview } from "./checkout.ts";
-import { todayJst } from "./dataset.ts";
+import { reviewAsOf, sourcesCurrent, todayJst } from "./dataset.ts";
 import { assess, EU_COUNTRIES, requestDigest } from "./engine.ts";
 import { confirmedCustomsValues, hasRequiredImportCodeLength, isPublishedTariff, lineDutyScenario, type LineDutyScenario } from "./duty-scenario.ts";
 import { money } from "./money.ts";
@@ -349,7 +349,9 @@ export function planCustoms(input: unknown, data: Dataset, catalog: TariffCatalo
       unresolvedItemIds: anyRequested ? unresolved.map(({ itemId }) => itemId) : [],
     },
     handoff: handoff(request, checkout, lines, importIntake, specialProcedures),
-    guidanceSources: data.sources.filter(({ id }) => guidanceIds.has(id)),
+    guidanceSources: data.sources
+      .filter(({ id }) => guidanceIds.has(id) && sourcesCurrent(data, [id], shipment.importDate, now))
+      .map(source => reviewAsOf(data, source, todayJst(now))),
   };
 }
 
