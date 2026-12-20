@@ -1,0 +1,65 @@
+{
+  "version": "2026-12-21.recheck-1",
+  "baseDigest": "fa8e2c874df9806e34563e1c7ec318a84e364a5a8ca054f10a82220a11eb9dbb",
+  "checkedOn": "2026-12-21",
+  "effectiveThrough": "2027-01-20",
+  "decision": "candidate_only",
+  "scope": "照合済み資料に基づく限定的なHS6輸入候補。確認期間は内部運用上の上限。法令の有効期間、国内細分、税率、原産資格、申告・出荷許可は確定しない。",
+  "reviews": [
+    {
+      "id": "eu-reg-2023-1420-bone-china-plate",
+      "reviewBy": "2027-01-11",
+      "evidence": "https://eur-lex.europa.eu/eli/reg_impl/2023/1420/oj/eng",
+      "finding": "附属書の6911 10 00から691110。釉薬のある直径約20cmの骨灰磁器皿。文字装飾が食器の実用を妨げず、輸入時に壁掛け具を伴わない条件。"
+    },
+    {
+      "id": "eu-reg-2024-3133-beanbag-shell",
+      "reviewBy": "2027-01-05",
+      "evidence": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32024R3133",
+      "crossCheck": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81852",
+      "finding": "附属書の6307 90 98から630790。未充填で約185×132cm、ポリエステル100％、金属環8個。厚手単色の外袋と縁、ファスナー、同梱のベルト2本を追加確認する。"
+    },
+    {
+      "id": "eu-customs-territorial-scope-2026",
+      "reviewBy": "2026-12-30",
+      "evidence": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-directive/how-does-vat-work/territorial-scope_en",
+      "finding": "税関規則欄でAX、GF、GP、MQ、RE、YT、MF、MC、SMの範囲を照合。VAT・物品税は別扱い。"
+    },
+    {
+      "id": "eu-ucc-article4-territories",
+      "reviewBy": "2027-01-04",
+      "evidence": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0952-20221212",
+      "finding": "第4条1項の仏・フィンランド領域と2項のモナコを確認。仏海外領域の適用は欧州委員会の地域別資料も要求する。"
+    },
+    {
+      "id": "ad-eu-customs-union-scope",
+      "reviewBy": "2027-01-06",
+      "evidence": "https://taxation-customs.ec.europa.eu/andorra-customs-unions-and-preferential-arrangements_en",
+      "finding": "アンドラ関税同盟の対象はHS25〜97類。今回の63類・69類に限定する。"
+    },
+    {
+      "id": "ad-eu-agreement-1990-consolidated-2016",
+      "reviewBy": "2027-01-08",
+      "evidence": "https://eur-lex.europa.eu/eli/agree_internation/1990/680/2016-01-01/eng",
+      "finding": "協定第2条、第7条の範囲と共通関税の取扱いを照合。アンドラ国内の個別裁定は取得していない。"
+    },
+    {
+      "id": "sm-eu-cooperation-customs-union-2002",
+      "reviewBy": "2027-01-07",
+      "evidence": "https://eur-lex.europa.eu/eli/agree_internation/2002/245/oj/eng",
+      "finding": "協定第2条・第7条の適用範囲と共通関税を確認。鉄鋼等の例外に該当しない63類と69類に限る。"
+    },
+    {
+      "id": "uemoa-cet-coffee-hs2022",
+      "reviewBy": "2027-01-12",
+      "evidence": "https://www.e-docucenter.uemoa.int/sites/default/files/2024-09/UEMOA_TEC2022_V4.pdf",
+      "finding": "TEC 2022 PDFの50〜51ページで未焙煎の090111と、焙煎済みの090121、090122を脱カフェインの別で照合。コーヒー豆単体に限定。"
+    },
+    {
+      "id": "wco-uemoa-hs2022-adoption-20260617",
+      "reviewBy": "2027-01-13",
+      "evidence": "https://www.wcoomd.org/fr/media/newsroom/2026/june/waemu-facilitates-origin-determination-by-aligning-to-hs-2022.aspx?p=1",
+      "finding": "2026年6月17日のWCO資料でBJ、BF、CI、GW、ML、NE、SN、TGの8か国とHS2022採用を照合。特恵原産地の認定を伴わない。"
+    }
+  ]
+}

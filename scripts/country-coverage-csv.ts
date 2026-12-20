@@ -1,6 +1,7 @@
-import { readFile, writeFile } from "node:fs/promises";
+import { appendFile, readFile, writeFile } from "node:fs/promises";
 import { parseArgs } from "node:util";
 import { loadDataset } from "../src/dataset.ts";
+import { reviewSummary } from "./classification-recheck.ts";
 import { loadClassificationCatalog } from "../src/classification-catalog.ts";
 import { classificationRollout } from "../src/classification-rollout.ts";
 import { parseObservationLedger } from "../src/source-observations.ts";
@@ -10,7 +11,8 @@ const { values } = parseArgs({ options: { observations: { type: "string" }, outp
 if (!values.observations || !values.output) throw new Error("OBSERVATIONS_AND_OUTPUT_REQUIRED");
 const ledger = parseObservationLedger(JSON.parse(await readFile(values.observations, "utf8")));
 const data = loadDataset();
-const report = classificationRollout({ hsEdition: "all", limit: 250 }, loadClassificationCatalog({}, data), data);
+const catalog = loadClassificationCatalog({}, data);
+const report = classificationRollout({ hsEdition: "all", limit: 250 }, catalog, data);
 const roles = { base_schedule: "基本関税表", partial_schedule: "一部品目・範囲の税表",
   policy_only: "措置・手続の公表文", reference_only: "分類・協定・統計等の参考資料", manual: "手動照会" };
 const rows: (string | number)[][] = [["国・地域コード", "国・地域", "登録資料の範囲", "直近の取得結果", "最終試行UTC",
@@ -27,3 +29,8 @@ for (const d of report.destinations.filter(r => r.status !== "excluded")) {
 }
 const csv = rows.map(row => row.map(value => '"' + String(value).replaceAll('"', '""') + '"').join(",")).join("\n");
 await writeFile(values.output, csv + "\n");
+
+// The scheduled source watch retains its existing CSV and approval boundary.
+if (process.env.GITHUB_STEP_SUMMARY) {
+  await appendFile(process.env.GITHUB_STEP_SUMMARY, reviewSummary(catalog, ledger, data, report.reviewedOn));
+}

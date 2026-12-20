@@ -4,6 +4,8 @@ import { spawnSync } from "node:child_process";
 const tests = [
   "tests/acquire-tariff-sources.test.ts",
   "tests/source-observations.test.ts",
+  "tests/world-profile-coverage.test.ts",
+  "tests/classification-recheck.test.ts",
   "tests/workbench.test.ts",
   "tests/workbench-geography.test.ts",
   "tests/assistant.test.ts",
