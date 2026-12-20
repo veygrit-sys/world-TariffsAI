@@ -1,5 +1,6 @@
 import { Ajv } from "ajv";
 import addFormatsModule from "ajv-formats";
+import { reviewedReference } from "./reference-reviews.ts";
 import { minor } from "./money.ts";
 import type { Dataset, Shipment } from "./types.ts";
 
@@ -90,10 +91,10 @@ export function customsFeeReferences(
   destinationCountry: string,
   referenceDate: string,
   transport?: Shipment["transport"],
+  asOf = referenceDate,
 ): CustomsFeeReference[] {
   return (data.customsFeeReferences ?? []).filter((fee) =>
     fee.countries.includes(destinationCountry) &&
-    fee.referenceFrom <= referenceDate && referenceDate <= fee.referenceThrough &&
     (!transport || !fee.transports || fee.transports.includes(transport)),
-  ).map((fee) => structuredClone(fee));
+  ).map(fee => reviewedReference(data, fee, referenceDate, asOf)).filter(fee => fee !== null);
 }

@@ -1,3 +1,4 @@
+import { reviewedReference } from "./reference-reviews.ts";
 import { Ajv } from "ajv";
 import addFormatsModule from "ajv-formats";
 import { customsDocumentCodes, type CustomsDocumentCode, type CustomsPlanLineInput, type Dataset, type GoodsType, type Shipment } from "./types.ts";
@@ -93,10 +94,10 @@ export function loadImportControls(data: Dataset, document: unknown): ImportCont
   return document;
 }
 
-export function importControlReferences(data: Dataset, country: string, date: string): ImportControlReference[] {
+export function importControlReferences(data: Dataset, country: string, date: string, asOf = date): ImportControlReference[] {
   return (data.importControlReferences ?? []).filter((reference) =>
-    reference.countries.includes(country) && reference.referenceFrom <= date && date <= reference.referenceThrough,
-  ).map((reference) => structuredClone(reference));
+    reference.countries.includes(country),
+  ).map(row => reviewedReference(data, row, date, asOf)).filter(row => row !== null);
 }
 
 export function reviewImportIntake(

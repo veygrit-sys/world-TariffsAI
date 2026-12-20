@@ -1,0 +1,19 @@
+{
+  "product": {
+    "merchantId": "example",
+    "sku": "COFFEE-01",
+    "revision": "1",
+    "description": "コーヒー豆",
+    "attributes": {
+      "product_type": "coffee_beans",
+      "composition": "coffee_only",
+      "form": "whole_beans"
+    }
+  },
+  "context": {
+    "country": "AU",
+    "direction": "import",
+    "date": "2026-12-21",
+    "hsEdition": "HS2022"
+  }
+}

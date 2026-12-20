@@ -557,6 +557,30 @@ const releaseReadiness = record({
   })),
   productionVerifiedRouteCount: { type: "integer", minimum: 0, maximum: PILOT_ROUTES.length },
 });
+const reviewBoundary = {
+  mode: { const: "candidate_only" }, baseDigest: { type: "string", pattern: "^[a-f0-9]{64}$" },
+  approvalGranted: { const: false }, shippingAuthorized: { const: false }, declarationAuthorized: { const: false },
+};
+const evidenceList = array(record({ url: { type: "string", format: "uri" }, section: string }));
+const reviewPreviewResponse = record({
+  ...reviewBoundary, reviewedOn: date, proposal: { $ref: "#/components/schemas/ClassificationProposal" },
+  questions: array(record({ attribute: string, question: string, candidateRuleIds: array(string),
+    guaranteedReduction: nonNegativeInteger, branches: array(record({ value: string, remainingHs6: array(string) })) })),
+  evidence: array(record({ id: string, decision: { const: "verified" }, checkedOn: date, reviewBy: date,
+    findingJa: string, evidence: evidenceList })),
+});
+const reviewCoverageResponse = record({
+  ...reviewBoundary, date, country: { anyOf: [string, { type: "null" }] }, catalogVersion: string,
+  availableSources: nonNegativeInteger, totalSources: nonNegativeInteger,
+  availableRules: nonNegativeInteger, heldRules: nonNegativeInteger, countries: array(string),
+  nextDeadline: { anyOf: [date, { type: "null" }] },
+  references: array({ type: "object", additionalProperties: false,
+    required: ["id","kind","active","reviewBy","corrected"],
+    properties: { id: string, kind: { enum: ["customs_fee","import_control"] }, active: { type: "boolean" },
+      reviewBy: { anyOf: [date, { type: "null" }] }, corrected: { type: "boolean" }, findingJa: string, evidence: evidenceList } }),
+  queue: array(record({ sourceIds: array(string), ruleCount: nonNegativeInteger, countries: array(string), urls: array(string),
+    reasons: array(record({ id: string, messageJa: string })) })),
+});
 const doc = {
   openapi: "3.1.0",
   info: {
@@ -855,6 +879,22 @@ const doc = {
       "Product attribute and restriction triage; does not assign HS",
       classifySchema,
     ),
+    "/v1/classification/preview": {
+      post: {
+        summary: "Suggest reviewed HS6 references and prioritized questions without using approvals",
+        requestBody: { required: true, content: { "application/json": { schema: { $ref: "#/components/schemas/ClassificationRequest" } } } },
+        responses: { 200: response("Independent candidate review", reviewPreviewResponse),
+          ...errors, 409: response("Review record does not match the operator catalog") },
+      },
+    },
+    "/v1/review/coverage": {
+      get: {
+        summary: "Current review windows, outstanding evidence groups and HS6 preview coverage",
+        parameters: [{ name: "country", in: "query", schema: { type: "string", pattern: "^[A-Z]{2}$" } }],
+        responses: { 200: response("Review work queue", reviewCoverageResponse),
+          ...errors, 409: response("Review record does not match the operator catalog") },
+      },
+    },
     "/v1/classification/propose": post(
       "Suggest source-backed HS candidates and questions; does not confirm a classification",
       { $ref: "#/components/schemas/ClassificationRequest" },

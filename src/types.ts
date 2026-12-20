@@ -185,6 +185,7 @@ export interface ReviewHistoryEntry {
   ruleIds: string[];
 }
 export interface Dataset {
+  referenceReviews?: readonly import("./reference-reviews.ts").ReferenceReview[];
   reviewHistory?: readonly ReviewHistoryEntry[];
   version: string;
   countries: Country[];

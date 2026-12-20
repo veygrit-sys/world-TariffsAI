@@ -60,7 +60,10 @@ test("deadline reports preserve the gap and distinguish new reviews from first o
   assert.equal(current.primarySourcesUpcoming.length, 39);
   assert.equal(current.activeRulesUpcoming.length, 6);
   assert.equal(current.status, "due"); // Fee and control windows remain independent.
-  assert.deepEqual(current.referenceCoverage, previous.referenceCoverage);
+  assert.deepEqual(current.referenceCoverage?.tracked, previous.referenceCoverage?.tracked);
+  assert.equal(previous.referenceCoverage!.warnings.filter(r => r.status === "expired").length, 38);
+  assert.deepEqual(current.referenceCoverage!.warnings.filter(r => r.status === "expired").map(r => r.id),
+    ["za_itac_petroleum"]);
   assert.equal(createDataReviewReport(data, { now: last }).activeRulesDueToday.length, 6);
   assert.equal(createDataReviewReport(data, { now: expired }).activeRulesExpired.length, 6);
 });

@@ -286,9 +286,9 @@ export function worldDirection(
     destinationRollout: destination.inScope ? rolloutMarket(destinationCountry) : null,
     destinationProcedures: regionalCustomsProfile(data, destinationCountry),
     destinationFeeReferences: route === "cross_border" && !territoryReviewRequired && !northKoreaBlockReason(tradeInput)
-      ? customsFeeReferences(data, destinationCountry, referenceDate) : [],
+      ? customsFeeReferences(data, destinationCountry, referenceDate, undefined, todayJst(now)) : [],
     destinationImportControls: (route !== "domestic" || territoryReviewRequired) && route !== "out_of_scope" && !blocked
-      ? importControlReferences(data, destinationCountry, referenceDate) : [],
+      ? importControlReferences(data, destinationCountry, referenceDate, todayJst(now)) : [],
     destinationTariffStatus: tariffStatus === null ? null : ledgerTariffStatuses[tariffStatus] ?? "registry_only",
     tradePolicy: route === "out_of_scope" && !northKoreaBlockReason(tradeInput)
       ? null : assessTradePolicy(tradeInput, "worldwide"),
@@ -338,9 +338,9 @@ export function worldDirectionCoverage(
     if (candidates.has(destination.destinationCountry)) row.candidateDestinations++;
     if (destination.standardTariffStatus === "tariff_reference_on_date") row.withStandardTariffReferenceOnDate++;
     if (candidates.has(destination.destinationCountry)) {
-      if (customsFeeReferences(data, destination.destinationCountry, ledger.referenceDate).length)
+      if (customsFeeReferences(data, destination.destinationCountry, ledger.referenceDate, undefined, todayJst(now)).length)
         row.withFeeReferencesOnDate++;
-      if (importControlReferences(data, destination.destinationCountry, ledger.referenceDate).length)
+      if (importControlReferences(data, destination.destinationCountry, ledger.referenceDate, todayJst(now)).length)
         row.withImportControlsOnDate++;
       const status = data.regionalCustoms?.[destination.destinationCountry]?.status;
       if (status === "official_procedure") row.withVerifiedImportProcedures++;
