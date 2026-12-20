@@ -155,10 +155,10 @@ test("all bundled rules have consistent availability and contradictory examples 
   assert.equal(coverage.heldRules + hits, 664);
   assert.equal(coverage.totalSources, 271);
   assert.equal(reviews.entries.length, coverage.totalSources);
-  assert.equal(coverage.availableSources, 261);
-  assert.equal(coverage.availableRules, 640);
-  assert.equal(coverage.countries.length, 226);
-  assert.match(preview.coverage(now, "LA").queue[0]!.reasons[0]!.messageJa, /ラオス/);
+  assert.equal(coverage.availableSources, 268);
+  assert.equal(coverage.availableRules, 658);
+  assert.equal(coverage.countries.length, 232);
+  assert.match(preview.coverage(now, "MG").queue[0]!.reasons[0]!.messageJa, /マダガスカル/);
   assert.match(preview.coverage(new Date(+now - 1), "LA").queue[0]!.reasons[0]!.messageJa, /記録がありません/);
   assert.match(preview.coverage(expired, "AU").queue[0]!.reasons[0]!.messageJa, /確認期限/);
   assert.equal(preview.coverage(new Date("2027-02-01")).availableRules, 0);
@@ -186,7 +186,7 @@ test("preview API authenticates, validates requests, rejects foreign catalogs an
   for (const [path, method, payload, expected] of [
     [post, "post", coffee, preview.propose(coffee, now)],
     [get, "get", undefined, preview.coverage(now, "AU")],
-    [get, "get", undefined, preview.coverage(now, "LA")],
+    [get, "get", undefined, preview.coverage(now, "MG")],
   ] as const) {
     const result = await call("country" in expected ? get + "?country=" + expected.country : post, payload);
     assert.equal(result.status, 200);
@@ -226,5 +226,5 @@ test("every first answer in the bundled examples filters the search without intr
     }
   }
   assert.equal(visited.size, 322);
-  assert.equal(branches, 2371);
+  assert.equal(branches, 2420);
 });

@@ -5843,6 +5843,274 @@
         }
       }
     },
+    "/v1/classification/products": {
+      "get": {
+        "summary": "Search the dated HS2022 bilingual reference index by name, chapter or code",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "maxLength": 100
+            }
+          },
+          {
+            "name": "chapter",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "pattern": "^[0-9]{2}$"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5612,
+              "default": 0
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "HS6 reference matches without a national tariff decision",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "edition",
+                    "observedOn",
+                    "catalogSize",
+                    "total",
+                    "offset",
+                    "limit",
+                    "chapters",
+                    "items",
+                    "classificationConfirmed",
+                    "approvalGranted",
+                    "shippingAuthorized",
+                    "declarationAuthorized"
+                  ],
+                  "properties": {
+                    "edition": {
+                      "const": "HS2022"
+                    },
+                    "observedOn": {
+                      "type": "string",
+                      "format": "date"
+                    },
+                    "catalogSize": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "total": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "offset": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "limit": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "chapters": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "chapter",
+                          "nameJa",
+                          "count"
+                        ],
+                        "properties": {
+                          "chapter": {
+                            "type": "string"
+                          },
+                          "nameJa": {
+                            "type": "string"
+                          },
+                          "count": {
+                            "type": "integer",
+                            "minimum": 0
+                          }
+                        },
+                        "additionalProperties": false
+                      }
+                    },
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "hs6",
+                          "heading",
+                          "pathJa",
+                          "pathEn",
+                          "aliases",
+                          "countries",
+                          "sourceUrl"
+                        ],
+                        "properties": {
+                          "hs6": {
+                            "type": "string",
+                            "pattern": "^[0-9]{6}$"
+                          },
+                          "heading": {
+                            "type": "string"
+                          },
+                          "pathJa": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          },
+                          "pathEn": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          },
+                          "aliases": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          },
+                          "countries": {
+                            "type": "array",
+                            "items": {
+                              "enum": [
+                                "JP",
+                                "US",
+                                "GB"
+                              ]
+                            }
+                          },
+                          "sourceUrl": {
+                            "type": "string",
+                            "format": "uri"
+                          }
+                        },
+                        "additionalProperties": false
+                      }
+                    },
+                    "classificationConfirmed": {
+                      "const": false
+                    },
+                    "approvalGranted": {
+                      "const": false
+                    },
+                    "shippingAuthorized": {
+                      "const": false
+                    },
+                    "declarationAuthorized": {
+                      "const": false
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid or extra input fields",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Invalid service credential",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Browser origin rejected",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "405": {
+            "description": "HTTP method not allowed",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Body exceeds 64 KiB",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "415": {
+            "description": "Expected uncompressed JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Process-local rate limit exceeded",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Generic internal error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/v1/classification/preview": {
       "post": {
         "summary": "Suggest reviewed HS6 references and prioritized questions without using approvals",

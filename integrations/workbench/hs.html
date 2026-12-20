@@ -122,17 +122,18 @@
       <p class="muted" id="date"></p>
     </div>
     <p class="intro">商品と出典を照らし合わせ、6桁の分類候補を絞り込みます。国内税番・税率の確定や、申告・出荷の承認は行いません。</p>
+    <p class="intro"><a href="/products"><strong>HS2022の全品目を検索</strong></a>　スマートフォンやTシャツなどを、一般的な商品名や番号から探せます。</p>
     <noscript>照合にはJavaScriptが必要です。</noscript>
     <div class="layout">
       <form id="product" class="panel stack" autocomplete="off">
-        <div class="row"><h2>照合条件</h2><button class="plain" id="example" type="button" disabled>コーヒー豆の例</button></div>
+        <div class="row"><h2>照合条件</h2><button class="plain" id="example" type="button" disabled>Tシャツの例</button></div>
         <div class="fields">
           <label>輸入先<select id="country" required disabled></select></label>
           <label>分類の版<select id="edition" required disabled></select></label>
         </div>
         <div>
           <label for="description">商品名・説明</label>
-          <textarea id="description" rows="2" maxlength="4000" placeholder="例　コーヒー豆" required disabled></textarea>
+          <textarea id="description" rows="2" maxlength="4000" placeholder="例　Tシャツ、スマホ、ハンドバッグ" required disabled></textarea>
           <small>商品仕様のみ入力してください。氏名・住所・注文情報は不要です。</small>
         </div>
         <div id="answers" hidden></div>

@@ -65,8 +65,11 @@ function showCoverage(report, name) {
   const head = element("div", null, "row");
   head.append(element("h2", name + "の再確認状況"), element("span",
     report.nextDeadline ? "次の確認期限　" + report.nextDeadline : "次の確認期限は未設定", "muted"));
-  panel.replaceChildren(head, element("p", "全版の分類ルール　照合可能 " + report.availableRules +
+  panel.replaceChildren(head, element("p", "国別の個別ルール　照合可能 " + report.availableRules +
     "件 ／ 保留 " + report.heldRules + "件　　確認済み出典 " + report.availableSources + " / " + report.totalSources + "件"));
+  if (["JP","US","GB"].includes(report.country)) {
+    panel.append(element("p", "HS2022では、個別ルールに加えて全品目索引の6桁番号・品名・別名からも参考候補を照合します。", "muted"));
+  }
   if (!report.availableRules) {
     panel.append(element("p", report.heldRules ? "期限切れまたは再確認待ちのため、現在この地域の分類候補は表示できません。"
       : "この地域の分類ルールは未収録です。", "warning spaced"));
@@ -124,6 +127,7 @@ async function loadCountry() {
 }
 
 const labels = {
+  hs_heading: "品物の種類", hs_group: "品目グループ", hs_detail: "細分条件",
   function: "機能", essential_material: "主な材料", insulation: "断熱", construction: "構造",
   intended_use: "用途", presentation: "構成", manufacturing_process: "製造方法", panels: "パネル", frame: "枠",
   essential_character: "重要な特性", includes_tray_roof_shower: "付属設備", mechanism: "機構", ports: "接続口",
@@ -424,11 +428,8 @@ function selectCountry(retry = false) {
 function example() {
   answers.clear();
   unknown.clear();
-  answers.set("product_type", "coffee_beans");
-  answers.set("composition", "coffee_only");
-  answers.set("form", "whole_beans");
-  country.value = "AU";
-  description.value = "コーヒー豆";
+  country.value = "JP";
+  description.value = "Tシャツ";
   selectCountry();
 }
 
@@ -443,7 +444,12 @@ async function initialize() {
     $("overview").textContent = "全体で " + destinations.length + "地域中 " + coverage.countries.length +
       "地域に照合可能な分類があります。　カタログ " + coverage.catalogVersion;
     country.disabled = description.disabled = $("example").disabled = $("reset").disabled = false;
-    example();
+    const code = new URLSearchParams(location.search).get("hs6");
+    if (code && /^[0-9]{6}$/.test(code)) {
+      country.value = code === "271600" ? "US" : "JP";
+      description.value = code;
+      selectCountry();
+    } else example();
   } catch {
     invalidate("カタログを読み込めませんでした。接続を確認してください。");
     $("retry").hidden = false;

@@ -880,6 +880,29 @@ const doc = {
       "Product attribute and restriction triage; does not assign HS",
       classifySchema,
     ),
+    "/v1/classification/products": {
+      get: {
+        summary: "Search the dated HS2022 bilingual reference index by name, chapter or code",
+        parameters: [
+          { name: "q", in: "query", schema: { type: "string", maxLength: 100 } },
+          { name: "chapter", in: "query", schema: { type: "string", pattern: "^[0-9]{2}$" } },
+          { name: "limit", in: "query", schema: { type: "integer", minimum: 1, maximum: 100, default: 20 } },
+          { name: "offset", in: "query", schema: { type: "integer", minimum: 0, maximum: 5612, default: 0 } },
+        ],
+        responses: {
+          200: response("HS6 reference matches without a national tariff decision", record({
+            edition: { const: "HS2022" }, observedOn: date, catalogSize: nonNegativeInteger, total: nonNegativeInteger,
+            offset: nonNegativeInteger, limit: nonNegativeInteger,
+            chapters: array(record({ chapter: string, nameJa: string, count: nonNegativeInteger })),
+            items: array(record({ hs6: { type: "string", pattern: "^[0-9]{6}$" }, heading: string,
+              pathJa: array(string), pathEn: array(string), aliases: array(string),
+              countries: array({ enum: ["JP", "US", "GB"] }), sourceUrl: { type: "string", format: "uri" } })),
+            classificationConfirmed: { const: false }, approvalGranted: { const: false },
+            shippingAuthorized: { const: false }, declarationAuthorized: { const: false },
+          })), ...errors,
+        },
+      },
+    },
     "/v1/classification/preview": {
       post: {
         summary: "Suggest reviewed HS6 references and prioritized questions without using approvals",

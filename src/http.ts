@@ -16,6 +16,7 @@ import { worldDirection, worldDirectionCoverage } from "./world-directions.ts";
 import { coverageLedger } from "./coverage-ledger.ts";
 import { tariffEvidence } from "./tariff-evidence.ts";
 import { ask, classify } from "./assistant.ts";
+import { searchHsProducts } from "./hs-products.ts";
 import { InputError } from "./schema.ts";
 import { currentRule, reviewAsOf, todayJst } from "./dataset.ts";
 import { loadTariffCatalog, type TariffCatalog } from "./tariffs.ts";
@@ -300,6 +301,10 @@ export function createHandler(options: HandlerOptions) {
       if (path === "/v1/import-settlement/ledger") {
         if (request.method !== "POST") throw new HttpError(405, "METHOD_NOT_ALLOWED");
         return reply(200, reconcileImportSettlementLedger(await body(request), now, options.dataset), id);
+      }
+      if (path === "/v1/classification/products") {
+        if (request.method !== "GET") throw new HttpError(405, "METHOD_NOT_ALLOWED");
+        return reply(200, searchHsProducts(url.searchParams), id);
       }
       if (path === "/v1/classification/preview" || path === "/v1/review/coverage") {
         const coverage = path === "/v1/review/coverage";

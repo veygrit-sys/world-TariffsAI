@@ -90,3 +90,11 @@ The New Caledonia tariff and import tax extracts are adapted from the Direction 
 
 - [New Caledonia customs tariff compilation](https://data.gouv.nc/explore/dataset/referentiel-douanier-tarif-douanier-compilation/)
 - [Licence Ouverte 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf)
+
+## HS2022 product index
+
+The [source list](data/hs2022/sources.json) records the public datasets and their SHA-256 digests. The [build notes](docs/HS2022_PRODUCTS.md) identify the processing steps and exceptions. This bilingual search aid was compiled and modified by the project. It carries no endorsement from the publishers.
+
+- Japanese search hierarchy adapted from the Ministry of Finance, Japan Customs [October 31, 2026 tariff schedule](https://www.customs.go.jp/tariff/2026_10_31/index.htm). [Terms of use](https://www.customs.go.jp/kiyaku.htm). Chapter titles are shortened and search aliases are project additions.
+- English search hierarchy adapted from [USITC Harmonized Tariff Schedule](https://hts.usitc.gov/download). National subdivisions and rates are excluded.
+- Numerical identity checks use [UN Comtrade H6](https://comtradeapi.un.org/files/v1/app/reference/H6.json) and the UK Department for Business and Trade [UK Global Tariff commodities](https://www.api.gov.uk/dbt/uk-global-tariff-commodities/). Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).

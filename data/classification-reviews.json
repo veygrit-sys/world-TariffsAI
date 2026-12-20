@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-21.hs-preview.2",
+  "version": "2026-12-21.hs-preview.3",
   "baseDigest": "fa8e2c874df9806e34563e1c7ec318a84e364a5a8ca054f10a82220a11eb9dbb",
   "decision": "candidate_only",
   "entries": [
@@ -553,19 +553,39 @@
     {
       "id": "ae-dubai-coffee-correlation-v3-3",
       "checkedOn": "2026-12-21",
-      "reviewBy": null,
-      "decision": "hold",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
       "evidence": [
         {
+          "url": "https://www.adcustoms.gov.ae/-/media/Project/ADCustom/ADCustom/Publications/User-Guides/GCC-Tarrif-Book-2022.pdf",
+          "section": "代替原典。アブダビ税関 GCC Tariff Book 2022、PDF 21頁の09.01、8桁の焙煎別・カフェイン除去別各行"
+        },
+        {
           "url": "https://www.dubaicustoms.gov.ae/en/PoliciesAndNotices/Documents/HSCodeMaster-v3.3customers.xlsx",
-          "section": "HS Code Master v3.3、090111・090121・090122の8桁対12桁対応行を試行、HTTP 503"
+          "section": "登録先 HS Code Master v3.3 の8桁・12桁対応表。再取得時 HTTP 503"
+        },
+        {
+          "url": "https://www.dubaicustoms.gov.ae/ar/CustomsInformation/Pages/IntegratedCustomsTariff.aspx",
+          "section": "ドバイ税関の統合関税表案内。8桁・12桁の対応表リンク先が登録URLと一致"
+        },
+        {
+          "url": "https://uaelegislation.gov.ae/en/legislations/2705/download",
+          "section": "UAE閣議決定第119号（2024年）第1～3条。GCCのHS2022準拠統合関税表を採用"
+        },
+        {
+          "url": "https://www.dubaicustoms.gov.ae/en/PoliciesAndNotices/Documents/IntegratedCustomsTariffv4.pdf",
+          "section": "ドバイ税関 Integrated Customs Tariff 4頁。HS2022準拠の8桁から12桁への移行"
+        },
+        {
+          "url": "https://www.fujcustoms.gov.ae/mediafiles/downloadfile/503eb52b-571d-45e9-b0ce-7cb4349fd607.pdf",
+          "section": "代替原典。フジャイラ税関の12桁品目表、PDF 20頁の9.01、対応する英語・アラビア語品名"
         },
         {
           "url": "https://www.dubaicustoms.gov.ae/en/PoliciesAndNotices/Documents/UNITED_ARAB_EMIRATES_NEW_ZEALAND_Agreement.pdf",
-          "section": "UAE・ニュージーランド協定、HS2022品目別規則の表、PDF 272頁、09.01"
+          "section": "補強資料。ドバイ税関掲載UAE・ニュージーランド協定、PDF 44頁のHS2022品目表と272頁の第9章09.01品名階層"
         }
       ],
-      "findingJa": "登録されたv3.3対応表の本体を再取得できず、8桁と12桁の対応は未検証。別の協定附属書で3区分のHS6記述は確認したが、対応表の確認としては採用しない。"
+      "findingJa": "v3.3本体は未取得。UAEの他税関が公表する8桁表と12桁表を代替原典とし、ドバイ税関掲載のHS2022品名階層とも照合。コーヒーだけの未粉砕豆に限り、090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。HS6検索候補に限定し、v3.3の版内容、国内細分の適用、税率や輸入可否は未確認。"
     },
     {
       "id": "ae-dubai-gcc-hs2022-transition-guide",
@@ -1003,27 +1023,27 @@
     {
       "id": "caricom-cet-hs2022-coffee-for-vc",
       "checkedOn": "2026-12-21",
-      "reviewBy": null,
-      "decision": "hold",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
       "evidence": [
         {
-          "url": "https://caricom.org/wp-content/uploads/CET-based-on-HS2022-Final.pdf",
-          "section": "CARICOM CET based on HS 2022, heading 09.01（取得を試行）"
-        },
-        {
-          "url": "https://caricom.org/documents/harmonized-commodity-description-and-coding-system-hs/",
-          "section": "CET-based-on-HS2022, Download"
+          "url": "https://customs.gov.vc/downloads/Customs-Duties-Common-External-Tariff-Order-2022.pdf",
+          "section": "代替原典。Saint Vincent and the Grenadines 2022 No.39 第1・2条と別表。PDF pp.1–2にHS2022版CARICOM共通表、p.83に第9類09.01と0901.11 10/90、0901.21 00、0901.22 00。"
         },
         {
           "url": "https://customs.gov.vc/downloads/tariff-classification.pdf",
-          "section": "ASYCUDA HS 2022, pp. 1, 27, HS6_COD 090111, 090121, 090122"
+          "section": "VC税関の品目表 PDF pp.1, 27。HS2022及び090111、090121、090122の国内細分。"
+        },
+        {
+          "url": "https://customs.gov.vc/downloads/Act%20No.%2021%20Customs%20Duties%20(Amendment)%20Act,%202022.pdf",
+          "section": "VC Customs Duties (Amendment) Act No.21 of 2022 PDF pp.1, 15。HS2022採用の確認。"
         },
         {
           "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/0209_2022e.pdf?la=en#page=1",
-          "section": "WCO HS 2022, Chapter 9, 09.01, p. 1"
+          "section": "WCO HS2022 第9類 p.1 項09.01。0901.11、0901.21、0901.22と隣接する0901.12、0901.90。"
         }
       ],
-      "findingJa": "配布元が示すPDFの取得がHTTP 503で失敗。対象国の国内表とWCO表では090111、090121、090122に対応する焙煎・カフェイン除去区分を確認したが、共同税表自体の第9類を照合できず保留。"
+      "findingJa": "CARICOMの登録PDFはHTTP 503。VC税関公表の共通対外関税令別表で代替し、同国の輸入用HS2022の親項目と国内表を照合した。粒状の純コーヒー豆に限り未焙煎・非脱カフェイン090111、焙煎・非脱カフェイン090121、焙煎・脱カフェイン090122を参照候補とする。他の加盟国、国内細分の選択や税率には適用しない。"
     },
     {
       "id": "do-dga-arancel2022-coffee",
@@ -1041,23 +1061,27 @@
     {
       "id": "do-dga-arancel2022-official-publication",
       "checkedOn": "2026-12-21",
-      "reviewBy": null,
-      "decision": "hold",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
       "evidence": [
         {
-          "url": "https://www.aduanas.gob.do/consultas/arancel-de-aduanas-7ma-enmienda-2022/",
-          "section": "Arancel de Aduanas 7ma Enmienda 2022, enlace al visor（取得を試行）"
+          "url": "https://vucerd.gob.do/de-inter%C3%A9s/arancel-7ma-enmienda/",
+          "section": "代替公開元。政府貿易窓口VUCERD「Arancel 7ma Enmienda」本文。ドミニカ共和国の税表がHS第7次改訂の2022年版であることを確認。"
         },
         {
           "url": "https://www.aduanas.gob.do/de-interes/consultas/",
-          "section": "Consultas, Arancel de Aduanas 7ma Enmienda 2022"
+          "section": "DGAのConsultas一覧「ARANCEL DE ADUANAS 7MA ENMIENDA 2022」。2022年版の公式案内。"
         },
         {
           "url": "https://cdnm.heyzine.com/files/uploaded/v2/afb3acbd131d1e36f30088edcc4b65f9d0d3a8f1.pdf",
-          "section": "DGA, Arancel 2022, PDF pp. 2–3, 22, 77, 09.01"
+          "section": "DGA発行 Arancel de Aduanas de la República Dominicana PDF pp.2–3、22、77。発行者・第7次改訂・第9類09.01。0901.11、0901.21（En granoとMolidoを区別）、0901.22.00。"
+        },
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/0209_2022e.pdf?la=en#page=1",
+          "section": "WCO HS2022 第9類 p.1 項09.01。0901.11、0901.21、0901.22と隣接する0901.12、0901.90。"
         }
       ],
-      "findingJa": "ドミニカ共和国のDGA公式一覧と2022年版PDF本文で該当3区分（090111、090121、090122）を確認。登録ページがHTTP 403で、同一PDFを指す埋め込みの確認ができず公開経路の審査は保留。"
+      "findingJa": "登録されたDGA個別ページはHTTP 403。公開元の確認をVUCERDとDGA公式一覧で代替し、DGA発行税表本文とWCOのHS2022を照合した。粒状の純コーヒー豆に限り未焙煎・非脱カフェイン090111、焙煎・非脱カフェイン090121、焙煎・脱カフェイン090122を輸入時の参照候補とする。現行の埋め込み先との同一性、国内細分や税率は未確認。"
     },
     {
       "id": "pa-gaceta-hs2022-coffee-20211202",
@@ -1220,14 +1244,26 @@
       "evidence": [
         {
           "url": "https://www.mf.gov.cv/documents/54571/63592/PAUTA+ADUANEIRA_2026.xlsx/7c03ad59-cf82-efbc-f965-e72d12eb35e9?t=1770725795112",
-          "section": "PAUTA ADUANEIRA 2026、SH2022シート第9類09.01（取得試行）"
+          "section": "DNRE Pauta 2026 SH 2022、第9類09.01（登録原表はHTTP 503）"
+        },
+        {
+          "url": "https://www.mf.gov.cv/web/dnre/legislacao/-/document_library/kawUcttkhMXD/view/63592",
+          "section": "Legislação Aduaneira、PAUTA ADUANEIRA_2026の掲載を確認。資料詳細6290653は取得不能"
         },
         {
           "url": "https://boe.incv.cv/Bulletins/View/84887",
-          "section": "官報、Lei n.º 51/X/2025（2025年4月17日）、Pauta AduaneiraのSH2022採用"
+          "section": "2025年4月17日官報第30号、法律51/X/2025前文・第1条・第2条、SH2022第7次改訂"
+        },
+        {
+          "url": "https://boe.incv.cv/Bulletins/Attachment/84887/127/2",
+          "section": "法律51/X/2025第1条附表7頁、08.12から第10類に移り、第9類09.01の品目行はない"
+        },
+        {
+          "url": "https://boe.incv.cv/Bulletins/DownloadAct?id=89137",
+          "section": "2026年度予算法69/X/2025、第94条と附表III（PDF第64頁以降）。関税率改正表に対象3行なし"
         }
       ],
-      "findingJa": "カーボベルデ官報でSH2022への移行を確認したが、2026年版の原表はHTTP 503。090111・090121・090122について丸豆の焙煎とカフェイン除去の区別を再確認できず、旧版は代用しない。"
+      "findingJa": "DNREの2026年表は掲載名まで確認した。別の配布経路でも原表が取得できず、官報の改正附表は第9類を収録しない。丸豆090111・090121・090122の焙煎・カフェイン除去条件を同版で再確認できないため保留。"
     },
     {
       "id": "cv-boe-hs2022-adoption-2025",
@@ -1237,14 +1273,22 @@
       "evidence": [
         {
           "url": "https://boe.incv.cv/Bulletins/View/84887",
-          "section": "官報、Lei n.º 51/X/2025（2025年4月17日）、Pauta AduaneiraのSH2022採用"
+          "section": "2025年4月17日官報第30号、法律51/X/2025前文・第1条・第2条、SH2022第7次改訂"
+        },
+        {
+          "url": "https://boe.incv.cv/Bulletins/Attachment/84887/127/2",
+          "section": "法律51/X/2025第1条附表7頁、08.12から第10類に移り、第9類09.01の品目行はない"
+        },
+        {
+          "url": "https://boe.incv.cv/Bulletins/DownloadAct?id=89137",
+          "section": "2026年度予算法69/X/2025、第94条と附表III（PDF第64頁以降）。関税率改正表に対象3行なし"
         },
         {
           "url": "https://www.mf.gov.cv/documents/54571/63592/PAUTA+ADUANEIRA_2026.xlsx/7c03ad59-cf82-efbc-f965-e72d12eb35e9?t=1770725795112",
-          "section": "PAUTA ADUANEIRA 2026、SH2022シート第9類09.01（取得試行）"
+          "section": "DNRE Pauta 2026 SH 2022、第9類09.01（登録原表はHTTP 503）"
         }
       ],
-      "findingJa": "カーボベルデ官報でSH2022への移行を確認したが、2026年版の原表はHTTP 503。090111・090121・090122について丸豆の焙煎とカフェイン除去の区別を再確認できず、旧版は代用しない。"
+      "findingJa": "カーボベルデのHS2022導入は法令の前文と第1条で確認済み。改正箇所のみの附表には09.01がなく、併用するDNREの2026年表も取得できない。090111・090121・090122の丸豆3区分の参考提示は原表確認まで保留。"
     },
     {
       "id": "ma-finance-act-2023-green-coffee",
@@ -1401,14 +1445,22 @@
       "evidence": [
         {
           "url": "https://www.douanes.gov.mg/srcs/uploads/2026/07/TARIF-DES-DOUANES-2026-MAJ-LFR.pdf",
-          "section": "Tarif des douanes 2026 MAJ LFR、2026年7月版の表紙と第9類09.01（取得試行）"
+          "section": "Tarif des Douanes 2026 après LFR、7月版表紙・印刷38頁09.01（登録PDFはHTTP 503）"
         },
         {
           "url": "https://www.douanes.gov.mg/tarifs-des-douanes/",
-          "section": "マダガスカル税関 Tarifs des douanes の公表一覧"
+          "section": "Documents à télécharger、LFR 2026反映後の版と当初版が別に掲載されていることを確認"
+        },
+        {
+          "url": "https://www.douanes.gov.mg/srcs/uploads/2026/01/TARIF-DES-DOUANES-2026.pdf",
+          "section": "2026年1月版第9類38頁09.01、焙煎・カフェイン除去の見出しのみ補助確認。7月版代用不可"
+        },
+        {
+          "url": "https://assemblee-nationale.mg/textes/loi-n-2026-004portant-loi-de-finances-rectificative-pour-2026/",
+          "section": "国民議会、2026-004の採択案内と概要。改定後のコーヒー品目本文を含まない"
         }
       ],
-      "findingJa": "マダガスカル税関の公表案内は確認したが、7月改訂版の原表はHTTP 503。対象版のHS2022表記と丸豆の090111・090121・090122の親項目・焙煎・カフェイン除去区分が未確認。"
+      "findingJa": "マダガスカル税関の一覧で補正予算法反映版を確認したが、7月版のHS2022表記と09.01の丸豆090111・090121・090122の各条件を再取得できなかった。1月版と議会の概要を代用せず保留。"
     },
     {
       "id": "zw-zimra-coffee-hs2022-si203",
@@ -3121,19 +3173,19 @@
     {
       "id": "km-customs-tariff-v2022-reference",
       "checkedOn": "2026-12-21",
-      "reviewBy": null,
-      "decision": "hold",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
       "evidence": [
         {
           "url": "https://www.douane.gov.km/douane-comorienne/uploads/documents/ce748146196adca3605c0c01d291347a.pdf",
-          "section": "コモロ税関 Tarif Douanier V2022、PDF第77–78頁09.01・09.02・09.03（取得試行）"
+          "section": "Tarif Douanier V2022、PDF第77〜78頁の第9類注、09.01の0901.1121〜1123・1129、09.02の0902.4000と直前の3kg以下の行、09.03の0903.0000"
         },
         {
           "url": "https://www.douane.gov.km/douane-comorienne/reglementation/",
-          "section": "コモロ税関 Réglementation、Tarif Douanier V2022の掲載一覧"
+          "section": "コモロ税関 Réglementation、Textes nationaux の Tarif Douanier - V2022 掲載名と登録PDFへのリンク"
         }
       ],
-      "findingJa": "コモロ税関のV2022掲載は確認したが、PDFはHTTP 403。090111の未焙煎・カフェイン未除去の丸豆、090240の直接包装3kg超の発酵茶葉、090300の乾燥マテ葉について単品・未粉砕の条件と親項目を再確認できない。不整合のある番号は補正しない。"
+      "findingJa": "再取得時は403。2026年12月21日に同じURLから取得済みの原本のハッシュと本文を照合した。コモロV2022に限り、単一原料の未焙煎・カフェイン未除去のコーヒー丸豆090111、直接包装の内容量が3kgを超える発酵紅茶の全葉090240、乾燥マテの全葉090300を確認。番号が重複する別の行の補正、国際HS版や現行適用の推定は行わない。"
     },
     {
       "id": "ss-eac-tfta-concessions-2026-reference",
@@ -3151,15 +3203,27 @@
     {
       "id": "sd-customs-published-tariff-2017-reference",
       "checkedOn": "2026-12-21",
-      "reviewBy": null,
-      "decision": "hold",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
       "evidence": [
         {
+          "url": "https://web.customs.gov.sd/%D8%A7%D9%84%D8%AA%D8%B9%D8%B1%D9%8A%D9%81%D8%A9-%D8%A7%D9%84%D8%AC%D9%85%D8%B1%D9%83%D9%8A%D8%A9/%D8%A7%D9%84%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A/%D8%A7%D9%84%D9%81%D8%B5%D9%84-%D8%A7%D9%84%D8%AA%D8%A7%D8%B3%D8%B9/",
+          "section": "代替原典。スーダン税関のウェブ関税表第2部第9類09.01、09011100・09011110・09011121〜23・09011129、09012100、09012200"
+        },
+        {
+          "url": "https://web.customs.gov.sd/wp-json/wp/v2/pages/442",
+          "section": "同税関公開データのページ442。modified_gmt は2017-03-15T11:01:39、content.rendered 内の09.01とウェブ表示の一致を確認"
+        },
+        {
+          "url": "https://web.customs.gov.sd/%D8%A7%D9%84%D8%AA%D8%B9%D8%B1%D9%8A%D9%81%D8%A9-%D8%A7%D9%84%D8%AC%D9%85%D8%B1%D9%83%D9%8A%D8%A9/",
+          "section": "スーダン税関の関税表目次、第2部第9類及び全冊PDFへの別々のリンク"
+        },
+        {
           "url": "https://web.customs.gov.sd/wp-content/uploads/2013/01/At-Tryft-Arba-Kamlh.pdf",
-          "section": "スーダン税関 January 2017、表紙・第9類09.01（取得試行）"
+          "section": "旧登録先の全冊PDFはHTTP 404。2017年1月版の表紙・内容は未確認で採用対象外"
         }
       ],
-      "findingJa": "スーダン税関の2017年1月版PDFがHTTP 404。SD-TARIFF-2017の表紙と090111・090121・090122の丸豆の焙煎・カフェイン除去区分を再確認できない。国際HS版への読み替えは行わない。"
+      "findingJa": "SD-TARIFF-2017はスーダン税関が2017年3月15日に更新したウェブ版第9類を別資料として参照する場合に限る。コーヒーだけの丸豆について、未焙煎・カフェイン未除去090111、焙煎・未除去090121、焙煎・除去済み090122を確認。旧登録PDFとの同一性、法的な施行日、国際HS版や現行適用は未確認。"
     },
     {
       "id": "dj-wto-hs2022-certified-schedule-1793",
@@ -3593,52 +3657,48 @@
     {
       "id": "la-moci-ahtn2022-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": null,
-      "decision": "hold",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
       "evidence": [
         {
           "url": "https://www.laotradeportal.gov.la/en-gb/site/full-tree",
-          "section": "Lao Trade Portal, Full Tree, 0901 → 090111, 090121, 090122"
+          "section": "Lao Trade Portal 公式JSON、国コードLA、第9類 0901 → 09011 → 090111、0901 → 09012 → 090121・090122、非粉砕0901211・0901221000と粉砕0901212000・0901222000"
         },
         {
           "url": "https://www.laotradeportal.gov.la/en-gb/site/listcommodity",
-          "section": "Search Commodity, Tariff Nomenclature 2022, AHTN 2022, 10 digits"
+          "section": "Commodity and Tariff Search 冒頭のAHTN2022・WCO HS・輸入品目10桁の説明、品目ツリーの参照先 /en-gb/site/full-tree"
         },
         {
-          "url": "https://www.laotradeportal.gov.la/lo-la/site/commodity/0901211100",
-          "section": "0901 → 09012 → 090121 → 0901211 → 0901211100"
-        },
-        {
-          "url": "https://www.laotradeportal.gov.la/en-gb/search-measure/view/391",
-          "section": "Commodity list, nos.211–217, 0901221000 / 0901222000"
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/0209_2022e.pdf",
+          "section": "WCO HS2022 第9類1頁、09.01と0901.11・0901.21・0901.22の親見出しおよび0901.12・0901.90との区別"
         }
       ],
-      "findingJa": "ラオスの全品目階層は動的表示で本文を取得できない。個別品目と輸入措置表の豆・粉の区別だけでは、090122の焙煎・カフェイン除去済みを含む全階層を再確認できず保留。"
+      "findingJa": "登録原典のラオス向け品目階層を再取得。未焙煎・カフェイン未除去090111、焙煎・未除去090121、焙煎・除去済み090122を親項と子区分まで照合した。コーヒーのみの粒状豆の輸入時に限る。未焙煎の粒状条件は候補の対象を絞るためのもの。品種等の国内細分は選択しない。"
     },
     {
       "id": "la-moci-ahtn2022-index",
       "checkedOn": "2026-12-21",
-      "reviewBy": null,
-      "decision": "hold",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
       "evidence": [
         {
           "url": "https://www.laotradeportal.gov.la/en-gb/site/listcommodity",
-          "section": "Search Commodity, Tariff Nomenclature 2022, AHTN 2022, 10 digits"
+          "section": "Commodity and Tariff Search 冒頭のAHTN2022・WCO HS・輸入品目10桁の説明、品目ツリーの参照先 /en-gb/site/full-tree"
         },
         {
           "url": "https://www.laotradeportal.gov.la/en-gb/site/full-tree",
-          "section": "Lao Trade Portal, Full Tree, 0901 → 090111, 090121, 090122"
+          "section": "Lao Trade Portal 公式JSON、国コードLA、第9類 0901 → 09011 → 090111、0901 → 09012 → 090121・090122、非粉砕0901211・0901221000と粉砕0901212000・0901222000"
         },
         {
-          "url": "https://www.laotradeportal.gov.la/lo-la/site/commodity/0901211100",
-          "section": "0901 → 09012 → 090121 → 0901211 → 0901211100"
+          "url": "https://www.laotradeportal.gov.la/upload/files/Legal_1677833106lo_LA.pdf",
+          "section": "ラオス財務省2023年3月1日付通知0637号1頁、第1項・第4項（AHTN2017からAHTN2022への変更）"
         },
         {
-          "url": "https://www.laotradeportal.gov.la/en-gb/search-measure/view/391",
-          "section": "Commodity list, nos.211–217, 0901221000 / 0901222000"
+          "url": "https://laotradeportal.gov.la/upload/files/Legal_1684742546lo_LA.pdf",
+          "section": "ラオス税関2023年5月9日付通知03840号1頁、第3項（AHTN2022品目表のASYCUDAでの運用）"
         }
       ],
-      "findingJa": "ラオスのAHTN2022採用と10桁体系は確認。ただし別原典の090111・090121・090122の親子階層をすべて照合できず、この案内だけで3候補を更新しない。"
+      "findingJa": "登録原典でラオスの輸入分類にAHTN2022とWCOのHSを使用し、同じ公式JSONで10桁の品目を表示することを確認。財務省と税関の通知でも採用・運用を確認した。090111・090121・090122の輸入HS6候補に限り、協定の適用、税率、輸入可否は判定しない。"
     },
     {
       "id": "uz-lexuz-hs2022-roasted-coffee",

@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-21",
+  "distinctHs6": 5612,
+  "headings": 1228,
+  "outside0901": 5607,
+  "countryCodes": {
+    "JP": 5611,
+    "US": 5612,
+    "GB": 5612
+  },
+  "aliasProducts": 1882,
+  "aliasPairs": 7322,
+  "distinctSearchTerms": 6952,
+  "specializedRuleMatches": 8,
+  "indexAnswerBranches": 16840,
+  "approvalGranted": false
+}
