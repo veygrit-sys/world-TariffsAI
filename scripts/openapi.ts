@@ -681,6 +681,15 @@ const doc = {
         responses: { 200: response("Destination coverage ledger", destinationCoverage), ...errors },
       },
     },
+    "/v1/trade/review": post(
+      "Review structured route and product hints without submitting a declaration",
+      {type:"object",additionalProperties:false,required:["source","destination"],properties:{
+        source:{type:"string"},destination:{type:"string"},origin:{type:"string"},hs:{type:"string"},
+        description:{type:"string",maxLength:512},currency:{type:"string"},valueMinor:{type:"integer",minimum:0},
+        mode:{enum:["air","postal","road","rail","sea","unknown"]},incoterm:{enum:["DAP","DDP",""]},day:{type:"string",format:"date"}}},
+      {type:"object",required:["version","reviewRequired","submission","status"],properties:{
+        version:{type:"string"},reviewRequired:{const:true},submission:{const:false},status:{enum:["hold","review"]}}},
+    ),
     "/v1/checkout/preview": post(
       "Preview checkout tax and import-stage amounts from a service-supplied shipment",
       { $ref: "#/components/schemas/Shipment" },

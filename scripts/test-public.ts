@@ -2,6 +2,7 @@ import { spawnSync } from "node:child_process";
 
 // These suites use public reference data or create their own synthetic tariff packs.
 const tests = [
+  "tests/trade-review.test.ts",
   "tests/acquire-tariff-sources.test.ts",
   "tests/source-observations.test.ts",
   "tests/workbench.test.ts",

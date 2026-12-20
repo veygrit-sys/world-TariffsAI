@@ -1,5 +1,7 @@
 # Veygrit Customs AI
 
+[共通API・30機能群・AI15用途の学習評価](docs/TRADE_AI.md)
+
 Veygrit向けの関税・通関判断支援エンジンです。TypeScript・Node.jsのAPIとCLIに、通関準備、根拠付きの見積もり、DAP・DDPの請求照合、Next.js・WooCommerce連携例を収録しています。
 
 `npm run workbench` で加盟店向けの日本語画面を開けます。1件の注文で商品分類、規制・配送、費用、通関書類を照会し、米国の最新公表税表を検索できます。日中米の公式原本は6時間ごとに更新確認し、見積もりでは承認済みの版と照合します。 [操作方法と更新範囲](docs/CUSTOMS_WORKBENCH.md)
