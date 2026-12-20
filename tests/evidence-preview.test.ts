@@ -200,3 +200,31 @@ test("preview API authenticates, validates requests, rejects foreign catalogs an
     assert.ok(validate(output), JSON.stringify(validate.errors));
   }
 });
+
+test("every first answer in the bundled examples filters the search without introducing new products", () => {
+  const visited = new Set<string>();
+  let branches = 0;
+  for (const rule of base.rules) {
+    const product = { ...coffee.product, description: rule.keywords[0], attributes: {} };
+    const input = { product, context: { ...coffee.context, country: rule.country, hsEdition: rule.hsEdition } };
+    const key = JSON.stringify(input);
+    if (visited.has(key)) continue;
+    visited.add(key);
+    const initial = preview.propose(input, now);
+    for (const q of initial.questions) {
+      for (const branch of q.branches) {
+        const actual = preview.propose({ ...input,
+          product: { ...product, attributes: { [q.attribute]: branch.value } },
+        }, now);
+        const codes = actual.matchedHs6;
+        assert.deepEqual(codes, branch.remainingHs6, rule.id + "/" + q.attribute + "/" + branch.value);
+        assert.ok(codes.every(code => initial.matchedHs6.includes(code)));
+        assert.ok(actual.proposal.candidates.every(c => codes.includes(c.hs6)));
+        assert.equal(actual.proposal.candidates.length, Math.min(3, codes.length));
+        branches++;
+      }
+    }
+  }
+  assert.equal(visited.size, 322);
+  assert.equal(branches, 2371);
+});

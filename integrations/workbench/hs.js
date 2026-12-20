@@ -311,14 +311,18 @@ const reasons = {
 };
 
 function showResults(result, moveFocus) {
-  const { proposal, evidence } = result;
+  const { proposal, evidence, matchedHs6 } = result;
   const count = proposal.candidates.length;
   $("count").hidden = false;
-  $("count").textContent = "表示 " + count + "件";
+  $("count").textContent = "候補 " + matchedHs6.length + "件";
   $("status").textContent = proposal.context.country + " ／ " + proposal.context.hsEdition + "　" +
     (count ? "参考候補を表示中" : proposal.status === "review_required" ? "資料の再確認が必要です。" : "該当する候補はありません。");
   const panel = $("candidates");
   panel.replaceChildren();
+  if (matchedHs6.length > count) {
+    panel.append(element("p", "該当するHS6　" + matchedHs6.join("、")),
+      element("p", "上位" + count + "件の詳細を表示しています。質問に回答すると全候補から絞り込めます。", "muted"));
+  }
   for (const candidate of proposal.candidates) {
     const row = element("article", null, "candidate");
     const body = element("div");

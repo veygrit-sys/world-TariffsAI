@@ -564,6 +564,7 @@ const reviewBoundary = {
 const evidenceList = array(record({ url: { type: "string", format: "uri" }, section: string }));
 const reviewPreviewResponse = record({
   ...reviewBoundary, reviewedOn: date, proposal: { $ref: "#/components/schemas/ClassificationProposal" },
+  matchedHs6: array({ type: "string", pattern: "^[0-9]{6}$" }),
   questions: array(record({ attribute: string, question: string, candidateRuleIds: array(string),
     guaranteedReduction: nonNegativeInteger, branches: array(record({ value: string, remainingHs6: array(string) })) })),
   evidence: array(record({ id: string, decision: { const: "verified" }, checkedOn: date, reviewBy: date,

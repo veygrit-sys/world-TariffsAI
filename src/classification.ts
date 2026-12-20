@@ -121,10 +121,9 @@ function canApproveNationalCode(
 
 function rankRule(
   rule: ClassificationRule, request: ClassificationRequest, catalog: ClassificationCatalog,
-  today: string, findings: Map<string, ClassificationProposal["findings"][number]>,
+  today: string, findings: Map<string, ClassificationProposal["findings"][number]>, searchable: string,
 ): RankedCandidate | null {
   if (!classificationScopeMatches(rule.country, rule.direction, rule.hsEdition, request.context)) return null;
-  const searchable = normalizeClassificationText([request.product.description, ...Object.values(request.product.attributes)].join(" "));
   const keywordCount = rule.keywords.filter((keyword) => keywordMatches(searchable, keyword)).length;
   if (!keywordCount) return null;
   const matchedAttributes = matchingAttributes(rule, request.product);
@@ -197,6 +196,7 @@ export interface ClassificationCandidateAnalysis {
 /** Share the exact search, attribute and source checks with automatic routing. */
 export function analyzeClassificationCandidates(
   input: unknown, catalog: ClassificationCatalog, data: Dataset = loadDataset(), now = new Date(),
+  keywordScope: "product" | "description" = "product",
 ): ClassificationCandidateAnalysis {
   const request = parseClassificationRequest(input, data);
   const { product, context } = request;
@@ -213,8 +213,12 @@ export function analyzeClassificationCandidates(
       proposal: { ...base, status: "unsupported", findings: [{ code: "CLASSIFICATION_COUNTRY_EXCLUDED" }] } };
   const findings = new Map<string, ClassificationProposal["findings"][number]>();
   const today = todayJst(now);
+  // In the interactive preview, answers narrow the original search. An answer
+  // such as "fruit_only" must not introduce other fruits via a keyword hit.
+  const searchable = normalizeClassificationText(keywordScope === "description" ? product.description :
+    [product.description, ...Object.values(product.attributes)].join(" "));
   const rankedCandidates = catalog.rules.flatMap((rule) => {
-    const candidate = rankRule(rule, request, catalog, today, findings);
+    const candidate = rankRule(rule, request, catalog, today, findings, searchable);
     return candidate ? [candidate] : [];
   });
   const ranked = bestCandidates([...rankedCandidates]);

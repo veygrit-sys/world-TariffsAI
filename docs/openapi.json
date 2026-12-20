@@ -5871,6 +5871,7 @@
                     "declarationAuthorized",
                     "reviewedOn",
                     "proposal",
+                    "matchedHs6",
                     "questions",
                     "evidence"
                   ],
@@ -5897,6 +5898,13 @@
                     },
                     "proposal": {
                       "$ref": "#/components/schemas/ClassificationProposal"
+                    },
+                    "matchedHs6": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "pattern": "^[0-9]{6}$"
+                      }
                     },
                     "questions": {
                       "type": "array",

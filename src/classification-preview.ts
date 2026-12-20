@@ -97,19 +97,22 @@ export class ClassificationPreview {
   }
 
   propose(input: unknown, now = new Date()) {
-    const analysis = analyzeClassificationCandidates(input, this.#preview, this.#data, now);
+    const analysis = analyzeClassificationCandidates(input, this.#preview, this.#data, now, "description");
     const { proposal, request } = analysis;
     const questions = prioritizeQuestions(analysis);
-    const ids = new Set(proposal.candidates.flatMap(c => c.sourceIds));
+    // The shared proposal has three detail slots. Keep every matching identity
+    // visible when more codes survive, including the fourth coffee subdivision.
+    const matchedHs6 = [...new Set(analysis.rankedCandidates.map(c => c.rule.hs6))].sort();
+    const ids = new Set(analysis.rankedCandidates.flatMap(c => c.rule.sourceIds));
     const evidence = [...ids].sort().map(id => structuredClone(this.#reviews.get(id)!));
     // Distinguish a potentially matching unreviewed rule from an unknown product.
-    const original = analyzeClassificationCandidates(request, this.#base, this.#data, now);
+    const original = analyzeClassificationCandidates(request, this.#base, this.#data, now, "description");
     const held = original.proposal.findings.filter(f => f.sourceId && !this.#preview.source(f.sourceId));
     const hasGap = proposal.status === "unsupported" && held.length > 0;
     return {
       mode: "candidate_only" as const, reviewedOn: todayJst(now), baseDigest: this.#base.digest,
       proposal: hasGap ? { ...proposal, status: "review_required" as const, findings: held } : proposal,
-      questions, evidence, approvalGranted: false as const, shippingAuthorized: false as const,
+      matchedHs6, questions, evidence, approvalGranted: false as const, shippingAuthorized: false as const,
       declarationAuthorized: false as const,
     };
   }
