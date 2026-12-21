@@ -1,0 +1,33 @@
+from unittest import TestCase
+
+from operations.hs_products import english, japanese, structure, uk_prefixes
+
+
+class ProductIndexTests(TestCase):
+    def test_incomplete_index_and_wrong_edition_fail(self):
+        for version in ["HS2017", "HS2022"]:
+            with self.assertRaises(ValueError):
+                structure({"className": version, "classCode":"H6", "more":False, "results":[]})
+
+    def test_hierarchy_includes_parent_but_not_national_children(self):
+        def row(number, level, title):
+            return (f'<tr><td class="shell_var1_CSTNO tdf" style="">{number}</td>'
+                    '<td class="shell_var1_HSCODE" style=""></td>'
+                    f'<td class="shell_var1_ITEM_NAME" style="padding-left:{level}em;">{title}</td></tr>')
+        raw = row("61.09", 0, "Tシャツ") + row("6109.10", 1, "綿製") + row("", 2, "国内細分")
+        paths = japanese(raw.encode("cp932"), "61")
+        self.assertEqual(paths, {"610910": ["Tシャツ", "綿製"]})
+        us = [{"htsno":"6109", "indent":"0", "description":"T-shirts"},
+              {"htsno":"6109.10", "indent":"1", "description":"Of cotton"},
+              {"htsno":"6109.10.01", "indent":"2", "description":"National line"}]
+        self.assertEqual(english(us, paths), {"610910":["T-shirts", "Of cotton"]})
+        with self.assertRaises(ValueError):
+            english(us + [dict(us[1], description="Conflicting path")], paths)
+        with self.assertRaises(ValueError):
+            japanese((raw + raw).encode("cp932"), "61")
+
+    def test_uk_dates_and_suffix_are_mandatory(self):
+        row = dict(item_id="6109100000", suffix="80", validity_start="2026-01-01", validity_end="#NA")
+        self.assertEqual(uk_prefixes([row]), {"610910"})
+        self.assertEqual(uk_prefixes([dict(row, validity_end="2026-12-20"), dict(row, suffix="10"),
+                                     dict(row, validity_start="2026-12-22")]), set())

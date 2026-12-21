@@ -7,6 +7,7 @@ import { readFile } from "node:fs/promises";
 import { parseArgs } from "node:util";
 import { loadDataset } from "../src/dataset.ts";
 import { loadOperationalTariffCatalog } from "../src/tariffs.ts";
+import { searchHsProducts } from "../src/hs-products.ts";
 import { ClassificationPreview } from "../src/classification-preview.ts";
 import { loadClassificationCatalog } from "../src/classification-catalog.ts";
 import { loadClassificationEvents } from "../src/classification-store.ts";
@@ -86,7 +87,7 @@ async function observations() {
 const page = (await readFile(new URL("integrations/workbench/index.html", root), "utf8")).replace(
   "</body>",
   '<script src="/live.js"></script></body>',
-).replace('<button class="top-link"', '<a class="top-link" href="/operations">通関業務</a><a class="top-link" href="/hs">HS照合</a><button class="top-link"');
+).replace('<button class="top-link"', '<a class="top-link" href="/operations">通関業務</a><a class="top-link" href="/products">HS全品目</a><a class="top-link" href="/hs">HS照合</a><button class="top-link"');
 const script = await readFile(new URL("integrations/workbench/live.js", root));
 const server = createServer(async (req, res) => {
   const authority = new Set(["127.0.0.1:" + port, "localhost:" + port]);
@@ -119,6 +120,17 @@ const server = createServer(async (req, res) => {
     res.writeHead(status, { "content-type": "application/json; charset=utf-8" }).end(JSON.stringify(obj));
   };
   try {
+    if (req.method === "GET" && (pathname === "/products" || pathname === "/products.js")) {
+      const js = pathname === "/products.js";
+      const file = new URL(js ? "integrations/workbench/products.js" : "integrations/workbench/products.html", root);
+      res.writeHead(200, { "content-type": js ? "text/javascript; charset=utf-8" : "text/html; charset=utf-8" })
+        .end(await readFile(file));
+      return;
+    }
+    if (req.method === "GET" && pathname === "/api/hs-products") {
+      json(200, searchHsProducts(searchParams));
+      return;
+    }
     if (req.method === "GET" && (pathname === "/hs" || pathname === "/hs.js")) {
       const js = pathname === "/hs.js";
       const file = new URL(js ? "integrations/workbench/hs.js" : "integrations/workbench/hs.html", root);

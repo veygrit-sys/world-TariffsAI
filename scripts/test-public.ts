@@ -26,6 +26,7 @@ const tests = [
   "tests/veygrit.test.ts",
   "tests/renewal.test.ts",
   "tests/evidence-preview.test.ts",
+  "tests/hs-products.test.ts",
   "tests/data.test.ts",
   "tests/data-review.test.ts",
   "tests/engine.test.ts",

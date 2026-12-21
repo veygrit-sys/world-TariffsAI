@@ -1,3 +1,4 @@
+import { productPreview } from "./product-preview.ts";
 import { readFileSync } from "node:fs";
 import { ClassificationCatalog } from "./classification-catalog.ts";
 import { analyzeClassificationCandidates, classificationSourceIssue } from "./classification.ts";
@@ -88,7 +89,8 @@ export class ClassificationPreview {
     const sources = base.sources.flatMap(source => {
       const row = this.#reviews.get(source.id);
       if (row?.decision !== "verified" || !row.reviewBy) return [];
-      return [{ ...source, checkedOn: row.checkedOn, reviewBy: row.reviewBy,
+      return [{ ...source, title: row.evidence[0]!.section.slice(0, 1000), url: row.evidence[0]!.url,
+        checkedOn: row.checkedOn, reviewBy: row.reviewBy,
         effectiveFrom: row.checkedOn, effectiveThrough: row.reviewBy, terms: row.findingJa }];
     });
     const included = new Set(sources.map(s => s.id));
@@ -97,16 +99,21 @@ export class ClassificationPreview {
   }
 
   propose(input: unknown, now = new Date()) {
-    const analysis = analyzeClassificationCandidates(input, this.#preview, this.#data, now, "description");
-    const { proposal, request } = analysis;
+    const specific = analyzeClassificationCandidates(input, this.#preview, this.#data, now, "description");
+    const { request } = specific;
+    const original = analyzeClassificationCandidates(request, this.#base, this.#data, now, "description");
+    // Do not let the index replace a held, expired or contradicted country-specific decision.
+    const extra = specific.proposal.status === "unsupported" && original.proposal.status === "unsupported"
+      ? productPreview(request, this.#data, now) : undefined;
+    const analysis = extra?.analysis ?? specific;
+    const { proposal } = analysis;
     const questions = prioritizeQuestions(analysis);
     // The shared proposal has three detail slots. Keep every matching identity
     // visible when more codes survive, including the fourth coffee subdivision.
     const matchedHs6 = [...new Set(analysis.rankedCandidates.map(c => c.rule.hs6))].sort();
     const ids = new Set(analysis.rankedCandidates.flatMap(c => c.rule.sourceIds));
-    const evidence = [...ids].sort().map(id => structuredClone(this.#reviews.get(id)!));
+    const evidence = [...ids].sort().map(id => structuredClone((extra?.reviews ?? this.#reviews).get(id)!));
     // Distinguish a potentially matching unreviewed rule from an unknown product.
-    const original = analyzeClassificationCandidates(request, this.#base, this.#data, now, "description");
     const held = original.proposal.findings.filter(f => f.sourceId && !this.#preview.source(f.sourceId));
     const hasGap = proposal.status === "unsupported" && held.length > 0;
     return {

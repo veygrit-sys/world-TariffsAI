@@ -15,6 +15,7 @@ const names = [
   "review-history.json",
   "reference-reviews.json",
   "classification-reviews.json",
+  ...["01-24", "25-49", "50-79", "80-97", "chapters", "aliases", "sources"].map(name => "hs2022/" + name + ".json"),
   "customs-asia.json",
   "customs-europe.json",
   "customs-americas.json",
@@ -39,7 +40,7 @@ const files = Object.fromEntries(
 writeFileSync(
   new URL("integrity-manifest.json", dir),
   JSON.stringify(
-    { version: "2026-12-21.v15", algorithm: "sha256", files },
+    { version: "2026-12-21.v16", algorithm: "sha256", files },
     null,
     2,
   ) + "\n",
