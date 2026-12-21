@@ -16,6 +16,7 @@ export type { CheckoutAmountHoldReason, CheckoutPreview, CheckoutTaxGroup } from
 export { planCustoms, planVeygritOrder } from "./customs-plan.ts";
 export { VERSION } from "./version.ts";
 export { ClassificationCatalog, loadClassificationCatalog, classificationCatalogSchema, classificationSourceSchema } from "./classification-catalog.ts";
+export { ClassificationPreview, prioritizeQuestions } from "./classification-preview.ts";
 export { proposeClassification, parseClassificationRequest, productFingerprint, classificationContextDigest } from "./classification.ts";
 export { classificationRollout, classificationRolloutInputSchema, classificationRolloutOutputSchema } from "./classification-rollout.ts";
 export type { ClassificationRollout, ClassificationRolloutInput } from "./classification-rollout.ts";

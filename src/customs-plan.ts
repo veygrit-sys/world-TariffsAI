@@ -317,7 +317,7 @@ export function planCustoms(input: unknown, data: Dataset, catalog: TariffCatalo
     ...(zeroDutyPolicyThrough === undefined ? {} : { zeroDutyPolicyThrough }),
   });
   const importIntake = assessment.status !== "out_of_scope" && assessment.route !== "domestic"
-    ? reviewImportIntake(importControlReferences(data, shipment.destinationCountry, shipment.importDate),
+    ? reviewImportIntake(importControlReferences(data, shipment.destinationCountry, shipment.importDate, todayJst(now)),
       shipment, options, request.availableDocuments ?? []) : [];
   const documentaryCrossBorder = routeHold && specialTerritories?.requiresRouteReview === false &&
     shipment.originCountry !== shipment.destinationCountry &&
@@ -337,7 +337,7 @@ export function planCustoms(input: unknown, data: Dataset, catalog: TariffCatalo
     destinationProcedures: shipment.destinationZone === "standard" && destination
       ? regionalCustomsProfile(data, shipment.destinationCountry) : null,
     feeReferences: assessment.route === "cross_border" && assessment.status !== "out_of_scope"
-      ? customsFeeReferences(data, shipment.destinationCountry, shipment.importDate, shipment.transport) : [],
+      ? customsFeeReferences(data, shipment.destinationCountry, shipment.importDate, shipment.transport, todayJst(now)) : [],
     importIntake, specialTerritories, specialProcedures, tradeBlocs, transitReview, originCustomsTerritory: originCustomsTerritory ?? null,
     originZone: shipment.originZone, destinationZone: shipment.destinationZone, checkout,
     tariffCoverage: tariffCoverage(shipment, destination, customsTerritory, catalog),

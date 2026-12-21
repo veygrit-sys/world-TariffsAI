@@ -1,0 +1,5119 @@
+{
+  "version": 1,
+  "catalogVersion": "2026-11-18.classification-v6",
+  "sourceCount": 271,
+  "documentCount": 268,
+  "statusCounts": {
+    "body_received": 219,
+    "http_503": 17,
+    "http_403": 9,
+    "read_failed": 9,
+    "http_302": 5,
+    "http_404": 6,
+    "http_301": 2,
+    "http_405": 1
+  },
+  "documentsWithCodeHits": 118,
+  "approved": false,
+  "updatesCatalog": false,
+  "documents": [
+    {
+      "ids": [
+        "gl-statbank-grkn8-commodity-metadata"
+      ],
+      "expected": [
+        "090111",
+        "090112",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:01:50.479487+00:00",
+      "state": "body_received",
+      "format": "text",
+      "size": 2184076,
+      "sha256": "51b16c2b22799a3533b7ab4296b7b1d330e685cc84b73906af9848a5a4a95c39",
+      "codeHits": {
+        "090111": 1,
+        "090112": 1,
+        "090121": 1,
+        "090122": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "je-uk-common-tariff-arrangement"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:01:50.480522+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 276573,
+      "sha256": "0ab9339c22c39b6e0aa349ef1a36907964700eac6ad58c4385793fa1f014df39",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "gg-uk-common-tariff-arrangement"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:01:50.481186+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 276172,
+      "sha256": "a975f85f1b6f0a1700c137051c7e3b73a067d4f11b5cecec5335eafeea919ff2",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "im-uk-common-tariff-arrangement"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:01:50.481367+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 244725,
+      "sha256": "2c3d7ff4146d547ab865fa452b300c896f4a753e3b1e7b23c95910ae65afe434",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "gb-hs2022-nomenclature-annex-2025"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:01:50.481528+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 420940,
+      "sha256": "118428ed17b861cc0c9dad90dc2fa03bdd4f89f212423e43c8036ddf4fb250f9",
+      "codeHits": {
+        "090121": 4,
+        "090122": 4
+      },
+      "missingCodes": [
+        "090111"
+      ]
+    },
+    {
+      "ids": [
+        "aw-customs-hs2012-coffee-reference-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:01:56.388433+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 3881375,
+      "sha256": "ab2471aff122738ae6e6acb8571fd820db6f464b93f0b30b94170869331e223d",
+      "codeHits": {
+        "090111": 34,
+        "090121": 34,
+        "090122": 34
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "aw-customs-gs2012-publishing-page"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:01:59.290000+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 36685,
+      "sha256": "021d4d6f52e8490029cf201098d5be1b279ca02e4b8bbbf69606ca48d4306acc",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "jo-customs-jcap-coffee-search"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:02:00.220140+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 23767,
+      "sha256": "f3984b3706881eb710d4c23e242823e9bfaed3b9a3f54d83c3567625da16b4af",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "pw-customs-coffee-hs2022"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:02:03.280095+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 22077069,
+      "sha256": "84631a3f810d52b6636fbff47429ea7b0fd4dd52fdc5b2e1f01a493902087fc3",
+      "codeHits": {
+        "090111": 64,
+        "090121": 64,
+        "090122": 64
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "ar-arca-ncm2022-coffee-reference"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:02:03.448770+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 5771824,
+      "sha256": "f09aed8dc1244916fa2621ba66640d613aa613513169eb0cbf28ef9b313d7be6",
+      "codeHits": {
+        "090111": 44,
+        "090121": 44,
+        "090122": 44
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "cv-boe-hs2022-adoption-2025"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:02:05.775384+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 880564,
+      "sha256": "9aabcabad5d96f835298443beb9d8eb930d828b387b44304763816e61e9b49ff",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "bn-rced-coffee-bdttc2022"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:02:06.989808+00:00",
+      "state": "http_503"
+    },
+    {
+      "ids": [
+        "caricom-cet-hs2022-coffee-for-vc"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:02:07.169582+00:00",
+      "state": "http_503"
+    },
+    {
+      "ids": [
+        "bs-statistics-hs2012-adoption-reference"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:02:12.591420+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 605388,
+      "sha256": "8bfb1a1fa66887fc6c593ec9682b979cd0dec70c3495669d74a7a092bff507fb",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "sy-decree188-2026-glass-mineral-water"
+      ],
+      "expected": [
+        "220110"
+      ],
+      "observedAt": "2026-12-20T23:02:15.729856+00:00",
+      "state": "http_403"
+    },
+    {
+      "ids": [
+        "do-dga-arancel2022-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:02:15.797549+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 6049029,
+      "sha256": "99def5010dddf0b8b035bc81e5fc2ea8a32abecd3354c3b0ee2fee7757cbe9b6",
+      "codeHits": {
+        "090111": 77,
+        "090121": 77,
+        "090122": 77
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "ng-ncs-cet-coffee-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:02:16.606028+00:00",
+      "state": "body_received",
+      "format": "other",
+      "size": 4880011,
+      "sha256": "7fdc2165e8827b7c7e0f7926371a67ac1e657ac4ad5ae14a129df775d8bebc0e",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "in-dgft-itc2022-import-appendix-v"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:02:18.034677+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 2855505,
+      "sha256": "5ac89f544a3952ce1241c8f8052907418b0af6bd5427be88e6966554a753f0a8",
+      "codeHits": {
+        "090111": 107,
+        "090121": 110,
+        "090122": 111
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "ag-customs-hs2007-coffee-reference-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:02:19.253757+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 6311822,
+      "sha256": "2e74f68b1e3f3714bfddee39ef2ff82cfa75da0d5f32d9d947d4c745ba3f0ffc",
+      "codeHits": {
+        "090111": 103,
+        "090121": 103,
+        "090122": 103
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "ai-customs-hs2017-coffee-reference-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:02:21.035183+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 15081845,
+      "sha256": "db28ed55e435227f69bb370eba03ac8f2b63bf0cdd7d62a33f2d59241f5f5f2b",
+      "codeHits": {
+        "090111": 52,
+        "090121": 52,
+        "090122": 52
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "dm-customs-hs2017-coffee-reference-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:02:23.488185+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 16117650,
+      "sha256": "00ad86fb442d4f08a69b743f4d32cbc574ba0f16ad14bd62bd29767006b82fbf",
+      "codeHits": {
+        "090111": 84,
+        "090121": 84,
+        "090122": 84
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "eg-customs-hs2022-decree-218-2022"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:02:23.680754+00:00",
+      "state": "read_failed",
+      "reason": "OSError"
+    },
+    {
+      "ids": [
+        "ly-tariff-coffee-hs2022"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:02:24.447620+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 9590305,
+      "sha256": "84aa615b2ef8a6a4c84d46f824f40d1010e2eafd5bac0f7fc82f8cc4c51d141c",
+      "codeHits": {
+        "090111": 55,
+        "090121": 55,
+        "090122": 55
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "mk-customs-coffee-workbook-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:02:27.276315+00:00",
+      "state": "body_received",
+      "format": "workbook_or_archive",
+      "size": 1713912,
+      "sha256": "c25a7f36621f4a9e21784ec0d846e2f2a8380cd74d852e469e47c16afb141b6b",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "mm-customs-coffee-hs2022"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:02:30.417784+00:00",
+      "state": "read_failed",
+      "reason": "ValueError"
+    },
+    {
+      "ids": [
+        "pg-customs-coffee-hs2022"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:02:32.162518+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 9795238,
+      "sha256": "fe65b98cd942d14cb79e9bece4bdc7f90db480e2d37c9ac9ccec20860c389fce",
+      "codeHits": {
+        "090111": 34,
+        "090121": 34,
+        "090122": 34
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "tc-tariff2010-roasted-coffee"
+      ],
+      "expected": [
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:02:33.921753+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 9717711,
+      "sha256": "2a8eeaabffa3adf404e0476f0723baee6d93c1961905b4cc30a71d58ae645e69",
+      "codeHits": {
+        "090121": 91,
+        "090122": 91
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "tl-customs-hs2017-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:02:34.952710+00:00",
+      "state": "http_503"
+    },
+    {
+      "ids": [
+        "tm-customs-national-nomenclature-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:02:38.877550+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 6244745,
+      "sha256": "8bee3bb791536652d54809f59199802760f0c7cbcda1a3e3da0071e8c55fc0c7",
+      "codeHits": {
+        "090111": 83,
+        "090121": 83,
+        "090122": 83
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "ua-customs-import-control-coffee-2025"
+      ],
+      "expected": [
+        "090111",
+        "090112"
+      ],
+      "observedAt": "2026-12-20T23:02:44.857891+00:00",
+      "state": "http_302"
+    },
+    {
+      "ids": [
+        "ua-customs-hs2022-uktzed-adoption"
+      ],
+      "expected": [
+        "090111",
+        "090112"
+      ],
+      "observedAt": "2026-12-20T23:02:45.720449+00:00",
+      "state": "http_302"
+    },
+    {
+      "ids": [
+        "vc-customs-hs2022-adoption-act21"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:02:49.762204+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 224546,
+      "sha256": "a7863d26d040cca4e917e14da26cbf227e0191aa0286c0660029b40778bbe336",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "vc-customs-classification-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:02:50.486757+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 6096795,
+      "sha256": "dbc3494a221839cdee6819517191debfe58e0d6d6b6729d3d564eacc828260da",
+      "codeHits": {
+        "090111": 27,
+        "090121": 27,
+        "090122": 27
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "ws-hs2017-official-index"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:02:54.281767+00:00",
+      "state": "http_404"
+    },
+    {
+      "ids": [
+        "ws-hs2017-coffee-chapter9"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:02:55.404484+00:00",
+      "state": "http_404"
+    },
+    {
+      "ids": [
+        "il-official-customs-coffee-csv"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:02:56.167251+00:00",
+      "state": "http_403"
+    },
+    {
+      "ids": [
+        "bo-production-hs2022-annex2026"
+      ],
+      "expected": [
+        "080121",
+        "080450",
+        "090121"
+      ],
+      "observedAt": "2026-12-20T23:02:58.729036+00:00",
+      "state": "read_failed",
+      "reason": "ValueError"
+    },
+    {
+      "ids": [
+        "gn-dgd-cet-coffee-hs2022"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:02:58.901762+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 9493340,
+      "sha256": "305caa525d340046dd206c34525798f8800bb04f1daa9fe764cd4eb8eba659c9",
+      "codeHits": {
+        "090111": 46,
+        "090121": 47,
+        "090122": 47
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "al-customs-nomenclature-coffee-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:03:02.240341+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 9865893,
+      "sha256": "30d4a16cc998db4a0e6f3c95770bbdb66ce9ab8e826aa7d47fe790d902066815",
+      "codeHits": {
+        "090111": 87,
+        "090121": 87,
+        "090122": 87
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "xk-tarik-2026-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:03:02.714063+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 14191495,
+      "sha256": "9cf16a387da604c2bb106fd57d0eb6695a8c34c3efa415d0d4d48c80564bca12",
+      "codeHits": {
+        "090111": 119,
+        "090121": 119,
+        "090122": 119
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "cw-customs-hs2017-coffee-reference-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:03:06.331273+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 10872241,
+      "sha256": "159b63bfc64443e49e1071eeb87d0ca718f9e93b7da7a129ca3713b1ecf5ca12",
+      "codeHits": {
+        "090111": 57,
+        "090121": 57,
+        "090122": 57
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "nc-customs-hs2022-notice"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:03:06.354585+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 525055,
+      "sha256": "de08592a1d25e19ec8ffe27bf0d5d260adbc72ff26d5074ba9831278c2d1f1cc",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "nc-customs-coffee-2023"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:03:09.653830+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 1854599,
+      "sha256": "57f59872d503b573322dca6ae6b23acb1a48f30cdd0e7de72503d4b28a71d40e",
+      "codeHits": {
+        "090111": 59,
+        "090121": 59,
+        "090122": 59
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "dz-customs-hs2017-adoption"
+      ],
+      "expected": [
+        "080390",
+        "080430",
+        "081050"
+      ],
+      "observedAt": "2026-12-20T23:03:10.048552+00:00",
+      "state": "http_503"
+    },
+    {
+      "ids": [
+        "cemac-coffee-hs2007-2009-baseline"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:03:11.477066+00:00",
+      "state": "http_503"
+    },
+    {
+      "ids": [
+        "pk-fbr-coffee-2026-27"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:03:12.225913+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 4380626,
+      "sha256": "62848bdc97f16211e2528279ca2b4ebeef2689d6316557ad8c0180683e9af066",
+      "codeHits": {
+        "090111": 23,
+        "090121": 23,
+        "090122": 23
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "er-unep-government-report-hfc-hs2022-2025"
+      ],
+      "expected": [
+        "290342",
+        "290345"
+      ],
+      "observedAt": "2026-12-20T23:03:16.273901+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 295311,
+      "sha256": "5da25531a6107a6c60050a2d73a0792d7ca27b2f2cf36e33c98754ba20120855",
+      "codeHits": {},
+      "missingCodes": [
+        "290342",
+        "290345"
+      ]
+    },
+    {
+      "ids": [
+        "ph-tc-ahtn2022-coffee-2024-2028"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:03:19.885796+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 87406,
+      "sha256": "c80eed9c419afbbbbd58098cce2ba2daefca45c60f6c14cdb5dec31028bdbc85",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "bt-drc-coffee-2022"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:03:22.834242+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 10236194,
+      "sha256": "b50f4efce855ea1c36ffe6a8235a320613a8b28de1ddb82d26492849ce8bce3d",
+      "codeHits": {
+        "090111": 46,
+        "090121": 46,
+        "090122": 46
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "bt-ecms-classification-index"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:03:23.690346+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 21559,
+      "sha256": "9f2fe526cf25ad154702b1c1674d8f5d131b17cd3bec55a262b0bd9dd1f3afcb",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "eaeu-eec-coffee-hs2022-chapter09"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:03:23.718651+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 157910,
+      "sha256": "1efd21071ce9701f1d42f7ceca100d0fff2d951e454f9274759ca66d85d6efa6",
+      "codeHits": {
+        "090111": 1,
+        "090121": 1,
+        "090122": 2
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "eaeu-eec-five-country-hs2022-classifications"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:03:24.869478+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 402768,
+      "sha256": "595988b46bfb3c5f929ccfa07f40d806a1fa5ff545f4d17e0ee3fdcaaf3440a4",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "ir-eec-agreement-national-2016-2017"
+      ],
+      "expected": [
+        "040900",
+        "090210",
+        "090220"
+      ],
+      "observedAt": "2026-12-20T23:03:30.102157+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 2561191,
+      "sha256": "1db7ae5b85cb7baecd145fa6cbe24d547139a6b6cf0753eca9d6b9ad7762c59f",
+      "codeHits": {
+        "040900": 163,
+        "090210": 164,
+        "090220": 164
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "mw-rat-hs2022-tariff-publication"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:03:31.434422+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 448144,
+      "sha256": "97a35d2dc2fa6f7dd1116ecc86ddde23b38221724efa5edfd10f1881cf337fca",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "mw-rat-coffee-hs2022-2025-reference"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:03:36.249221+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 6133012,
+      "sha256": "2976a36f8df2efed613239b62577628cf6caeb891fabf21cb929079c0d2ca648",
+      "codeHits": {
+        "090111": 57,
+        "090121": 57,
+        "090122": 57
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "sa-zatca-coffee-hs6-search"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:03:40.330039+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 300053,
+      "sha256": "c58acc5d9500318b385bf98539602b6fc55b58f05f16b83df5a3b5132c3bd044",
+      "codeHits": {
+        "090111": 1,
+        "090121": 1,
+        "090122": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "sm-eu-cooperation-customs-union-2002"
+      ],
+      "expected": [
+        "630790",
+        "691110"
+      ],
+      "observedAt": "2026-12-20T23:03:40.484067+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 249702,
+      "sha256": "8bc51788212f1c07d1a6d8becf62a03d9f981ee5338eadc8a48939b6ec4bd1ae",
+      "codeHits": {},
+      "missingCodes": [
+        "630790",
+        "691110"
+      ]
+    },
+    {
+      "ids": [
+        "eu-reg-2023-1420-bone-china-plate"
+      ],
+      "expected": [
+        "691110"
+      ],
+      "observedAt": "2026-12-20T23:03:44.684166+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 268716,
+      "sha256": "a364892d64db674d4f401b88cb81244d47c00ca4f145888e86567da6471e7dc1",
+      "codeHits": {
+        "691110": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "eu-reg-2024-3133-beanbag-shell"
+      ],
+      "expected": [
+        "630790"
+      ],
+      "observedAt": "2026-12-20T23:03:44.772050+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 517289,
+      "sha256": "58bb12b96890300a2127e6da4080bec7a893e974dab46c7f0cee979b5e4f082d",
+      "codeHits": {
+        "630790": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "ad-eu-agreement-1990-consolidated-2016"
+      ],
+      "expected": [
+        "630790",
+        "691110"
+      ],
+      "observedAt": "2026-12-20T23:03:46.247589+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 2598614,
+      "sha256": "d582251fcc719365d1c33fd338c04179a8fc40e44bfea46af84660217efd8b43",
+      "codeHits": {},
+      "missingCodes": [
+        "630790",
+        "691110"
+      ]
+    },
+    {
+      "ids": [
+        "eu-ucc-article4-territories"
+      ],
+      "expected": [
+        "630790",
+        "691110"
+      ],
+      "observedAt": "2026-12-20T23:03:49.277672+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 1265548,
+      "sha256": "26a448eadd1db508cd5ab05307b74aaedc04482ee92bb55e448b0e159366ad7c",
+      "codeHits": {},
+      "missingCodes": [
+        "630790",
+        "691110"
+      ]
+    },
+    {
+      "ids": [
+        "lc-customs-hs2022-coffee-reference-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:03:52.226622+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 13237870,
+      "sha256": "d0c144832113a7711051e2ec873b741889634738676d99dd90b2be75ad1d851a",
+      "codeHits": {
+        "090111": 96,
+        "090121": 96,
+        "090122": 96
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "pr-gao-us-customs-territory-2026",
+        "vi-gao2026-formal-import-classification"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122",
+        "691200",
+        "961700"
+      ],
+      "observedAt": "2026-12-20T23:03:54.100037+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 551706,
+      "sha256": "bb6a8e36b1c8bcc751dddce62b9dd3c96025b8cf7ba1785a2761af22d81e3087",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122",
+        "691200",
+        "961700"
+      ]
+    },
+    {
+      "ids": [
+        "mp-finance-pachs2022-adoption"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:03:57.385823+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 727035,
+      "sha256": "9bc30af5b46a860984ced58c6ce36b2f8dd700e4dcdfb8b4c86e88bc598f496d",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "az-decision500-2017-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:03:58.356432+00:00",
+      "state": "read_failed",
+      "reason": "ValueError"
+    },
+    {
+      "ids": [
+        "fj-frcs-coffee-2026-27"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:03:59.005427+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 33071589,
+      "sha256": "de8eb0fbb02418feb017cb646107d7f9515ff02e3b9d99066a6be964c8f5efff",
+      "codeHits": {
+        "090111": 69,
+        "090121": 69,
+        "090122": 69
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "fj-frcs-hs2022-index"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:04:02.092181+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 119136,
+      "sha256": "862c0beb294cca6d74cee4bcb3dc96d96728c5e9b99311f991d626682effa573",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "ba-inspection-list-v208-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:04:04.124454+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 1935901,
+      "sha256": "a5610e6b978e076357e5b5f5fe364e8c587a6075802d7b0b989fdb9212577491",
+      "codeHits": {
+        "090111": 63,
+        "090121": 63,
+        "090122": 63
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "np-customs-coffee-2083-84"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:04:05.449531+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 31276338,
+      "sha256": "0569e39916b8bf2878913b49e490b2a81586969e0c3baf34d2580d4d212f12e3",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "sg-customs-product-guide-2022"
+      ],
+      "expected": [
+        "220300",
+        "220600",
+        "220820"
+      ],
+      "observedAt": "2026-12-20T23:04:08.117652+00:00",
+      "state": "http_302"
+    },
+    {
+      "ids": [
+        "sl-wto-bound-hs2017-citrus"
+      ],
+      "expected": [
+        "080510",
+        "080521",
+        "080522"
+      ],
+      "observedAt": "2026-12-20T23:04:10.103185+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 25389,
+      "sha256": "7a36a8e12b60da83e1d3fc2fa19f9cd005f9daec01c6ed62d56b50729cf06649",
+      "codeHits": {},
+      "missingCodes": [
+        "080510",
+        "080521",
+        "080522"
+      ]
+    },
+    {
+      "ids": [
+        "gh-wto-bound-hs2017-citrus"
+      ],
+      "expected": [
+        "080510",
+        "080521",
+        "080522"
+      ],
+      "observedAt": "2026-12-20T23:04:11.950338+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 25385,
+      "sha256": "df3b9013cc10f7151269509503d1350d4f0c3ecd254e858320bf11a6432ae59c",
+      "codeHits": {},
+      "missingCodes": [
+        "080510",
+        "080521",
+        "080522"
+      ]
+    },
+    {
+      "ids": [
+        "mv-wto-hs2017-citrus"
+      ],
+      "expected": [
+        "080521",
+        "080522",
+        "080540"
+      ],
+      "observedAt": "2026-12-20T23:04:13.284808+00:00",
+      "state": "body_received",
+      "format": "workbook_or_archive",
+      "size": 1818147,
+      "sha256": "d22f2657e5b848b9af51e4f22d48f413b0dfa0355c24b84e0422e3a68af886e6",
+      "codeHits": {},
+      "missingCodes": [
+        "080521",
+        "080522",
+        "080540"
+      ]
+    },
+    {
+      "ids": [
+        "mn-wto-hs2017-citrus"
+      ],
+      "expected": [
+        "080521",
+        "080522",
+        "080540"
+      ],
+      "observedAt": "2026-12-20T23:04:13.496768+00:00",
+      "state": "body_received",
+      "format": "workbook_or_archive",
+      "size": 1448566,
+      "sha256": "0c5da342eb97ebc3a3fe52a4df70fda3db941f0a532b008b903cc8785cf4a3ce",
+      "codeHits": {},
+      "missingCodes": [
+        "080521",
+        "080522",
+        "080540"
+      ]
+    },
+    {
+      "ids": [
+        "tj-wto-hs2017-citrus"
+      ],
+      "expected": [
+        "080521",
+        "080522",
+        "080540"
+      ],
+      "observedAt": "2026-12-20T23:04:13.878479+00:00",
+      "state": "body_received",
+      "format": "workbook_or_archive",
+      "size": 1547926,
+      "sha256": "c0aa525a984e7b4942533f4b2c488676c2b016c37314d74116d202b0cb0da445",
+      "codeHits": {},
+      "missingCodes": [
+        "080521",
+        "080522",
+        "080540"
+      ]
+    },
+    {
+      "ids": [
+        "af-wto-hs2022-fresh-mushrooms"
+      ],
+      "expected": [
+        "070952",
+        "070953",
+        "070954"
+      ],
+      "observedAt": "2026-12-20T23:04:17.613658+00:00",
+      "state": "body_received",
+      "format": "workbook_or_archive",
+      "size": 5563810,
+      "sha256": "51bb7df97703848b115e62a65bf861eb8161e1a60287038a2c1be3d578f44c86",
+      "codeHits": {},
+      "missingCodes": [
+        "070952",
+        "070953",
+        "070954"
+      ]
+    },
+    {
+      "ids": [
+        "bb-wto-hs2017-citrus-nomenclature-reference"
+      ],
+      "expected": [
+        "080510",
+        "080521",
+        "080522"
+      ],
+      "observedAt": "2026-12-20T23:04:20.055305+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 340801,
+      "sha256": "6608c759d459f86ed984aa4ac2078f0a31c0f1346d5f2471fbb622f1aaab8fab",
+      "codeHits": {
+        "080510": 2,
+        "080521": 2,
+        "080522": 2
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "cu-wto-hs2017-citrus-nomenclature-reference"
+      ],
+      "expected": [
+        "080510",
+        "080521",
+        "080522"
+      ],
+      "observedAt": "2026-12-20T23:04:21.543623+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 703051,
+      "sha256": "00021aa5b86ebd1283af80d1547f1bca7e2262f0012dbea5e206927c02ca1a03",
+      "codeHits": {
+        "080510": 2,
+        "080521": 2,
+        "080522": 2
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "kn-wto-hs2017-citrus-nomenclature-reference"
+      ],
+      "expected": [
+        "080510",
+        "080521",
+        "080522"
+      ],
+      "observedAt": "2026-12-20T23:04:24.932863+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 4217306,
+      "sha256": "597f8a6e736fc1585542e301e581ba97c94db2d4cd6255231bf3fc26abb0f2b2",
+      "codeHits": {
+        "080510": 2,
+        "080521": 2,
+        "080522": 2
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "sr-wto-hs2017-citrus-nomenclature-reference"
+      ],
+      "expected": [
+        "080510",
+        "080521",
+        "080522"
+      ],
+      "observedAt": "2026-12-20T23:04:28.175415+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 3394341,
+      "sha256": "e45c74834f52cce75e1b34f6dcc84a1cd74fec59ffbda5f38acad315d0ab0d84",
+      "codeHits": {
+        "080510": 2,
+        "080521": 2,
+        "080522": 2
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "tt-wto-hs2017-citrus-nomenclature-reference"
+      ],
+      "expected": [
+        "080510",
+        "080521",
+        "080522"
+      ],
+      "observedAt": "2026-12-20T23:04:32.061629+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 1511664,
+      "sha256": "e83d19e0da2b978675c30320b4c4c5aa32ef4d3e1884b49bfe40d0917a8191df",
+      "codeHits": {
+        "080510": 2,
+        "080521": 2,
+        "080522": 2
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "dj-wto-hs2022-certified-schedule-1793"
+      ],
+      "expected": [
+        "070420",
+        "070970",
+        "071234"
+      ],
+      "observedAt": "2026-12-20T23:04:37.568394+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 3425547,
+      "sha256": "eb71129d64b99c4164dec0219791137b1ecb91a09329488e77765031d9ca89a8",
+      "codeHits": {
+        "070420": 4,
+        "070970": 6,
+        "071234": 7
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "cd-wto-hs2022-certified-schedule-1801"
+      ],
+      "expected": [
+        "070420",
+        "070970",
+        "071234"
+      ],
+      "observedAt": "2026-12-20T23:04:40.895589+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 1168194,
+      "sha256": "9f9c1dac7217412f77ce4f1576c9dd58af9a081a8d01f5fc5ce072919ae81faf",
+      "codeHits": {
+        "070420": 4,
+        "070970": 5,
+        "071234": 6
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "zm-wto-hs2022-certified-schedule-1802"
+      ],
+      "expected": [
+        "070420",
+        "070970",
+        "071234"
+      ],
+      "observedAt": "2026-12-20T23:04:44.144323+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 2040086,
+      "sha256": "8c80177baea5f776c93e9c878039885c81ce64ace98a68c53b10d5921d4b2fe6",
+      "codeHits": {
+        "070420": 4,
+        "070970": 5,
+        "071234": 6
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "ye-wto-hs2022-certified-schedule-1807"
+      ],
+      "expected": [
+        "070420",
+        "070970",
+        "071234"
+      ],
+      "observedAt": "2026-12-20T23:13:21.063174+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 4654296,
+      "sha256": "487ef01970905934509f18a0d5037fb02071b3ac659081c5a5f780319caec8cb",
+      "codeHits": {
+        "070420": 4,
+        "070970": 5,
+        "071234": 7
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "gd-customs-hs2012-coffee-reference-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:04:54.412910+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 5661787,
+      "sha256": "e11b8aec60722c631053ea612f05843fa7a14646c4dc94465a15950a65e8a47a",
+      "codeHits": {
+        "090111": 53,
+        "090121": 53,
+        "090122": 53
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "st-tariff-coffee-national2023"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:04:57.825308+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 325932,
+      "sha256": "e7f74bc219b5844cc1224a212ce671697d1ea40e22e4f64dc66e9956acb2324c",
+      "codeHits": {
+        "090111": 2,
+        "090121": 2,
+        "090122": 2
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "vi-usitc2026-rev23-coffee-statistics"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:04:59.947741+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 1260044,
+      "sha256": "a3a28fba8e75843be66e97afb14bddd87fac50ab456aef697b807c6337ce5bbb",
+      "codeHits": {
+        "090111": 1,
+        "090121": 3,
+        "090122": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "us-usitc-nonporcelain-tableware-hs6-2026"
+      ],
+      "expected": [
+        "691200"
+      ],
+      "observedAt": "2026-12-20T23:05:22.156805+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 11048,
+      "sha256": "c2d01e25469ca72e7a2c0708dbbdc878df004de721fb0836ca24ade73e7d4be2",
+      "codeHits": {},
+      "missingCodes": [
+        "691200"
+      ]
+    },
+    {
+      "ids": [
+        "us-usitc-vacuum-vessels-hs6-2026"
+      ],
+      "expected": [
+        "961700"
+      ],
+      "observedAt": "2026-12-20T23:05:22.157698+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 11048,
+      "sha256": "e9eb4e235be78a2a4cdc84f30e38a76b365accfd4ec8b7a2d2c9636127cfeeaf",
+      "codeHits": {},
+      "missingCodes": [
+        "961700"
+      ]
+    },
+    {
+      "ids": [
+        "jm-jca-integrated-coffee-20261030"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:08:29.525302+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 4723119,
+      "sha256": "09f8d5e8167b21b870584e3957f4338b70368a751b583c99a978c023b898d736",
+      "codeHits": {
+        "090111": 45,
+        "090121": 45,
+        "090122": 45
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "id-mof-hs2022-coffee-base"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:05:53.409012+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 26345564,
+      "sha256": "ae0caa3d9f49fbdd3378af0ff4cbf84350cfe29f28ef767d07e2a063bf5e1fd6",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "vg-tariff2010-maize-honey"
+      ],
+      "expected": [
+        "040900",
+        "100510",
+        "100590"
+      ],
+      "observedAt": "2026-12-20T23:14:11.004088+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 1749783,
+      "sha256": "7da898033e82b67599037cf68c018a06a2e318e82c5d1e2f754e8e9f959fd3fc",
+      "codeHits": {
+        "040900": 161,
+        "100510": 178,
+        "100590": 178
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "ky-tariff2026-maize-honey"
+      ],
+      "expected": [
+        "040900",
+        "100510",
+        "100590"
+      ],
+      "observedAt": "2026-12-20T23:14:10.876492+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 8269232,
+      "sha256": "6a1eae0b53445d58682207e387d60ca3f72c9413b77bfddd16fe895618748438",
+      "codeHits": {
+        "040900": 22,
+        "100510": 35,
+        "100590": 35
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "ge-order21-2024-hs2022-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:13:33.810591+00:00",
+      "state": "body_received",
+      "format": "workbook_or_archive",
+      "size": 2388800,
+      "sha256": "7fee741dfcb966846e572580cdc96733528c548c2b75b1554691414971a2e51d",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "ms-customs-hs2017-coffee-reference-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:12:39.385668+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 3233589,
+      "sha256": "ee6adf2e6c90c4ac472a8006204b5b655bbceb149cfde3a804478243ef154a89",
+      "codeHits": {
+        "090111": 55,
+        "090121": 55,
+        "090122": 55
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "so-mof-customs-tariff-2022-reference"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:13:06.655576+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 7112356,
+      "sha256": "aa9657fae9104e83e35455f19bee6c7ab3ae5073081da7735e8853e20233fbfd",
+      "codeHits": {
+        "090111": 32,
+        "090121": 32,
+        "090122": 32
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "na-government-sacu-tariff-scope"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:09:06.678562+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 44295,
+      "sha256": "0be148a42a70248ebec5bdeee9ed82615ec03924e97583622861e906502b71f9",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "bd-nbr-coffee-ch9"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:16:35.533861+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 181463,
+      "sha256": "eaa54cb2c5f8da8e78ef8f5104ac088caf72a8824aebba75887ab601b28f2b6b",
+      "codeHits": {
+        "090111": 1,
+        "090121": 1,
+        "090122": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "ph-tc-ahtn2022-index"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:05:53.409961+00:00",
+      "state": "http_503"
+    },
+    {
+      "ids": [
+        "co-dian-decree1881-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:42.642634+00:00",
+      "state": "body_received",
+      "format": "other",
+      "size": 5629639,
+      "sha256": "8ac2d02b54d7e39dcfa1dfe2fb53598a64c09651e380b41eb1ab84d00797342a",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "bm-parliament-hs2022-first-schedule-reference"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:12:50.062336+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 996948,
+      "sha256": "707219968b41c35d0f368d641a660c3f4ad36e5e53e1491531546ce6e93c936e",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "lr-lra-hs2022-publication"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:08:29.526528+00:00",
+      "state": "http_301"
+    },
+    {
+      "ids": [
+        "lr-lra-coffee-hs2022"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:08:29.527488+00:00",
+      "state": "http_301"
+    },
+    {
+      "ids": [
+        "sy-decree188-2026-announcement"
+      ],
+      "expected": [
+        "220110"
+      ],
+      "observedAt": "2026-12-20T23:14:27.298646+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 171912,
+      "sha256": "32d240fee6e848101e54a181c54bba612e1ba4973ed98c3be79cabcfdd3388ee",
+      "codeHits": {},
+      "missingCodes": [
+        "220110"
+      ]
+    },
+    {
+      "ids": [
+        "ve-caricom-1992-import-annex-context"
+      ],
+      "expected": [
+        "090111",
+        "090121"
+      ],
+      "observedAt": "2026-12-20T23:14:27.427181+00:00",
+      "state": "http_403"
+    },
+    {
+      "ids": [
+        "ve-caricom-1992-nandina-hs-foundation"
+      ],
+      "expected": [
+        "090111",
+        "090121"
+      ],
+      "observedAt": "2026-12-20T23:14:32.035670+00:00",
+      "state": "http_403"
+    },
+    {
+      "ids": [
+        "ve-caricom-1992-annex3-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121"
+      ],
+      "observedAt": "2026-12-20T23:14:31.645147+00:00",
+      "state": "http_403"
+    },
+    {
+      "ids": [
+        "md-statistics-hs2022-combined-nomenclature"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:16:02.887873+00:00",
+      "state": "body_received",
+      "format": "workbook_or_archive",
+      "size": 2126206,
+      "sha256": "f294c682ffd541b131d02051d2377a58cb1f74932da9272168aa2f1ee55a0dea",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "me-taricg-coffee-hierarchy-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:09:06.679211+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 12522,
+      "sha256": "f39341c021d5d04ef27f88fec68d42124626fc0e91242b200dc7d1f954872e2e",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "ad-eu-customs-union-scope"
+      ],
+      "expected": [
+        "630790",
+        "691110"
+      ],
+      "observedAt": "2026-12-20T23:12:30.524471+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 92602,
+      "sha256": "2bdd54e7525fcc6ae73697b56d0710b9c13f7322b7d3854ff43bce359ccbf44c",
+      "codeHits": {},
+      "missingCodes": [
+        "630790",
+        "691110"
+      ]
+    },
+    {
+      "ids": [
+        "eu-customs-territorial-scope-2026"
+      ],
+      "expected": [
+        "630790",
+        "691110"
+      ],
+      "observedAt": "2026-12-20T23:12:24.998255+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 126393,
+      "sha256": "d2295e1e8067b786117443550c2185bb48d1f20573fab21ea3701f4ad5f1cce4",
+      "codeHits": {},
+      "missingCodes": [
+        "630790",
+        "691110"
+      ]
+    },
+    {
+      "ids": [
+        "tr-tgtc-2026-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:13:31.931666+00:00",
+      "state": "body_received",
+      "format": "workbook_or_archive",
+      "size": 2653111,
+      "sha256": "073bef48ff2bcaf5f04bf2f48e17b26a4062b06ece30067249d635afb90a55f3",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "kr-government-coffee-hs6-20221231"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:05:22.157875+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 4076851,
+      "sha256": "0b4b36455337cf758ae10b6f44fdb1005458afcd36743365762908858e8e0a9a",
+      "codeHits": {
+        "090111": 66,
+        "090121": 66,
+        "090122": 66
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "md-trade-portal-hs2022-adoption"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:16:09.690919+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 73911,
+      "sha256": "18fb3c6306ead90c3dd4b28015c8dfbbf53391e7044745402c20cf6e740223e2",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "nl-treaty-hs2017-bq-cw-sx-adoption-reference"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:12:53.170238+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 19689,
+      "sha256": "d793f1f6db2a7b548c9bafe6b00e4213f1336976ebba82b18ba2291405b2713d",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "ug-ura-cet2022-publication"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:09:06.679645+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 400003,
+      "sha256": "9af28d42515faa6c88e21ea55d211458b3b99101ab67e763514732e6c4a89b18",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "vu-customs-coffee-hs2022-v4"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:16:46.446522+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 10929913,
+      "sha256": "192d001c6723dce020370af773f6e8145fdddbb8ab1c59323499603e4d8bc4fe",
+      "codeHits": {
+        "090111": 62,
+        "090121": 62,
+        "090122": 62
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "fo-taks-coffee-nomenclature"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:13:23.611749+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 51424,
+      "sha256": "97956ccfaeffe4ea447f77a5b5c626b1efa4e4da6349b72a8faa1852af36e409",
+      "codeHits": {
+        "090111": 1,
+        "090121": 1,
+        "090122": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "sd-customs-published-tariff-2017-reference"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:13:19.029820+00:00",
+      "state": "http_404"
+    },
+    {
+      "ids": [
+        "tw-customs-coffee-hs2022-2023"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:05:53.410867+00:00",
+      "state": "read_failed",
+      "reason": "ValueError"
+    },
+    {
+      "ids": [
+        "tw-customs-hs2022-downloads"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:05:57.406877+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 97819,
+      "sha256": "b9972e5cfe34ac178353d91c967530f8ee83bcfaf5468ae3088ba936d664ce17",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "au-external-territories-hs2022-adoption"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:14:22.975476+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 210166,
+      "sha256": "8bce2b896460d61266d117712a73dd6e2192f0759bc5a56f60a41a43e4f4d1a0",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "au-external-territories-customs-scope-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:14:26.911457+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 227719,
+      "sha256": "cca7db77776c605026389a98497e8df67f435fd895b43241acd2de935542a5f1",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "au-hs2022-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:05:28.226617+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 1179915,
+      "sha256": "a547ec5a3d139a45ff1ed3415b1c2b50e082d49471763bf7b5a246a7fe2765f8",
+      "codeHits": {
+        "090111": 1,
+        "090121": 1,
+        "090122": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "do-dga-arancel2022-official-publication"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:08:33.391626+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 75133,
+      "sha256": "7a5d60df2f1c5b4b974ff789556edf5364d9f7e1313141de477084dab63322e6",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "mz-at-customs-workbook-2026-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:12:59.883765+00:00",
+      "state": "body_received",
+      "format": "workbook_or_archive",
+      "size": 482860,
+      "sha256": "5abc2f58d8277281e4c2e3deb35679d4791f2a93fb660f78ce07d38882b78336",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "ch-bazg-general-tariff-20250301"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:06:53.332062+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 4949154,
+      "sha256": "8e027b314a490498e5238b87fc3811a1f55f78685ff52708d69ec0f52a38d367",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "ch-bazg-hs2022-revision"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:06:53.332755+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 476753,
+      "sha256": "1568ed17f17fb4d7d13fa419b7d1793d1c3443e3d119cd500aa8f1ecc9bccb0a",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "id-customs-btki2022-reference"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:06:53.333030+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 169030,
+      "sha256": "46efc34fca4346792bdffc89c2e05bb5771ee3554db9522e3188696f95b86195",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "rs-customs-hs2022-basis-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:09:12.180503+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 200987,
+      "sha256": "b71f454ceb7dbec6735941787c3a49ca38433a5f1c5e36d56799f82aa2171192",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "rs-customs-coffee-consolidated-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:09:13.212008+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 10589275,
+      "sha256": "68ad3257b230e60c1db36125de1f8d4a2e50a26936dfdbbd216253c38cf4e7ae",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "ca-cbsa-hs2022-adoption-cn21-19"
+      ],
+      "expected": [
+        "392410",
+        "401692",
+        "441912",
+        "482020",
+        "490199",
+        "610910",
+        "630231",
+        "650500",
+        "660191",
+        "732393",
+        "851830",
+        "950300",
+        "960810",
+        "960820",
+        "960910"
+      ],
+      "observedAt": "2026-12-20T23:12:24.638418+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 13173,
+      "sha256": "0b40d0361449e4f422af60a6c65eba3f1cf9450a9df5228ca65f2c26fb67063b",
+      "codeHits": {},
+      "missingCodes": [
+        "392410",
+        "401692",
+        "441912",
+        "482020",
+        "490199",
+        "610910",
+        "630231",
+        "650500",
+        "660191",
+        "732393",
+        "851830",
+        "950300",
+        "960810",
+        "960820",
+        "960910"
+      ]
+    },
+    {
+      "ids": [
+        "ca-cbsa-ch39-products-hs6-2026"
+      ],
+      "expected": [
+        "392410"
+      ],
+      "observedAt": "2026-12-20T23:12:00.065452+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 171450,
+      "sha256": "400a8e6d25be7ca0d891a827cea94dfedd70b6c86545d6a4b35ccffd03f56a17",
+      "codeHits": {
+        "392410": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "ca-cbsa-ch40-products-hs6-2026"
+      ],
+      "expected": [
+        "401692"
+      ],
+      "observedAt": "2026-12-20T23:12:00.067586+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 79078,
+      "sha256": "e64700bba540a8b3b0a5c4e742644894112e8a57f151213d5cd4d4beb45d032b",
+      "codeHits": {
+        "401692": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "ca-cbsa-ch44-products-hs6-2026"
+      ],
+      "expected": [
+        "441912"
+      ],
+      "observedAt": "2026-12-20T23:12:06.237130+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 147066,
+      "sha256": "8b51143268e0a15e25b5e980b4cfb08783bd23ebcc495c12eabec37ad8947804",
+      "codeHits": {
+        "441912": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "ca-cbsa-ch48-products-hs6-2026"
+      ],
+      "expected": [
+        "482020"
+      ],
+      "observedAt": "2026-12-20T23:12:06.566069+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 144341,
+      "sha256": "85ebeb5ebd8ae89df7e28ca33885963ce8eac14c0f3136d00253cc62882c2dbb",
+      "codeHits": {
+        "482020": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "ca-cbsa-ch49-products-hs6-2026"
+      ],
+      "expected": [
+        "490199"
+      ],
+      "observedAt": "2026-12-20T23:12:07.477922+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 33162,
+      "sha256": "28e174fb2a155baa0f83854d7ac8251a92d138a5de64c262f2222966549fe338",
+      "codeHits": {
+        "490199": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "ca-cbsa-ch61-products-hs6-2026"
+      ],
+      "expected": [
+        "610910"
+      ],
+      "observedAt": "2026-12-20T23:12:11.733703+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 109020,
+      "sha256": "60f6ccbc1274fade86a78a76019f2d7ead68ddbae183f25ac2c4a9e4ec1cd781",
+      "codeHits": {
+        "610910": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "ca-cbsa-ch63-products-hs6-2026"
+      ],
+      "expected": [
+        "630231"
+      ],
+      "observedAt": "2026-12-20T23:12:16.326632+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 50346,
+      "sha256": "a7636084925c8a983f9125a8e17ac54e69a80001054f7cecd185f1ada2bb7355",
+      "codeHits": {
+        "630231": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "ca-cbsa-ch65-products-hs6-2026"
+      ],
+      "expected": [
+        "650500"
+      ],
+      "observedAt": "2026-12-20T23:12:17.016542+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 23151,
+      "sha256": "826ad6d8b0d209074c7d10a810e364d52569b7fc0e27334b682abb1d87809146",
+      "codeHits": {
+        "650500": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "ca-cbsa-ch66-products-hs6-2026"
+      ],
+      "expected": [
+        "660191"
+      ],
+      "observedAt": "2026-12-20T23:12:17.854673+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 17119,
+      "sha256": "8324ad2eba144ac7673da636f03429401e52bbef42cb65ad2a3655fc160cd0ec",
+      "codeHits": {
+        "660191": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "ca-cbsa-ceramic-products-hs6-2026"
+      ],
+      "expected": [
+        "691110",
+        "691200"
+      ],
+      "observedAt": "2026-12-20T23:05:31.744250+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 52926,
+      "sha256": "f369c5af3ea6e5bf71b682d9347805b9c8e30f6f49a209726bc8c6c507c33493",
+      "codeHits": {
+        "691110": 1,
+        "691200": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "ca-cbsa-ch73-products-hs6-2026"
+      ],
+      "expected": [
+        "732393"
+      ],
+      "observedAt": "2026-12-20T23:12:19.965850+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 281370,
+      "sha256": "b3b77568330c1bbf6be31bc0d167a574890df141549e224fa5d22c34715e20e6",
+      "codeHits": {
+        "732393": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "ca-cbsa-ch85-products-hs6-2026"
+      ],
+      "expected": [
+        "851830"
+      ],
+      "observedAt": "2026-12-20T23:12:20.055646+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 422637,
+      "sha256": "6168776fc2ff898f30e814eb1880802260abd796576336b8282b4f7337bc1d58",
+      "codeHits": {
+        "851830": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "ca-cbsa-ch95-products-hs6-2026"
+      ],
+      "expected": [
+        "950300"
+      ],
+      "observedAt": "2026-12-20T23:12:20.252364+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 77206,
+      "sha256": "0e2bd0201371954b7fc2aa4892264bdafaac3557b10c3083cd8b2273e421d41d",
+      "codeHits": {
+        "950300": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "ca-cbsa-ch96-products-hs6-2026"
+      ],
+      "expected": [
+        "960810",
+        "960820",
+        "960910"
+      ],
+      "observedAt": "2026-12-20T23:12:23.980957+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 67548,
+      "sha256": "0a790fa5da170b9a469e2c9269c5939c75734fc74f6e0b5ee1ab63145aae2f52",
+      "codeHits": {
+        "960810": 1,
+        "960820": 1,
+        "960910": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "hk-censtatd-alpha-list-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:06:01.942234+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 4606155,
+      "sha256": "f66b96cbe2aad517c1a663d8bd434bf02d7daae779775278f52ee540d46460df",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "hk-censtatd-hkhs2022-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:06:02.061035+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 15110370,
+      "sha256": "e497bd0e92d8b12ba722cad5d16c2ef8b67872d106cb1d2f2ecfa517580ce1bf",
+      "codeHits": {
+        "090111": 60,
+        "090121": 60,
+        "090122": 60
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "jp-ruling-mineral-filter-2024"
+      ],
+      "expected": [
+        "681599"
+      ],
+      "observedAt": "2026-12-20T23:05:32.422346+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 14568,
+      "sha256": "1b5408ab43c745a7d956cd187184ede22334de67223f6830dd99053bb328dded",
+      "codeHits": {
+        "681599": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "jp-ruling-cellulose-filter-2024"
+      ],
+      "expected": [
+        "480540"
+      ],
+      "observedAt": "2026-12-20T23:05:33.883980+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 14631,
+      "sha256": "999844609169124e2296f9336a0fe81782cf43c0ea4f3f41932d70a5342ce14a",
+      "codeHits": {
+        "480540": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "kr-kcs-hs2022-adoption"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:05:36.397421+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 101899,
+      "sha256": "4ad1258906d009675da03a51e059c9b9230782f49f58365011f17deeb4450479",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "th-customs-coffee-nomenclature"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:06:08.562465+00:00",
+      "state": "http_302"
+    },
+    {
+      "ids": [
+        "th-customs-hs2022-coffee-annex"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:06:08.689316+00:00",
+      "state": "http_302"
+    },
+    {
+      "ids": [
+        "bn-rced-import-hs2022"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:12:00.057804+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 179818,
+      "sha256": "23b8efe0bde45212942920574b03cf4d9769aeb3248d3aa7c5f2dd0d35089ab7",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "bz-customs-hs2022-coffee-ch09"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:08:37.567124+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 269849,
+      "sha256": "11cc0f1e8f1092b96658259733f0f53eb896ec7bf38d103ca158327136c84500",
+      "codeHits": {
+        "090111": 2,
+        "090121": 2,
+        "090122": 2
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "lb-customs-integrated-tariff-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:13:24.198649+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 433055,
+      "sha256": "19aeb9223997474eaa8a72b70dce8bf8bac98a3b7d395d856a847ad6dd4f13da",
+      "codeHits": {
+        "090111": 1,
+        "090121": 1,
+        "090122": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "lk-customs-hs2022-preamble"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:16:44.151914+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 1505159,
+      "sha256": "a9f1523eaede57496107634dd41519ed8ebe809b33aef1bba9af9b843d8d18fb",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "lk-customs-coffee-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:16:39.075032+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 525138,
+      "sha256": "0a6aa394e67e00e2cae3d8b613cf439d62421d2872738061d4e74ddbf2060272",
+      "codeHits": {
+        "090111": 1,
+        "090121": 1,
+        "090122": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "my-hs2022-coffee-annex-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:06:13.550853+00:00",
+      "state": "http_503"
+    },
+    {
+      "ids": [
+        "my-customs-duty-order-2025-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:06:17.366241+00:00",
+      "state": "http_503"
+    },
+    {
+      "ids": [
+        "om-customs-coffee-tariff-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:16:37.701813+00:00",
+      "state": "read_failed",
+      "reason": "TimeoutError"
+    },
+    {
+      "ids": [
+        "tm-customs-code-hs-basis"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:13:48.852271+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 82028,
+      "sha256": "9258ef5f4e8abc0cdfdae204a6264e85b1a74a8c624217ef4c0ca0dc5fa9409d",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "nz-hs2022-coffee-20261020"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:05:39.553175+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 635690,
+      "sha256": "3d12e31e5c839c39888f18e753e555389c9f2114d13f778db4ee5b615cfce7e3",
+      "codeHits": {
+        "090111": 23,
+        "090121": 23,
+        "090122": 23
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "qa-import-statistics-2025-2026-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121"
+      ],
+      "observedAt": "2026-12-20T23:13:29.742149+00:00",
+      "state": "body_received",
+      "format": "text",
+      "size": 12219,
+      "sha256": "428c06d3c8d68cc81142074ae79ddbf99a4560ed46517ae4850410638e755749",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121"
+      ]
+    },
+    {
+      "ids": [
+        "ht-customs-hs2022-coffee-reference-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:12:57.949501+00:00",
+      "state": "read_failed",
+      "reason": "TimeoutError"
+    },
+    {
+      "ids": [
+        "km-customs-tariff-v2022-reference"
+      ],
+      "expected": [
+        "090111",
+        "090240",
+        "090300"
+      ],
+      "observedAt": "2026-12-20T23:13:12.925022+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 19935684,
+      "sha256": "39358f7ac01192722c76bf9f11a28247aaea958556d02f960383c5e3a3bbb680",
+      "codeHits": {
+        "090111": 78,
+        "090240": 78,
+        "090300": 78
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "tn-customs-unroasted-coffee-lookup"
+      ],
+      "expected": [
+        "090111"
+      ],
+      "observedAt": "2026-12-20T23:08:38.481166+00:00",
+      "state": "body_received",
+      "format": "text",
+      "size": 18808,
+      "sha256": "5a93dada84d4657662b2b19dec1f2143a6f8e4fae8aea530b507be82d72ec6dc",
+      "codeHits": {
+        "090111": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "tn-customs-roasted-coffee-lookup"
+      ],
+      "expected": [
+        "090121"
+      ],
+      "observedAt": "2026-12-20T23:08:39.808652+00:00",
+      "state": "body_received",
+      "format": "text",
+      "size": 16596,
+      "sha256": "8fcc60e094ffacef644a3a2f9824743d78d683e3789317f2f98297e1a162d9b4",
+      "codeHits": {
+        "090121": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "wf-tariff2020-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:14:07.915793+00:00",
+      "state": "http_503"
+    },
+    {
+      "ids": [
+        "pm-customs-hs2022-coffee-reference-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:12:46.055966+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 1650223,
+      "sha256": "870f1e1c2a7618c7a127cfa4b0cd466486b11ae98492d8f92173ad0e14e2139c",
+      "codeHits": {
+        "090111": 47,
+        "090121": 47,
+        "090122": 47
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "mg-customs-coffee-hs2022-202607"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:09:13.577969+00:00",
+      "state": "http_503"
+    },
+    {
+      "ids": [
+        "mr-tariff-coffee-national2021"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:12:58.006085+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 3616552,
+      "sha256": "3585fbe23bf6b7be3c4e9eb963fdb31bf0336b059bf0019e4b471f178829c182",
+      "codeHits": {
+        "090111": 38,
+        "090121": 39,
+        "090122": 39
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "mo-dsec-ncem-hs2022-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:06:17.837764+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 4541891,
+      "sha256": "e4f5ebcdafbe6412adb7da93f07038da6a799a80e46e77db97e391d002ccd280",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "ae-dubai-coffee-correlation-v3-3"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:06:59.563494+00:00",
+      "state": "http_503"
+    },
+    {
+      "ids": [
+        "ae-dubai-gcc-hs2022-transition-guide"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:06.622585+00:00",
+      "state": "http_503"
+    },
+    {
+      "ids": [
+        "uemoa-cet-coffee-hs2022"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:08:43.997694+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 2739663,
+      "sha256": "e7774d3fbcc565adfd24b063bffe7f1f079c094b66116cecea0289bfb278c5ae",
+      "codeHits": {
+        "090111": 50,
+        "090121": 51,
+        "090122": 51
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "ss-eac-tfta-concessions-2026-reference"
+      ],
+      "expected": [
+        "090112",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:13:14.043187+00:00",
+      "state": "http_503"
+    },
+    {
+      "ids": [
+        "pk-fbr-hs2022-adoption"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:16:37.760896+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 335186,
+      "sha256": "c1d07b3d623cb343dbb27d72ca34c68a9b86c5645defedd32ee3a201bd753a7a",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "ma-finance-act-2023-green-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090112"
+      ],
+      "observedAt": "2026-12-20T23:08:45.072679+00:00",
+      "state": "http_503"
+    },
+    {
+      "ids": [
+        "pa-gaceta-hs2022-coffee-20211202"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:08:50.019172+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 212,
+      "sha256": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "bm-customs-hs2022-coffee-reference-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:12:30.805261+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 5372375,
+      "sha256": "b63668946da916bc7dffd4eb0ea0dbfb6a4594e83c2b5dc1aba55f643eb3da54",
+      "codeHits": {
+        "090111": 44,
+        "090121": 44,
+        "090122": 44
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "br-mdic-tec-coffee-20261111"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:09.447520+00:00",
+      "state": "body_received",
+      "format": "workbook_or_archive",
+      "size": 1434495,
+      "sha256": "dd33ad822566d9083f210cc873d278da266425fd734a3008fc1fd27b68f948ef",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "br-mdic-hs2022-current-guide"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:16.908242+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 200307,
+      "sha256": "844a4162a9b4ea0745dd2b9092b482c18178ac64f30f2d4622ee2c1c16fac483",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "me-customs-hs2022-reference"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:09:19.283919+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 488117,
+      "sha256": "a77dcaae5a65d8311f5e1790b7699089c0d52c664f8842148543ff94efa1a0aa",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "gb-hmrc-ceramics-guidance-2026"
+      ],
+      "expected": [
+        "691200"
+      ],
+      "observedAt": "2026-12-20T23:05:43.918934+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 118663,
+      "sha256": "5701d861ddf252ebb787ca5725e69dd15ee027e2e71881f34e105150f696b6fc",
+      "codeHits": {
+        "691200": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "gm-gra-hs2022-adoption"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:12:55.203245+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 101156,
+      "sha256": "3273455c5712850d4a3d5aee332ae5710486d452116e842ac8b5f1da0ab96667",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "gy-customs-hs2017-coffee-reference-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:12:32.101166+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 15301199,
+      "sha256": "0c2ab5ba3196596f157cd9ff5990f0a3fb1a93f9fb3fddb25886483f2038d691",
+      "codeHits": {
+        "090111": 75,
+        "090121": 75,
+        "090122": 75
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "uy-mef-hs2022-nomenclature-guide"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:42.643731+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 45460,
+      "sha256": "7e85f634363df605583da8b6d0a46e756e90f084a135f1152e8bfc799b17b70c",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "uy-mef-ncm2022-coffee-annex"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:42.644340+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 6119333,
+      "sha256": "6a7804e80d32ab332d3e27652e96e8f5b62c78fe10812fd113c1b49865612e3e",
+      "codeHits": {
+        "090111": 42,
+        "090121": 42,
+        "090122": 42
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "uy-mef-national-coffee-202502"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:46.634081+00:00",
+      "state": "body_received",
+      "format": "workbook_or_archive",
+      "size": 664976,
+      "sha256": "9ccf142e4eac73c71a8a6bfc54113a56fbb5891677f4089014fdce5273c474b8",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "gi-official-harmonised-tariff-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:13:26.385783+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 22098,
+      "sha256": "e81c8275a8dcdfbd5eb19af3c4370807f3ac265f8234906bf527e0710c1a9817",
+      "codeHits": {
+        "090111": 1,
+        "090121": 1,
+        "090122": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "dz-finance2017-fresh-fruit"
+      ],
+      "expected": [
+        "080390",
+        "080430",
+        "081050"
+      ],
+      "observedAt": "2026-12-20T23:12:58.239846+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 361631,
+      "sha256": "178a05e48c16a6ae4ade03321d441b51e746fc0c0a7c79f2a6f1715ce95f7b3a",
+      "codeHits": {
+        "080390": 17,
+        "080430": 17,
+        "081050": 17
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "ke-kra-hs2022-cet-implementation"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:09:25.261634+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 95565,
+      "sha256": "86a8ef513674d293b49e85e9db0d83aa9b6dcf42869c5d5aa318e98caf203764",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "la-moci-ahtn2022-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:13:34.705918+00:00",
+      "state": "body_received",
+      "format": "other",
+      "size": 4351850,
+      "sha256": "fa5dd0832367cd951ce9eaf6ebb9fc1cc8982e06e812b8e3fda3bab413336a36",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "la-moci-ahtn2022-index"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:13:41.019052+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 65022,
+      "sha256": "03cf12eb5b0352123d8240d89b952d713cc3ef848e6edab8d03f75156c9ac315",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "cx-applied-customs-classification-law"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:14:19.114368+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 89577,
+      "sha256": "16064398548b6001b16020b35908b0dc67faf3638e243fa4bc8b756e621f260f",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "cc-applied-customs-classification-law"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:14:17.892282+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 87771,
+      "sha256": "77648748a6c4d764b90345fced82cb641449a616bd8b852c0deea2402b5ed4af",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "nf-applied-customs-classification-law"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:14:22.634177+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 64900,
+      "sha256": "0255d225e0793848c2a8f084303dbff36cd118ad62e373af7e105811836afb0c",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "uz-lexuz-hs2022-roasted-coffee"
+      ],
+      "expected": [
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:13:45.329842+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 827158,
+      "sha256": "bd9f65c5a5a0fa165a1031af4395eee1ec1e8bc77d0069a552827a24ce8de5a9",
+      "codeHits": {
+        "090121": 1,
+        "090122": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "li-government-swiss-customs-territory"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:16:29.730392+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 1922103,
+      "sha256": "5896fac5b39be796f81025b9200e385ef6ae0abd972ca80de466557a9f0cb5f9",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "mz-mef-hs2022-transition-cfmp2024-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:13:05.927118+00:00",
+      "state": "http_403"
+    },
+    {
+      "ids": [
+        "py-mef-ncm2022-coffee-202510"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:48.740321+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 9847093,
+      "sha256": "5de71fb1f40173207e7de0c6a3feb10e44eb0f5090b1cbf0a84f1ac23c931c69",
+      "codeHits": {
+        "090111": 45,
+        "090121": 45,
+        "090122": 45
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "cv-dnre-coffee-hs2022-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:08:50.432632+00:00",
+      "state": "http_503"
+    },
+    {
+      "ids": [
+        "ki-pacer-hs2012-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:13:50.900964+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 2727393,
+      "sha256": "2da6c04fc2f5375f2325c4272dd3102f49bce0b601674c4dfb07237c20cec9e9",
+      "codeHits": {
+        "090111": 11,
+        "090121": 11,
+        "090122": 11
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "nr-pacer-hs2012-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:14:02.010630+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 14946489,
+      "sha256": "b13c74cc407e129e538df503ab982f71a3f46fa87414e7e6b7b527f19bcb7931",
+      "codeHits": {
+        "090111": 14,
+        "090121": 14,
+        "090122": 14
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "nu-pacer-hs2012-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:13:52.510148+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 12897141,
+      "sha256": "699957633bb88a865291504e86615d75cf52c35c29bb19bfef7e720ce6f89456",
+      "codeHits": {
+        "090111": 18,
+        "090121": 18,
+        "090122": 18
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "sb-pacer-hs2012-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:13:56.482196+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 13408517,
+      "sha256": "de400d5eace457df5ae08625f5c9680f7e1f019e050790ad8cea0674b2120d72",
+      "codeHits": {
+        "090111": 14,
+        "090121": 14,
+        "090122": 14
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "to-pacer-hs2012-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:14:00.300012+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 12526686,
+      "sha256": "6611b6cd2775d0b981357c36ff6ec69eff069d0b0a26bd2c44fe37fe5178a89e",
+      "codeHits": {
+        "090111": 10,
+        "090121": 10,
+        "090122": 10
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "tv-pacer-hs2012-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:14:01.520570+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 12777135,
+      "sha256": "b88a8e65e68abf5cc7dad677854cc51101712b036f91eff5e2881bad8849dc6a",
+      "codeHits": {
+        "090111": 13,
+        "090121": 13,
+        "090122": 13
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "fm-pacer-hs2002-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:14:07.869264+00:00",
+      "state": "http_404"
+    },
+    {
+      "ids": [
+        "mh-pacer-hs2012-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:14:06.576374+00:00",
+      "state": "http_404"
+    },
+    {
+      "ids": [
+        "ck-mfem-coffee-hs2022"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:16:49.410087+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 10537328,
+      "sha256": "0d3bcb1613ffd5775ea27a081bbd8f6ae538e3d1056c5e8f598fb2a782491ce4",
+      "codeHits": {
+        "090111": 51,
+        "090121": 51,
+        "090122": 51
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "ck-mfem-hs2022-notice"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:16:53.610722+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 1012633,
+      "sha256": "90c82836fa7ba75aa05c2d32f8714a4f5676e78ff142471de36809f478404886",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "bh-gazette3585-hs2022-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:16:55.547825+00:00",
+      "state": "http_405"
+    },
+    {
+      "ids": [
+        "om-gazette-hs2022-own-schedule-annex2b"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:16:17.913456+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 22794887,
+      "sha256": "8cd089ecf5e382c4e4bb5073802837f97ba4467dddb646145214642041ee29c5",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "iq-law22-2010-hs-foundation"
+      ],
+      "expected": [
+        "630130"
+      ],
+      "observedAt": "2026-12-20T23:17:00.011071+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 199446,
+      "sha256": "dcb6ba05487db9c78ab12c2c0491ac484e0d37b62926097099e6bbb1ab9b2b1c",
+      "codeHits": {},
+      "missingCodes": [
+        "630130"
+      ]
+    },
+    {
+      "ids": [
+        "iq-law22-2010-part2-cotton-blanket"
+      ],
+      "expected": [
+        "630130"
+      ],
+      "observedAt": "2026-12-20T23:17:04.353022+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 2050120,
+      "sha256": "73576dd99bd27ffdb1c946a9f5443b6c15265b17cad4dfc449507f8eff232ade",
+      "codeHits": {
+        "630130": 3
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "et-motri-afcfta-schedule-2025-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:16:55.119896+00:00",
+      "state": "http_503"
+    },
+    {
+      "ids": [
+        "mu-mra-coffee-hs2022-20261001"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:16:17.834866+00:00",
+      "state": "read_failed",
+      "reason": "TimeoutError"
+    },
+    {
+      "ids": [
+        "mu-mra-tariff-publication-202610"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:15:54.871008+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 45190,
+      "sha256": "7108206e3a2c5f18248878e1c0702e6f06d5ac0bee1f0ff7f64f727ac167c6a2",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "bi-obr-cet2022-implementation"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:08:51.355360+00:00",
+      "state": "http_404"
+    },
+    {
+      "ids": [
+        "kw-pai-tariff-2022-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:08:56.309696+00:00",
+      "state": "body_received",
+      "format": "workbook_or_archive",
+      "size": 2086434,
+      "sha256": "13db0790689172c0d234a9293cdf95c299ecd5f382a8b4012a0fa3f62433e584",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "ps-pcbs-local2009-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:09:06.454953+00:00",
+      "state": "http_503"
+    },
+    {
+      "ids": [
+        "ec-comex-hs2022-coffee-2023"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:54.212131+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 5051643,
+      "sha256": "7231d3443744204348b33acb7c6be7cdc43e4920d2ffba47aff87108d32dbb1d",
+      "codeHits": {
+        "090111": 45,
+        "090121": 45,
+        "090122": 45
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "eac-cet-hs2022-coffee-202506"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:11:59.268500+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 4818693,
+      "sha256": "9d894c290304a75b2a77db3d16eabc73aa172eeb3a09a0d76668e6fc95b9af9f",
+      "codeHits": {
+        "090111": 56,
+        "090121": 56,
+        "090122": 56
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "rw-rra-hs2022-cet-publication"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:12:09.254781+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 57953,
+      "sha256": "e5d5d4ed54451a0221ea4b20aebc5ddda2d6c8d3ab4a86871986a7bf7cb638dd",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "sacu-hs2022-simultaneous-adoption"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:09:44.577824+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 45193,
+      "sha256": "2f9b0837ccdf111329d164c44f63d614afc4fb542307fda6a5bf6efe5d0abe64",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "sh-saint-helena-hs2012-coffee-tariff-2025"
+      ],
+      "expected": [
+        "090111",
+        "090112",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:09:49.715155+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 9685946,
+      "sha256": "11ce936127cf5cda1d844037539fd38fccf4255ec507dc44d2a2fce0bee28237",
+      "codeHits": {
+        "090111": 67,
+        "090112": 67,
+        "090121": 67,
+        "090122": 67
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "za-sars-hs2022-implementation"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:08:01.769548+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 276769,
+      "sha256": "23e7acb6621dddf005cb11d4a804b759f676f583ac93d9838d8802b138128141",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "za-sars-coffee-20261113"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:08:06.857277+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 2852812,
+      "sha256": "68e9acf6131b73a90d3dd88c3a092fa5726aa93ecb1653629a850621c1f90795",
+      "codeHits": {
+        "090111": 59,
+        "090121": 59,
+        "090122": 59
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "pf-hs2022-official-index"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:08:19.243854+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 184534,
+      "sha256": "135969c5712534dda2f97767778cafd1e6c13989a63e6b0bf6c92d8f13767379",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "pf-hs2022-tapa2026-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:08:19.244846+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 4737911,
+      "sha256": "3c45eee042903918266a07be35a131411644b44e2e30543b08c54ae29aea112b",
+      "codeHits": {
+        "090111": 122,
+        "090121": 122,
+        "090122": 123
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "sieca-sac-v6-coffee-202508"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:08:10.849880+00:00",
+      "state": "http_403"
+    },
+    {
+      "ids": [
+        "sieca-sac-hs2022-resolution-450-2021"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:08:15.144740+00:00",
+      "state": "http_403"
+    },
+    {
+      "ids": [
+        "is-skatturinn-coffee-hs2022-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:21.996148+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 3030353,
+      "sha256": "ca3ce9719269121a972baa5243dd75d07fc7d99ec77ae7d4c53970a430f8ee46",
+      "codeHits": {
+        "090111": 75,
+        "090121": 75,
+        "090122": 75
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "mx-snice-hs2022-implementation"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:26.112899+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 1519182,
+      "sha256": "1040362d0ba7f1637e2bbee3f4e79607effe797f2470cb8bb4cbbe573098fbe4",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "mx-snice-fractions-20261014"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:31.320917+00:00",
+      "state": "body_received",
+      "format": "workbook_or_archive",
+      "size": 742850,
+      "sha256": "3cf7a24f9cd8661176d401b6b314488d1b7f1368875d6434703821b06f6ccae6",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "mx-snice-ligie-coffee-20250728"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:32.348584+00:00",
+      "state": "read_failed",
+      "reason": "ValueError"
+    },
+    {
+      "ids": [
+        "gl-statbank-grkn8-official-table-scope"
+      ],
+      "expected": [
+        "090111",
+        "090112",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:08:19.245042+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 80498,
+      "sha256": "8f99a985c16ae87c4788c5dbfaa69ec1dcc37d53ec17064337bf4b4e51bbe96a",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090112",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "cl-subrei-hs2022-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:08:23.586863+00:00",
+      "state": "http_403"
+    },
+    {
+      "ids": [
+        "pe-sunat-hs2022-coffee-2022"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:08:23.857621+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 2426962,
+      "sha256": "f5e17dc6c96792d373623926d8d9ec440df600b27ae59abc03bd554152e6f6e3",
+      "codeHits": {
+        "090111": 33,
+        "090121": 33,
+        "090122": 33
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "cn-gacc-2025-259-official-reprint"
+      ],
+      "expected": [
+        "702000",
+        "730830",
+        "848180"
+      ],
+      "observedAt": "2026-12-20T23:05:44.709087+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 346132,
+      "sha256": "796a95d94eaa1480d4e62363ab1eea0b07a0506c16e799d5419b5fb301cbc3f7",
+      "codeHits": {
+        "702000": 6,
+        "730830": 6,
+        "848180": 3
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "tk-tnso-hs2017-import-statistics-2019"
+      ],
+      "expected": [
+        "070200",
+        "070320",
+        "080810"
+      ],
+      "observedAt": "2026-12-20T23:08:28.227419+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 3800967,
+      "sha256": "ea806bfc39a609177930b60b89c25c123091311b163e3deb7a7e0c9fccaaca37",
+      "codeHits": {
+        "070200": 25,
+        "070320": 25,
+        "080810": 25
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "no-tolletaten-coffee-tariff-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:35.852066+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 3531984,
+      "sha256": "10419b7fe4cfa937036ae00813fdc59fe51f4e95f02d50284db8fa7f85ce6cd5",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "tz-tra-cet-hs2022-coffee-202506"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:08:30.206271+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 4818693,
+      "sha256": "9d894c290304a75b2a77db3d16eabc73aa172eeb3a09a0d76668e6fc95b9af9f",
+      "codeHits": {
+        "090111": 56,
+        "090121": 56,
+        "090122": 56
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "crown-uk-coffee-090111"
+      ],
+      "expected": [
+        "090111"
+      ],
+      "observedAt": "2026-12-20T23:08:34.814953+00:00",
+      "state": "body_received",
+      "format": "text",
+      "size": 214325,
+      "sha256": "b6dd8ee00f727e2d0b59685aebd2acf98b75afd0df8da8b0dc1f028b5cb7fd8f",
+      "codeHits": {
+        "090111": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "gb-hmrc-coffee-roasted-api-2026"
+      ],
+      "expected": [
+        "090121"
+      ],
+      "observedAt": "2026-12-20T23:05:48.916343+00:00",
+      "state": "body_received",
+      "format": "text",
+      "size": 212694,
+      "sha256": "83d336584a4d92bc792e32ab8fa57eac4222931aead6f4485698605c5441a007",
+      "codeHits": {
+        "090121": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "crown-uk-coffee-090122"
+      ],
+      "expected": [
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:08:35.253784+00:00",
+      "state": "body_received",
+      "format": "text",
+      "size": 212681,
+      "sha256": "6e764884c5d5ca267dc0bee156d979959939bbbd6f826534519222c505b288c5",
+      "codeHits": {
+        "090122": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "sc-tradeportal-tariff-publication"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:43.447621+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 246062,
+      "sha256": "10e013f1089b23e7a541fab6d3d08c42114c3937b65cbfafd54ac62a94cd7578",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "sc-tradeportal-hs2022-coffee-reference"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:43.448369+00:00",
+      "state": "body_received",
+      "format": "workbook_or_archive",
+      "size": 4701959,
+      "sha256": "96d26aab61cab9496542b6adab801c9a32ac5937062e1d5f638ca1c488795b56",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "ao-tariff-coffee-hs2022-2024"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:43.448521+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 20514916,
+      "sha256": "cc432fc213790c7d1d8d0a5134d366d6b2dec0157bd661c54fdbea125961b470",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "vn-customs-hs2022-coffee-annex-2024"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:06:33.879881+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 3112577,
+      "sha256": "addcafd235af776941d17c9bb6fbf42b63aecdda9ed6b6b918ee868d07b8c0af",
+      "codeHits": {
+        "090111": 1,
+        "090121": 1,
+        "090122": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "bs-wco-hs2012-ch09-adoption-pair-reference",
+        "wco-hs2012-pacer-coffee-hierarchy"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:48.941105+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 18234,
+      "sha256": "57c1b75842ae4c9ed3e62eae7f4bdfc3a75df7ef797d4cf010e73be1e5b0aeae",
+      "codeHits": {
+        "090111": 1,
+        "090121": 1,
+        "090122": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "tk-wco-hs2017-vegetable-hierarchy"
+      ],
+      "expected": [
+        "070200",
+        "070320"
+      ],
+      "observedAt": "2026-12-20T23:07:54.485961+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 25777,
+      "sha256": "0e06a49d05cf09c226c72031687745a62f178b288f93495412f7f0a0a4d87077",
+      "codeHits": {
+        "070200": 1,
+        "070320": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "tk-wco-hs2017-apple-hierarchy",
+        "wco-hs2017-chapter08-dz-reference"
+      ],
+      "expected": [
+        "080390",
+        "080430",
+        "080810",
+        "081050"
+      ],
+      "observedAt": "2026-12-20T23:07:54.915635+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 16333,
+      "sha256": "88dde0e2d38e2b9eeb655b64750ea44104e05ec8fe1be4b1244141652a0e18de",
+      "codeHits": {
+        "080390": 2,
+        "080430": 2,
+        "080810": 3,
+        "081050": 3
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "kh-wco-hs2022-chapter09"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:55.696705+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 38608,
+      "sha256": "9c0539b85007b36d55dd672f3090c84f882079bff893485cb2708d07ef109044",
+      "codeHits": {
+        "090111": 1,
+        "090121": 1,
+        "090122": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "wco-hs2022-chapter09-gm-reference"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:59.571011+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 38608,
+      "sha256": "9c0539b85007b36d55dd672f3090c84f882079bff893485cb2708d07ef109044",
+      "codeHits": {
+        "090111": 1,
+        "090121": 1,
+        "090122": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "er-wco-hs2022-chapter29-hfc-reference"
+      ],
+      "expected": [
+        "290342",
+        "290345"
+      ],
+      "observedAt": "2026-12-20T23:08:03.839798+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 408932,
+      "sha256": "d01a792902be71381aa2c8484ce7663a1bc9b7838ef692ee07db87c59e7d25bd",
+      "codeHits": {
+        "290342": 4,
+        "290345": 4
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "wco-hs2002-pacer-coffee-hierarchy"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:10.178292+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 181334,
+      "sha256": "2831b98c2211c9df92a90c7536da0976b5bace8ef3be9a0472b401f04be7be01",
+      "codeHits": {
+        "090111": 1,
+        "090121": 1,
+        "090122": 1
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "wf-wco-hs-application-reference"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:10.179268+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 102329,
+      "sha256": "1c8b3317d68a1190b9ffbed67fc39df6d2c55ea2f2465e003adfefdb8f3744c6",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "et-ecc-hs2022-notification-20220101"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:10.179629+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 45694,
+      "sha256": "1355eb938a3d76c68e671bc4c6f6299fb5385c9f1b7774d24c9052b920d4ba12",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "wco-uemoa-hs2022-adoption-20260617"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:15.659516+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 12110,
+      "sha256": "91eaed3e961bd53740e73bf5cc39827dde24399edd99dddc2405c469a7c5b740",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "wco-hs2022-implementation-20260723"
+      ],
+      "expected": [
+        "090111",
+        "090112",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:20.025240+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 1486528,
+      "sha256": "4026ef330517307396e50840739dd0be5b36f72f2263bf784b86733b481f4963",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090112",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "kh-gdce-hs2022-implementation"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:24.879274+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 1998021,
+      "sha256": "ec551b116f741521ec3e39055b1f26320be1018ff652d25c6b659ec316745700",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "zw-zimra-hs2022-adoption"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:28.470067+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 343672,
+      "sha256": "20ad15f3dbb9fbb3bd8f030069eb4a801135b3893ae55afa56d7158b0d6befe2",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    },
+    {
+      "ids": [
+        "zw-zimra-coffee-hs2022-si203"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:34.621179+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 5416458,
+      "sha256": "cd6d0c2143a55ac4354b4125b905e8318dc47814d4e938e651ae345f5f690597",
+      "codeHits": {
+        "090111": 109,
+        "090121": 110,
+        "090122": 110
+      },
+      "missingCodes": []
+    },
+    {
+      "ids": [
+        "nl-official-gazette-hs2017-coffee-bq-sx-reference"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-20T23:07:34.863136+00:00",
+      "state": "body_received",
+      "format": "other",
+      "size": 5348289,
+      "sha256": "5af8b2c7ae3eed9413036ebab7f9a202f126a5cbe257df7a521c04aedeae4b21",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ]
+    }
+  ],
+  "catalogSha256": "95a57b6332b9c9f4e8acaea4feb1fe9266dbc4493e56135eb59abf724c080b29"
+}

@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-21.v14",
+  "version": "2026-12-21.v15",
   "algorithm": "sha256",
   "files": {
     "countries.json": "c9025979316b5680df9685b951ea348d86aa789d1447294c0bcf4b8fcea5064d",
@@ -13,6 +13,8 @@
     "knowledge.json": "ba434f76d16d958ef4a507e3ad0b6f54c69fee3de36ade638cd4e062b465e1f8",
     "rules.json": "b96cd51cb326b5b8cae4b3f7b8ac680598d20889a90e2d81161f552f4208e1a3",
     "review-history.json": "0250b3a6a2b5955331610ace22827bfc30ccc66e2ea44944b244278da9b765d1",
+    "reference-reviews.json": "715c16ae65f3d4bfbcbcae0429947e4de75766c53a4c07d805258318368807cb",
+    "classification-reviews.json": "ae1fbaa8da9f8da1e4dfa18137be11812d7a72a46d941d807f9b179a07831053",
     "customs-asia.json": "a381404be4f5767bd549ba83fd89c80429ff7ab15d573f519bdd25a3bdf258e5",
     "customs-europe.json": "65fe91457824953a64a8e666151a3fd5026f5154c46a6769d3dcb7188c96fa64",
     "customs-americas.json": "b995a4e41e7c4688806ee62cc9fffdca3a40a78867ab2ec455e33d50fd79a86b",

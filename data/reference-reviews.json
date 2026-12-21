@@ -1,0 +1,973 @@
+[
+  {
+    "id": "us_mpf_formal_fy2027",
+    "kind": "customs_fee",
+    "baseSha256": "bd133cc8f64826fa22075c9b569f4789ea1fdb466cc9d34b38b929fa86cf746e",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-31/html/2026-15530.htm",
+        "section": "CBP Dec. 26-14, 91 FR 48398–48400, DATES, Table 2, (b)(1)(i)(B), notes 9 and 11"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.23",
+        "section": "19 CFR 24.23(b)(1)(i), (c)–(d)（2026年12月17日収録版）"
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title19/pdf/USCODE-2024-title19-chap4-subtitleIII-partI-subparta-sec1401a.pdf",
+        "section": "19 USC 1401a(b)(3)–(4)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-101/section-101.1",
+        "section": "19 CFR 101.1, Customs territory of the United States"
+      }
+    ],
+    "findingJa": "2026年10月1日からの正式申告の従価MPFは対象価額の0.3464%、下限34.58米ドル、上限670.86米ドル。関税・国際運賃・保険料を区別し、USMCA等の免除、特例、手入力加算を個別に確認する。"
+  },
+  {
+    "id": "us_mpf_manual_surcharge_fy2027",
+    "kind": "customs_fee",
+    "baseSha256": "2ec55715d5a39a682f02b7a08bec817e59a014ac7a136f470d7e53e3007b9c6c",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-31/html/2026-15530.htm",
+        "section": "CBP Dec. 26-14, 91 FR 48398–48400, DATES, Table 2, (b)(1)(ii)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.23",
+        "section": "19 CFR 24.23(b)(1)(ii), (c)（2026年12月17日収録版）"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-101/section-101.1",
+        "section": "19 CFR 101.1, Customs territory of the United States"
+      }
+    ],
+    "findingJa": "正式申告または貨物引取りが手入力の場合、免除のない対象では従価MPFに4.15米ドルを加算する。簡易申告の定額手数料とは別の区分。"
+  },
+  {
+    "id": "us_mpf_informal_automated_fy2027",
+    "kind": "customs_fee",
+    "baseSha256": "d83b0769b47e8e7461154a9eaea5ce3545dfa6364d0d8b09ecfb8f658ac465be",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-31/html/2026-15530.htm",
+        "section": "CBP Dec. 26-14, 91 FR 48398–48400, DATES, Table 2, (b)(2)(i)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.23",
+        "section": "19 CFR 24.23(b)(2)(i), (b)(3)–(4), (c)（2026年12月17日収録版）"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-101/section-101.1",
+        "section": "19 CFR 101.1, Customs territory of the United States"
+      }
+    ],
+    "findingJa": "CBP職員以外が作成する電子方式の簡易申告・貨物引取りは1件2.77米ドル。ほかの簡易申告手数料と併算しない。郵便、指定急送施設、対象の小規模空港等、協定免除は別途確認する。"
+  },
+  {
+    "id": "us_mpf_informal_manual_non_cbp_fy2027",
+    "kind": "customs_fee",
+    "baseSha256": "d4936700b225e56e4c5dd130fcd2848f2c47eee4d11b9b4cab9c17d0e631c4f4",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-31/html/2026-15530.htm",
+        "section": "CBP Dec. 26-14, 91 FR 48398–48400, DATES, Table 2, (b)(2)(ii)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.23",
+        "section": "19 CFR 24.23(b)(2)(ii), (b)(3)–(4), (c)（2026年12月17日収録版）"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-101/section-101.1",
+        "section": "19 CFR 101.1, Customs territory of the United States"
+      }
+    ],
+    "findingJa": "CBP職員以外が手入力で作成する簡易申告・貨物引取りは1件8.30米ドル。ほかの簡易申告手数料と併算しない。郵便、指定急送施設、対象の小規模空港等、協定免除は別途確認する。"
+  },
+  {
+    "id": "us_mpf_informal_manual_cbp_fy2027",
+    "kind": "customs_fee",
+    "baseSha256": "d2799b9eb865e96d489f38116f8672adf8ef5c47d03c08ff60e87c81dbb6a0a6",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-31/html/2026-15530.htm",
+        "section": "CBP Dec. 26-14, 91 FR 48398–48400, DATES, Table 2, (b)(2)(iii)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.23",
+        "section": "19 CFR 24.23(b)(2)(iii), (b)(3)–(4), (c)（2026年12月17日収録版）"
+      },
+      {
+        "url": "https://uscode.house.gov/us/usc/119-118/t19/s58c/",
+        "section": "19 USC 58c(a)(10)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-101/section-101.1",
+        "section": "19 CFR 101.1, Customs territory of the United States"
+      }
+    ],
+    "findingJa": "年度調整表の手数料は12.45米ドル。表の短い見出しを法令本文と照合し、CBP職員が作成する場合は電子・手入力の両方が対象と確認した。",
+    "corrected": {
+      "labelJa": "簡易申告の貨物処理手数料（CBP職員作成・電子または手入力）",
+      "conditionsJa": [
+        "CBP職員が作成する簡易申告・貨物引取りに限る。電子と手入力は同額で、ほかの簡易申告区分と重複計上しない。",
+        "国際郵便、指定急送施設、対象の小規模空港等、協定免除は個別に確認する。"
+      ]
+    }
+  },
+  {
+    "id": "us_dutiable_mail_fy2027",
+    "kind": "customs_fee",
+    "baseSha256": "ac78e9f389dba1c3cf7d2453359a93081994d9df172a3cc8c8ade342719dfa9c",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-31/html/2026-15530.htm",
+        "section": "CBP Dec. 26-14, 91 FR 48398–48399, DATES, Table 1, 24.22(f)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.22",
+        "section": "19 CFR 24.22(f)(1)–(2), (k)（2026年12月17日収録版）"
+      },
+      {
+        "url": "https://uscode.house.gov/us/usc/119-118/t19/s58c/",
+        "section": "19 USC 58c(a)(6), (b)(9)(D)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-101/section-101.1",
+        "section": "19 CFR 101.1, Customs territory of the United States"
+      }
+    ],
+    "findingJa": "対象郵便物1件7.61米ドル。書類作成者、負担者、米国到着の国際スピード郵便の除外を明記した。",
+    "corrected": {
+      "basisJa": "CBP職員が書類を作成した課税郵便物1件（受取人負担）",
+      "conditionsJa": [
+        "米国到着の国際スピード郵便（Inbound EMS）は対象外。正式申告のMPFの適用は別途確認する。",
+        "郵便事業者の取扱手数料は別に照会する。"
+      ]
+    }
+  },
+  {
+    "id": "us_express_hub_fy2027",
+    "kind": "customs_fee",
+    "baseSha256": "c0f58cc3e624b00ad6481199467a538b90853c69fbd28bfc1282ada95c397393",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-07-31/html/2026-15530.htm",
+        "section": "CBP Dec. 26-14, 91 FR 48398–48400, DATES, Table 2, (b)(1)(i)(A), (b)(4), note 6"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.23",
+        "section": "19 CFR 24.23(a)(1), (a)(3), (b)(1)(i)(A), (b)(4)（2026年12月17日収録版）"
+      },
+      {
+        "url": "https://uscode.house.gov/us/usc/119-118/t19/s58c/",
+        "section": "19 USC 58c(b)(9)(A)–(B)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-128",
+        "section": "19 CFR 128.1(a)–(e), 128.24(a)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-143/subpart-C/section-143.21",
+        "section": "19 CFR 143.21(a)"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-101/section-101.1",
+        "section": "19 CFR 101.1, Customs territory of the United States"
+      }
+    ],
+    "findingJa": "指定施設を使う運送事業者等が支払う1.38米ドル。上限・下限の表とは別に公示された単価を確認し、2,500米ドル以下の対象貨物に参考提示を限定した。",
+    "corrected": {
+      "basisJa": "指定施設の対象貨物に係る個別航空運送状または個別船荷証券1件",
+      "conditionsJa": [
+        "指定急送貨物施設・集中処理施設で扱う2,500米ドル以下の対象貨物に限って表示する。保税運送後の輸出（T&E）・即時輸出（IE）、混載の親運送状は除く。",
+        "運送事業者等がCBPに納付する。荷主への転嫁は運送事業者に照会し、正式申告の従価MPFは別途適用を確認する。"
+      ]
+    }
+  },
+  {
+    "id": "us_harbor_maintenance",
+    "kind": "customs_fee",
+    "baseSha256": "554107b2f7fb66c45718bd2cf775e2caf02c3515d091e92e712a17ed33362250",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-24/section-24.24",
+        "section": "19 CFR 24.24(a)–(d), (e)(2), Puerto Rico 4907–4909（2026年12月17日収録版）"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-143/subpart-C/section-143.21",
+        "section": "19 CFR 143.21"
+      },
+      {
+        "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-101/section-101.1",
+        "section": "19 CFR 101.1, Customs territory of the United States"
+      }
+    ],
+    "findingJa": "対象港で商船から荷卸しする輸入商業貨物につきCBP評価額の0.125%。プエルトリコの指定港を含む。簡易申告可能な貨物の除外、港・航路等の免除を確認する。CBP案内ページが表示できないため連邦規則本文で確認した。"
+  },
+  {
+    "id": "ca_post_handling",
+    "kind": "customs_fee",
+    "baseSha256": "a1c8dd22999c8fbd54307a35f6626745a45b8d88165d2cb53fe9348ac6d6239b",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://www.canadapost-postescanada.ca/cpc/en/support/articles/customs-requirements/customs-duty-taxes-and-exemptions.page",
+        "section": "Customs duty and taxes, handling fee"
+      },
+      {
+        "url": "https://www.cbsa-asfc.gc.ca/publications/dm-md/pdf/d5-1-1-eng.pdf",
+        "section": "Memorandum D5-1-1, p. 7, paragraphs 26–27"
+      }
+    ],
+    "findingJa": "CBSAが関税または税を課した郵便物1件につき、Canada Postが受取人から9.95カナダドルを徴収。関税と税がともに免除される場合は徴収しない。民間クーリエの料金は対象外。"
+  },
+  {
+    "id": "mx_dta_article49",
+    "kind": "customs_fee",
+    "baseSha256": "0e4af2610358195683bed7a132948e22d2819320e387a683b14ce5a1f0dc22c0",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Ley_Federal_de_Derechos.pdf#page=159",
+        "section": "Ley Federal de Derechos, arts. 6 y 49, fracciones I, III y párrafo posterior a la fracción VIII"
+      },
+      {
+        "url": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/anexos/Anexo-4-RMF-2026_DOF-28122025.pdf#page=8",
+        "section": "Anexo 4 de la RMF para 2026, artículo 49, fracción III, columnas Sin ajuste y Con ajuste"
+      }
+    ],
+    "findingJa": "登録PDFの通常版に代えて下院のモバイル版で従価率8‰と第III号を下限とする規定を確認。2026年のSAT別表の461.61 MXNは調整前であり、単独納付時は462 MXN。第6条に従い他の権利料と同時に納付する場合は合計額に調整を行う。",
+    "corrected": {
+      "conditionsJa": [
+        "第I号の従価区分と第III号に基づく下限。定額となる別区分・特例は申告類型と照合する。",
+        "協定、対象申告、免除・特例を確認する。",
+        "下限461.61 MXNは調整前の額。下限で単独納付するときは462 MXN。他の権利料との同時納付では調整前の各額を合算した後に第6条の調整を行う。"
+      ]
+    }
+  },
+  {
+    "id": "br_siscomex_di",
+    "kind": "customs_fee",
+    "baseSha256": "8189287bc4a4f2cf133bb8d96efaced845a8af2334f457d833a8ac48ec7bed19",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=16%2F04%2F2021&jornal=515&pagina=18#page=1",
+        "section": "Diário Oficial da União, 16/04/2021, seção 1, p. 18, Portaria ME 4.131/2021, arts. 1º e 3º"
+      },
+      {
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/manuais/despacho-de-importacao/topicos-1/declaracao-de-importacao/registro-da-di/Consideracoes%20Gerais/registro-da-declaracao-de-importacao-di",
+        "section": "Registro da DI, Considerações Gerais, pagamento da Taxa de Utilização do Siscomex (09/04/2026)"
+      },
+      {
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/manuais/despacho-de-importacao/sistemas/duimp/migracao-da-di-para-duimp",
+        "section": "Migração da DI para Duimp, cronograma e simulador de desligamento (10/08/2026)"
+      }
+    ],
+    "findingJa": "官報の第1条でDI1件115.67 BRL、追加明細は別料金と確認。2021年6月1日施行。税務当局の2026年の手引きに従い、旧DIを引き続き使える申告だけに限定する。DUIMPの適用可否や総費用は別途確認。"
+  },
+  {
+    "id": "ar_statistics_charge",
+    "kind": "customs_fee",
+    "baseSha256": "210782f9ba76994cd63fdbe305c897ed7494738e827ffd5ad7fb16f1d3882ec9",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-1140-2024-407914/texto",
+        "section": "Decreto 1140/2024, arts. 1–5"
+      },
+      {
+        "url": "https://www.argentina.gob.ar/sites/default/files/4to_trimestre_2024.pdf",
+        "section": "Modificaciones a la legislación tributaria, 4º trimestre 2024, p. 47, Decreto 1140/2024"
+      }
+    ],
+    "findingJa": "2025年1月1日から2027年12月31日まで消費向け確定輸入の税率は3%。価額帯別の上限は低い順に180、3,000、30,000、150,000 USD。原産地、協定上の免除、特別規定の有無と価額帯を確認し、3%のみで金額を確定しない。"
+  },
+  {
+    "id": "bs_c13_processing",
+    "kind": "customs_fee",
+    "baseSha256": "70f70fb9b0ab561b87734df1e41806858d0751d7b2b2624c9ee48c75fc2a29c8",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://laws.bahamas.gov.bs/cms/images/LEGISLATION/SUBORDINATE/2013/2013-0062/2013-0062.pdf",
+        "section": "Customs Management Regulations 2013, reg. 147(2)(a), p. 58"
+      },
+      {
+        "url": "https://laws.bahamas.gov.bs/cms/images/LEGISLATION/AMENDING/2024/2024-0032S/2024-0032S.pdf#page=3",
+        "section": "Customs Management (Amendment) Regulations 2024, reg. 4(b)"
+      },
+      {
+        "url": "https://laws.bahamas.gov.bs/cms/images/LEGISLATION/AMENDING/2026/2026-0057S/2026-0057S.pdf",
+        "section": "S.I. No. 57 of 2026, regulations 1(2) and 2"
+      },
+      {
+        "url": "https://www.bahamascustoms.gov.bs/wp-content/uploads/2024/08/Frequently-Imported-Brochure-2024-FINAL.pdf#page=3",
+        "section": "Bahamas Customs, C13 Home Consumption Entry, Example #3 and Processing fees table"
+      },
+      {
+        "url": "https://www.bahamastradeinfo.gov.bs/trade-facilitation/import-procedures/",
+        "section": "Import procedures, Related Fee(s), 旧上限の掲載に注意"
+      }
+    ],
+    "findingJa": "C13の従価1%、最低10 BSDと、2026年7月1日からの上限1,500 BSDを確認。政府貿易案内にCIFと旧上限500 BSDの記載が残るが、税関の自動車例では運賃・保険料等を分けて処理料を算定している。新しい上限は改正規則を優先し、算定基礎をCIFに固定しない。",
+    "corrected": {
+      "basisJa": "対象のC13通常輸入申告で税関が認める従価処理料の算定基礎額",
+      "conditionsJa": [
+        "規則147(2)(a)の対象申告。郵便物、C14、簡易申告の料金は各制度を確認する。",
+        "環境税や通関業者の手数料は別費目。",
+        "2026年7月1日施行の改正上限を参照する。",
+        "運賃・保険料等の算入は対象貨物の申告内容と税関の指示を確認し、CIF価額を一律に適用しない。"
+      ]
+    }
+  },
+  {
+    "id": "bm_wharfage",
+    "kind": "customs_fee",
+    "baseSha256": "213587541ef834bb3fcdfbb51d3d3f8f982dc0bba2543cddd488498ed7e20fd7",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://www.gov.bm/articles/wharfage-fees-imported-goods",
+        "section": "Wharfage fees on imported goods, rate and Goods exempt from wharfage (13 April 2026)"
+      },
+      {
+        "url": "https://www2.gov.bm/declaring-goods-customs",
+        "section": "Declaring goods to Customs, Goods imported by post and Goods imported by air or sea cargo"
+      }
+    ],
+    "findingJa": "Hamilton港、St. George’s港、L.F. Wade国際空港で荷卸しする対象貨物の関税評価額に対する1.25%を確認。郵便輸入は免除。対象外の品目、特定用途、一時輸入等を別途照合する。"
+  },
+  {
+    "id": "jm_customs_administrative_fee",
+    "kind": "customs_fee",
+    "baseSha256": "63cff328e5713d358301f2544b89217c82540c02c8c8adae6a80030d8c64902d",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://jca.gov.jm/business/duties-and-taxes/",
+        "section": "Duties & Taxes, Customs Administrative Fee (CAF) and Environmental Levy"
+      },
+      {
+        "url": "https://jca.gov.jm/faq_category/import/",
+        "section": "Import FAQ, 6. What is CAF?"
+      }
+    ],
+    "findingJa": "輸出入申告に伴う税関サービスの手数料。関税や環境賦課金と区別する。公式案内は輸入に一律の金額を示しておらず、現行の税関照会扱いを維持する。"
+  },
+  {
+    "id": "au_bicon_conditions",
+    "kind": "import_control",
+    "baseSha256": "b85e15cd123c2e449cb73dc9454b3595ec38edd7361a45db273d020fbed34627",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://www.agriculture.gov.au/import/online-services/bicon",
+        "section": "Importing into Australia / Biosecurity import permits / Importing into Australian External Territories"
+      },
+      {
+        "url": "https://www.agriculture.gov.au/import/arrival/clearance-inspection/documentary-requirements/minimum-document-requirements-policy",
+        "section": "Min docs v4.2 冒頭、証明書の複数ページの関連付け、Packing declaration questions"
+      }
+    ],
+    "findingJa": "豪州本土の品目条件・輸入可否・許可はBICONで確認する。動植物の証明は品目ごとの候補で、梱包材・コンテナ清浄性は別の審査対象。外部領域には個別案内を用いる。"
+  },
+  {
+    "id": "au_sea_packing",
+    "kind": "import_control",
+    "baseSha256": "c93e8f3ec136379a13d8470a35821fe9f83da4ae4968088a4293369fd281e0d4",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://www.agriculture.gov.au/import/arrival/clearance-inspection/documentary-requirements/minimum-document-requirements-policy",
+        "section": "Packing declaration questions の発行者・記名署名・LCLの清浄性に関する回答"
+      },
+      {
+        "url": "https://www.agriculture.gov.au/sites/default/files/documents/packing-declaration-fact-sheet.pdf",
+        "section": "梱包申告の手引き、木材・竹材、Cleanliness statement、Endorsement、Date of issue"
+      }
+    ],
+    "findingJa": "実際に荷詰めした者または立会者による申告を確認した。FCL/Xでは清浄性の申告が必要で、LCL用の申告書には清浄性の記述を入れない。海上コンテナに限定した案内として扱う。"
+  },
+  {
+    "id": "au_indian_ocean_islands",
+    "kind": "import_control",
+    "baseSha256": "5abad8f1f9f9d0fb5db69cc2942e90b0c80a99ddaa0993c656cef1c91c9c4238",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://www.agriculture.gov.au/biosecurity-trade/import/goods/external-territories/iot",
+        "section": "Permit applications / Certification / Inspection of goods prior to shipment from mainland Australia"
+      },
+      {
+        "url": "https://www.abf.gov.au/help-and-support-subsite/CustomsNotices/2026-11.pdf",
+        "section": "Australian Customs Notice 2026/11、2頁のChristmas IslandおよびCocos (Keeling) Islands欄"
+      },
+      {
+        "url": "https://www.legislation.gov.au/F2026L01194/2026-11-01/2026-11-01/text/original/epub/OEBPS/document_1/document_1.html",
+        "section": "Biosecurity Regulations 2026 第13条第1～3項、外部領域で荷卸しする貨物の通知"
+      }
+    ],
+    "findingJa": "島別の検疫と許可の取得時期を確認した。両島向けに梱包申告書を広く提示する根拠がないため、荷卸し通知に使う輸送書類を確認候補とした。免除や品目固有の証明書は個別照会とする。",
+    "corrected": {
+      "submissionJa": "DAFFで島別・品目別の条件を照会する。豪州本土から発送する貨物に輸入許可が必要な場合は、本土を出発する前に許可を取得する。",
+      "conditionJa": "豪州本土発でも検疫の対象になる。品目別に検査と証明書の要否を確認し、対象となる航空・船舶貨物は運送状や船荷証券の番号等を使って荷卸しに関する通知を確認する。",
+      "documents": [
+        "BIOSECURITY_IMPORT_PERMIT",
+        "TRANSPORT_DOCUMENT"
+      ]
+    }
+  },
+  {
+    "id": "au_norfolk_conditions",
+    "kind": "import_control",
+    "baseSha256": "17f8bc52927e54ae4a4605c6a8387377b86018372a06436873c454da6a5f9530",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://www.abf.gov.au/help-and-support-subsite/CustomsNotices/2026-11.pdf",
+        "section": "Australian Customs Notice 2026/11、2頁のNorfolk Island欄"
+      },
+      {
+        "url": "https://www.agriculture.gov.au/biosecurity-trade/import/goods/external-territories/norfolk-island-produce",
+        "section": "Importing fresh horticultural produce, cut flowers and foliage / Permit application / maize seed and seed potatoes"
+      }
+    ],
+    "findingJa": "BICONの輸入先にNorfolk Islandを選ぶ。多くの生鮮園芸品に許可が必要で、豪州本土産の一部には別条件がある。BICON未掲載の品目もあり、許可や植物衛生証明は品目別に当局確認とする。"
+  },
+  {
+    "id": "au_himi_access",
+    "kind": "import_control",
+    "baseSha256": "f714d50ca695fe3c956a358caa40bedff19abcfba39f489530bce24abd559796",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://www.abf.gov.au/help-and-support-subsite/CustomsNotices/2026-11.pdf",
+        "section": "Australian Customs Notice 2026/11、2～3頁のHeard Island and McDonald Islands欄"
+      },
+      {
+        "url": "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/protection-and-management/permits/",
+        "section": "Environmental approval process / Applications / HIMI Marine Reserveの許可"
+      }
+    ],
+    "findingJa": "活動の環境影響評価と区域別の許可を確認した。申請は出発の少なくとも5か月前で、複雑な活動では最大7か月前からの準備を要する。一般貨物の受入可否は個別照会を維持する。"
+  },
+  {
+    "id": "nz_tsw_import",
+    "kind": "import_control",
+    "baseSha256": "87d6210a1b229832087faa676c955ef671e9f0e6257fa992340f9c057af14304",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://www.customs.govt.nz/business/import/start-importing/register-as-a-commercial-importer",
+        "section": "TSWへの電子申告、申告者、登録手続の冒頭"
+      },
+      {
+        "url": "https://www.customs.govt.nz/business/import/lodge-your-import-entry",
+        "section": "Customs clearance / Types of import entry、標準申告・簡易申告・カルネの区別"
+      },
+      {
+        "url": "https://www.customs.govt.nz/business/import/lodge-your-import-entry/client-codes",
+        "section": "輸入・輸出でクライアントコードを要する金額の説明"
+      },
+      {
+        "url": "https://www.customs.govt.nz/business/import/lodge-your-import-entry/supplier-codes-and-names",
+        "section": "供給者コードを要する輸入金額の説明"
+      }
+    ],
+    "findingJa": "登録案内は1,000NZドル超とするが、両コードの専用案内と標準申告案内は1,000NZドル以上を含める。境界額もコード確認の対象とした。国境での関税・GST徴収基準とは区別し、添付書類は申告様式別に確認する。",
+    "corrected": {
+      "submissionJa": "輸入者または代理人が貨物に応じた申告様式を選び、Trade Single Window（TSW）や対応する電子申告ソフトを通じて申告する。",
+      "conditionJa": "商業輸入では、NZD 1,000以上でクライアントコードと供給者コードを確認する。簡易申告やカルネを利用する場合は申告方法とコードの要否を個別に確認する。"
+    }
+  },
+  {
+    "id": "nz_sea_container_bacc",
+    "kind": "import_control",
+    "baseSha256": "04f4b82c57768fe3d7791a689808b5fb3f24971181ef00415f78a6b503792b74",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://www.customs.govt.nz/business/import/start-importing/register-as-a-commercial-importer",
+        "section": "Lodgements とTSW Online、BACC申請と税関・MPIへの連携"
+      },
+      {
+        "url": "https://www.mpi.govt.nz/import/border-clearance/containers-and-cargo-border-clearance/steps-to-importing-containers-and-cargo",
+        "section": "MPI公式ページの公開索引本文、Prepare the required documentation for sea containers / Apply for a BACC"
+      },
+      {
+        "url": "https://www.mpi.govt.nz/dmsdocument/1984/direct",
+        "section": "MPI海上コンテナ輸入衛生基準の公開索引本文、Part 2、2.2、Schedule 4"
+      }
+    ],
+    "findingJa": "海上コンテナの検疫申告について梱包・輸出施設の責任者による署名、輸入者または通関業者によるTSW経由のBACC申請を確認した。バルク貨物にはコンテナの書類要件を一律適用しない。MPIは公式資料の公開索引本文を照合した。"
+  },
+  {
+    "id": "nz_health_standards",
+    "kind": "import_control",
+    "baseSha256": "446ba484c36c6759c60fae213be0290edbf8b9e801af5e3ac276560ffdf91a63",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://www.mpi.govt.nz/import/importing-into-nz-how-it-works/import-health-standards",
+        "section": "MPI公式ページの公開索引本文、Import health standards manage risk goods"
+      },
+      {
+        "url": "https://www.mpi.govt.nz/import/importing-into-nz-how-it-works/importing-process",
+        "section": "Food importers have to meet additional requirements / Import certificates"
+      },
+      {
+        "url": "https://www.mpi.govt.nz/import/importing-food-and-beverages/fresh-fruit-vegetables/steps-to-importing",
+        "section": "生鮮青果の原産国・品目別の植物検疫証明書要件"
+      },
+      {
+        "url": "https://www.mpi.govt.nz/import/fibre-skins-trophies/fibre-feathers/steps-to-importing",
+        "section": "輸入許可の要否、Get a veterinary certificate, if required"
+      }
+    ],
+    "findingJa": "MPI公式資料の公開索引本文で動植物・食品等のリスク貨物のIHSと、原産国・品目に応じた許可、植物検疫証明・獣医証明の確認手順を照合した。販売用食品には追加の登録・食品安全要件がある。"
+  },
+  {
+    "id": "gcc_entry_and_local_exceptions",
+    "kind": "import_control",
+    "baseSha256": "b41d3a71772ce4cc7c6a942a00e3d23a1fc4fb401f1e433fa14725805710aaca",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://icp.gov.ae/en/customs-union-for-gcc/",
+        "section": "First point of entry ／ Movement of Goods Between Member States（2026年7月21日更新）"
+      }
+    ],
+    "findingJa": "GCC初回入域時の検査・通関・徴税、移送時の元申告書と納税証憑、禁止品の経由制限と動植物検疫を確認。過去の移行期間や税率の説明は採用しない。",
+    "corrected": {
+      "conditionJa": "域内転送では元の輸入申告、納税証憑、統計申告や封印の要否を確認する。最終仕向国で許可された品でも、輸入を禁じる加盟国の経由は避ける。検疫、原産地、免税、自由区域からの搬出条件は個別に確認する。"
+    }
+  },
+  {
+    "id": "sacu_circulation_and_controls",
+    "kind": "import_control",
+    "baseSha256": "277870a687db91648ca6b2de04d99feed1ac291921f3a32b6fc655413bc2406d",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://www.sacu.int/uploads/documents/6a7ae39b41cba945b083e93a2e1a103d7cee629c.pdf",
+        "section": "SACU Agreement, Part Five, Articles 18, 19, 30"
+      }
+    ],
+    "findingJa": "域内産品の移動と域外から輸入済みの貨物を区別する。協定の例外や各国の保健・環境・動植物検疫措置があるため、原産・輸入記録と許可の要否を照会する現行案内を維持。"
+  },
+  {
+    "id": "sa_fasah_import",
+    "kind": "import_control",
+    "baseSha256": "37b50b6aae94aaa83b7f0e8dc999bb2bb0b6ee21945c8a4afca2e6cf18a113c7",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://zatca.gov.sa/ar/RulesRegulations/Taxes/Pages/customs-bussiness/import-pages/Import-Instructions.aspx",
+        "section": "إرشادات الاستيراد（提出書類、品目別要件、事前申告とFasah）"
+      }
+    ],
+    "findingJa": "商業インボイス、運送書類、原産地表示の有無と証明、品目別の登録・認証、到着前申告を照合。",
+    "corrected": {
+      "submissionJa": "ZATCAの商業輸入手続では、必要書類を揃えて到着の少なくとも48時間前にFasahで税関申告を作成・提出する。通関業者を通じた提出も可能。",
+      "conditionJa": "商業貨物のインボイスと運送書類を用意し、恒久的な原産地表示がない場合は原産地証明書を確認する。品目別の認証・登録と、適用される申告方式を確認する。",
+      "documents": [
+        "COMMERCIAL_INVOICE",
+        "TRANSPORT_DOCUMENT",
+        "IMPORT_DECLARATION",
+        "ORIGIN_EVIDENCE"
+      ]
+    }
+  },
+  {
+    "id": "sa_sfda_food",
+    "kind": "import_control",
+    "baseSha256": "3b7735e589746cb5818e1a0caf1135f104b6bc4b2034434e2096a9492f114eaf",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://www.sfda.gov.sa/sites/default/files/2025-04/ConditionsRequirementsFoodClearanceE.pdf",
+        "section": "2025年4月掲載版 p.7 一般要件と提出書類"
+      },
+      {
+        "url": "https://www.sfda.gov.sa/sites/default/files/2026-08/ConditionsRequirementsFoodClearanceE.pdf",
+        "section": "2026年8月掲載版 pp.7–8 一般要件、電子提出書類、個別条件"
+      }
+    ],
+    "findingJa": "SFDAの新旧資料でGhadの事業者・製品登録とFasah経由の通関を照合。添付書類を補い、特定の食品に限る証明・許可を区別した。",
+    "corrected": {
+      "conditionJa": "販売用食品では商業インボイス、原産地証明、運送書類を照合する。食品・原産国別に衛生、植物検疫、適合・ハラール証明、輸入許可の要否、対象施設の承認と倉庫の許可・例外を確認する。",
+      "documents": [
+        "COMMERCIAL_INVOICE",
+        "ORIGIN_EVIDENCE",
+        "TRANSPORT_DOCUMENT",
+        "PRODUCT_COMPLIANCE_CERTIFICATE",
+        "VETERINARY_HEALTH_CERTIFICATE",
+        "PHYTOSANITARY_CERTIFICATE",
+        "IMPORT_PERMIT"
+      ]
+    }
+  },
+  {
+    "id": "ae_dubai_declaration",
+    "kind": "import_control",
+    "baseSha256": "d39ebabd4a7c62716db05dc15c8b7ea5f73020c91804046e73c24b776a09a487",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://www.dubaicustoms.gov.ae/en/OpenData/Publications/DubaiCustomsServicesGuide_v8_en.pdf",
+        "section": "Dubai Customs Services Guide v8, Submit Customs Declaration, Documents Required"
+      },
+      {
+        "url": "https://www.dubaicustoms.gov.ae/en/OpenData/Publications/HOW%20CAN%20WE%20HELP%20YOU.pdf",
+        "section": "Request for Customs Declaration Clearance, Documents Required / Application Procedures"
+      },
+      {
+        "url": "https://www.dubaicustoms.gov.ae/en/OpenData/Publications/Customer_Guide_Booklet_EN.pdf",
+        "section": "Import to Local from ROW / Import to Local from Free Zone"
+      }
+    ],
+    "findingJa": "登録先のV09は取得できず、ドバイ税関の別の公式手引きで電子申告、必要書類、制限品許可、自由区域からの搬入を照合。申告区分・通関港ごとの照会に限定する。",
+    "corrected": {
+      "conditionJa": "ドバイ税関での通関に限定する。申告区分と通関港に応じ、送り状、梱包明細、原産地証明、運送・引渡書類、制限品許可を照合する。自由区域からの域内搬入と他首長国での通関は別途確認する。",
+      "documents": [
+        "COMMERCIAL_INVOICE",
+        "TRANSPORT_DOCUMENT",
+        "PACKING_LIST",
+        "ORIGIN_EVIDENCE",
+        "IMPORT_PERMIT"
+      ]
+    }
+  },
+  {
+    "id": "za_itac_petroleum",
+    "kind": "import_control",
+    "baseSha256": "260e8f8fc69139a6132c1f1b0770cdb14445a9161690e99910268244ceec044f",
+    "checkedOn": "2026-12-21",
+    "reviewBy": null,
+    "decision": "hold",
+    "evidence": [
+      {
+        "url": "https://www.sars.gov.za/latest-news/updated-prohibited-and-restricted-imports-and-exports-list-14/",
+        "section": "2026年3月4日付 ITAC Import Permit 対象18税番"
+      },
+      {
+        "url": "https://www.sars.gov.za/swp-news/",
+        "section": "2026年11月6日までの輸出入規制一覧の更新要旨"
+      },
+      {
+        "url": "https://www.sars.gov.za/wp-content/uploads/Docs/ProhibitedGoods/6-November-2026-Prohibited-and-Restricted-Imports-and-Exports-list.xlsx",
+        "section": "2026年11月6日版の2710.19各行を照合予定。表本体は取得不能"
+      },
+      {
+        "url": "https://www.gov.za/services/import/import-or-export-permits-petroleum-products",
+        "section": "石油製品の輸入許可申請とITACへの提出"
+      }
+    ],
+    "findingJa": "3月4日付の18税番は全件一致。後続の更新要旨では当該変更を確認しなかったが、11月6日版の一覧本体が取得できず、個々の8桁税番に対する許可必須判定を保留。現行一覧の各行と例外を照合してから適用する。"
+  },
+  {
+    "id": "ke_kephis_plant_import",
+    "kind": "import_control",
+    "baseSha256": "39a5b9d13d4c5579927279ff8f440cfda4a07a8a3bb39b3ae4f29521db7e00f1",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://kephis.go.ke/seed-import",
+        "section": "Seed Import, Plant Import & Quarantine Regulatory System"
+      },
+      {
+        "url": "https://kephis.go.ke/seed-certification-services",
+        "section": "Seed Certification Services, seed import / export"
+      },
+      {
+        "url": "https://infotradekenya.go.ke/procedure/2571/step/5189",
+        "section": "IEICS registration, permits per consignment, Plant Import Permit"
+      },
+      {
+        "url": "https://kephis.go.ke/phytosanitary-services",
+        "section": "Phytosanitary Services, Procedures for Importation of Plant Materials"
+      }
+    ],
+    "findingJa": "出荷前のPIP取得、到着時の許可証写しと輸出国の植物検疫証明、播種用種子の追加要件を照合。商用以外にも適用される。",
+    "corrected": {
+      "conditionJa": "植物・植物製品・その他の規制品は贈答・研究用を含めて出荷前に植物輸入許可を取得する。植物貨物には許可証の写しと輸出国の植物検疫証明を添付する。播種用種子では事業者登録、種子輸入許可、ISTA関係書類や到着時試験も確認する。"
+    }
+  },
+  {
+    "id": "eg_nafeza_air_aci",
+    "kind": "import_control",
+    "baseSha256": "9beaf52ed99a760bdbf807396395fd2db65b27dc891d25396d8249384a88a6e6",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://mof.gov.eg/en/media/press-releases/finance-minister-with-mandatory-air-cargo-aci-rollout-starting-tomorrow",
+        "section": "2025年12月31日付財務省発表、航空貨物ACI義務化日"
+      },
+      {
+        "url": "https://www.nafeza.gov.eg/web/m/docs-7442175c9c80264cbb76d7b4c8484a2622478bc9a3e7e8f327cee238.pdf?down=",
+        "section": "Air Cargo ACI, p.3, steps 1–6"
+      },
+      {
+        "url": "https://customs.gov.eg/PDF_Docs/CustomsGuidingManuals/16.pdf",
+        "section": "エジプト税関事前登録ガイド、航空輸送の出荷前手続 1、4–10"
+      }
+    ],
+    "findingJa": "2026年1月1日の航空貨物ACI義務化と、申請者・輸送者・輸出者の役割を照合。申請と照合リストの送信期限を区別する。",
+    "corrected": {
+      "submissionJa": "対象の航空貨物は輸入者または通関代理人が輸出空港の出発予定時刻の少なくとも8時間前にNafezaでACIDを申請する。発行された番号を輸出者・運送事業者と共有し、航空会社等は離陸の少なくとも4時間前に照合リストを送信する。",
+      "conditionJa": "航空貨物ACIは2026年1月1日に義務化。対象区分と例外を確認し、対象貨物は積込み前にACIDを取得する。輸出者はCargoXで書類を送信し、商業インボイスと航空運送状にACIDと輸出入者の識別番号があるか照合する。"
+    }
+  },
+  {
+    "id": "ci_guce_fdi",
+    "kind": "import_control",
+    "baseSha256": "b1d36b4dbeb1ce2c66f8331fd9ac0d273b3ad7a6f03a1e28484eae801958cfee",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://support.guce.gouv.ci/portal/fr/kb/articles/condition-pour-une-fdi",
+        "section": "CONDITION FDI, FOB基準と交付主体"
+      },
+      {
+        "url": "https://support.guce.gouv.ci/portal/fr/kb/articles/fdi-ce-qu-il-faut-savoir-8-9-2026",
+        "section": "FDI – Ce qu’il faut savoir, 1–2"
+      }
+    ],
+    "findingJa": "GUCEの一般基準はFOB額50万CFAフラン以上。見積送り状を使うDVT登録とFDI交付、商業所管省の承認待ちと品目別の事前許可待ちの違いを確認。基準未満での許可不要は推定しない。"
+  },
+  {
+    "id": "ma_portnet_import_title",
+    "kind": "import_control",
+    "baseSha256": "d21fee851842bf1227a641bb7bd3d40c2054bae25f7a1279c5e6a02fe2b7a855",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://www.portnet.ma/documents/d/guichet-unique/guide-importateur",
+        "section": "Guide importateur, catégorie du titre et demande d’autorisation VISA"
+      },
+      {
+        "url": "https://www.mcinet.gov.ma/sites/default/files/importateur/guide_fr.pdf",
+        "section": "Guide de l’importateur, titres d’importation et contrôle technique"
+      },
+      {
+        "url": "https://www.oc.gov.ma/fr/personnes-morales/importations-de-biens",
+        "section": "Importations de biens, souscription et domiciliation"
+      },
+      {
+        "url": "https://www.oc.gov.ma/fr/faq/la-souscription-et-la-domiciliation-d-un-engagement-d-importation-sont-elles-obligatoires-avant",
+        "section": "FAQ sur la souscription de l’engagement d’importation, dispenses"
+      }
+    ],
+    "findingJa": "登録ページを直接取得できず、PortNet手引き、貿易所管省、外国為替局の案内を照合。輸入確約の免除や決済方法に応じた手続を区別した。",
+    "corrected": {
+      "conditionJa": "輸入者・貨物ごとの手続免除を先に確認する。対象となる自由輸入品には輸入確約、許可対象品には輸入ライセンスを用いる。技術管理、決済の有無、銀行への登録、所管省の承認手続を個別に照会する。"
+    }
+  },
+  {
+    "id": "fj_asycuda_commercial_documents",
+    "kind": "import_control",
+    "baseSha256": "1199a91e6c52d167cc5436267ba4938f6a59d4cd72024e88e05c4fe59e896592",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://frcs.org.fj/our-services/customs/trade-business/importers/import-procedure/",
+        "section": "FRCS Import Procedure • Customs Clearance for Imports in Fiji、手順1～6"
+      },
+      {
+        "url": "https://fijitradeportal.gov.fj/en-gb/super-process/step-detail?id=14",
+        "section": "Step 3 • 3.1、3.2、Required Documents"
+      }
+    ],
+    "findingJa": "FRCSが海上・航空貨物の初回登録と運送業者等によるマニフェスト登録を区別し、輸入者または指定代理人がASYCUDA Worldに申告する手順を確認。SAD、商業インボイス、梱包明細、船荷証券または航空運送状を照合し、対象品の許可、審査、納付、搬出を確認する標準手順として提示できる。"
+  },
+  {
+    "id": "fj_baf_animal_plant_conditions",
+    "kind": "import_control",
+    "baseSha256": "ace06266fc0af7d368d8a1cd622675a39cfe183167ecb7cc1307f3d326dec915",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://www.baf.com.fj/download-forms/",
+        "section": "Application Forms • Import、動物製品・生体・植物および植物製品の各様式"
+      },
+      {
+        "url": "https://www.baf.com.fj/animals-and-animal-products/",
+        "section": "Importation of Animals、Importation of Animal Products for Commercial Purposes"
+      },
+      {
+        "url": "https://www.baf.com.fj/what-happens-to-your-imported-goods/",
+        "section": "Biosecurity procedures for sea containers • Inspection of goods"
+      },
+      {
+        "url": "https://permit.baf.com.fj/",
+        "section": "Permit Application System • 直接取得不可。許可窓口の稼働判定には使用せず"
+      }
+    ],
+    "findingJa": "BAFの公開様式、動物由来の加工食品を含む対象、原材料の原産国・製造国・輸出国別の照会手順を確認。貨物検査案内で輸入許可、獣医衛生証明、植物検疫証明を照合した。書類は品目別の確認候補に限定し、電子申請の可用性や個別の輸入可否は未確認。"
+  },
+  {
+    "id": "vu_port_vila_luganville_sad",
+    "kind": "import_control",
+    "baseSha256": "e7cd3cf21e85f5260f6f57788e8ff64175ad5fedfd10c34a099ef1658dfc5574",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://vanuatucustoms.gov.vu/images/ASYCUDA/AWorld/SOP/SOP_Imports_External.pdf",
+        "section": "SOP Imports – External 1～3頁、対象港・最低書類・黄赤区分・改訂予定日。検索経由で公表PDFを確認"
+      },
+      {
+        "url": "https://asyworld.gov.vu/files/TOR_Customs_Broker_External.pdf",
+        "section": "Brokers – Submission of SADs 1～3頁、Attached documents、Selected SADs"
+      },
+      {
+        "url": "https://vanuatucustoms.gov.vu/index.php/customs/customs-revenue/customs-clearance",
+        "section": "Cargo clearance system、Documents required by customs for clearance of goods、Who to clear goods from Customs control?"
+      }
+    ],
+    "findingJa": "登録SOPは2016年承認、2017年改訂予定。通関業者向け手順と税関の現行貨物案内を併用し、2港の電子申告と黄・赤区分の追加指示を確認。必要書類に梱包明細と費用明細を補い、有資格輸入者の自己申告を区別した。",
+    "corrected": {
+      "submissionJa": "ポートビラ・ルガンビルの海上・航空貨物では、税関の免許を持つ通関業者がASYCUDA WorldでSADを提出する。通関業者の免許を持つ継続的な輸入者は自ら申告できる。",
+      "conditionJa": "商業インボイス、梱包明細、運賃・諸費用の明細、船荷証券または航空運送状を確認する。該当する送金記録、売買契約、保険証明、許可書も照合する。黄・赤区分では税関の追加指示を待つ。",
+      "documents": [
+        "IMPORT_DECLARATION",
+        "COMMERCIAL_INVOICE",
+        "PACKING_LIST",
+        "TRANSPORT_DOCUMENT",
+        "VALUE_EVIDENCE",
+        "IMPORT_PERMIT"
+      ]
+    }
+  },
+  {
+    "id": "vu_plant_animal_biosecurity_permit",
+    "kind": "import_control",
+    "baseSha256": "c1be0f681847311ffe73e3a7760a36518528acf03f8ff75f42cd8ba278e5bc03",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://biosecurity.gov.vu/index.php/imports",
+        "section": "Import Permits、Import of Animal and Animal Product、Import of Plant and Plant Product"
+      },
+      {
+        "url": "https://biosecurity.gov.vu/images/Forms/SPS_Application_for_Biosecurity_Import_Permit_or_Export_Certificate.pdf",
+        "section": "SPS申請書1頁の申請者・貨物欄、2頁の輸入者向け注意事項"
+      }
+    ],
+    "findingJa": "承認国の承認済み動物製品が5kgを超える場合の商業輸入許可、商業輸入できる生体の制限、植物輸入マニュアル掲載品の許可を確認。電子申請用の補助様式と発送前取得の注意も一致。5kg以下で一律に許可不要とは扱わず、航空貨物は発送24時間前の申請条件も確認する。",
+    "corrected": {
+      "submissionJa": "品目名、原産国、到着予定日、経由地、供給者を確認し、Biosecurity VanuatuにSPS様式による電子申請方法を照会する。申請は海上貨物なら船積み前、航空貨物なら発送の24時間前までに行い、必要な許可を発送前に取得する。"
+    }
+  },
+  {
+    "id": "mp_animal_plant_import_permits",
+    "kind": "import_control",
+    "baseSha256": "2970b7642eb2a9490810292e2d5f9fd6c83a004d23c541a53ae7534de10796dc",
+    "checkedOn": "2026-12-21",
+    "reviewBy": "2026-12-28",
+    "decision": "verified",
+    "evidence": [
+      {
+        "url": "https://dof.gov.mp/cus-import-requirements.php",
+        "section": "Permits-Required Items • Animals、Plants"
+      },
+      {
+        "url": "https://dof.gov.mp/cus-offices-and-staff.php",
+        "section": "Seaport、Airport、U.S. Postal"
+      },
+      {
+        "url": "https://cnmilaw.gov/docs/admincode/T85/T85-20.1.pdf",
+        "section": "動物検疫規則 §85-20.1-346"
+      },
+      {
+        "url": "https://cnmilaw.gov/docs/admincode/T85/T85-60.2.pdf",
+        "section": "植物検疫規則 §§85-60.2-108、85-60.2-201、85-60.2-202"
+      }
+    ],
+    "findingJa": "税関の案内は動植物の照会先を一括記載している。動物検疫規則と植物検疫規則を優先して照会先を分け、植物の規制対象品の許可と対象外品の到着時検査を区別した。",
+    "corrected": {
+      "submissionJa": "動物はCNMIのDepartment of Lands and Natural ResourcesのAnimal Health & Industryに入域許可を、植物はChief of Plant Industryに輸入許可と証明書の要否を輸入前に照会する。",
+      "conditionJa": "動物の輸入には入域許可が必要。植物・植物製品は規制対象品に輸入許可が必要で、規制対象外でも到着時の検査対象となる。品目、原産地、加工状態、輸送方法を伝え、植物検疫証明書などの添付書類と検査条件を確認する。"
+    }
+  }
+]

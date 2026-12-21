@@ -20,6 +20,7 @@ import { InputError } from "./schema.ts";
 import { currentRule, reviewAsOf, todayJst } from "./dataset.ts";
 import { loadTariffCatalog, type TariffCatalog } from "./tariffs.ts";
 import { ClassificationCatalog, loadClassificationCatalog } from "./classification-catalog.ts";
+import { ClassificationPreview } from "./classification-preview.ts";
 import { proposeClassification } from "./classification.ts";
 import { assignClassification, parseClassificationEvents, type ClassificationEvent } from "./classification-approvals.ts";
 import { loadClassificationEvents } from "./classification-store.ts";
@@ -126,6 +127,7 @@ export function createHandler(options: HandlerOptions) {
   const limiter = options.rateLimiter ?? new WindowRateLimiter();
   const tariffs = options.tariffs ?? loadTariffCatalog(options.dataset);
   const classificationCatalog = options.classificationCatalog ?? loadClassificationCatalog(process.env, options.dataset);
+  let preview: ClassificationPreview | undefined;
   return async (
     request: Request,
     context: { peer: string },
@@ -298,6 +300,22 @@ export function createHandler(options: HandlerOptions) {
       if (path === "/v1/import-settlement/ledger") {
         if (request.method !== "POST") throw new HttpError(405, "METHOD_NOT_ALLOWED");
         return reply(200, reconcileImportSettlementLedger(await body(request), now, options.dataset), id);
+      }
+      if (path === "/v1/classification/preview" || path === "/v1/review/coverage") {
+        const coverage = path === "/v1/review/coverage";
+        if (request.method !== (coverage ? "GET" : "POST")) throw new HttpError(405, "METHOD_NOT_ALLOWED");
+        if ([...url.searchParams.keys()].some(k => !coverage || k !== "country") || url.searchParams.getAll("country").length > 1)
+          throw new InputError([{ path: "/query", code: "INVALID_REVIEW_QUERY" }]);
+        try {
+          preview ??= new ClassificationPreview(classificationCatalog, options.dataset);
+        } catch (error) {
+          if (error instanceof Error && error.message === "PREVIEW_CATALOG_MISMATCH")
+            throw new HttpError(409, "PREVIEW_CATALOG_MISMATCH");
+          throw error;
+        }
+        return reply(200, coverage
+          ? preview.coverage(now, url.searchParams.get("country") ?? undefined)
+          : preview.propose(await body(request), now), id);
       }
       if (path === "/v1/classification/rollout") {
         if (request.method !== "GET") throw new HttpError(405, "METHOD_NOT_ALLOWED");

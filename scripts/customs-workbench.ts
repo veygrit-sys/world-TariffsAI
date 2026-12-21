@@ -7,6 +7,7 @@ import { readFile } from "node:fs/promises";
 import { parseArgs } from "node:util";
 import { loadDataset } from "../src/dataset.ts";
 import { loadOperationalTariffCatalog } from "../src/tariffs.ts";
+import { ClassificationPreview } from "../src/classification-preview.ts";
 import { loadClassificationCatalog } from "../src/classification-catalog.ts";
 import { loadClassificationEvents } from "../src/classification-store.ts";
 import { prepareWorkbench, previewWorkbenchClassification, type WorkbenchOrder } from "../src/workbench.ts";
@@ -48,6 +49,10 @@ const dataset = loadDataset();
 const selector = configuredEvidenceSelector();
 const catalog = loadClassificationCatalog(process.env, dataset);
 const tariffs = loadOperationalTariffCatalog(dataset);
+let hsPreview: ClassificationPreview | undefined;
+function getPreview() {
+  return hsPreview ??= new ClassificationPreview(catalog, dataset);
+}
 const path = values.order ?? new URL("examples/customs-workbench.json", root);
 const officialLedger =
   "https://raw.githubusercontent.com/veygrit-sys/world-TariffsAI/official-source-watch/monitoring/observations.json";
@@ -81,7 +86,7 @@ async function observations() {
 const page = (await readFile(new URL("integrations/workbench/index.html", root), "utf8")).replace(
   "</body>",
   '<script src="/live.js"></script></body>',
-).replace('<button class="top-link"', '<a class="top-link" href="/operations">通関業務</a><button class="top-link"');
+).replace('<button class="top-link"', '<a class="top-link" href="/operations">通関業務</a><a class="top-link" href="/hs">HS照合</a><button class="top-link"');
 const script = await readFile(new URL("integrations/workbench/live.js", root));
 const server = createServer(async (req, res) => {
   const authority = new Set(["127.0.0.1:" + port, "localhost:" + port]);
@@ -114,6 +119,30 @@ const server = createServer(async (req, res) => {
     res.writeHead(status, { "content-type": "application/json; charset=utf-8" }).end(JSON.stringify(obj));
   };
   try {
+    if (req.method === "GET" && (pathname === "/hs" || pathname === "/hs.js")) {
+      const js = pathname === "/hs.js";
+      const file = new URL(js ? "integrations/workbench/hs.js" : "integrations/workbench/hs.html", root);
+      res.writeHead(200, { "content-type": js ? "text/javascript; charset=utf-8" : "text/html; charset=utf-8" })
+        .end(await readFile(file));
+      return;
+    }
+    if (req.method === "GET" && pathname === "/api/hs-options") {
+      const coverage = getPreview().coverage(now);
+      const destinations = [...dataset.countries, ...dataset.supplementalRegions]
+        .filter(r => r.inScope && !["KP", "AQ"].includes(r.code))
+        .map(r => ({ country: r.code, nameJa: r.nameJa,
+          editions: [...new Set(catalog.rules.filter(rule => rule.country === r.code).map(rule => rule.hsEdition))].sort(),
+        })).sort((a, b) => a.nameJa.localeCompare(b.nameJa, "ja"));
+      json(200, { date: coverage.date, destinations, coverage });
+      return;
+    }
+    if (req.method === "GET" && pathname === "/api/hs-coverage") {
+      if (searchParams.size !== 1 || !searchParams.has("country")) {
+        json(400, { error: "COUNTRY_REQUIRED" }); return;
+      }
+      json(200, getPreview().coverage(now, searchParams.get("country")!));
+      return;
+    }
     if (req.method === "GET" && (pathname === "/operations" || pathname === "/operations.js")) {
       const js = pathname.endsWith(".js");
       const file = new URL(js ? "integrations/workbench/operations.js" : "integrations/workbench/operations.html", root);
@@ -198,7 +227,7 @@ const server = createServer(async (req, res) => {
       });
       return;
     }
-    if (req.method === "POST" && (pathname === "/api/classification-preview" || pathname === "/api/ask")) {
+    if (req.method === "POST" && (pathname === "/api/classification-preview" || pathname === "/api/hs-preview" || pathname === "/api/ask")) {
       if (req.headers.origin !== origin || req.headers["content-type"]?.split(";")[0] !== "application/json") {
         json(403, { error: "SAME_ORIGIN_JSON_REQUIRED" });
         return;
@@ -214,6 +243,10 @@ const server = createServer(async (req, res) => {
         chunks.push(Buffer.from(chunk));
       }
       const input = JSON.parse(Buffer.concat(chunks).toString("utf8"));
+      if (pathname === "/api/hs-preview") {
+        json(200, getPreview().propose(input, now));
+        return;
+      }
       const order = await readOrder();
       if (pathname === "/api/ask") {
         if (typeof input?.question !== "string" || !input.question.trim() || input.question.length > 600) {

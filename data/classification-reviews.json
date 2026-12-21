@@ -1,0 +1,4522 @@
+{
+  "version": "2026-12-21.hs-preview.2",
+  "baseDigest": "fa8e2c874df9806e34563e1c7ec318a84e364a5a8ca054f10a82220a11eb9dbb",
+  "decision": "candidate_only",
+  "entries": [
+    {
+      "id": "jp-ruling-cellulose-filter-2024",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.customs.go.jp/tetsuzuki_search/bunrui/J1/24/J12400968.htm",
+          "section": "東京税関 124002324（2024-08-23）貨物概要、分類理由、4805.40-020"
+        },
+        {
+          "url": "https://www.customs.go.jp/tariff/2022_01_01/data/48r.pdf",
+          "section": "第48類注8(b)、展開時に一辺36cm超かつ他辺15cm超の長方形（正方形を含む）"
+        },
+        {
+          "url": "https://www.customs.go.jp/tariff/2026_10_31/data/j_48.htm",
+          "section": "輸入統計品目表第48類 4805.40"
+        }
+      ],
+      "findingJa": "液体ろ過シートでパルプセルロースが重要な特性を与える事例の480540を確認。第48類注8(b)の寸法条件に照らし、候補は元事例と同じ一辺36cm超の正方形に限定する。既存条件に sheet_dimensions=square_side_over_36cm を必須追加し、寸法未確認時は保留する。配合・製法も現品と照合する。"
+    },
+    {
+      "id": "jp-ruling-mineral-filter-2024",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.customs.go.jp/tetsuzuki_search/bunrui/J1/24/J12400541.htm",
+          "section": "東京税関 124001291（2024-05-22）貨物概要、分類理由、6815.99-090"
+        },
+        {
+          "url": "https://www.customs.go.jp/tariff/2026_10_31/data/j_68.htm",
+          "section": "輸入統計品目表第68類 6815.99"
+        }
+      ],
+      "findingJa": "けいそう土、膨張パーライト等の鉱物性材料が主要なろ過機能を担う液体用ろ過材の事例。長方形シート状またはリング状で組成と製法を照合する場合の候補681599を確認。"
+    },
+    {
+      "id": "us-usitc-vacuum-vessels-hs6-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://hts.usitc.gov/search?query=961700",
+          "section": "2026 HTS Revision 24, 9617.00"
+        },
+        {
+          "url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_24_json.json",
+          "section": "2026 HTS Revision 24, htsno 9617.00"
+        },
+        {
+          "url": "https://files.gao.gov/reports/GAO-26-107811/index.html",
+          "section": "GAO-26-107811, Table 1, Puerto Rico"
+        }
+      ],
+      "findingJa": "米国とプエルトリコで参照する961700は真空容器の完成品を含む。単体のステンレス製真空二重構造の飲料保存容器に絞り、部品や非真空容器に広げない。"
+    },
+    {
+      "id": "us-usitc-nonporcelain-tableware-hs6-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://hts.usitc.gov/search?query=6912.00",
+          "section": "2026 HTS Revision 24, 6912.00"
+        },
+        {
+          "url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_24_json.json",
+          "section": "2026 HTS Revision 24, htsno 6912.00 and cup entries"
+        },
+        {
+          "url": "https://hts.usitc.gov/search?query=690912",
+          "section": "Chapter 69 Note 1 and additional U.S. notes on porcelain and stoneware"
+        },
+        {
+          "url": "https://files.gao.gov/reports/GAO-26-107811/index.html",
+          "section": "GAO-26-107811, Table 1, Puerto Rico"
+        }
+      ],
+      "findingJa": "米国とプエルトリコで参照する691200は磁器以外の陶磁製食卓用品を含む。成形後に焼成したせっ器製の家庭用飲用カップ単品に限定し、磁器や装飾専用品を区別する。"
+    },
+    {
+      "id": "ca-cbsa-ceramic-products-hs6-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/02/ch69-eng.html",
+          "section": "T2026-2 Chapter 69, Note 1, 6911.10, 6912.00"
+        }
+      ],
+      "findingJa": "カナダで成形後に焼成した家庭用飲用カップ単品の候補を確認。磁器は691110、磁器以外のせっ器は691200として材質を区別する。"
+    },
+    {
+      "id": "cn-gacc-2025-259-official-reprint",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.tid.gov.hk/en/tradecircular/files/2026/ci512026a.pdf",
+          "section": "中国海関総署公告2025年第259号、香港工業貿易署再掲、附属書1の6・12・13、附属書2"
+        }
+      ],
+      "findingJa": "シャワー囲いは底盤・天蓋・シャワー機器を含まず、固定1枚・可動1枚の強化ガラスと片側アルミ枠でガラス主体なら702000、平面固定2枚・曲面可動2枚とステンレス全周枠で金属枠主体なら730830。輸液用3ポート手動切替弁は油圧伝動用を除きカテーテルなしで848180。3決定は同公告の失効一覧に含まれず、個別事例の比較に限定する。"
+    },
+    {
+      "id": "sg-customs-product-guide-2022",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://go.gov.sg/productguide",
+          "section": "Product Guide v4.0, June 2022, pp. 2, 5–6, §§5–7"
+        },
+        {
+          "url": "https://www.customs.gov.sg/doing-business/business-resources/hs-classification-of-goods/find-my-harmonised-system-code/",
+          "section": "Traders’ Product Guide"
+        }
+      ],
+      "findingJa": "飲用のアルコール飲料に限定し、麦芽穀物の発酵ビール220300、ワインを蒸留したブランデー220820、リンゴ果汁を発酵したシードル220600を確認。酒精度による国内細分は判定しない。"
+    },
+    {
+      "id": "au-hs2022-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-ii/chapter-9",
+          "section": "Schedule 3, Chapter 9, 0901.11.00, 0901.21.00, 0901.22.00"
+        },
+        {
+          "url": "https://www.legislation.gov.au/F2006B00522/2015-07-01/2015-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+          "section": "s 3(3)"
+        },
+        {
+          "url": "https://www.legislation.gov.au/F2006B00138/2015-07-01/2015-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+          "section": "s 4(3)"
+        },
+        {
+          "url": "https://www.legislation.gov.au/F2016L00736/asmade/2016-05-09/text/original/epub/OEBPS/document_1/document_1.html",
+          "section": "s 7(3)"
+        },
+        {
+          "url": "https://www.abf.gov.au/help-and-support-subsite/CustomsNotices/2026-11.pdf",
+          "section": "ACN 2026/11, pp. 1–2, territory table"
+        }
+      ],
+      "findingJa": "混合物や代用品を除く粒状のコーヒー豆について、未焙煎・非脱カフェイン090111、焙煎済み・非脱カフェイン090121、焙煎済み・脱カフェイン090122を確認。本土以外はCC・CX・NFの各適用税関法が同じ分類を参照する場合に限る。各島への課税を推定しない。"
+    },
+    {
+      "id": "nz-hs2022-coffee-20261020",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.customs.govt.nz/media/cfch3obt/section-ii-effective-20-october-2026.pdf",
+          "section": "Working Tariff Document, Section II, Chapter 9, PDF p. 23, 09.01"
+        },
+        {
+          "url": "https://www.customs.govt.nz/business/tariffs/working-tariff-document",
+          "section": "Section II, Chapters 6–14, effective 20 October 2026"
+        }
+      ],
+      "findingJa": "混合物や代用品を除く粒状のコーヒー豆について、未焙煎・非脱カフェイン090111、焙煎済み・非脱カフェイン090121、焙煎済み・脱カフェイン090122を確認。2026年10月20日適用版で照合した。2027年1月1日版は別に確認する。"
+    },
+    {
+      "id": "eu-reg-2023-1420-bone-china-plate",
+      "decision": "verified",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2027-01-11",
+      "evidence": [
+        {
+          "url": "https://eur-lex.europa.eu/eli/reg_impl/2023/1420/oj/eng",
+          "section": "附属書の6911 10 00から691110。釉薬のある直径約20cmの骨灰磁器皿。文字装飾が食器の実用を妨げず、輸入時に壁掛け具を伴わない条件。"
+        }
+      ],
+      "findingJa": "附属書の6911 10 00から691110。釉薬のある直径約20cmの骨灰磁器皿。文字装飾が食器の実用を妨げず、輸入時に壁掛け具を伴わない条件。"
+    },
+    {
+      "id": "eu-reg-2024-3133-beanbag-shell",
+      "decision": "verified",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2027-01-05",
+      "evidence": [
+        {
+          "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32024R3133",
+          "section": "附属書の6307 90 98から630790。未充填で約185×132cm、ポリエステル100％、金属環8個。厚手単色の外袋と縁、ファスナー、同梱のベルト2本を追加確認する。"
+        },
+        {
+          "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81852",
+          "section": "附属書の6307 90 98から630790。未充填で約185×132cm、ポリエステル100％、金属環8個。厚手単色の外袋と縁、ファスナー、同梱のベルト2本を追加確認する。"
+        }
+      ],
+      "findingJa": "附属書の6307 90 98から630790。未充填で約185×132cm、ポリエステル100％、金属環8個。厚手単色の外袋と縁、ファスナー、同梱のベルト2本を追加確認する。"
+    },
+    {
+      "id": "gb-hmrc-ceramics-guidance-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.gov.uk/guidance/classifying-ceramics",
+          "section": "HMRC, Classifying ceramics, hand-held salt grinding mills, 6912 00 89"
+        }
+      ],
+      "findingJa": "英国本土で使用する候補691200を確認。手持ち式の塩挽きで、容器はプラスチック製、主要な特性を与える粉砕板はセラミック製の場合に限定する。"
+    },
+    {
+      "id": "gb-hmrc-coffee-roasted-api-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.trade-tariff.service.gov.uk/api/v2/commodities/0901210000",
+          "section": "UK Trade Tariff, 0901210000, heading 31700, ancestor 31704"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/5bfbe6aaed915d11aa497a29/Guernsey-UK_Customs_Arrangement_final.pdf",
+          "section": "Guernsey, para. 8"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/5bfbe69fed915d11965a192f/Jersey-UK_Customs_Arrangement_final.pdf",
+          "section": "Jersey, para. 8"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/5bfbe6b6e5274a0fb775cc9c/IoM-UK_Customs_Arrangement_final_PDF.pdf",
+          "section": "Isle of Man, Schedule, Annex, para. 5"
+        }
+      ],
+      "findingJa": "英国本土の焙煎済み・非脱カフェインの純コーヒー粒状豆090121を見出しと親階層で照合。GG・JE・IMは共通税表取決めが適用される域外取引に限る。"
+    },
+    {
+      "id": "gb-hs2022-nomenclature-annex-2025",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/687e5e378adf4250705c96db/uk_india_ceta_annex3a_product_specific_rules_of_origin.pdf",
+          "section": "Annex 3A, Section A para. 10, Section B p. 4, Ex Chapter 9"
+        },
+        {
+          "url": "https://www.trade-tariff.service.gov.uk/api/v2/commodities/0901110000",
+          "section": "0901110000, ancestor 31701"
+        },
+        {
+          "url": "https://www.trade-tariff.service.gov.uk/api/v2/commodities/0901210000",
+          "section": "0901210000, ancestor 31704"
+        },
+        {
+          "url": "https://www.trade-tariff.service.gov.uk/api/v2/commodities/0901220000",
+          "section": "0901220000, ancestor 31704"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/5bfbe6aaed915d11aa497a29/Guernsey-UK_Customs_Arrangement_final.pdf",
+          "section": "Guernsey, para. 8"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/5bfbe69fed915d11965a192f/Jersey-UK_Customs_Arrangement_final.pdf",
+          "section": "Jersey, para. 8"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/5bfbe6b6e5274a0fb775cc9c/IoM-UK_Customs_Arrangement_final_PDF.pdf",
+          "section": "Isle of Man, Schedule, Annex, para. 5"
+        }
+      ],
+      "findingJa": "附属書でHS2022採用と焙煎済み090121・090122を確認。090111は附属書に個別の記載がなく、別途必須のHMRC APIで未焙煎・非脱カフェインを確認した。英国本土は090121、GG・JE・IMは共通税表の適用範囲で3区分の純コーヒー粒状豆に限定。協定上の原産資格は判定しない。"
+    },
+    {
+      "id": "kr-government-coffee-hs6-20221231",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://trade.forest.go.kr/file/download/e085580b-8935-404e-a5e9-8b43137fbed720241002154014811/5",
+          "section": "関税法第50条関係付表、2022年12月31日改正版 PDF 66頁、第9類0901"
+        },
+        {
+          "url": "https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?mi=2891&nttSn=10059678&nttSnUrl=search",
+          "section": "韓国関税庁 2021年12月22日、HS 2022輸出入適用開始の段落"
+        }
+      ],
+      "findingJa": "コーヒーのみの粒状豆に限定し、090111は未焙煎・カフェイン未除去、090121は焙煎済み・未除去、090122は焙煎済み・除去済みで一致。改正版の分類だけを参照し、国内細分や現行税額を確定しない。"
+    },
+    {
+      "id": "kr-kcs-hs2022-adoption",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?mi=2891&nttSn=10059678&nttSnUrl=search",
+          "section": "韓国関税庁 2021年12月22日、HS 2022輸出入適用開始の段落"
+        },
+        {
+          "url": "https://trade.forest.go.kr/file/download/e085580b-8935-404e-a5e9-8b43137fbed720241002154014811/5",
+          "section": "関税法第50条関係付表、2022年12月31日改正版 PDF 66頁、第9類0901"
+        }
+      ],
+      "findingJa": "2022年1月1日から輸出入にHS2022を適用する告知。粒状の純コーヒー豆の3区分（090111・090121・090122）を品目表と併せて照合。告知単独では品目を選定しない。"
+    },
+    {
+      "id": "tw-customs-coffee-hs2022-2023",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://web.customs.gov.tw/download/fbac2681c6fe4492a5d3a7ab9a97b417",
+          "section": "民国112年版進口稅則合訂本（上）PDF 239頁、0901.11・21・22"
+        },
+        {
+          "url": "https://web.customs.gov.tw/singlehtml/1205?cntId=b0461e083fdf46d0a26a696be4fdb1e5",
+          "section": "HS2022年版資料區、2026年11月2日掲載、112年版進口稅則合訂本（上）"
+        }
+      ],
+      "findingJa": "コーヒーのみの粒状豆に限定し、090111は未焙煎・カフェイン未除去、090121は焙煎済み・未除去、090122は焙煎済み・除去済みで一致。2023年版のHS6配列だけを参照する。"
+    },
+    {
+      "id": "tw-customs-hs2022-downloads",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://web.customs.gov.tw/singlehtml/1205?cntId=b0461e083fdf46d0a26a696be4fdb1e5",
+          "section": "HS2022年版資料區、2026年11月2日掲載、112年版進口稅則合訂本（上）"
+        },
+        {
+          "url": "https://web.customs.gov.tw/download/fbac2681c6fe4492a5d3a7ab9a97b417",
+          "section": "民国112年版進口稅則合訂本（上）PDF 239頁、0901.11・21・22"
+        }
+      ],
+      "findingJa": "台湾関務署が公開するHS2022資料区の上巻リンクとダウンロードした本文の対応を確認。粒状の純コーヒー豆の3区分（090111・090121・090122）を品目表と併せて照合。"
+    },
+    {
+      "id": "hk-censtatd-hkhs2022-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.censtatd.gov.hk/en/data/stat_report/product/B2XX0011/att/B2XX0011012022XXXXB0100.pdf",
+          "section": "HKHS 2022 第1冊、Chapter 9、0901 1100・2100・2200"
+        }
+      ],
+      "findingJa": "コーヒーのみの粒状豆に限定し、090111は未焙煎・カフェイン未除去、090121は焙煎済み・未除去、090122は焙煎済み・除去済みで一致。香港の輸出入分類の上位6桁を使用。関税や届出費用は判定しない。"
+    },
+    {
+      "id": "hk-censtatd-alpha-list-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.censtatd.gov.hk/FileManager/TC/Content_93/alpha_list.pdf",
+          "section": "常見貨品名稱 2026、PDF 187頁、咖啡・咖啡豆欄"
+        },
+        {
+          "url": "https://www.censtatd.gov.hk/en/data/stat_report/product/B2XX0011/att/B2XX0011012022XXXXB0100.pdf",
+          "section": "HKHS2022 第1冊、項0901"
+        }
+      ],
+      "findingJa": "コーヒーのみの粒状豆に限定し、090111は未焙煎・カフェイン未除去、090121は焙煎済み・未除去、090122は焙煎済み・除去済みで一致。2026年の名称索引もHKHS2022と一致。殻、代用品、抽出物は対象外。"
+    },
+    {
+      "id": "mo-dsec-ncem-hs2022-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.dsec.gov.mo/getdoc/cdc315c4-da4f-4db4-b087-852a3ceb4617/HS2020.aspx",
+          "section": "NCEM/HS、表紙と序文の2022年第7版、PDF 79頁0901"
+        }
+      ],
+      "findingJa": "コーヒーのみの粒状豆に限定し、090111は未焙煎・カフェイン未除去、090121は焙煎済み・未除去、090122は焙煎済み・除去済みで一致。URL末尾のHS2020と異なり本文は2022年版。対外貿易の統計分類に限定する。"
+    },
+    {
+      "id": "my-customs-duty-order-2025-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.customs.gov.my/images/06-prosedur/perintah-kastam/perintah/PUA_384.pdf",
+          "section": "P.U. (A) 384/2025、第6項およびPDF 110頁の09.01"
+        },
+        {
+          "url": "https://www.customs.gov.my/images/06-prosedur/perintah-kastam/perintah/PUA_181_2026.pdf",
+          "section": "P.U. (A) 181/2026、HS 2022附属書 PDF 34、189～190頁、09.01"
+        }
+      ],
+      "findingJa": "コーヒーのみの粒状豆に限定し、090111は未焙煎・カフェイン未除去、090121は焙煎済み・未除去、090122は焙煎済み・除去済みで一致。2022年令の廃止と2025年令の分類を確認し、焙煎済みの粉砕品を候補から除外。"
+    },
+    {
+      "id": "my-hs2022-coffee-annex-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.customs.gov.my/images/06-prosedur/perintah-kastam/perintah/PUA_181_2026.pdf",
+          "section": "P.U. (A) 181/2026、HS 2022附属書 PDF 34、189～190頁、09.01"
+        }
+      ],
+      "findingJa": "コーヒーのみの粒状豆に限定し、090111は未焙煎・カフェイン未除去、090121は焙煎済み・未除去、090122は焙煎済み・除去済みで一致。品目記述の照合に限る。協定の原産地要件、特恵、適用税率は判定しない。"
+    },
+    {
+      "id": "th-customs-coffee-nomenclature",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.customs.go.th/data_files/3a4ffe38a9a5a67e1e4724218016c369.pdf",
+          "section": "参考用英語分類表 第9類09.01、税関の公開PDF収録版 40頁"
+        },
+        {
+          "url": "https://www.customs.go.th/data_files/f196d2a22b72858f299fca59022ee563.pdf",
+          "section": "HS 2022附属書の第9類0901、タイ税関の公開PDF収録版 42頁"
+        }
+      ],
+      "findingJa": "コーヒーのみの粒状豆に限定し、090111は未焙煎・カフェイン未除去、090121は焙煎済み・未除去、090122は焙煎済み・除去済みで一致。登録URLは再取得時に案内画面へ転送。検索で取得できた税関の同一PDFとHS2022附属書で照合した。法的拘束力のない参考表としてのみ扱う。"
+    },
+    {
+      "id": "th-customs-hs2022-coffee-annex",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.customs.go.th/data_files/f196d2a22b72858f299fca59022ee563.pdf",
+          "section": "HS 2022附属書の第9類0901、タイ税関の公開PDF収録版 42頁"
+        }
+      ],
+      "findingJa": "コーヒーのみの粒状豆に限定し、090111は未焙煎・カフェイン未除去、090121は焙煎済み・未除去、090122は焙煎済み・除去済みで一致。タイ語のHS2022表で確認。協定上の原産地基準は判定しない。"
+    },
+    {
+      "id": "ph-tc-ahtn2022-coffee-2024-2028",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://drive.google.com/file/d/1WiIjbJBXF7-WVriogOhuv1Y3Bln79zvJ/view?usp=sharing",
+          "section": "09.pdf、AHTN 2022の2024～2028年欄、PDF 2頁・冊子47頁、09.01"
+        },
+        {
+          "url": "https://tariffcommission.gov.ph/tariff-book/",
+          "section": "Tariff Book、AHTN 2022、Section II、Chapter 9のリンク先IDを照合"
+        }
+      ],
+      "findingJa": "コーヒーのみの粒状豆に限定し、090111は未焙煎・カフェイン未除去、090121は焙煎済み・未除去、090122は焙煎済み・除去済みで一致。関税委員会の章別索引と同一IDのPDFを取得。国内細分、関税割当、税率は対象外。"
+    },
+    {
+      "id": "ph-tc-ahtn2022-index",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://newtc.tariffcommission.gov.ph/tariff-book/",
+          "section": "旧公式Tariff Bookの掲載情報、AHTN 2022のChapter 9。直接取得は503のため現行公式索引も照合"
+        },
+        {
+          "url": "https://tariffcommission.gov.ph/tariff-book/",
+          "section": "Tariff Book、AHTN 2022、Section II、Chapter 9のリンク先IDを照合"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1WiIjbJBXF7-WVriogOhuv1Y3Bln79zvJ/view?usp=sharing",
+          "section": "09.pdf、AHTN 2022の2024～2028年欄、PDF 2頁・冊子47頁、09.01"
+        }
+      ],
+      "findingJa": "関税委員会の現行公式索引で第9類が登録済みの09.pdfと同じファイルIDに結び付くことを確認。粒状の純コーヒー豆の3区分（090111・090121・090122）を品目表と併せて照合。"
+    },
+    {
+      "id": "vn-customs-hs2022-coffee-annex-2024",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.vietnamtradeportal.gov.vn/index.php?id=4135&r=site/display",
+          "section": "02/2024/TT-BCT、附属書のHS2022解説第1項、品目別規則09.01"
+        }
+      ],
+      "findingJa": "コーヒーのみの粒状豆に限定し、090111は未焙煎・カフェイン未除去、090121は焙煎済み・未除去、090122は焙煎済み・除去済みで一致。協定附属書で分類記述のみ確認し、原産地・特恵適用は保留する。"
+    },
+    {
+      "id": "id-mof-hs2022-coffee-base",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://jdih.kemenkeu.go.id/api/download/04d90736-33d5-4b72-92a3-0d2b7c6bb8bd/26~PMK.010~2022Per.pdf",
+          "section": "26/PMK.010/2022、PDF 260～261頁、09.01の行878～888"
+        },
+        {
+          "url": "https://www.beacukai.go.id/btki-dan-tarif",
+          "section": "BTKI dan Tarif、BTKI 2022施行とSection IIのChapter 9掲載先"
+        }
+      ],
+      "findingJa": "コーヒーのみの粒状豆に限定し、090111は未焙煎・カフェイン未除去、090121は焙煎済み・未除去、090122は焙煎済み・除去済みで一致。焙煎豆と粉砕品の国内細分も区別。2022年基本表の分類を参照し、後続改正を含む税率を確定しない。"
+    },
+    {
+      "id": "id-customs-btki2022-reference",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.beacukai.go.id/btki-dan-tarif",
+          "section": "BTKI dan Tarif、BTKI 2022施行とSection IIのChapter 9掲載先"
+        },
+        {
+          "url": "https://jdih.kemenkeu.go.id/api/download/04d90736-33d5-4b72-92a3-0d2b7c6bb8bd/26~PMK.010~2022Per.pdf",
+          "section": "26/PMK.010/2022、PDF 260～261頁、09.01の行878～888"
+        }
+      ],
+      "findingJa": "2022年4月1日の施行と財務省令・第9類への案内を確認。粒状の純コーヒー豆の3区分（090111・090121・090122）を品目表と併せて照合。後続改正を網羅した現行税率の根拠にはしない。"
+    },
+    {
+      "id": "in-dgft-itc2022-import-appendix-v",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://content.dgft.gov.in/Website/dgftprod/b1664c58-420e-401b-8e11-3f95d316a5cb/Appendix-V-updated%20%281%29.pdf",
+          "section": "ITC (HS) 2022 Schedule 1、Appendix V、PDF 107～111頁、項番655～679"
+        }
+      ],
+      "findingJa": "コーヒーのみの粒状豆に限定し、090111は未焙煎・カフェイン未除去、090121は焙煎済み・未除去、090122は焙煎済み・除去済みで一致。食品輸入付録の上位6桁を照合。未焙煎・除去済み090112、等級、荷姿、リスク区分、指定港は対象外。"
+    },
+    {
+      "id": "ae-dubai-coffee-correlation-v3-3",
+      "checkedOn": "2026-12-21",
+      "reviewBy": null,
+      "decision": "hold",
+      "evidence": [
+        {
+          "url": "https://www.dubaicustoms.gov.ae/en/PoliciesAndNotices/Documents/HSCodeMaster-v3.3customers.xlsx",
+          "section": "HS Code Master v3.3、090111・090121・090122の8桁対12桁対応行を試行、HTTP 503"
+        },
+        {
+          "url": "https://www.dubaicustoms.gov.ae/en/PoliciesAndNotices/Documents/UNITED_ARAB_EMIRATES_NEW_ZEALAND_Agreement.pdf",
+          "section": "UAE・ニュージーランド協定、HS2022品目別規則の表、PDF 272頁、09.01"
+        }
+      ],
+      "findingJa": "登録されたv3.3対応表の本体を再取得できず、8桁と12桁の対応は未検証。別の協定附属書で3区分のHS6記述は確認したが、対応表の確認としては採用しない。"
+    },
+    {
+      "id": "ae-dubai-gcc-hs2022-transition-guide",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.dubaicustoms.gov.ae/en/PoliciesAndNotices/Documents/IntegratedCustomsTariffv4.pdf",
+          "section": "Integrated Customs Tariff、Reasons for Transitions、GCCの8桁から12桁への移行"
+        },
+        {
+          "url": "https://www.dubaicustoms.gov.ae/en/PoliciesAndNotices/Documents/UNITED_ARAB_EMIRATES_NEW_ZEALAND_Agreement.pdf",
+          "section": "UAE・ニュージーランド協定、HS2022品目別規則の表、PDF 272頁、09.01"
+        }
+      ],
+      "findingJa": "GCC統合税番の基礎がWCOの2022年版であることを確認。移行ガイドは版の根拠に限り、同税関掲載の協定附属書で照合。コーヒーのみの粒状豆に限定し、090111は未焙煎・カフェイン未除去、090121は焙煎済み・未除去、090122は焙煎済み・除去済みで一致。12桁の対応と移行時期は未判定。"
+    },
+    {
+      "id": "sa-zatca-coffee-hs6-search",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://eservices.zatca.gov.sa/sites/sc/ar/SCTariffs/Pages/Pages/SearchTariffsPage%20.aspx?SearchFor=9",
+          "section": "ZATCA 統合税番検索、SearchFor=9、第0901項"
+        }
+      ],
+      "findingJa": "SAの090111に生豆、090121に焙煎済みの非脱カフェイン豆、090122に焙煎済みの脱カフェイン豆が掲載される。焙煎度や粉砕の別による国内細分は選択せず、豆単体のみを対象とする。"
+    },
+    {
+      "id": "ch-bazg-general-tariff-20250301",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.bazg.admin.ch/dam/en/sd-web/T495snjnoiLu/tarif_general.pdf",
+          "section": "Tarif général suisse 1.3.2025、PDF 73頁、0901"
+        }
+      ],
+      "findingJa": "一般表の0901直下で未焙煎1100と焙煎2100の非脱カフェイン、焙煎2200の脱カフェインを照合。純粋な粒状の豆だけを対象とし、一般表記載の税率は利用しない。"
+    },
+    {
+      "id": "ch-bazg-hs2022-revision",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.bazg.admin.ch/de/zolltarif-aenderungen-2022",
+          "section": "BAZG Änderungen auf den 1.1.2022 冒頭と改訂対応表"
+        }
+      ],
+      "findingJa": "2022年1月1日のHS改訂に伴うスイス品目表変更を確認。コーヒー豆の3分類には一般表0901を併用する。"
+    },
+    {
+      "id": "no-tolletaten-coffee-tariff-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.toll.no/files/e9d43fc8a9d49f811d58e1aa47a752ff12b5560c.pdf",
+          "section": "Tolltariffen 2026, PDF pp. 5, 92, Tariffutforming, Kapittel 9, 09.01"
+        }
+      ],
+      "findingJa": "混合物や代用品を除く粒状のコーヒー豆について、未焙煎・非脱カフェイン090111、焙煎済み・非脱カフェイン090121、焙煎済み・脱カフェイン090122を確認。ノルウェー税関のHS2022採用の説明と焙煎・カフェインの区分を原表で照合した。"
+    },
+    {
+      "id": "is-skatturinn-coffee-hs2022-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.skatturinn.is/media/tollamal/Tollskra-2022-3.pdf",
+          "section": "Tollskrá 2022、2026年版、表紙とPDF 75頁、第9類0901"
+        }
+      ],
+      "findingJa": "ISの090111（生豆、脱カフェインなし）、090121・090122（焙煎済み、順に脱カフェインなし・あり）に対応。コーヒー豆単体に限り、小売包装等の国内区分は選択しない。"
+    },
+    {
+      "id": "br-mdic-tec-coffee-20261111",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.gov.br/mdic/pt-br/assuntos/camex/estrategia-comercial/arquivos-listas/11-11-2026-anexos-i-a-x-resolucao-gecex-272-21.xlsx",
+          "section": "Anexo I - TEC, filas 1–2, 1086–1093 (SH-2022, 09.01)"
+        }
+      ],
+      "findingJa": "11月11日配布ファイルの付表Iは8月4日付決議948までの更新と明記。生豆の枝番と焙煎豆の親項目を照合し、最新版の税率までは扱わない。輸入用の純コーヒー豆（粒状）に限り、未焙煎・カフェイン未除去は090111、焙煎・未除去は090121、焙煎・除去済みは090122のHS6候補。"
+    },
+    {
+      "id": "br-mdic-hs2022-current-guide",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.gov.br/mdic/pt-br/assuntos/camex/se-camex/strat/tarifas/vigentes/tarifas-vigentes",
+          "section": "Tarifas Vigentes, Resolução Gecex 272/2021, Anexo I, SH-2022 (10/12/2026)"
+        },
+        {
+          "url": "https://www.gov.br/mdic/pt-br/assuntos/camex/estrategia-comercial/arquivos-listas/11-11-2026-anexos-i-a-x-resolucao-gecex-272-21.xlsx",
+          "section": "Anexo I - TEC, filas 1–2, 1086–1093 (SH-2022, 09.01)"
+        }
+      ],
+      "findingJa": "2022年4月1日からの体系と12月10日時点の配布案内を確認。品目は11月11日版付表Iの該当行で照合。両版の税率の一致は確認対象外。輸入用の純コーヒー豆（粒状）に限り、未焙煎・カフェイン未除去は090111、焙煎・未除去は090121、焙煎・除去済みは090122のHS6候補。"
+    },
+    {
+      "id": "mx-snice-ligie-coffee-20250728",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.snice.gob.mx/~oracle/SNICE_DOCS/LIGIE-UNIFICADA-LIGIE_20250728-20250728.pdf",
+          "section": "LIGIE unificada, 7ª enmienda, PDF p. 89, partida 09.01"
+        }
+      ],
+      "findingJa": "2025年7月28日付参考版の親項目を確認。地域名・品種・カプセル等に関する国内細分を選択しない。輸入用の純コーヒー豆（粒状）に限り、未焙煎・カフェイン未除去は090111、焙煎・未除去は090121、焙煎・除去済みは090122のHS6候補。"
+    },
+    {
+      "id": "mx-snice-fractions-20261014",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.snice.gob.mx/~oracle/SNICE_DOCS/FRACCIONESARANCELARIAS-LIGIE_20261014-20261014.xlsx",
+          "section": "Fracciones arancelarias 14/10/2026, FA, filas 621–624, 629–636"
+        },
+        {
+          "url": "https://www.snice.gob.mx/~oracle/SNICE_DOCS/LIGIE-UNIFICADA-LIGIE_20250728-20250728.pdf",
+          "section": "LIGIE unificada, 7ª enmienda, PDF p. 89, partida 09.01"
+        }
+      ],
+      "findingJa": "2026年10月14日版の各国内コードの先頭6桁を確認し、焙煎とカフェイン除去の区分をLIGIE統合資料で照合。枝番と税率は対象外。輸入用の純コーヒー豆（粒状）に限り、未焙煎・カフェイン未除去は090111、焙煎・未除去は090121、焙煎・除去済みは090122のHS6候補。"
+    },
+    {
+      "id": "mx-snice-hs2022-implementation",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.snice.gob.mx/cs/avi/snice/ligie.info22.html",
+          "section": "LIGIE, Séptima Enmienda, decreto del 07/06/2022 y documentación"
+        },
+        {
+          "url": "https://www.snice.gob.mx/~oracle/SNICE_DOCS/LIGIE-UNIFICADA-LIGIE_20250728-20250728.pdf",
+          "section": "LIGIE unificada, 7ª enmienda, PDF p. 89, partida 09.01"
+        },
+        {
+          "url": "https://www.snice.gob.mx/~oracle/SNICE_DOCS/FRACCIONESARANCELARIAS-LIGIE_20261014-20261014.xlsx",
+          "section": "Fracciones arancelarias 14/10/2026, FA, filas 621–624, 629–636"
+        }
+      ],
+      "findingJa": "第7次改訂の採用根拠と配布先を確認。品目の条件は統合資料、コードは10月版の一覧で照合。案内ページだけから分類は推定しない。輸入用の純コーヒー豆（粒状）に限り、未焙煎・カフェイン未除去は090111、焙煎・未除去は090121、焙煎・除去済みは090122のHS6候補。"
+    },
+    {
+      "id": "za-sars-coffee-20261113",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.sars.gov.za/wp-content/uploads/Legal/SCEA1964/Legal-LPrim-CE-Sch1P1Chpt1-to-99-Schedule-No-1-Part-1-Chapters-1-to-99.pdf",
+          "section": "SARS Schedule 1 Part 1、2026-11-13版、PDF 59頁、第9類09.01"
+        }
+      ],
+      "findingJa": "単一原料の粒状コーヒー豆に限定し、未焙煎・非脱カフェインの090111、焙煎済み・非脱カフェインの090121、焙煎済み・脱カフェインの090122を確認した。ZAはSARSの版別案内、BW・LS・NA・SZはSACUとナミビア政府の資料を併用する。国内税率を他国に適用しない。"
+    },
+    {
+      "id": "za-sars-hs2022-implementation",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.sars.gov.za/legal-counsel/primary-legislation/hs-2022/",
+          "section": "SARS HS 2022 冒頭、Customs and Excise Act 1964 第48条第1項(c)への言及"
+        }
+      ],
+      "findingJa": "ZAのHS2022採用日は2022年1月1日。第9類の分類は同時に確認したSARSの表と組み合わせる。"
+    },
+    {
+      "id": "cl-subrei-hs2022-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.subrei.gob.cl/docs/default-source/default-document-library/arancel_aduanero_nacional_de_la_republica_de_chile.pdf",
+          "section": "Diario Oficial núm. 43.124, 10/12/2021, art. 5, PDF p. 53, 09.01"
+        }
+      ],
+      "findingJa": "2022年1月1日施行の基礎分類。焙煎・未脱カフェインの有機その他の枝番や後続の税率変更は対象外。輸入用の純コーヒー豆（粒状）に限り、未焙煎・カフェイン未除去は090111、焙煎・未除去は090121、焙煎・除去済みは090122のHS6候補。"
+    },
+    {
+      "id": "wco-hs2022-implementation-20260723",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.wcoomd.org/~/media/WCO/Public/Global/PDF/Topics/Nomenclature/Overview/HS%20Contracting%20Parties/Positions%20of%20CP/Situation_HS.ashx",
+          "section": "WCO Situation_HS、2026-12-14版、Annex IのHS 2022実施日欄"
+        }
+      ],
+      "findingJa": "AL・GN・IS・MA・MK・MU・SAは2022年1月1日、JOは1月13日、NGは4月1日、NPは5月29日、BD・SCは7月1日、PGは2023年1月1日、TNは10月5日。版を補足する資料に限り、各国の品目資料を別途必要とする。"
+    },
+    {
+      "id": "sieca-sac-v6-coffee-202508",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://recepcionwebsieca.s3.ca-central-1.amazonaws.com/comunicacion/Integraci%C3%B3n%20econ%C3%B3mica/%C3%81reas%20de%20la%20Integraci%C3%B3n%20Econ%C3%B3mica/Zona%20de%20libre%20comercio/SAC%20VII%20ENM-WORD-%20VERSION%206-AGOSTO%2025-COMPRIMIDO.pdf",
+          "section": "Resolución 450-2021 Anexo 1、SAC第7次改正、2025年8月版v6、PDF 92～93頁 09.01"
+        },
+        {
+          "url": "https://www.sieca.int/recursos/arancel-centroamericano-importacion/",
+          "section": "SIECA公表目録、2025年8月版v6と附属書1の対応"
+        }
+      ],
+      "findingJa": "単一原料の粒状コーヒー豆に限定し、未焙煎・非脱カフェインの090111、焙煎済み・非脱カフェインの090121、焙煎済み・脱カフェインの090122を確認した。GT・SV・HN・NI・CRの共通分類のみを対象とし、DAIやパナマの別表には適用しない。"
+    },
+    {
+      "id": "sieca-sac-hs2022-resolution-450-2021",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.sieca.int/recursos/resolucion-450-2021-comieco/",
+          "section": "Resolución 450-2021、2021年7月22日の採択と第7次改正、附属書1"
+        },
+        {
+          "url": "https://www.pgrweb.go.cr/DOCS/NORMAS/1/NOVIGEN/D/2020-2029/2020-2024/2021/175F8/15069A.HTML",
+          "section": "署名国、証明書、Anexo 1の表題・日付"
+        }
+      ],
+      "findingJa": "SIECA掲載の第7次改正を、コスタリカ政府公表の認証写しの署名欄および2022年1月1日付附属書1と照合。GT・SV・HN・NI・CRに対するHS2022の共通分類候補に限定する。"
+    },
+    {
+      "id": "ar-arca-ncm2022-coffee-reference",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://biblioteca.arca.gob.ar/pdfp/anexo_6992944_1.pdf",
+          "section": "NCM 2022, Anexo I, IF-2023-43060026-APN-SSPYGC#MEC, p. 44, 09.01"
+        }
+      ],
+      "findingJa": "第7次改訂に基づく2023年文書。生豆の粒状区分を含めて照合し、現行の国内税表や税率の確認には使用しない。輸入用の純コーヒー豆（粒状）に限り、未焙煎・カフェイン未除去は090111、焙煎・未除去は090121、焙煎・除去済みは090122のHS6候補。"
+    },
+    {
+      "id": "py-mef-ncm2022-coffee-202510",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.mef.gov.py/sites/default/files/2025-11/Arancel%20Nacional%20Vigente_octubre%202025_1.pdf",
+          "section": "Arancel Nacional Vigente, octubre 2025, NCM 2022, PDF p. 45, 09.01"
+        }
+      ],
+      "findingJa": "2025年10月版参考表の粒状区分と焙煎区分を確認。本文にある2025年までの改正を含む参考表の範囲に限定する。輸入用の純コーヒー豆（粒状）に限り、未焙煎・カフェイン未除去は090111、焙煎・未除去は090121、焙煎・除去済みは090122のHS6候補。"
+    },
+    {
+      "id": "uy-mef-ncm2022-coffee-annex",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/2021-12/Anexo%20I%20-%20NCM%202022%20%28VII%20Enmienda%29.pdf",
+          "section": "Anexo NCM 2022, VII Enmienda, PDF p. 42, 09.01"
+        }
+      ],
+      "findingJa": "第7次改訂版の親項目・生豆の粒状区分を確認。後続の制度変更や税率は対象外。輸入用の純コーヒー豆（粒状）に限り、未焙煎・カフェイン未除去は090111、焙煎・未除去は090121、焙煎・除去済みは090122のHS6候補。"
+    },
+    {
+      "id": "uy-mef-national-coffee-202502",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/2025-05/Arancel%20Nacional_10%20d%C3%ADgitos_Febrero%202025%20-final.xlsx",
+          "section": "Arancel Nacional, febrero 2025, Hoja1, filas 1106–1110"
+        },
+        {
+          "url": "https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/2021-12/Anexo%20I%20-%20NCM%202022%20%28VII%20Enmienda%29.pdf",
+          "section": "Anexo NCM 2022, VII Enmienda, PDF p. 42, 09.01"
+        }
+      ],
+      "findingJa": "2025年2月の10桁表の接頭部をNCM付表の親項目と照合。2026年9月の配布版と同一の税率であるとは扱わない。輸入用の純コーヒー豆（粒状）に限り、未焙煎・カフェイン未除去は090111、焙煎・未除去は090121、焙煎・除去済みは090122のHS6候補。"
+    },
+    {
+      "id": "uy-mef-hs2022-nomenclature-guide",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.gub.uy/ministerio-economia-finanzas/nomenclatura-aranceles-uruguay-0",
+          "section": "Nomenclatura y arancel vigente, VII Enmienda y archivos de consulta"
+        },
+        {
+          "url": "https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/2021-12/Anexo%20I%20-%20NCM%202022%20%28VII%20Enmienda%29.pdf",
+          "section": "Anexo NCM 2022, VII Enmienda, PDF p. 42, 09.01"
+        },
+        {
+          "url": "https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/2025-05/Arancel%20Nacional_10%20d%C3%ADgitos_Febrero%202025%20-final.xlsx",
+          "section": "Arancel Nacional, febrero 2025, Hoja1, filas 1106–1110"
+        }
+      ],
+      "findingJa": "2022年1月1日の第7次改訂導入、国内10桁、参考資料の位置付けと9月版の配布表示を確認。品目は付表と2025年2月版で照合した。輸入用の純コーヒー豆（粒状）に限り、未焙煎・カフェイン未除去は090111、焙煎・未除去は090121、焙煎・除去済みは090122のHS6候補。"
+    },
+    {
+      "id": "pe-sunat-hs2022-coffee-2022",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.sunat.gob.pe/legislacion/procedim/normasadua/gja-04/ctrlCambios/anexos/Arancel_2022.pdf",
+          "section": "Arancel de Aduanas 2022, NANDINA VII, PDF p. 33, 09.01"
+        }
+      ],
+      "findingJa": "2022年1月1日施行の基本分類。播種用や粉末を区別する国内枝番および後続の税率改正は対象外。輸入用の純コーヒー豆（粒状）に限り、未焙煎・カフェイン未除去は090111、焙煎・未除去は090121、焙煎・除去済みは090122のHS6候補。"
+    },
+    {
+      "id": "co-dian-decree1881-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://normograma.dian.gov.co/dian/compilacion/docs/decreto_1881_2021.htm",
+          "section": "Decreto 1881 de 2021, Decisión 885, capítulo 9, partida 09.01"
+        }
+      ],
+      "findingJa": "DIANの政令本文でNANDINA第7次改訂と親項目を照合。播種用とその他、豆と粉末の国内細分・税率を付与しない。輸入用の純コーヒー豆（粒状）に限り、未焙煎・カフェイン未除去は090111、焙煎・未除去は090121、焙煎・除去済みは090122のHS6候補。"
+    },
+    {
+      "id": "ec-comex-hs2022-coffee-2023",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.produccion.gob.ec/wp-content/uploads/2023/03/Resolucio%CC%81n-002-2023.pdf",
+          "section": "COMEX 002-2023, Decisión 885, PDF p. 45, 09.01"
+        }
+      ],
+      "findingJa": "2023年決議の基礎分類を照合。播種、品種、豆・粉末などの国内細分や後続改正の税率は対象外。輸入用の純コーヒー豆（粒状）に限り、未焙煎・カフェイン未除去は090111、焙煎・未除去は090121、焙煎・除去済みは090122のHS6候補。"
+    },
+    {
+      "id": "jm-jca-integrated-coffee-20261030",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://jca.gov.jm/wp-content/uploads/2026/11/INTEGRATED-TARIFF-BASED-ON-HS-2022-October-30-2026.pdf",
+          "section": "Integrated Tariff based on HS 2022, 30 October 2026, p. 45, 09.01"
+        }
+      ],
+      "findingJa": "2026年10月30日版の未焙煎・焙煎の親項目を確認。ブレンド用等の枝番、税率と手数料は採用しない。輸入用の純コーヒー豆（粒状）に限り、未焙煎・カフェイン未除去は090111、焙煎・未除去は090121、焙煎・除去済みは090122のHS6候補。"
+    },
+    {
+      "id": "bz-customs-hs2022-coffee-ch09",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.customs.gov.bz/tariffs_PDF/15_CHAPTER%209COFFEE,%20TEA,%20MAT%C3%89%20AND%20SPICES.pdf",
+          "section": "HS2022, chapter 9, PDF p. 2, heading 09.01"
+        }
+      ],
+      "findingJa": "ベリーズ税関の第9類で未焙煎豆のブレンド用とその他の枝番、焙煎豆の区分を確認。国内枝番や協定税率を決定しない。輸入用の純コーヒー豆（粒状）に限り、未焙煎・カフェイン未除去は090111、焙煎・未除去は090121、焙煎・除去済みは090122のHS6候補。"
+    },
+    {
+      "id": "vc-customs-classification-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://customs.gov.vc/downloads/tariff-classification.pdf",
+          "section": "ASYCUDA HS 2022, pp. 1, 27, HS6_COD 090111, 090121, 090122"
+        },
+        {
+          "url": "https://customs.gov.vc/downloads/Act%20No.%2021%20Customs%20Duties%20(Amendment)%20Act,%202022.pdf",
+          "section": "Act No. 21 of 2022, pp. 1, 15, Common External Tariff (2022)"
+        },
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/0209_2022e.pdf?la=en#page=1",
+          "section": "WCO HS 2022, Chapter 9, 09.01, p. 1"
+        }
+      ],
+      "findingJa": "セントビンセント・グレナディーンのHS2022表で3コードを確認。簡略な枝番の説明は国内採用法とWCOの親項目で補った。純粋な粒状コーヒー豆に限り、未焙煎・未脱カフェインは090111、焙煎・未脱カフェインは090121、焙煎・脱カフェイン済みは090122。別途登録された共同税表の本文は未検証。"
+    },
+    {
+      "id": "vc-customs-hs2022-adoption-act21",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://customs.gov.vc/downloads/Act%20No.%2021%20Customs%20Duties%20(Amendment)%20Act,%202022.pdf",
+          "section": "Act No. 21 of 2022, pp. 1, 15, Common External Tariff (2022)"
+        },
+        {
+          "url": "https://customs.gov.vc/downloads/tariff-classification.pdf",
+          "section": "ASYCUDA HS 2022, pp. 1, 27, HS6_COD 090111, 090121, 090122"
+        },
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/0209_2022e.pdf?la=en#page=1",
+          "section": "WCO HS 2022, Chapter 9, 09.01, p. 1"
+        }
+      ],
+      "findingJa": "セントビンセント・グレナディーンでHS2022に基づく共同税表を採用する根拠を確認。品名は国内表とWCO第9類で照合。純粋な粒状コーヒー豆に限り、未焙煎・未脱カフェインは090111、焙煎・未脱カフェインは090121、焙煎・脱カフェイン済みは090122。法令の免除規定は適用しない。"
+    },
+    {
+      "id": "caricom-cet-hs2022-coffee-for-vc",
+      "checkedOn": "2026-12-21",
+      "reviewBy": null,
+      "decision": "hold",
+      "evidence": [
+        {
+          "url": "https://caricom.org/wp-content/uploads/CET-based-on-HS2022-Final.pdf",
+          "section": "CARICOM CET based on HS 2022, heading 09.01（取得を試行）"
+        },
+        {
+          "url": "https://caricom.org/documents/harmonized-commodity-description-and-coding-system-hs/",
+          "section": "CET-based-on-HS2022, Download"
+        },
+        {
+          "url": "https://customs.gov.vc/downloads/tariff-classification.pdf",
+          "section": "ASYCUDA HS 2022, pp. 1, 27, HS6_COD 090111, 090121, 090122"
+        },
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/0209_2022e.pdf?la=en#page=1",
+          "section": "WCO HS 2022, Chapter 9, 09.01, p. 1"
+        }
+      ],
+      "findingJa": "配布元が示すPDFの取得がHTTP 503で失敗。対象国の国内表とWCO表では090111、090121、090122に対応する焙煎・カフェイン除去区分を確認したが、共同税表自体の第9類を照合できず保留。"
+    },
+    {
+      "id": "do-dga-arancel2022-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://cdnm.heyzine.com/files/uploaded/v2/afb3acbd131d1e36f30088edcc4b65f9d0d3a8f1.pdf",
+          "section": "DGA, Arancel 2022, PDF pp. 2–3, 22, 77, 09.01"
+        }
+      ],
+      "findingJa": "ドミニカ共和国DGA発行、2022年1月版の第7次改訂を確認。純粋な粒状コーヒー豆に限り、未焙煎・未脱カフェインは090111、焙煎・未脱カフェインは090121、焙煎・脱カフェイン済みは090122。有機品や粉末の枝番、税額は対象外。公開ページと配布先の連結は別途保留。"
+    },
+    {
+      "id": "do-dga-arancel2022-official-publication",
+      "checkedOn": "2026-12-21",
+      "reviewBy": null,
+      "decision": "hold",
+      "evidence": [
+        {
+          "url": "https://www.aduanas.gob.do/consultas/arancel-de-aduanas-7ma-enmienda-2022/",
+          "section": "Arancel de Aduanas 7ma Enmienda 2022, enlace al visor（取得を試行）"
+        },
+        {
+          "url": "https://www.aduanas.gob.do/de-interes/consultas/",
+          "section": "Consultas, Arancel de Aduanas 7ma Enmienda 2022"
+        },
+        {
+          "url": "https://cdnm.heyzine.com/files/uploaded/v2/afb3acbd131d1e36f30088edcc4b65f9d0d3a8f1.pdf",
+          "section": "DGA, Arancel 2022, PDF pp. 2–3, 22, 77, 09.01"
+        }
+      ],
+      "findingJa": "ドミニカ共和国のDGA公式一覧と2022年版PDF本文で該当3区分（090111、090121、090122）を確認。登録ページがHTTP 403で、同一PDFを指す埋め込みの確認ができず公開経路の審査は保留。"
+    },
+    {
+      "id": "pa-gaceta-hs2022-coffee-20211202",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.gacetaoficial.gob.pa/storage/gacetas/2021/12/29427_B/GacetaNo_29427b_20211202.pdf",
+          "section": "Gaceta Oficial Digital 29427-B, 02/12/2021, art. 6, 09.01"
+        },
+        {
+          "url": "https://www.gacetaoficial.gob.pa/pdfTemp/29427_B/GacetaNo_29427b_20211202.pdf#page=68",
+          "section": "Gaceta 29427-B, p. 68, 0901.1 y 0901.2"
+        }
+      ],
+      "findingJa": "パナマ第7次改訂版の官報を同一号の公式配布先で確認。2022年1月1日施行。純粋な粒状コーヒー豆に限り、未焙煎・未脱カフェインは090111、焙煎・未脱カフェインは090121、焙煎・脱カフェイン済みは090122。生豆の国内細分や現行税率は扱わない。"
+    },
+    {
+      "id": "bo-production-hs2022-annex2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://dgaj.produccion.gob.bo/docs/RESOLUCION-BI-MINISTERIAL-N-001.2026.pdf",
+          "section": "Resolución Bi-Ministerial 001/2026, pp. 3, 8–9, partidas 08.01, 08.04 y 09.01"
+        }
+      ],
+      "findingJa": "ボリビアの2026年輸入税表が採用したHS第7次改訂を決議本文で確認。附属書の画像で、殻付き・乾燥・未焙煎のブラジルナッツ080121、未加工の生鮮マンゴー080450、未脱カフェインの焙煎コーヒー豆090121を照合。単一品の粒・果実に限定し、還付資格、輸入可否、税率は対象外。"
+    },
+    {
+      "id": "uemoa-cet-coffee-hs2022",
+      "decision": "verified",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2027-01-12",
+      "evidence": [
+        {
+          "url": "https://www.e-docucenter.uemoa.int/sites/default/files/2024-09/UEMOA_TEC2022_V4.pdf",
+          "section": "TEC 2022 PDFの50〜51ページで未焙煎の090111と、焙煎済みの090121、090122を脱カフェインの別で照合。コーヒー豆単体に限定。"
+        }
+      ],
+      "findingJa": "TEC 2022 PDFの50〜51ページで未焙煎の090111と、焙煎済みの090121、090122を脱カフェインの別で照合。コーヒー豆単体に限定。"
+    },
+    {
+      "id": "wco-uemoa-hs2022-adoption-20260617",
+      "decision": "verified",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2027-01-13",
+      "evidence": [
+        {
+          "url": "https://www.wcoomd.org/fr/media/newsroom/2026/june/waemu-facilitates-origin-determination-by-aligning-to-hs-2022.aspx?p=1",
+          "section": "2026年6月17日のWCO資料でBJ、BF、CI、GW、ML、NE、SN、TGの8か国とHS2022採用を照合。特恵原産地の認定を伴わない。"
+        }
+      ],
+      "findingJa": "2026年6月17日のWCO資料でBJ、BF、CI、GW、ML、NE、SN、TGの8か国とHS2022採用を照合。特恵原産地の認定を伴わない。"
+    },
+    {
+      "id": "gn-dgd-cet-coffee-hs2022",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://dgd.gov.gn/wp-content/uploads/2024/02/Copie-de-TEC-version-SH-2022-GP.pdf",
+          "section": "DGD TEC SH 2022、PDF 45～47頁、第09.01項"
+        }
+      ],
+      "findingJa": "GNの非脱カフェイン生豆090111と、焙煎済み豆に該当する非粉砕の細分から090121（非脱カフェイン）・090122（脱カフェイン）を確認。豆の種類や等級による細分の決定は保留する。"
+    },
+    {
+      "id": "ng-ncs-cet-coffee-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://cet-backend.customs.gov.ng/api/harmonized-system/tariff-lines?edition=2026&page=1&per_page=all",
+          "section": "NCS CET API、edition=2026、tariff-linesのcode・title、090111・090121・090122配下"
+        }
+      ],
+      "findingJa": "NGの未焙煎で非脱カフェインの豆は090111、焙煎した未粉砕豆は脱カフェインの有無で090122・090121。粉砕豆や税率には使用しない。"
+    },
+    {
+      "id": "eg-customs-hs2022-decree-218-2022",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://customs.gov.eg/Upload/ECAAdminace/d772d67c-ffad-4b8c-b89e-fcdd188d2064.pdf",
+          "section": "エジプト税関通達44号、2022年6月7日官報22号追補(A) 大統領令218/2022、PDF第60頁第9類09.01"
+        },
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/overview/hs-contracting-parties/positions-of-cp/situation_hs.pdf?db=web",
+          "section": "WCO 2025年11月4日付HS実施状況 Annex I、No.47 EgyptのHS2022欄"
+        },
+        {
+          "url": "https://uat.customs.gov.eg/Legislations/Manshorat?categoryId=4",
+          "section": "税関公開索引、通達45号（2022年6月14日）、大統領令218/2022のHS2017・HS2022対応表の案内"
+        }
+      ],
+      "findingJa": "エジプト税関の2022年大統領令とWCO実施一覧、税関通達45号の索引でHS2022導入版を確認。対象はコーヒーのみの丸豆。090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。導入時の分類のみを参照し、施行日の確定や後続改正の判断には使わない。"
+    },
+    {
+      "id": "lr-lra-coffee-hs2022",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://revenue.lra.gov.lr/wp-content/uploads/2023/04/LIBERIA-CUSTOMS-TARIFF-HS-2022.pdf",
+          "section": "LRA旧掲載先、Liberia Customs Tariff HS 2022"
+        },
+        {
+          "url": "https://revenue.lra.gov.lr/customs-laws-regulations/",
+          "section": "LRA旧掲載先、Customs Laws & Regulations"
+        },
+        {
+          "url": "https://www.lra.gov.lr/wp-content/uploads/2023/04/LIBERIA-CUSTOMS-TARIFF-HS-2022.pdf",
+          "section": "LRA現行掲載先、Liberia Customs Tariff HS 2022 第32–34頁、09.01の生豆・焙煎豆・非粉砕区分"
+        },
+        {
+          "url": "https://www.lra.gov.lr/customs-laws-regulations/",
+          "section": "LRA現行掲載先、Customs Laws & Regulations、Liberia Customs Tariff HS 2022の添付先"
+        }
+      ],
+      "findingJa": "リベリア歳入庁の旧URLはトップへ転送されたため、新掲載先でHS2022の表題と添付PDFを確認。生豆の品種区分、焙煎豆の非粉砕区分を確認した。対象はコーヒーのみの丸豆。090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。出典リンクはwww.lra.gov.lrへの更新を推奨。"
+    },
+    {
+      "id": "lr-lra-hs2022-publication",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://revenue.lra.gov.lr/customs-laws-regulations/",
+          "section": "LRA旧掲載先、Customs Laws & Regulations"
+        },
+        {
+          "url": "https://revenue.lra.gov.lr/wp-content/uploads/2023/04/LIBERIA-CUSTOMS-TARIFF-HS-2022.pdf",
+          "section": "LRA旧掲載先、Liberia Customs Tariff HS 2022"
+        },
+        {
+          "url": "https://www.lra.gov.lr/wp-content/uploads/2023/04/LIBERIA-CUSTOMS-TARIFF-HS-2022.pdf",
+          "section": "LRA現行掲載先、Liberia Customs Tariff HS 2022 第32–34頁、09.01の生豆・焙煎豆・非粉砕区分"
+        },
+        {
+          "url": "https://www.lra.gov.lr/customs-laws-regulations/",
+          "section": "LRA現行掲載先、Customs Laws & Regulations、Liberia Customs Tariff HS 2022の添付先"
+        }
+      ],
+      "findingJa": "リベリア歳入庁の旧URLはトップへ転送されたため、新掲載先でHS2022の表題と添付PDFを確認。生豆の品種区分、焙煎豆の非粉砕区分を確認した。対象はコーヒーのみの丸豆。090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。出典リンクはwww.lra.gov.lrへの更新を推奨。"
+    },
+    {
+      "id": "cv-dnre-coffee-hs2022-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": null,
+      "decision": "hold",
+      "evidence": [
+        {
+          "url": "https://www.mf.gov.cv/documents/54571/63592/PAUTA+ADUANEIRA_2026.xlsx/7c03ad59-cf82-efbc-f965-e72d12eb35e9?t=1770725795112",
+          "section": "PAUTA ADUANEIRA 2026、SH2022シート第9類09.01（取得試行）"
+        },
+        {
+          "url": "https://boe.incv.cv/Bulletins/View/84887",
+          "section": "官報、Lei n.º 51/X/2025（2025年4月17日）、Pauta AduaneiraのSH2022採用"
+        }
+      ],
+      "findingJa": "カーボベルデ官報でSH2022への移行を確認したが、2026年版の原表はHTTP 503。090111・090121・090122について丸豆の焙煎とカフェイン除去の区別を再確認できず、旧版は代用しない。"
+    },
+    {
+      "id": "cv-boe-hs2022-adoption-2025",
+      "checkedOn": "2026-12-21",
+      "reviewBy": null,
+      "decision": "hold",
+      "evidence": [
+        {
+          "url": "https://boe.incv.cv/Bulletins/View/84887",
+          "section": "官報、Lei n.º 51/X/2025（2025年4月17日）、Pauta AduaneiraのSH2022採用"
+        },
+        {
+          "url": "https://www.mf.gov.cv/documents/54571/63592/PAUTA+ADUANEIRA_2026.xlsx/7c03ad59-cf82-efbc-f965-e72d12eb35e9?t=1770725795112",
+          "section": "PAUTA ADUANEIRA 2026、SH2022シート第9類09.01（取得試行）"
+        }
+      ],
+      "findingJa": "カーボベルデ官報でSH2022への移行を確認したが、2026年版の原表はHTTP 503。090111・090121・090122について丸豆の焙煎とカフェイン除去の区別を再確認できず、旧版は代用しない。"
+    },
+    {
+      "id": "ma-finance-act-2023-green-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.finances.gov.ma/Publication/db/2023/BO_7154-bis_Ar.pdf#page=19",
+          "section": "モロッコ官報7154 bis、2022-12-23、アラビア語版8207頁、第09.01項"
+        },
+        {
+          "url": "https://www.finances.gov.ma/Publication/db/2023/BO_7154-bis_Fr.pdf#page=16",
+          "section": "フランス語版09.01、Café non torréfiéの2区分"
+        }
+      ],
+      "findingJa": "MAの未焙煎コーヒーは非脱カフェイン090111と脱カフェイン090112。官報のアラビア語版とフランス語版の該当表を照合した。2023年財政法の品目参照に限り、焙煎豆、現行税率、統合表の改正は判定しない。"
+    },
+    {
+      "id": "tn-customs-unroasted-coffee-lookup",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.douane.gov.tn/tarifwebnew/getresultat.php?chap=09&choix=2&sel=09011100000",
+          "section": "TN税関 Chapitre 09、09011100000の品名欄"
+        }
+      ],
+      "findingJa": "TNの未焙煎で脱カフェインしていないコーヒー豆に限り、先頭6桁090111を使用する。"
+    },
+    {
+      "id": "tn-customs-roasted-coffee-lookup",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.douane.gov.tn/tarifwebnew/getresultat.php?chap=09&choix=2&sel=09012100028",
+          "section": "TN税関 Chapitre 09、09012100028の品名・包装条件"
+        }
+      ],
+      "findingJa": "TNで焙煎済み、非粉砕、非脱カフェインのコーヒー豆かつ直接包装が3kg以下の行を確認。090121の候補はこの包装条件に限る。"
+    },
+    {
+      "id": "sacu-hs2022-simultaneous-adoption",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.sacu.int/uploads/documents/7755c28fdc23bc6668d3498cd468dcbef8d40a25.pdf",
+          "section": "SACU 2022-02-15付発表、1頁 第1～2段落"
+        }
+      ],
+      "findingJa": "2022年1月1日に全加盟国の共通対外関税表がHS2022に移行した。BW・LS・NA・SZの適用範囲と品目は別途照合する。"
+    },
+    {
+      "id": "na-government-sacu-tariff-scope",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://namibiatradeportal.gov.na/trade-goods/tariffs",
+          "section": "Applicable Tariffs and Schedules、冒頭およびSACUの5か国・SARS原表への参照"
+        }
+      ],
+      "findingJa": "ナミビア政府のHS22採用案内とBW・LS・NA・ZA・SZへの共通外部関税表の適用、SARS Schedule 1 Part 1への案内を確認。ZA以外の4か国にも共通HS6の候補のみを参照する。"
+    },
+    {
+      "id": "eac-cet-hs2022-coffee-202506",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.rra.gov.rw/fileadmin/user_upload/COMMON_EXTERNAL_TARIFF__Updated_June_2025.pdf",
+          "section": "EAC Customs Union、Common External Tariff 2022 Version、2025年6月更新、表紙とPDF 56頁09.01"
+        }
+      ],
+      "findingJa": "単一原料の粒状コーヒー豆に限定し、未焙煎・非脱カフェインの090111、焙煎済み・非脱カフェインの090121、焙煎済み・脱カフェインの090122を確認した。ルワンダ歳入庁掲載版を使用し、同じ項目をタンザニア歳入庁公表版でも確認。KE・RW・BI・TZ・UGは各当局による採用または公表の根拠を併用する。"
+    },
+    {
+      "id": "ke-kra-hs2022-cet-implementation",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.kra.go.ke/news-center/public-notices/1733-implementation-of-the-2022-harmonized-system-the-2022-east-african-community-common-external-tariff",
+          "section": "KRA Implementation of the 2022 Harmonized System & the 2022 East African Community Common External Tariff、冒頭3段落"
+        }
+      ],
+      "findingJa": "KEについて、HS2022とEAC CET 2022の導入日を2022年7月1日と明記。品目には第9類共通表を併用する。"
+    },
+    {
+      "id": "rw-rra-hs2022-cet-publication",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.rra.gov.rw/index.php?L=0&id=129",
+          "section": "RRA EAC Customs Union、Common External Tariff欄"
+        }
+      ],
+      "findingJa": "RWのEAC共通表適用の説明と、2025年6月更新のCETおよび2022年版CETの両リンクを確認。"
+    },
+    {
+      "id": "bi-obr-cet2022-implementation",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.obr.bi/index.php/actualites/1599-presentation-ce-mardi-12-07-2022-du-nouveau-tarif-exterieur-commun-aux-agences-en-douane",
+          "section": "OBR 2022年7月12日の通関業者向け新共通関税表の説明、第1～2段落"
+        }
+      ],
+      "findingJa": "登録PDFから本文を再取得できず、同じブルンジ歳入庁による案内でBIのCET 2022運用開始が2022年7月15日、遡及適用が7月1日と確認。EAC原表による品目照合に併用する。"
+    },
+    {
+      "id": "tz-tra-cet-hs2022-coffee-202506",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.tra.go.tz/images/uploads/pages/CET_2022_VERSION_Updated_June_2025.pdf",
+          "section": "TRA CET 2022 Version、2025年6月更新、表紙とPDF 56頁09.01"
+        }
+      ],
+      "findingJa": "TZの公表するEAC共通表で、単一原料の粒状コーヒー豆に限定し、未焙煎・非脱カフェインの090111、焙煎済み・非脱カフェインの090121、焙煎済み・脱カフェインの090122を確認した。国別の特例や適用税率は確認対象外。"
+    },
+    {
+      "id": "ug-ura-cet2022-publication",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://ura.go.ug/en/download/common-external-tariff-2022-version/",
+          "section": "URA Common External Tariff 2022 Version、資料見出しと掲載日"
+        }
+      ],
+      "findingJa": "UGの歳入庁による2022年9月26日付の2022年版共通外部関税表の公表を確認。コーヒー豆には共通表09.01を併用する。"
+    },
+    {
+      "id": "mg-customs-coffee-hs2022-202607",
+      "checkedOn": "2026-12-21",
+      "reviewBy": null,
+      "decision": "hold",
+      "evidence": [
+        {
+          "url": "https://www.douanes.gov.mg/srcs/uploads/2026/07/TARIF-DES-DOUANES-2026-MAJ-LFR.pdf",
+          "section": "Tarif des douanes 2026 MAJ LFR、2026年7月版の表紙と第9類09.01（取得試行）"
+        },
+        {
+          "url": "https://www.douanes.gov.mg/tarifs-des-douanes/",
+          "section": "マダガスカル税関 Tarifs des douanes の公表一覧"
+        }
+      ],
+      "findingJa": "マダガスカル税関の公表案内は確認したが、7月改訂版の原表はHTTP 503。対象版のHS2022表記と丸豆の090111・090121・090122の親項目・焙煎・カフェイン除去区分が未確認。"
+    },
+    {
+      "id": "zw-zimra-coffee-hs2022-si203",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.zimra.co.zw/customs/classification-of-goods/tariff-handbook?download=393:download-tariff-handbook",
+          "section": "S.I. 203/2022、PDF第109–110頁、第9類09.01の未焙煎・焙煎の各号"
+        },
+        {
+          "url": "https://www.zimra.co.zw/customs/classification-of-goods/customs-and-excise-duties-2022",
+          "section": "ZIMRA「Customs and Excise Duties 2022」冒頭、S.I. 203/2022とWCOの2022年改正"
+        }
+      ],
+      "findingJa": "ジンバブエのS.I. 203/2022に基づくHS2022導入時の分類のみ。対象はコーヒーのみの丸豆。090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。後続の税率改正は対象外。"
+    },
+    {
+      "id": "zw-zimra-hs2022-adoption",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.zimra.co.zw/customs/classification-of-goods/customs-and-excise-duties-2022",
+          "section": "ZIMRA「Customs and Excise Duties 2022」冒頭、S.I. 203/2022とWCOの2022年改正"
+        },
+        {
+          "url": "https://www.zimra.co.zw/customs/classification-of-goods/tariff-handbook?download=393:download-tariff-handbook",
+          "section": "S.I. 203/2022、PDF第109–110頁、第9類09.01の未焙煎・焙煎の各号"
+        }
+      ],
+      "findingJa": "ジンバブエのS.I. 203/2022に基づくHS2022導入時の分類のみ。対象はコーヒーのみの丸豆。090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。後続の税率改正は対象外。"
+    },
+    {
+      "id": "mw-rat-coffee-hs2022-2025-reference",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://elibrary.rat.gov.mw/server/api/core/bitstreams/771322c5-bd77-4da8-ad05-71592bd61b1d/content",
+          "section": "MRA、HS2022品目表、PDF第1頁・第57頁09.01の親項目と各号"
+        },
+        {
+          "url": "https://elibrary.rat.gov.mw/items/e800e97d-2b66-4554-9804-ede8539e7c80/full",
+          "section": "Revenue Appeals Tribunal、2025–2027年の品目表の書誌・添付原表"
+        }
+      ],
+      "findingJa": "マラウイの政府電子図書館に掲載されたMRAのHS2022原表を確認。対象はコーヒーのみの丸豆。090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。書誌上の2025–2027年という表示から税率の有効期間を推定しない。"
+    },
+    {
+      "id": "mw-rat-hs2022-tariff-publication",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://elibrary.rat.gov.mw/items/e800e97d-2b66-4554-9804-ede8539e7c80/full",
+          "section": "Revenue Appeals Tribunal、2025–2027年の品目表の書誌・添付原表"
+        },
+        {
+          "url": "https://elibrary.rat.gov.mw/server/api/core/bitstreams/771322c5-bd77-4da8-ad05-71592bd61b1d/content",
+          "section": "MRA、HS2022品目表、PDF第1頁・第57頁09.01の親項目と各号"
+        }
+      ],
+      "findingJa": "マラウイの政府電子図書館に掲載されたMRAのHS2022原表を確認。対象はコーヒーのみの丸豆。090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。書誌上の2025–2027年という表示から税率の有効期間を推定しない。"
+    },
+    {
+      "id": "sc-tradeportal-hs2022-coffee-reference",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.tradeportal.sc/wp-content/uploads/2024/04/Reference-Document-HS-2022-2026-1.xlsx",
+          "section": "Seychelles Trade Portal、Reference Document HS 2022、2026年版、先頭シート09.01"
+        }
+      ],
+      "findingJa": "SCの表計算ファイルで数値901.11、901.21、901.22の先頭ゼロを復元。生豆の非脱カフェイン090111と、焙煎豆の非脱カフェイン090121・脱カフェイン090122を確認。"
+    },
+    {
+      "id": "sc-tradeportal-tariff-publication",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.tradeportal.sc/",
+          "section": "Seychelles Trade Portal、Seychelles Customs tariffの公開リンク"
+        }
+      ],
+      "findingJa": "SC政府ポータルからHS2022参照表の2026年版へのリンクを確認し、リンク先の第9類を別途照合した。"
+    },
+    {
+      "id": "mu-mra-coffee-hs2022-20261001",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.mra.mu/download/TariffInf011026.pdf",
+          "section": "MRA Integrated Tariff、2026年10月1日版、PDF 66頁の09.01"
+        }
+      ],
+      "findingJa": "MUの未焙煎・非脱カフェイン豆090111、焙煎済みの非脱カフェイン豆090121・脱カフェイン豆090122を確認。機関別の条件や適用税率、現物の受入可否は別途確認する。"
+    },
+    {
+      "id": "mu-mra-tariff-publication-202610",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.mra.mu/index.php/customs1/tariff-information",
+          "section": "Mauritius Revenue Authority、Tariff Information、Integrated Tariff as at 01 October 2026"
+        }
+      ],
+      "findingJa": "MU歳入庁による2026年10月1日版の統合表の公開を確認。個別品目の確認には同表の本文が必要。"
+    },
+    {
+      "id": "eaeu-eec-coffee-hs2022-chapter09",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://eec.eaeunion.org/upload/files/catr/ett/ru.09_2022_25.04.2022.pdf",
+          "section": "ユーラシア経済委員会 ТН ВЭД ЕАЭС 第9類、PDF 1～2頁0901"
+        }
+      ],
+      "findingJa": "単一原料の粒状コーヒー豆に限定し、未焙煎・非脱カフェインの090111、焙煎済み・非脱カフェインの090121、焙煎済み・脱カフェインの090122を確認した。AM・BY・KZ・KG・RUの共通分類の先頭6桁に限り、国内例外や制裁、原産地、輸入許可を判定しない。"
+    },
+    {
+      "id": "eaeu-eec-five-country-hs2022-classifications",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://eec.eaeunion.org/upload/files/dep_stat/metadata/classification/%D0%A1%D0%B2%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F%20%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D0%B0%201%20%D1%8F%D0%BD%D0%B2%D0%B0%D1%80%D1%8F%202022.pdf",
+          "section": "ユーラシア経済委員会 2022年1月1日時点分類対応表、PDF 3頁のТН ВЭД ЕАЭС行"
+        }
+      ],
+      "findingJa": "AM・BY・KZ・KG・RUの5列に共通する商品分類体系がHS2022とCN2022に基づくことを確認した。個別の品目には第9類を併用する。"
+    },
+    {
+      "id": "al-customs-nomenclature-coffee-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://dogana.gov.al/dokument/6715/nomenklatura-2026",
+          "section": "アルバニア税関 Nomenklatura 2026、PDF 87頁、第9類0901"
+        }
+      ],
+      "findingJa": "ALの未焙煎で脱カフェインしていない豆090111と、焙煎豆の非脱カフェイン090121・脱カフェイン090122を確認。果皮や代用品の090190には広げない。"
+    },
+    {
+      "id": "rs-customs-coffee-consolidated-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.carina.rs/upload/media/2026/7/17/70031/Regulation_on_harmonization_of_the_Customs_Tariff_nomenclature_for_the_2026_consolidated.pdf",
+          "section": "セルビア関税品目表2026年統合版、官報107/25・45/26、PDF 220頁の0901"
+        }
+      ],
+      "findingJa": "RSの未焙煎・非脱カフェイン豆090111、焙煎済みの非脱カフェイン豆090121・脱カフェイン豆090122を確認。原産地や協定税率を判定しない。"
+    },
+    {
+      "id": "rs-customs-hs2022-basis-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.carina.rs/privreda/tarifski-poslovi/carinska-tarifa/privreda_carinska_tarifa_opste.html",
+          "section": "セルビア税関 Опште、冒頭の2026年規定とПРАВНИ ОСНОВのHS 2022・CN 2026"
+        }
+      ],
+      "findingJa": "RSの2026年関税品目表が参照するHS2022とEUのCN2026、国内官報107/25・45/26を確認。EUから税率を転用しない。"
+    },
+    {
+      "id": "mk-customs-coffee-workbook-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://customs.gov.mk/content/CT%20%202026.xlsx",
+          "section": "北マケドニア税関 CT 2026、先頭シートのCoffee親見出しと配下の符号"
+        }
+      ],
+      "findingJa": "MKの原表で符号の数字ゼロが英小文字oと記されている。第9類の親見出し・品名と対照し、この箇所に限り090111（未焙煎・非脱カフェイン）、090121（焙煎・非脱カフェイン）、090122（焙煎・脱カフェイン）と読んだ。国内細分は決定しない。"
+    },
+    {
+      "id": "me-taricg-coffee-hierarchy-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://taric.carina.co.me/TariCG/public/Browse.jsp?pindent=0&ptarifa=0901000000",
+          "section": "TARICG 第9章 0901 未焙煎・焙煎の各階層"
+        },
+        {
+          "url": "https://taric.carina.co.me/TariCG/public/Browse.jsp?ptarifa=0901110000&pindent=1",
+          "section": "0901 未焙煎 0901 11"
+        },
+        {
+          "url": "https://taric.carina.co.me/TariCG/public/Browse.jsp?ptarifa=0901210000&pindent=1",
+          "section": "0901 焙煎 0901 21・22"
+        },
+        {
+          "url": "https://www.gov.me/upravacarina/carinska-tarifa",
+          "section": "Pravni osnov / Harmonized commodity description and coding system, 2022 edition"
+        }
+      ],
+      "findingJa": "モンテネグロ税関のHS2022資料と分類ツリーを照合。コーヒーのみの未粉砕豆に限定。090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "me-customs-hs2022-reference",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.gov.me/upravacarina/carinska-tarifa",
+          "section": "Pravni osnov / Harmonized commodity description and coding system, 2022 edition"
+        },
+        {
+          "url": "https://taric.carina.co.me/TariCG/public/Browse.jsp?ptarifa=0901110000&pindent=1",
+          "section": "0901 未焙煎 0901 11"
+        },
+        {
+          "url": "https://taric.carina.co.me/TariCG/public/Browse.jsp?ptarifa=0901210000&pindent=1",
+          "section": "0901 焙煎 0901 21・22"
+        }
+      ],
+      "findingJa": "モンテネグロ税関の法的根拠欄でHS2022を確認。品名はTARICGと照合し、2025年の税率案内は使用しない。コーヒーのみの未粉砕豆に限定。090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "md-statistics-hs2022-combined-nomenclature",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://statistica.gov.md/files/files/Clasificatoare/Nomenclatura_Combinat%C4%83_a_Marfurilor_2022_din_15_12_2022.docx",
+          "section": "Nomenclatura combinată 15.12.2022, Capitolul 9, 0901 11・21・22"
+        },
+        {
+          "url": "https://trade.gov.md/ro/articles/nomenclatura-combinata-a-marfurilor-republicii-moldova",
+          "section": "Legea nr. 341 din 15.12.2022、NC第7版と輸入適用の説明"
+        }
+      ],
+      "findingJa": "モルドバ統計局のHS2022導入時の分類表で確認。現行国内税率は対象外。コーヒーのみの未粉砕豆に限定。090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "md-trade-portal-hs2022-adoption",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://trade.gov.md/ro/articles/nomenclatura-combinata-a-marfurilor-republicii-moldova",
+          "section": "Legea nr. 341 din 15.12.2022、NC第7版と輸入適用の説明"
+        },
+        {
+          "url": "https://statistica.gov.md/files/files/Clasificatoare/Nomenclatura_Combinat%C4%83_a_Marfurilor_2022_din_15_12_2022.docx",
+          "section": "Nomenclatura combinată 15.12.2022, Capitolul 9, 0901 11・21・22"
+        }
+      ],
+      "findingJa": "モルドバ全域で輸入品分類に使うNCは2023年1月1日からHS第7版に準拠。品名は統計局分類表で確認。コーヒーのみの未粉砕豆に限定。090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "jo-customs-jcap-coffee-search",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://asytrade.customs.gov.jo/customs/tariff?lang=en",
+          "section": "Jordan Customs JCAP公開フォーム、tariff=0901の照会結果"
+        }
+      ],
+      "findingJa": "JOの未焙煎・非脱カフェイン豆090111、焙煎済みの非脱カフェイン豆090121・脱カフェイン豆090122の記述を照合。真空包装とその他の国内細分は選択せず、粉末や代用品には広げない。"
+    },
+    {
+      "id": "om-customs-coffee-tariff-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.customs.gov.om/media/gmglqkjb/2026-4.pdf",
+          "section": "Oman Customs 2026、PDF 22〜23頁、09 01"
+        }
+      ],
+      "findingJa": "未焙煎・非脱カフェイン090111、焙煎・非脱カフェイン090121、焙煎・脱カフェイン090122の各細分を一つずつ確認。単一の粒状コーヒー豆に限定する。"
+    },
+    {
+      "id": "om-gazette-hs2022-own-schedule-annex2b",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.mjla.gov.om/images/legislation/file/Book317360.pdf",
+          "section": "官報第1636号、Annex 2B、オマーンの譲許表、HS 8 (2022) 欄と通番684〜687"
+        }
+      ],
+      "findingJa": "自国表の版と09011100、09012100、09012200を照合。分類は税関表の09 01と併読し、協定税率・原産資格は判定しない。"
+    },
+    {
+      "id": "li-government-swiss-customs-territory",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.llv.li/de/privatpersonen/mobilitaet-reisen-und-ausland/grenzuebertritt-und-warenverkehr",
+          "section": "Grenzübertritt und Warenverkehr、Gesetze のZollvertragとZollgebiet"
+        }
+      ],
+      "findingJa": "リヒテンシュタインのスイス関税領域への参加を確認。一般表と改訂資料を併読したHS6候補のみとし、EEAでの個別手続や原産地要件は推定しない。"
+    },
+    {
+      "id": "ua-customs-import-control-coffee-2025",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://customs.gov.ua/documents/pro-zatverdzhennia-pereliku-dokumentiv-ta-abo-vidomostei-iaki-neobkhidno-podati-derzhavnii-sluzhbi-ukrayini-z-pitan-bezpeki-kharchovikh-produktiv-ta-zakhistu-spozhivachiv-dlia-zdiisnennia-vidpovidnogo-zakhodu-561",
+          "section": "2025年7月15日命令第352号 品目表 Кава несмажена 0901 11・12"
+        },
+        {
+          "url": "https://customs.gov.ua/news/zagalne-20/post/zakon-ukrayini-no-2697-ix-pro-mitnii-tarif-ukrayini-nabiraie-chinnosti-z-1-sichnia-2023-roku-1016",
+          "section": "法律第2697-IX号の施行案内、УКТЗЕД の基礎となる第7版"
+        }
+      ],
+      "findingJa": "ウクライナ税関掲載のHS2022準拠の輸入管理品目表で確認。コーヒーのみの未焙煎・未粉砕豆に限定し、090111がカフェイン未除去、090112が除去済み。焙煎品と輸入管理の要否は対象外。"
+    },
+    {
+      "id": "ua-customs-hs2022-uktzed-adoption",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://customs.gov.ua/news/zagalne-20/post/zakon-ukrayini-no-2697-ix-pro-mitnii-tarif-ukrayini-nabiraie-chinnosti-z-1-sichnia-2023-roku-1016",
+          "section": "法律第2697-IX号の施行案内、УКТЗЕД の基礎となる第7版"
+        },
+        {
+          "url": "https://customs.gov.ua/documents/pro-zatverdzhennia-pereliku-dokumentiv-ta-abo-vidomostei-iaki-neobkhidno-podati-derzhavnii-sluzhbi-ukrayini-z-pitan-bezpeki-kharchovikh-produktiv-ta-zakhistu-spozhivachiv-dlia-zdiisnennia-vidpovidnogo-zakhodu-561",
+          "section": "2025年7月15日命令第352号 品目表 Кава несмажена 0901 11・12"
+        }
+      ],
+      "findingJa": "ウクライナ税関は2023年1月1日施行の輸入分類がHS2022に準拠すると説明。品目名は命令第352号で確認。コーヒーのみの未焙煎・未粉砕豆に限定し、090111がカフェイン未除去、090112が除去済み。焙煎品と輸入管理の要否は対象外。"
+    },
+    {
+      "id": "bd-nbr-coffee-ch9",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://nbr.gov.bd/uploads/tariff_schedule/Chapter_9.pdf",
+          "section": "第9類PDF 1頁、09.01、包装・重量別の国内細分"
+        }
+      ],
+      "findingJa": "包装・重量で分かれる国内細分はいずれも同じ6桁に集約される。年度やHS版はこの資料単独で確定せず、版は別途WCO導入表との照合を要する。輸入候補はコーヒーのみの未粉砕豆に絞り、090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "np-customs-coffee-2083-84",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://giwmscdnone.gov.np/media/files/%E0%A4%8F%E0%A4%95%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4%20%E0%A4%AD%E0%A4%A8%E0%A5%8D%E0%A4%B8%E0%A4%BE%E0%A4%B0%20%E0%A4%AE%E0%A4%B9%E0%A4%B8%E0%A5%81%E0%A4%B2%20%E0%A4%A6%E0%A4%B0%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A9%E0%A5%A4%E0%A5%A6%E0%A5%AE%E0%A5%AA_qv4xx54.pdf",
+          "section": "ネパール会計年度2083/84、PDF 47頁（印刷35頁）第9類 ०९.०१"
+        }
+      ],
+      "findingJa": "ネパール語の焙煎・カフェイン除去の区別と数字०९०१.११.००、०९०१.२१.००、०९०१.२२.००を照合した。HS版は別途WCO導入表で確認する。輸入候補はコーヒーのみの未粉砕豆に絞り、090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "pk-fbr-coffee-2026-27",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://download1.fbr.gov.pk/Docs/20268251181330180Tariff-2026-27.pdf",
+          "section": "FY2026/27関税表PDF 23頁、09.01のPCT各行"
+        },
+        {
+          "url": "https://www.fbr.gov.pk/Budget2022-23/SalientFeatures/Salient-Feature.pdf",
+          "section": "2022/23年度予算案内1頁、WCO HS2022採用の項"
+        }
+      ],
+      "findingJa": "当該年度のPCTで0901.1100・0901.2100・0901.2200の先頭6桁と各条件が一致した。追加税・軽減措置は検証対象外。輸入候補はコーヒーのみの未粉砕豆に絞り、090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "pk-fbr-hs2022-adoption",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.fbr.gov.pk/Budget2022-23/SalientFeatures/Salient-Feature.pdf",
+          "section": "2022/23年度予算案内1頁、WCO HS2022採用の項"
+        },
+        {
+          "url": "https://download1.fbr.gov.pk/Docs/20268251181330180Tariff-2026-27.pdf",
+          "section": "FY2026/27関税表PDF 23頁、09.01のPCT各行"
+        }
+      ],
+      "findingJa": "パキスタンのHS2022導入日を2022年7月1日とする案内を確認した。版の補足資料に限り、分類内容は当該年度のPCTで照合した。輸入候補はコーヒーのみの未粉砕豆に絞り、090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "lk-customs-coffee-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.customs.gov.lk/wp-content/uploads/2026/11/Tariff%20Guide%20%20Updated%2003.11.2026/3.Tariff%202022%20Section%20II%20Final%20Printable%20(Chapter%206-14)/Tariff%202022%20Section%20I%20Final_Chap_09.pdf",
+          "section": "2026 Tariff Guide, Section II, Ch. 9 p.1, 09.01, 0901.11.10/.90, 0901.21, 0901.22"
+        },
+        {
+          "url": "https://www.customs.gov.lk/wp-content/uploads/2026/11/Tariff%20Guide%20%20Updated%2003.11.2026/1.%20Preamble/Preamble%20intergrated.pdf",
+          "section": "Sri Lanka Customs Tariff Guide 2026, Preamble pp.2–3, HS 2022"
+        }
+      ],
+      "findingJa": "スリランカ税関のHS2022参考表で種子とその他の区分を確認。コーヒーのみの粒状豆に限定し、未焙煎・カフェイン未除去090111、焙煎・未除去090121、焙煎・除去済み090122を照合。国内細分は選択しない。"
+    },
+    {
+      "id": "lk-customs-hs2022-preamble",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.customs.gov.lk/wp-content/uploads/2026/11/Tariff%20Guide%20%20Updated%2003.11.2026/1.%20Preamble/Preamble%20intergrated.pdf",
+          "section": "Sri Lanka Customs Tariff Guide 2026, Preamble pp.2–3, HS 2022"
+        },
+        {
+          "url": "https://www.customs.gov.lk/wp-content/uploads/2026/11/Tariff%20Guide%20%20Updated%2003.11.2026/3.Tariff%202022%20Section%20II%20Final%20Printable%20(Chapter%206-14)/Tariff%202022%20Section%20I%20Final_Chap_09.pdf",
+          "section": "2026 Tariff Guide, Section II, Ch. 9 p.1, 09.01, 0901.11.10/.90, 0901.21, 0901.22"
+        }
+      ],
+      "findingJa": "スリランカの輸入ガイドがHS2022を採用し、法的文書ではない旨を明記。第9類の3候補を参照する根拠に限定する。"
+    },
+    {
+      "id": "bt-drc-coffee-2022",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://ecms.gov.bt/frontend/images/publication/1757981817158149.pdf",
+          "section": "Bhutan Trade Classification 2022, 7th ed., Foreword, Ch. 9 p.46, 0901.11.00/.21.00/.22.00"
+        },
+        {
+          "url": "https://ecms.gov.bt/publication/btc-and-tariff-schedule",
+          "section": "eCMS, BTC & Tariff Schedule, Amended 2026 掲載項目とリンク先表紙"
+        }
+      ],
+      "findingJa": "ブータン第7版序文でHS6桁と国内追加2桁の区別を確認。コーヒーのみの粒状豆に限定し、未焙煎・カフェイン未除去090111、焙煎・未除去090121、焙煎・除去済み090122を照合。"
+    },
+    {
+      "id": "bt-ecms-classification-index",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://ecms.gov.bt/publication/btc-and-tariff-schedule",
+          "section": "eCMS, BTC & Tariff Schedule, Amended 2026 掲載項目とリンク先表紙"
+        },
+        {
+          "url": "https://ecms.gov.bt/frontend/images/publication/1757981817158149.pdf",
+          "section": "Bhutan Trade Classification 2022, 7th ed., Foreword, Ch. 9 p.46, 0901.11.00/.21.00/.22.00"
+        }
+      ],
+      "findingJa": "ブータン当局の掲載リンクから2022年第7版の第9類3区分を確認。2026年改正表示から改正の全反映や適用税率は判断しない。"
+    },
+    {
+      "id": "fj-frcs-coffee-2026-27",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://frcs.org.fj/files/2026/09/HS-2022-with-2026-2027-Budget-Amendments.pdf",
+          "section": "2026/27年度予算改正版のPDF 68～69頁、第9類 09.01"
+        },
+        {
+          "url": "https://frcs.org.fj/our-services/customs/trade-business/customs-tariff/hs/",
+          "section": "FRCS公式配布一覧の公開索引、HS2022の2026/27年度予算改正版"
+        }
+      ],
+      "findingJa": "統計用の番号を除き、品目番号0901.11.00・0901.21.00・0901.22.00を照合した。税率・優遇の適用は対象外。輸入候補はコーヒーのみの未粉砕豆に絞り、090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "fj-frcs-hs2022-index",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://frcs.org.fj/our-services/customs/trade-business/customs-tariff/hs/",
+          "section": "FRCS公式配布一覧の公開索引、HS2022の2026/27年度予算改正版"
+        },
+        {
+          "url": "https://frcs.org.fj/files/2026/09/HS-2022-with-2026-2027-Budget-Amendments.pdf",
+          "section": "2026/27年度予算改正版のPDF 68～69頁、第9類 09.01"
+        }
+      ],
+      "findingJa": "公式一覧の公開索引本文でHS2022の2026/27年度予算改正版を確認した。配布元と版の確認に限定し、品目区分は同庁のPDFで照合した。輸入候補はコーヒーのみの未粉砕豆に絞り、090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "pg-customs-coffee-hs2022",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://customs.gov.pg/uploads/HS%202022%20Import%20%26%20Export%20Tariff%20Act.pdf",
+          "section": "輸入税表PDF 34頁、第9類 09.01、Green beansと焙煎後の細分"
+        }
+      ],
+      "findingJa": "0901.11の生豆細分を確認し、焙煎豆の香味付け等の国内細分とは区別した。基礎分類のみを参照し、HS版は別途WCO導入表と照合する。輸入候補はコーヒーのみの未粉砕豆に絞り、090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "vu-customs-coffee-hs2022-v4",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://vanuatucustoms.gov.vu/images/Customs_Tariff/HS2022_English_Version_Final_V4.pdf",
+          "section": "英語版V4の表紙とPDF 62頁、Schedule 1 09.01"
+        }
+      ],
+      "findingJa": "表紙のHS2022表記、品目番号0901.11.00・0901.21.00・0901.22.00を照合した。輸入物品税やVATを転用しない。輸入候補はコーヒーのみの未粉砕豆に絞り、090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "pw-customs-coffee-hs2022",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://bcbp.pw/wp-content/uploads/2024/02/PALAU-HS2022.pdf",
+          "section": "税関・国境保護局のHS2022表紙とPDF 64頁、Schedule 1 09.01"
+        }
+      ],
+      "findingJa": "表紙のHS2022表記、品目番号0901.11.00・0901.21.00・0901.22.00を確認した。PGSTや免税等は対象外。輸入候補はコーヒーのみの未粉砕豆に絞り、090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "ck-mfem-coffee-hs2022",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.mfem.gov.ck/_files/ugd/dbdf40_02d6ca6a6ae54d3fbd45b2d4cce2cf23.pdf",
+          "section": "MFEM配布PDF 51頁、09.01の生豆と焙煎豆の各行"
+        },
+        {
+          "url": "https://www.mfem.gov.ck/post/cook-islands-customs-tariff-hs2022",
+          "section": "MFEM、2025年12月22日の導入案内と品目表へのリンク"
+        }
+      ],
+      "findingJa": "導入案内からリンクされた資料の生豆0901.11.20および焙煎豆0901.21.00・0901.22.00を確認した。旧HS2017版とは区別する。輸入候補はコーヒーのみの未粉砕豆に絞り、090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "ck-mfem-hs2022-notice",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.mfem.gov.ck/post/cook-islands-customs-tariff-hs2022",
+          "section": "MFEM、2025年12月22日の導入案内と品目表へのリンク"
+        },
+        {
+          "url": "https://www.mfem.gov.ck/_files/ugd/dbdf40_02d6ca6a6ae54d3fbd45b2d4cce2cf23.pdf",
+          "section": "MFEM配布PDF 51頁、09.01の生豆と焙煎豆の各行"
+        }
+      ],
+      "findingJa": "公表日と2025年12月10日のHS2022導入日、PDFリンクの一致を確認した。版の補足資料とし、各品目はリンク先の表で照合した。輸入候補はコーヒーのみの未粉砕豆に絞り、090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "mm-customs-coffee-hs2022",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://customs.gov.mm/wp-content/uploads/2024/10/Customs-Tariff-of-Myanmar-2022-updated19.12.2022.pdf",
+          "section": "税関公表PDFの公開索引本文、2頁・5頁の体系説明および81頁のWCO HS列とAHTN列"
+        }
+      ],
+      "findingJa": "HS2022の6桁とAHTN2022の8桁を区別し、公開索引で焙煎豆の未粉砕の細分も確認した。すべての改正を反映した現行税率の検証は対象外。輸入候補はコーヒーのみの未粉砕豆に絞り、090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "bn-rced-coffee-bdttc2022",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://bruneitrade.mofe.gov.bn/wp-content/uploads/2026/02/BDTTC-2022.pdf",
+          "section": "BDTTC 2022, Introduction p.4, Ch. 9 p.50, 0901.11/.21/.22, Unground"
+        },
+        {
+          "url": "https://www.customs.gov.bn/import/",
+          "section": "Import, Classification of Imported Goods, BDTTC 2022 / AHTN 2022"
+        }
+      ],
+      "findingJa": "ブルネイの2023年5月17日施行版で焙煎豆の非粉砕区分を確認。コーヒーのみの粒状豆に限定し、未焙煎・カフェイン未除去090111、焙煎・未除去090121、焙煎・除去済み090122を照合。"
+    },
+    {
+      "id": "bn-rced-import-hs2022",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.customs.gov.bn/import/",
+          "section": "Import, Classification of Imported Goods, BDTTC 2022 / AHTN 2022"
+        },
+        {
+          "url": "https://bruneitrade.mofe.gov.bn/wp-content/uploads/2026/02/BDTTC-2022.pdf",
+          "section": "BDTTC 2022, Introduction p.4, Ch. 9 p.50, 0901.11/.21/.22, Unground"
+        }
+      ],
+      "findingJa": "ブルネイ税関の輸入分類はAHTN2022に基づくBDTTC2022を使用。対照表の第9類3区分の版を裏付ける。"
+    },
+    {
+      "id": "nc-customs-coffee-2023",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://douane.gouv.nc/sites/default/files/atoms/files/tarif_des_douanes_mj01012023.pdf",
+          "section": "Tarif des douanes au 01/01/2023, Ch. 9 p.59, 0901.11.00, 0901.21.10, 0901.22.10"
+        },
+        {
+          "url": "https://douane.gouv.nc/sites/default/files/atoms/files/doc310122-31012022105934.pdf",
+          "section": "2022年1月31日付税関通知第22000126号、SH 2022 導入の本文"
+        }
+      ],
+      "findingJa": "ニューカレドニア2023年1月版で焙煎豆の粒状区分を含めて確認。コーヒーのみの粒状豆に限定し、未焙煎・カフェイン未除去090111、焙煎・未除去090121、焙煎・除去済み090122を照合。"
+    },
+    {
+      "id": "nc-customs-hs2022-notice",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://douane.gouv.nc/sites/default/files/atoms/files/doc310122-31012022105934.pdf",
+          "section": "2022年1月31日付税関通知第22000126号、SH 2022 導入の本文"
+        },
+        {
+          "url": "https://douane.gouv.nc/sites/default/files/atoms/files/tarif_des_douanes_mj01012023.pdf",
+          "section": "Tarif des douanes au 01/01/2023, Ch. 9 p.59, 0901.11.00, 0901.21.10, 0901.22.10"
+        }
+      ],
+      "findingJa": "ニューカレドニアで2022年2月1日にSH2022を導入した旨を画像原本で確認。第9類3区分の基礎版に限る。"
+    },
+    {
+      "id": "ca-cbsa-ch39-products-hs6-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/02/ch39-eng.html",
+          "section": "CBSA T2026-2 39.24、3924.10"
+        },
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/03/ch39-eng.html",
+          "section": "CBSA T2026-3（2026-12-01適用）で当該6桁の記述と注を再照合。39.24、3924.10"
+        },
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/01-99/01-99-2026-3-eng.pdf",
+          "section": "T2026-3 統合PDF 第774ページ、該当品目の6桁部分を照合"
+        }
+      ],
+      "findingJa": "家庭で料理を盛るポリプロピレン単一素材の再使用可能な完成皿はプラスチック製食器392410。電気・機械機能のない単品に限定する。"
+    },
+    {
+      "id": "ca-cbsa-ch40-products-hs6-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/02/ch40-eng.html",
+          "section": "CBSA T2026-2 40.16、4016.10、4016.92"
+        },
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/03/ch40-eng.html",
+          "section": "CBSA T2026-3（2026-12-01適用）で当該6桁の記述と注を再照合。40.16、4016.10、4016.92"
+        },
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/01-99/01-99-2026-3-eng.pdf",
+          "section": "T2026-3 統合PDF 第805ページ、該当品目の6桁部分を照合"
+        }
+      ],
+      "findingJa": "硬質ゴムを除く加硫ゴム製品で、気泡性ゴムの401610を除いた消しゴムは401692。鉛筆用の完成品単体に限定する。"
+    },
+    {
+      "id": "ca-cbsa-ch44-products-hs6-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/02/ch44-eng.html",
+          "section": "CBSA T2026-2 第44類注6、44.19、4419.12"
+        },
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/03/ch44-eng.html",
+          "section": "CBSA T2026-3（2026-12-01適用）で当該6桁の記述と注を再照合。第44類注6、44.19、4419.12"
+        },
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/01-99/01-99-2026-3-eng.pdf",
+          "section": "T2026-3 統合PDF 第872ページ、該当品目の6桁部分を照合"
+        }
+      ],
+      "findingJa": "木製食卓用品の竹製品に箸を明記。竹のみを用い、塗装も異素材もない食事用の完成箸一膳は441912。"
+    },
+    {
+      "id": "ca-cbsa-ch48-products-hs6-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/02/ch48-eng.html",
+          "section": "CBSA T2026-2 48.20、4820.20"
+        },
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/03/ch48-eng.html",
+          "section": "CBSA T2026-3（2026-12-01適用）で当該6桁の記述と注を再照合。48.20、4820.20"
+        },
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/01-99/01-99-2026-3-eng.pdf",
+          "section": "T2026-3 統合PDF 第921ページ、該当品目の6桁部分を照合"
+        }
+      ],
+      "findingJa": "学校の練習用に綴じた紙の学習帳は482020。白紙または筆記用罫線だけの一冊に限定し、教材本文を印刷した本は除く。"
+    },
+    {
+      "id": "ca-cbsa-ch49-products-hs6-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/02/ch49-eng.html",
+          "section": "CBSA T2026-2 第49類注5・6、49.01、4901.10、4901.91、4901.99"
+        },
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/03/ch49-eng.html",
+          "section": "CBSA T2026-3（2026-12-01適用）で当該6桁の記述と注を再照合。第49類注5・6、49.01、4901.10、4901.91、4901.99"
+        },
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/01-99/01-99-2026-3-eng.pdf",
+          "section": "T2026-3 統合PDF 第927ページ、該当品目の6桁部分を照合"
+        }
+      ],
+      "findingJa": "紙に印刷した本文主体の製本小説一冊は490199。単票、辞書・百科事典、広告主体の刊行物、絵主体の児童書、定期刊行物を除く。"
+    },
+    {
+      "id": "ca-cbsa-ch61-products-hs6-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/02/ch61-eng.html",
+          "section": "CBSA T2026-2 第61類注5、61.09、6109.10"
+        },
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/03/ch61-eng.html",
+          "section": "CBSA T2026-3（2026-12-01適用）で当該6桁の記述と注を再照合。第61類注5、61.09、6109.10"
+        },
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/01-99/01-99-2026-3-eng.pdf",
+          "section": "T2026-3 統合PDF 第1091ページ、該当品目の6桁部分を照合"
+        }
+      ],
+      "findingJa": "成人用の綿100%の編み地の半袖Tシャツは610910。襟や開きのない丸首で、裾は縫い上げのみとし、裾を締める加工のあるものを除いた新品単品に限る。"
+    },
+    {
+      "id": "ca-cbsa-ch63-products-hs6-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/02/ch63-eng.html",
+          "section": "CBSA T2026-2 第63類注1・2、63.02、6302.10、6302.21、6302.31"
+        },
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/03/ch63-eng.html",
+          "section": "CBSA T2026-3（2026-12-01適用）で当該6桁の記述と注を再照合。第63類注1・2、63.02、6302.10、6302.21、6302.31"
+        },
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/01-99/01-99-2026-3-eng.pdf",
+          "section": "T2026-3 統合PDF 第1144ページ、該当品目の6桁部分を照合"
+        }
+      ],
+      "findingJa": "綿100%の織物製ベッドシーツのうち、編物でも捺染品でもないものは630231。中綿のない新品の完成シーツ単品に限る。"
+    },
+    {
+      "id": "ca-cbsa-ch65-products-hs6-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/02/ch65-eng.html",
+          "section": "CBSA T2026-2 第65類注1、6505.00、6506.10"
+        },
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/03/ch65-eng.html",
+          "section": "CBSA T2026-3（2026-12-01適用）で当該6桁の記述と注を再照合。第65類注1、6505.00、6506.10"
+        },
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/01-99/01-99-2026-3-eng.pdf",
+          "section": "T2026-3 統合PDF 第1179ページ、該当品目の6桁部分を照合"
+        }
+      ],
+      "findingJa": "綿100%の編み地で作った新品ニット帽の完成品単体は650500。保護機能のある安全帽や中古品は対象外。"
+    },
+    {
+      "id": "ca-cbsa-ch66-products-hs6-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/02/ch66-eng.html",
+          "section": "CBSA T2026-2 66.01、6601.10、6601.91、6601.99、66.03"
+        },
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/03/ch66-eng.html",
+          "section": "CBSA T2026-3（2026-12-01適用）で当該6桁の記述と注を再照合。66.01、6601.10、6601.91、6601.99、66.03"
+        },
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/01-99/01-99-2026-3-eng.pdf",
+          "section": "T2026-3 統合PDF 第1184ページ、該当品目の6桁部分を照合"
+        }
+      ],
+      "findingJa": "伸縮式中棒を備えた手持ち雨傘の完成品一個は660191。庭用・ビーチ用の類似傘や部品だけのものは除く。"
+    },
+    {
+      "id": "ca-cbsa-ch73-products-hs6-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/02/ch73-eng.html",
+          "section": "CBSA T2026-2 73.23、7323.91〜7323.93"
+        },
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/03/ch73-eng.html",
+          "section": "CBSA T2026-3（2026-12-01適用）で当該6桁の記述と注を再照合。73.23、7323.91〜7323.93"
+        },
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/01-99/01-99-2026-3-eng.pdf",
+          "section": "T2026-3 統合PDF 第1377ページ、該当品目の6桁部分を照合"
+        }
+      ],
+      "findingJa": "家庭の調理用でステンレス鋼だけからなる鍋は732393。鋳鉄製品を除き、電熱機能がない完成した片手鍋の単品に限る。"
+    },
+    {
+      "id": "ca-cbsa-ch85-products-hs6-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/02/ch85-eng.html",
+          "section": "CBSA T2026-2 85.18、8518.30"
+        },
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/03/ch85-eng.html",
+          "section": "CBSA T2026-3（2026-12-01適用）で当該6桁の記述と注を再照合。85.18、8518.30"
+        },
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/01-99/01-99-2026-3-eng.pdf",
+          "section": "T2026-3 統合PDF 第1689ページ、該当品目の6桁部分を照合"
+        }
+      ],
+      "findingJa": "音声を聴くための有線専用ヘッドホンの完成品単体は851830。補聴機能、再生機やラジオの内蔵がないものに限る。"
+    },
+    {
+      "id": "ca-cbsa-ch95-products-hs6-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/02/ch95-eng.html",
+          "section": "CBSA T2026-2 9503.00"
+        },
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/03/ch95-eng.html",
+          "section": "CBSA T2026-3（2026-12-01適用）で当該6桁の記述と注を再照合。9503.00"
+        },
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/01-99/01-99-2026-3-eng.pdf",
+          "section": "T2026-3 統合PDF 第1944ページ、該当品目の6桁部分を照合"
+        }
+      ],
+      "findingJa": "パズル全般を含む950300に、娯楽用の木製ジグソーパズルが該当する。機構や電子部品のない木製の完品一組に絞る。"
+    },
+    {
+      "id": "ca-cbsa-ch96-products-hs6-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/02/ch96-eng.html",
+          "section": "CBSA T2026-2 第96類注1、96.08、9608.10、9608.20、96.09、9609.10"
+        },
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/03/ch96-eng.html",
+          "section": "CBSA T2026-3（2026-12-01適用）で当該6桁の記述と注を再照合。第96類注1、96.08、9608.10、9608.20、96.09、9609.10"
+        },
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/01-99/01-99-2026-3-eng.pdf",
+          "section": "T2026-3 統合PDF 第1965・1966・1968ページ、該当品目の6桁部分を照合"
+        }
+      ],
+      "findingJa": "筆記用ボールペン960810、フェルト・多孔質ペン先のマーカー960820、黒鉛芯を木軸で固定した筆記・描画用鉛筆960910を確認。各完成品単体に限り、複合ペン、繰出し式鉛筆、部品は除く。"
+    },
+    {
+      "id": "ca-cbsa-hs2022-adoption-cn21-19",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn21-19-eng.html",
+          "section": "Customs Notice 21-19 第1・5項"
+        },
+        {
+          "url": "https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/",
+          "section": "Customs Tariff 2026、T2026-2（2026-09-01）及びT2026-3（2026-12-01）"
+        }
+      ],
+      "findingJa": "カナダのHS2022採用は2022年1月1日から。品目の判断は各章のT2026-2と12月1日適用のT2026-3を照合し、輸入向けの6桁候補に限る。"
+    },
+    {
+      "id": "eu-customs-territorial-scope-2026",
+      "decision": "verified",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-30",
+      "evidence": [
+        {
+          "url": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-directive/how-does-vat-work/territorial-scope_en",
+          "section": "税関規則欄でAX、GF、GP、MQ、RE、YT、MF、MC、SMの範囲を照合。VAT・物品税は別扱い。"
+        }
+      ],
+      "findingJa": "税関規則欄でAX、GF、GP、MQ、RE、YT、MF、MC、SMの範囲を照合。VAT・物品税は別扱い。"
+    },
+    {
+      "id": "eu-ucc-article4-territories",
+      "decision": "verified",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2027-01-04",
+      "evidence": [
+        {
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0952-20221212",
+          "section": "第4条1項の仏・フィンランド領域と2項のモナコを確認。仏海外領域の適用は欧州委員会の地域別資料も要求する。"
+        }
+      ],
+      "findingJa": "第4条1項の仏・フィンランド領域と2項のモナコを確認。仏海外領域の適用は欧州委員会の地域別資料も要求する。"
+    },
+    {
+      "id": "ad-eu-customs-union-scope",
+      "decision": "verified",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2027-01-06",
+      "evidence": [
+        {
+          "url": "https://taxation-customs.ec.europa.eu/andorra-customs-unions-and-preferential-arrangements_en",
+          "section": "アンドラ関税同盟の対象はHS25〜97類。今回の63類・69類に限定する。"
+        }
+      ],
+      "findingJa": "アンドラ関税同盟の対象はHS25〜97類。今回の63類・69類に限定する。"
+    },
+    {
+      "id": "ad-eu-agreement-1990-consolidated-2016",
+      "decision": "verified",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2027-01-08",
+      "evidence": [
+        {
+          "url": "https://eur-lex.europa.eu/eli/agree_internation/1990/680/2016-01-01/eng",
+          "section": "協定第2条、第7条の範囲と共通関税の取扱いを照合。アンドラ国内の個別裁定は取得していない。"
+        }
+      ],
+      "findingJa": "協定第2条、第7条の範囲と共通関税の取扱いを照合。アンドラ国内の個別裁定は取得していない。"
+    },
+    {
+      "id": "sm-eu-cooperation-customs-union-2002",
+      "decision": "verified",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2027-01-07",
+      "evidence": [
+        {
+          "url": "https://eur-lex.europa.eu/eli/agree_internation/2002/245/oj/eng",
+          "section": "協定第2条・第7条の適用範囲と共通関税を確認。鉄鋼等の例外に該当しない63類と69類に限る。"
+        }
+      ],
+      "findingJa": "協定第2条・第7条の適用範囲と共通関税を確認。鉄鋼等の例外に該当しない63類と69類に限る。"
+    },
+    {
+      "id": "pr-gao-us-customs-territory-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://files.gao.gov/reports/GAO-26-107811/index.html",
+          "section": "GAO-26-107811, Table 1, Puerto Rico, HTSUS"
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-19/chapter-I/part-101/section-101.1",
+          "section": "19 CFR 101.1, Customs territory of the United States"
+        },
+        {
+          "url": "https://www.usitc.gov/sites/default/files/tata/hts/hts_2026_revision_24_json.json",
+          "section": "2026 HTS Revision 24, 9617.00 and 6912.00"
+        }
+      ],
+      "findingJa": "プエルトリコが米国関税領域に含まれHTSUSを用いる範囲で、真空二重構造のステンレス製飲料容器完成品961700と焼成した非磁器のせっ器製飲用カップ691200の単品候補を確認。他の米国関連地域は対象外。"
+    },
+    {
+      "id": "ag-customs-hs2007-coffee-reference-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://customs.gov.ag/resources/pdf/The_Customs_Duties_%28Amendment%29_Act_2011.pdf",
+          "section": "Antigua and Barbuda, Act 20 of 2011, PDF pp. 5–6, 103, 09.01"
+        }
+      ],
+      "findingJa": "アンティグア・バーブーダの2011年法に附属するHS2007第4版のみ。純粋な粒状コーヒー豆に限り、未焙煎・未脱カフェインは090111、焙煎・未脱カフェインは090121、焙煎・脱カフェイン済みは090122。現行税表やHS2022の根拠には使用しない。"
+    },
+    {
+      "id": "ai-customs-hs2017-coffee-reference-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://customs.gov.ai/wp-content/uploads/2020/01/Anguilla-HS2017-Tariff-Final.pdf",
+          "section": "2019年規則 First Schedule、HS2017、09.01"
+        }
+      ],
+      "findingJa": "アンギラのHS2017参照。混合用の生豆とその他の内訳は国内細分として区別。コーヒー単品の丸豆に絞り、090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。"
+    },
+    {
+      "id": "aw-customs-hs2012-coffee-reference-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://asycuda.douane.aw/documents/Tarief%20van%20invoerrechten_versie%201%20augustus%202023%20%28GS%202012%29.pdf",
+          "section": "2023年8月版 p.34、09.01"
+        },
+        {
+          "url": "https://asycuda.douane.aw/portal/content.jsf?c=tariff",
+          "section": "ASYCUDAの2023年8月1日版ダウンロード欄"
+        }
+      ],
+      "findingJa": "アルバのHS2012参照。公表ページのGS2012指定と併読した。半焙煎品は対象外。コーヒー単品の丸豆に絞り、090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。"
+    },
+    {
+      "id": "bm-customs-hs2022-coffee-reference-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.gov.bm/files/media-library/20260413/e1311751-2026_customs_tariff_act_1970_first_schedule_final_2026.03.31v1r0.pdf",
+          "section": "2026年 First Schedule p.44、09.01"
+        },
+        {
+          "url": "https://parliament.bm/admin/uploads/hansards/bef22754b366d90b4bf47ac3cac654df.pdf",
+          "section": "2021年12月10日議会議事録 pp.58–59、First Schedule差し替えの審議"
+        }
+      ],
+      "findingJa": "バミューダのHS2022参照。2021年12月議会のHS2022改正審議と併読し、国内7桁の上位6桁のみ照合。コーヒー単品の丸豆に絞り、090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。"
+    },
+    {
+      "id": "cw-customs-hs2017-coffee-reference-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://douane.cw/wp-content/uploads/2026/10/Tarief-van-Invoerrechten-versie-2017.pdf",
+          "section": "2017年版 pp.1・57、09.01"
+        },
+        {
+          "url": "https://treatydatabase.overheid.nl/nl/Verdrag/Details/013786",
+          "section": "条約013786、成立日・発効日・王国内の適用地域"
+        }
+      ],
+      "findingJa": "キュラソーのHS2017参照。オランダ条約記録で当該地域へのHS2017改正適用を併せて確認。コーヒー単品の丸豆に絞り、090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。"
+    },
+    {
+      "id": "dm-customs-hs2017-coffee-reference-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://customs.gov.dm/uploads/HS_2017_new_a8f4ed247b.pdf",
+          "section": "税関公開CET pp.1・84、HS2017、09.01"
+        }
+      ],
+      "findingJa": "ドミニカ国のHS2017参照。当該税関の公開版に限定し、CARICOM他国には拡張しない。コーヒー単品の丸豆に絞り、090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。"
+    },
+    {
+      "id": "gd-customs-hs2012-coffee-reference-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://grenadaparliament.gd/wp-content/uploads/2021/08/S.R.O.-13-of-2014-Caricom-Common-External-Tariff.pdf",
+          "section": "S.R.O. 13/2014 附属書 pp.2・53、HS2012、09.01"
+        }
+      ],
+      "findingJa": "グレナダのHS2012参照。生豆の用途別細分は確定せず、当該附属書の版のみ参照。コーヒー単品の丸豆に絞り、090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。"
+    },
+    {
+      "id": "gy-customs-hs2017-coffee-reference-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.gra.gov.gy/wp-content/uploads/2020/12/HS-2017-version.pdf",
+          "section": "GRA公開CET pp.1・75、HS2017、09.01"
+        }
+      ],
+      "findingJa": "ガイアナのHS2017参照。公表された品目記述に限定し、命令の公布・現行適用は判断しない。コーヒー単品の丸豆に絞り、090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。"
+    },
+    {
+      "id": "ht-customs-hs2022-coffee-reference-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.douane.gouv.ht/wp-content/uploads/2025/01/Tarif-NDP-SH-2022.pdf",
+          "section": "税関 NDP pp.1・56、SH2022、0901"
+        }
+      ],
+      "findingJa": "ハイチのHS2022参照。国内8桁の上位6桁とフランス語の親項目・細目を照合。コーヒー単品の丸豆に絞り、090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。"
+    },
+    {
+      "id": "lc-customs-hs2022-coffee-reference-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://exportsaintlucia.org/wp-content/uploads/2026/07/HS-2022-TARIFF.pdf",
+          "section": "SI 151/2025 Schedule 4、pp.1・96、HS2022、09.01"
+        }
+      ],
+      "findingJa": "セントルシアのHS2022参照。附属表第4の差し替えとHS2022版の明示を確認。用途別細分は対象外。コーヒー単品の丸豆に絞り、090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。"
+    },
+    {
+      "id": "ms-customs-hs2017-coffee-reference-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://mcrs.gov.ms/wp-content/uploads/2022/08/Customs-2021-Tariff-Using-2017-HS-Code-SRO-27-of-2021.pdf",
+          "section": "SRO 27/2021 First Schedule、pp.1・55、HS2017、09.01"
+        }
+      ],
+      "findingJa": "モントセラトのHS2017参照。同地域の公表表に限定。コーヒー殻・代用品を除外。コーヒー単品の丸豆に絞り、090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。"
+    },
+    {
+      "id": "pm-customs-hs2022-coffee-reference-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.douane975.fr/wp-content/uploads/2023/01/Annexe-deliberation-301-2022-tarif_douane-2022-.pdf",
+          "section": "決議301号附属書 pp.1・47、SH2022、0901"
+        }
+      ],
+      "findingJa": "サンピエール島・ミクロン島のHS2022参照。2023年1月1日適用と記された地域独自表を照合。フランス本土の税表は使わない。コーヒー単品の丸豆に絞り、090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。"
+    },
+    {
+      "id": "aw-customs-gs2012-publishing-page",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://asycuda.douane.aw/portal/content.jsf?c=tariff",
+          "section": "ASYCUDAの2023年8月1日版ダウンロード欄"
+        },
+        {
+          "url": "https://asycuda.douane.aw/documents/Tarief%20van%20invoerrechten_versie%201%20augustus%202023%20%28GS%202012%29.pdf",
+          "section": "2023年8月版 p.34、09.01"
+        }
+      ],
+      "findingJa": "アルバのHS2012参照。公表ページ上のGS2012版表示を確認し、対となる税関PDFで3細目を照合。コーヒー単品の丸豆に絞り、090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。"
+    },
+    {
+      "id": "bm-parliament-hs2022-first-schedule-reference",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://parliament.bm/admin/uploads/hansards/bef22754b366d90b4bf47ac3cac654df.pdf",
+          "section": "2021年12月10日議会議事録 pp.58–59、First Schedule差し替えの審議"
+        },
+        {
+          "url": "https://www.gov.bm/files/media-library/20260413/e1311751-2026_customs_tariff_act_1970_first_schedule_final_2026.03.31v1r0.pdf",
+          "section": "2026年 First Schedule p.44、09.01"
+        }
+      ],
+      "findingJa": "バミューダのHS2022参照。HS2022に伴う2022年4月改正の審議を確認。3細目の根拠は別の2026年政府公表表。コーヒー単品の丸豆に絞り、090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。"
+    },
+    {
+      "id": "nl-treaty-hs2017-bq-cw-sx-adoption-reference",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://treatydatabase.overheid.nl/nl/Verdrag/Details/013786",
+          "section": "条約013786、成立日・発効日・王国内の適用地域"
+        },
+        {
+          "url": "https://douane.cw/wp-content/uploads/2026/10/Tarief-van-Invoerrechten-versie-2017.pdf",
+          "section": "2017年版 pp.1・57、09.01"
+        },
+        {
+          "url": "https://zoek.officielebekendmakingen.nl/trb-2020-121.html",
+          "section": "Tractatenblad 2020, 121、2018年1月1日統合版、Chapter 9、09.01"
+        }
+      ],
+      "findingJa": "カリブ・オランダ3島、キュラソー、シント・マールテンのHS2017参照。2014年6月27日成立の改正について、ボネール、シント・ユースタティウス、サバ、キュラソー、シント・マールテンへの2017年1月1日適用を確認。品目はキュラソー税関表と他地域の条約統合附属書で照合。コーヒー単品の丸豆に絞り、090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。"
+    },
+    {
+      "id": "nl-official-gazette-hs2017-coffee-bq-sx-reference",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://zoek.officielebekendmakingen.nl/trb-2020-121.html",
+          "section": "Tractatenblad 2020, 121、2018年1月1日統合版、Chapter 9、09.01"
+        },
+        {
+          "url": "https://treatydatabase.overheid.nl/nl/Verdrag/Details/013786",
+          "section": "条約013786、成立日・発効日・王国内の適用地域"
+        }
+      ],
+      "findingJa": "カリブ・オランダ3島、シント・マールテンのHS2017参照。条約013786の適用地域とHS2017を含む統合附属書の3細目を照合。国内税番の採用は確認しない。コーヒー単品の丸豆に絞り、090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。"
+    },
+    {
+      "id": "bs-statistics-hs2012-adoption-reference",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://cdn.bahamas.gov.bs/tenant/tenantbnsi/documents/All%20Documents/AnnualForeignTradeReport2017forwebsite-20240607020714.pdf",
+          "section": "2017年外国貿易統計 p.2、分類の改訂と実施年月"
+        },
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2012/hs-2012/0209_2012e.pdf?la=en",
+          "section": "WCO HS2012 Chapter 9 p.1、09.01"
+        }
+      ],
+      "findingJa": "バハマのHS2012参照。HS2012の2013年7月導入と2017年統計への使用を確認。品目の判定はWCOの同版に限る。コーヒー単品の丸豆に絞り、090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。"
+    },
+    {
+      "id": "bs-wco-hs2012-ch09-adoption-pair-reference",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2012/hs-2012/0209_2012e.pdf?la=en",
+          "section": "WCO HS2012 Chapter 9 p.1、09.01"
+        },
+        {
+          "url": "https://cdn.bahamas.gov.bs/tenant/tenantbnsi/documents/All%20Documents/AnnualForeignTradeReport2017forwebsite-20240607020714.pdf",
+          "section": "2017年外国貿易統計 p.2、分類の改訂と実施年月"
+        }
+      ],
+      "findingJa": "バハマのHS2012参照。WCO掲載の3細目とバハマ公表の統計採用実績を併読。現行の国内採用は判断しない。コーヒー単品の丸豆に絞り、090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。"
+    },
+    {
+      "id": "bb-wto-hs2017-citrus-nomenclature-reference",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://goods-schedules.wto.org/system/files/2021-04/1536-02.pdf",
+          "section": "WT/Let/1536, Barbados (XCIX), HS 2017, Part I, Section I-A, PDF p. 2 (p. 4), 0805"
+        }
+      ],
+      "findingJa": "バルバドスのHS2017改訂添付の第08.05項は生鮮・乾燥を含む。候補は添加物のない単一種類の生鮮果実を丸ごと扱う場合の080510オレンジ、080521マンダリン、080522クレメンチンに限定。この版のWTO譲許表の品名に限り、現行の国内税番・税率や輸入可否は判定しない。"
+    },
+    {
+      "id": "kn-wto-hs2017-citrus-nomenclature-reference",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://goods-schedules.wto.org/system/files/procedure/2023-07/1620-02-EN.pdf",
+          "section": "WT/Let/1620, Saint Kitts and Nevis (CXXVIII), HS 2017, Part I, Section I-A, PDF p. 2 (p. 4), 0805"
+        }
+      ],
+      "findingJa": "セントクリストファー・ネービスのHS2017改訂添付の第08.05項は生鮮・乾燥を含む。候補は添加物のない単一種類の生鮮果実を丸ごと扱う場合の080510オレンジ、080521マンダリン、080522クレメンチンに限定。この版のWTO譲許表の品名に限り、現行の国内税番・税率や輸入可否は判定しない。"
+    },
+    {
+      "id": "sr-wto-hs2017-citrus-nomenclature-reference",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://goods-schedules.wto.org/system/files/procedure/2023-07/1621-02-EN.pdf",
+          "section": "WT/Let/1621, Suriname (LXXIV), HS 2017, Part I, Section I-A, PDF p. 2 (p. 4), 0805"
+        }
+      ],
+      "findingJa": "スリナムのHS2017改訂添付の第08.05項は生鮮・乾燥を含む。候補は添加物のない単一種類の生鮮果実を丸ごと扱う場合の080510オレンジ、080521マンダリン、080522クレメンチンに限定。この版のWTO譲許表の品名に限り、現行の国内税番・税率や輸入可否は判定しない。"
+    },
+    {
+      "id": "tt-wto-hs2017-citrus-nomenclature-reference",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://goods-schedules.wto.org/system/files/procedure/2023-12/1642-02-EN.pdf",
+          "section": "WT/Let/1642, Trinidad and Tobago (LXVII), HS 2017, Part I, Section I-A, PDF p. 2 (p. 4), 0805"
+        }
+      ],
+      "findingJa": "トリニダード・トバゴのHS2017改訂添付の第08.05項は生鮮・乾燥を含む。候補は添加物のない単一種類の生鮮果実を丸ごと扱う場合の080510オレンジ、080521マンダリン、080522クレメンチンに限定。この版のWTO譲許表の品名に限り、現行の国内税番・税率や輸入可否は判定しない。"
+    },
+    {
+      "id": "cu-wto-hs2017-citrus-nomenclature-reference",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://goods-schedules.wto.org/system/files/procedure/2023-02/1599-02-ES.pdf",
+          "section": "WT/Let/1599, Cuba (IX), HS 2017, Part I, Section I-A, PDF p. 2 (p. 4), 0805"
+        }
+      ],
+      "findingJa": "キューバのHS2017改訂添付の第08.05項は生鮮・乾燥を含む。候補は添加物のない単一種類の生鮮果実を丸ごと扱う場合の080510オレンジ、080521マンダリン、080522クレメンチンに限定。この版のWTO譲許表の品名に限り、現行の国内税番・税率や輸入可否は判定しない。"
+    },
+    {
+      "id": "cemac-coffee-hs2007-2009-baseline",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.douanes.ga/med/pdf/tarif-des-douanes-de-la-cemac-version-originale-pdf-210608020644.pdf",
+          "section": "2009年1月発行CEMAC関税表、表紙、序文（本文8頁）、第9類09.01（PDF 102～104頁）"
+        }
+      ],
+      "findingJa": "CF・CG・CM・GA・GQ・TDの6か国の輸入分類がHS2007を基礎とする当時の共通表であることを確認。単一原料の粒状コーヒー豆に限定し、未焙煎・非脱カフェインの090111、焙煎済み・非脱カフェインの090121、焙煎済み・脱カフェインの090122を確認した。旧版の履歴参照に限り、現行税表とは扱わない。"
+    },
+    {
+      "id": "ao-tariff-coffee-hs2022-2024",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.ucm.minfin.gov.ao/cs/groups/public/documents/document/aw4z/nzcw/~edisp/minfin3770211.pdf",
+          "section": "2024年1月3日官報第2号、Decreto Legislativo Presidencial n.º 1/24第1条、官報196頁（PDF第92頁）09.01"
+        }
+      ],
+      "findingJa": "アンゴラの2024年官報でSH2022対応と未焙煎・焙煎の各親項目を確認。対象はコーヒーのみの丸豆。090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。"
+    },
+    {
+      "id": "ly-tariff-coffee-hs2022",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://customs.gov.ly/wp-content/uploads/2023/12/%D8%A7%D9%84%D8%AA%D8%B9%D8%B1%D9%8A%D9%81%D8%A9-%D8%A7%D9%84%D8%AC%D9%85%D8%B1%D9%83%D9%8A%D8%A9-%D9%84%D8%B3%D9%86%D8%A9-2022.pdf",
+          "section": "リビア税関公表表紙の2022年HS改正、PDF第55頁第9類09.01"
+        }
+      ],
+      "findingJa": "リビア税関PDFの表紙に2022年HS改正対応を明記。アラビア語の未焙煎・焙煎の親項目と各号を突合した。対象はコーヒーのみの丸豆。090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。"
+    },
+    {
+      "id": "gm-gra-hs2022-adoption",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.gra.gm/custom-faqs",
+          "section": "GRA Customs FAQs、Tariff and Classification、輸入品と2022 HS Nomenclature ECOWAS CET"
+        },
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/0209_2022e.pdf?la=en",
+          "section": "WCO HS2022第9類第1頁、09.01の焙煎区分と0901.11、0901.21、0901.22"
+        }
+      ],
+      "findingJa": "ガンビア歳入庁が輸入品に用いるECOWAS CETの2022年HS体系を確認。WCOの第9類と併用する。対象はコーヒーのみの丸豆。090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。ガンビア国内細分は対象外。"
+    },
+    {
+      "id": "wco-hs2022-chapter09-gm-reference",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/0209_2022e.pdf?la=en",
+          "section": "WCO HS2022第9類第1頁、09.01の焙煎区分と0901.11、0901.21、0901.22"
+        },
+        {
+          "url": "https://www.gra.gm/custom-faqs",
+          "section": "GRA Customs FAQs、Tariff and Classification、輸入品と2022 HS Nomenclature ECOWAS CET"
+        },
+        {
+          "url": "https://www.at.gov.mz/api/webdav?path=%2FSERVI%C3%87OS%20ADUANEIROS%2FPAUTA%20ADUANEIRA%2FPAUTA%20ADUANEIRA%202026.xlsx",
+          "section": "モザンビーク税務当局 Pauta Aduaneira 2026、Export Worksheet 571・573・574行"
+        },
+        {
+          "url": "https://www.mef.gov.mz/index.php/todas-publicacoes/instrumentos-de-gestao-economica-e-social/cenario-fiscal-de-medio-prazo-cfmp/cfmp-2024-2026/1912-cfmp-2024-2026/file%3Fforce-download%3D1",
+          "section": "CFMP 2024–2026 第77段落、SH2017からSH2022への移行"
+        },
+        {
+          "url": "https://www.motri.gov.et/sites/default/files/announcement/3.%20Ethiopia%20TiG%20PSTC_compressed.pdf",
+          "section": "Federal Negarit Gazette 第55号（2025年7月14日）AfCFTA譲許表18540頁、09011100・09012100・09012200"
+        },
+        {
+          "url": "https://www.wcoomd.org/en/media/newsroom/2022/january/ethiopia-notifies-implementation-of-hs-2022-amendments-from-1-january-2022.aspx",
+          "section": "WCO掲載のエチオピア税関委員会による2021年12月29日付HS2022実施通知、冒頭段落"
+        },
+        {
+          "url": "https://finance.gov.mp/division-forms/customs/2021-customs-biosecurity-annual-report.pdf",
+          "section": "北マリアナ財務局2021年度報告第4–5頁、PACHS 2022とHS2022改正の組込み"
+        }
+      ],
+      "findingJa": "WCO HS2022の共通本文を確認。対象はコーヒーのみの丸豆。090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。ガンビアのGRA、モザンビークの税表と移行説明、エチオピアの譲許表と採用通知、北マリアナのPACHS 2022採用報告のうち、該当地域の資料と併用する。米国本国の税表や各地の税率は適用しない。"
+    },
+    {
+      "id": "mr-tariff-coffee-national2021",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.douanes.mr/uploads/pics/tarif_fr_2021.pdf",
+          "section": "モーリタニア税関2021年表、38–39頁、第9類09.01の品種・焙煎・粉砕別区分"
+        }
+      ],
+      "findingJa": "モーリタニアのMR-TARIFF-2021に限定。品種別の生豆と挽いていない焙煎豆の区分を確認。対象はコーヒーのみの丸豆。090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。国際HS版への対応は推定しない。"
+    },
+    {
+      "id": "gh-wto-bound-hs2017-citrus",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://goods-schedules.wto.org/browse/43390/file_browser",
+          "section": "WT/Let/1543, Ghana (CXI), HS 2017, Part I, Section I-A, PDF p. 2 (p. 4), 0805"
+        },
+        {
+          "url": "https://goods-schedules.wto.org/system/files/2021-04/1543-02.pdf",
+          "section": "WT/Let/1543, Ghana (CXI), HS 2017, Part I, Section I-A, PDF p. 2 (p. 4), 0805"
+        }
+      ],
+      "findingJa": "ガーナのHS2017改訂添付の第08.05項は生鮮・乾燥を含む。候補は添加物のない単一種類の生鮮果実を丸ごと扱う場合の080510オレンジ、080521マンダリン、080522クレメンチンに限定。この版のWTO譲許表の品名に限り、現行の国内税番・税率や輸入可否は判定しない。"
+    },
+    {
+      "id": "sl-wto-bound-hs2017-citrus",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://goods-schedules.wto.org/browse/43325/file_browser",
+          "section": "WT/Let/1485, Sierra Leone (CXX), HS 2017, Part I, Section I-A, PDF p. 2 (p. 4), 0805"
+        },
+        {
+          "url": "https://goods-schedules.wto.org/system/files/2020-11/1485-02.pdf",
+          "section": "WT/Let/1485, Sierra Leone (CXX), HS 2017, Part I, Section I-A, PDF p. 2 (p. 4), 0805"
+        }
+      ],
+      "findingJa": "シエラレオネのHS2017改訂添付の第08.05項は生鮮・乾燥を含む。候補は添加物のない単一種類の生鮮果実を丸ごと扱う場合の080510オレンジ、080521マンダリン、080522クレメンチンに限定。この版のWTO譲許表の品名に限り、現行の国内税番・税率や輸入可否は判定しない。"
+    },
+    {
+      "id": "dz-finance2017-fresh-fruit",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.joradp.dz/FTP/jo-francais/2016/F2016077.pdf",
+          "section": "2016年12月29日官報第77号、2017年財政法17頁、0803.90.10.00・0804.30.10.00・0810.50.00.00"
+        },
+        {
+          "url": "https://douane.gov.dz/IMG/pdf/note_no_2262_du_15.11.2016_-amendement_sh_2017.pdf",
+          "section": "アルジェリア税関通達2262号（2016年11月15日）第1頁、SH2017改正の適用日"
+        },
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0208_2017e.pdf?la=en",
+          "section": "WCO HS2017第8類第2–3頁、08.03・08.04・08.10と各号"
+        }
+      ],
+      "findingJa": "アルジェリア税関の2017年1月1日適用の説明、2017年財政法、WCO HS2017の3点を照合。生鮮・単品・丸ごとの080390（プランテンを除くバナナ）、080430（パイナップル）、081050（キウイ）に限定した当時の分類。現行税率の根拠にはしない。"
+    },
+    {
+      "id": "dz-customs-hs2017-adoption",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://douane.gov.dz/IMG/pdf/note_no_2262_du_15.11.2016_-amendement_sh_2017.pdf",
+          "section": "アルジェリア税関通達2262号（2016年11月15日）第1頁、SH2017改正の適用日"
+        },
+        {
+          "url": "https://www.joradp.dz/FTP/jo-francais/2016/F2016077.pdf",
+          "section": "2016年12月29日官報第77号、2017年財政法17頁、0803.90.10.00・0804.30.10.00・0810.50.00.00"
+        },
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0208_2017e.pdf?la=en",
+          "section": "WCO HS2017第8類第2–3頁、08.03・08.04・08.10と各号"
+        }
+      ],
+      "findingJa": "アルジェリア税関の2017年1月1日適用の説明、2017年財政法、WCO HS2017の3点を照合。生鮮・単品・丸ごとの080390（プランテンを除くバナナ）、080430（パイナップル）、081050（キウイ）に限定した当時の分類。現行税率の根拠にはしない。"
+    },
+    {
+      "id": "st-tariff-coffee-national2023",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://guce.gov.st/wp-content/uploads/2023/12/Cap9.pdf",
+          "section": "サントメ・プリンシペ官報第60号（2023年11月30日）第9類PDF第2頁、09.01"
+        }
+      ],
+      "findingJa": "サントメ・プリンシペのST-TARIFF-2023に限定。第9類の未焙煎・焙煎の親項目を確認。対象はコーヒーのみの丸豆。090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。国際HS版への対応は推定しない。"
+    },
+    {
+      "id": "wco-hs2017-chapter08-dz-reference",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0208_2017e.pdf?la=en",
+          "section": "WCO HS2017第8類第2–3頁、08.03・08.04・08.10と各号"
+        },
+        {
+          "url": "https://www.joradp.dz/FTP/jo-francais/2016/F2016077.pdf",
+          "section": "2016年12月29日官報第77号、2017年財政法17頁、0803.90.10.00・0804.30.10.00・0810.50.00.00"
+        },
+        {
+          "url": "https://douane.gov.dz/IMG/pdf/note_no_2262_du_15.11.2016_-amendement_sh_2017.pdf",
+          "section": "アルジェリア税関通達2262号（2016年11月15日）第1頁、SH2017改正の適用日"
+        }
+      ],
+      "findingJa": "アルジェリア税関の2017年1月1日適用の説明、2017年財政法、WCO HS2017の3点を照合。生鮮・単品・丸ごとの080390（プランテンを除くバナナ）、080430（パイナップル）、081050（キウイ）に限定した当時の分類。現行税率の根拠にはしない。"
+    },
+    {
+      "id": "mz-at-customs-workbook-2026-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.at.gov.mz/api/webdav?path=%2FSERVI%C3%87OS%20ADUANEIROS%2FPAUTA%20ADUANEIRA%2FPAUTA%20ADUANEIRA%202026.xlsx",
+          "section": "モザンビーク税務当局 Pauta Aduaneira 2026、Export Worksheet 571・573・574行"
+        },
+        {
+          "url": "https://www.mef.gov.mz/index.php/todas-publicacoes/instrumentos-de-gestao-economica-e-social/cenario-fiscal-de-medio-prazo-cfmp/cfmp-2024-2026/1912-cfmp-2024-2026/file%3Fforce-download%3D1",
+          "section": "CFMP 2024–2026 第77段落、SH2017からSH2022への移行"
+        },
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/0209_2022e.pdf?la=en",
+          "section": "WCO HS2022第9類第1頁、09.01の焙煎区分と0901.11、0901.21、0901.22"
+        }
+      ],
+      "findingJa": "モザンビークのSH2022移行資料と2026年表の09011100・09012100・09012200を照合。焙煎の親項目はWCO第9類で補完。対象はコーヒーのみの丸豆。090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。"
+    },
+    {
+      "id": "mz-mef-hs2022-transition-cfmp2024-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.mef.gov.mz/index.php/todas-publicacoes/instrumentos-de-gestao-economica-e-social/cenario-fiscal-de-medio-prazo-cfmp/cfmp-2024-2026/1912-cfmp-2024-2026/file%3Fforce-download%3D1",
+          "section": "CFMP 2024–2026 第77段落、SH2017からSH2022への移行"
+        },
+        {
+          "url": "https://www.at.gov.mz/api/webdav?path=%2FSERVI%C3%87OS%20ADUANEIROS%2FPAUTA%20ADUANEIRA%2FPAUTA%20ADUANEIRA%202026.xlsx",
+          "section": "モザンビーク税務当局 Pauta Aduaneira 2026、Export Worksheet 571・573・574行"
+        },
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/0209_2022e.pdf?la=en",
+          "section": "WCO HS2022第9類第1頁、09.01の焙煎区分と0901.11、0901.21、0901.22"
+        }
+      ],
+      "findingJa": "モザンビークのSH2022移行資料と2026年表の09011100・09012100・09012200を照合。焙煎の親項目はWCO第9類で補完。対象はコーヒーのみの丸豆。090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。"
+    },
+    {
+      "id": "et-motri-afcfta-schedule-2025-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.motri.gov.et/sites/default/files/announcement/3.%20Ethiopia%20TiG%20PSTC_compressed.pdf",
+          "section": "Federal Negarit Gazette 第55号（2025年7月14日）AfCFTA譲許表18540頁、09011100・09012100・09012200"
+        },
+        {
+          "url": "https://www.wcoomd.org/en/media/newsroom/2022/january/ethiopia-notifies-implementation-of-hs-2022-amendments-from-1-january-2022.aspx",
+          "section": "WCO掲載のエチオピア税関委員会による2021年12月29日付HS2022実施通知、冒頭段落"
+        },
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/0209_2022e.pdf?la=en",
+          "section": "WCO HS2022第9類第1頁、09.01の焙煎区分と0901.11、0901.21、0901.22"
+        }
+      ],
+      "findingJa": "エチオピアのHS2022採用通知と2025年の協定譲許表にWCOの第9類の親項目を併用。対象はコーヒーのみの丸豆。090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。協定の適用、原産資格、特恵税率は判断しない。"
+    },
+    {
+      "id": "et-ecc-hs2022-notification-20220101",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.wcoomd.org/en/media/newsroom/2022/january/ethiopia-notifies-implementation-of-hs-2022-amendments-from-1-january-2022.aspx",
+          "section": "WCO掲載のエチオピア税関委員会による2021年12月29日付HS2022実施通知、冒頭段落"
+        },
+        {
+          "url": "https://www.motri.gov.et/sites/default/files/announcement/3.%20Ethiopia%20TiG%20PSTC_compressed.pdf",
+          "section": "Federal Negarit Gazette 第55号（2025年7月14日）AfCFTA譲許表18540頁、09011100・09012100・09012200"
+        },
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/0209_2022e.pdf?la=en",
+          "section": "WCO HS2022第9類第1頁、09.01の焙煎区分と0901.11、0901.21、0901.22"
+        }
+      ],
+      "findingJa": "エチオピアのHS2022採用通知と2025年の協定譲許表にWCOの第9類の親項目を併用。対象はコーヒーのみの丸豆。090111（未焙煎・カフェイン未除去）、090121（焙煎・未除去）、090122（焙煎・除去済み）を照合。協定の適用、原産資格、特恵税率は判断しない。"
+    },
+    {
+      "id": "so-mof-customs-tariff-2022-reference",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://mof.gov.so/sites/default/files/Publications/Somali_Customs_Tariff_Final.pdf",
+          "section": "Somali Customs Tariffの2022年5月表紙とPDF 32頁、輸入税表第9類 0901"
+        }
+      ],
+      "findingJa": "SO-TARIFF-2022と指定した場合の独立公表版に限る。刊行年で国際HS2022の採用を判断せず、HS2022指定の候補には使用しない。輸入候補はコーヒーのみの未粉砕豆に絞り、090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "km-customs-tariff-v2022-reference",
+      "checkedOn": "2026-12-21",
+      "reviewBy": null,
+      "decision": "hold",
+      "evidence": [
+        {
+          "url": "https://www.douane.gov.km/douane-comorienne/uploads/documents/ce748146196adca3605c0c01d291347a.pdf",
+          "section": "コモロ税関 Tarif Douanier V2022、PDF第77–78頁09.01・09.02・09.03（取得試行）"
+        },
+        {
+          "url": "https://www.douane.gov.km/douane-comorienne/reglementation/",
+          "section": "コモロ税関 Réglementation、Tarif Douanier V2022の掲載一覧"
+        }
+      ],
+      "findingJa": "コモロ税関のV2022掲載は確認したが、PDFはHTTP 403。090111の未焙煎・カフェイン未除去の丸豆、090240の直接包装3kg超の発酵茶葉、090300の乾燥マテ葉について単品・未粉砕の条件と親項目を再確認できない。不整合のある番号は補正しない。"
+    },
+    {
+      "id": "ss-eac-tfta-concessions-2026-reference",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.eac.int/documents?controller=download&file=e4164a25-729c-4642-8f22-2c6ea656f463&name=EAC+Vol.+AT+1+NO.+12+MAY+2026.pdf.pdf&task=download.file",
+          "section": "EAC Gazette Vol. AT1 No.12（2026年5月22日）EAC/138/2026、PDF第2頁対象国・第25頁09.01"
+        }
+      ],
+      "findingJa": "南スーダンが対象国に列記されたSS-EAC-TFTA-2026に限定。コーヒーのみのカフェイン除去済み丸豆のうち、090112は未焙煎、090122は焙煎。国際HS版・現行国内税率・協定適用は推定しない。"
+    },
+    {
+      "id": "sd-customs-published-tariff-2017-reference",
+      "checkedOn": "2026-12-21",
+      "reviewBy": null,
+      "decision": "hold",
+      "evidence": [
+        {
+          "url": "https://web.customs.gov.sd/wp-content/uploads/2013/01/At-Tryft-Arba-Kamlh.pdf",
+          "section": "スーダン税関 January 2017、表紙・第9類09.01（取得試行）"
+        }
+      ],
+      "findingJa": "スーダン税関の2017年1月版PDFがHTTP 404。SD-TARIFF-2017の表紙と090111・090121・090122の丸豆の焙煎・カフェイン除去区分を再確認できない。国際HS版への読み替えは行わない。"
+    },
+    {
+      "id": "dj-wto-hs2022-certified-schedule-1793",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://goods-schedules.wto.org/system/files/procedure/2026-06/1793-02-FR.pdf",
+          "section": "WT/Let/1793, Djibouti (CXXXVII), HS 2022, PDF pp. 4–7, 0704, 0709, 0712"
+        }
+      ],
+      "findingJa": "ジブチのHS2022添付で生鮮・冷蔵野菜と追加調製のない乾燥野菜を区別。単一品で、生鮮の丸ごとの芽キャベツ070420、葉のままの生鮮ホウレンソウ070970、乾燥のみの丸ごとのシイタケ（Lentinus edodes）071234に限定。この版のWTO譲許表の品名に限り、現行の国内税番・税率や輸入可否は判定しない。"
+    },
+    {
+      "id": "zm-wto-hs2022-certified-schedule-1802",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://goods-schedules.wto.org/system/files/procedure/2026-06/1802-02-EN.pdf",
+          "section": "WT/Let/1802, Zambia (LXXVIII), HS 2022, PDF pp. 4–6, 0704, 0709, 0712"
+        }
+      ],
+      "findingJa": "ザンビアのHS2022添付で生鮮・冷蔵野菜と追加調製のない乾燥野菜を区別。単一品で、生鮮の丸ごとの芽キャベツ070420、葉のままの生鮮ホウレンソウ070970、乾燥のみの丸ごとのシイタケ（Lentinus edodes）071234に限定。この版のWTO譲許表の品名に限り、現行の国内税番・税率や輸入可否は判定しない。"
+    },
+    {
+      "id": "ye-wto-hs2022-certified-schedule-1807",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://goods-schedules.wto.org/system/files/procedure/2026-07/1807-02-EN.pdf",
+          "section": "WT/Let/1807, Republic of Yemen (CLXIX), HS 2022, PDF pp. 4–7, 0704, 0709, 0712"
+        }
+      ],
+      "findingJa": "イエメンのHS2022添付で生鮮・冷蔵野菜と追加調製のない乾燥野菜を区別。単一品で、生鮮の丸ごとの芽キャベツ070420、葉のままの生鮮ホウレンソウ070970、乾燥のみの丸ごとのシイタケ（Lentinus edodes）071234に限定。この版のWTO譲許表の品名に限り、現行の国内税番・税率や輸入可否は判定しない。"
+    },
+    {
+      "id": "cd-wto-hs2022-certified-schedule-1801",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://goods-schedules.wto.org/system/files/procedure/2026-06/1801-02-FR.pdf",
+          "section": "WT/Let/1801, République démocratique du Congo (LXVIII), HS 2022, PDF pp. 4–6, 0704, 0709, 0712"
+        }
+      ],
+      "findingJa": "コンゴ民主共和国のHS2022添付で生鮮・冷蔵野菜と追加調製のない乾燥野菜を区別。単一品で、生鮮の丸ごとの芽キャベツ070420、葉のままの生鮮ホウレンソウ070970、乾燥のみの丸ごとのシイタケ（Lentinus edodes）071234に限定。この版のWTO譲許表の品名に限り、現行の国内税番・税率や輸入可否は判定しない。"
+    },
+    {
+      "id": "er-unep-government-report-hfc-hs2022-2025",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://downloads.unido.org/ot/38/46/38469382/3.%20Eritrea%20-%20HPMP%20Stage%20II%2C%20second%20tranche%20-%20project%20document.pdf",
+          "section": "UNEP/OzL.Pro/ExCom/96/34（2025年4月30日）、第6・20段落のHS2022採用範囲"
+        },
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/0629_2022e.pdf?la=en",
+          "section": "WCO HS2022第29類注1(a)・第4頁、29.03の2903.42・2903.45"
+        }
+      ],
+      "findingJa": "エリトリアの国連報告で確認できるHFC分野のHS2022に限定。WCO第29類注1(a)・29.03で290342はジフルオロメタン（HFC-32）、290345は掲載異性体のうち1,1,1,2-テトラフルオロエタン（HFC-134a）のみを採用。無添加・単一純物質を単体の液化ガスとして扱う場合に限り、混合物・機器内の冷媒・消火器用装填品や許認可の判断は除く。"
+    },
+    {
+      "id": "er-wco-hs2022-chapter29-hfc-reference",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/0629_2022e.pdf?la=en",
+          "section": "WCO HS2022第29類注1(a)・第4頁、29.03の2903.42・2903.45"
+        },
+        {
+          "url": "https://downloads.unido.org/ot/38/46/38469382/3.%20Eritrea%20-%20HPMP%20Stage%20II%2C%20second%20tranche%20-%20project%20document.pdf",
+          "section": "UNEP/OzL.Pro/ExCom/96/34（2025年4月30日）、第6・20段落のHS2022採用範囲"
+        }
+      ],
+      "findingJa": "エリトリアの国連報告で確認できるHFC分野のHS2022に限定。WCO第29類注1(a)・29.03で290342はジフルオロメタン（HFC-32）、290345は掲載異性体のうち1,1,1,2-テトラフルオロエタン（HFC-134a）のみを採用。無添加・単一純物質を単体の液化ガスとして扱う場合に限り、混合物・機器内の冷媒・消火器用装填品や許認可の判断は除く。"
+    },
+    {
+      "id": "crown-uk-coffee-090122",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.trade-tariff.service.gov.uk/api/v2/commodities/0901220000",
+          "section": "UK Trade Tariff, 0901220000, heading 31700, ancestor 31704"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/5bfbe6aaed915d11aa497a29/Guernsey-UK_Customs_Arrangement_final.pdf",
+          "section": "Guernsey, para. 8"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/5bfbe69fed915d11965a192f/Jersey-UK_Customs_Arrangement_final.pdf",
+          "section": "Jersey, para. 8"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/5bfbe6b6e5274a0fb775cc9c/IoM-UK_Customs_Arrangement_final_PDF.pdf",
+          "section": "Isle of Man, Schedule, Annex, para. 5"
+        }
+      ],
+      "findingJa": "親階層の焙煎済みコーヒーと脱カフェイン区分を照合。GG・JE・IMでは共通税表の適用対象となる純コーヒー粒状豆の090122に限定する。"
+    },
+    {
+      "id": "crown-uk-coffee-090111",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.trade-tariff.service.gov.uk/api/v2/commodities/0901110000",
+          "section": "UK Trade Tariff, 0901110000, heading 31700, ancestor 31701"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/5bfbe6aaed915d11aa497a29/Guernsey-UK_Customs_Arrangement_final.pdf",
+          "section": "Guernsey, para. 8"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/5bfbe69fed915d11965a192f/Jersey-UK_Customs_Arrangement_final.pdf",
+          "section": "Jersey, para. 8"
+        },
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/5bfbe6b6e5274a0fb775cc9c/IoM-UK_Customs_Arrangement_final_PDF.pdf",
+          "section": "Isle of Man, Schedule, Annex, para. 5"
+        }
+      ],
+      "findingJa": "親階層の未焙煎コーヒーと非脱カフェイン区分を照合。GG・JE・IMでは共通税表の適用対象となる純コーヒー粒状豆の090111に限定する。"
+    },
+    {
+      "id": "gg-uk-common-tariff-arrangement",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/5bfbe6aaed915d11aa497a29/Guernsey-UK_Customs_Arrangement_final.pdf",
+          "section": "Guernsey–UK Customs Arrangement, definitions, paras. 8 and 13"
+        },
+        {
+          "url": "https://www.trade-tariff.service.gov.uk/api/v2/commodities/0901110000",
+          "section": "0901110000, ancestor 31701"
+        },
+        {
+          "url": "https://www.trade-tariff.service.gov.uk/api/v2/commodities/0901210000",
+          "section": "0901210000, ancestor 31704"
+        },
+        {
+          "url": "https://www.trade-tariff.service.gov.uk/api/v2/commodities/0901220000",
+          "section": "0901220000, ancestor 31704"
+        }
+      ],
+      "findingJa": "オルダニー島・サーク島を含むガーンジー代官管轄区で、関税同盟域外との取引に共通税表を適用する条項を確認。第13項の例外に注意し、純コーヒー粒状豆の090111・090121・090122の名称に限って参照する。"
+    },
+    {
+      "id": "je-uk-common-tariff-arrangement",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/5bfbe69fed915d11965a192f/Jersey-UK_Customs_Arrangement_final.pdf",
+          "section": "Jersey–UK Customs Arrangement, paras. 8 and 13"
+        },
+        {
+          "url": "https://www.gov.je/Travel/InformationAdvice/ImportsExports/CustomsTradersAgents/pages/classifications.aspx",
+          "section": "Classifications, UK Global Tariff"
+        },
+        {
+          "url": "https://www.trade-tariff.service.gov.uk/api/v2/commodities/0901110000",
+          "section": "0901110000, ancestor 31701"
+        },
+        {
+          "url": "https://www.trade-tariff.service.gov.uk/api/v2/commodities/0901210000",
+          "section": "0901210000, ancestor 31704"
+        },
+        {
+          "url": "https://www.trade-tariff.service.gov.uk/api/v2/commodities/0901220000",
+          "section": "0901220000, ancestor 31704"
+        }
+      ],
+      "findingJa": "ジャージーで関税同盟域外との取引に共通税表を適用する条項と現行の分類案内を確認。第13項の例外に注意し、純コーヒー粒状豆の090111・090121・090122に限って参照する。"
+    },
+    {
+      "id": "im-uk-common-tariff-arrangement",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/5bfbe6b6e5274a0fb775cc9c/IoM-UK_Customs_Arrangement_final_PDF.pdf",
+          "section": "Isle of Man Customs and Excise (Amendment) Arrangement 2018, Schedule, Annex para. 5"
+        },
+        {
+          "url": "https://www.trade-tariff.service.gov.uk/api/v2/commodities/0901110000",
+          "section": "0901110000, ancestor 31701"
+        },
+        {
+          "url": "https://www.trade-tariff.service.gov.uk/api/v2/commodities/0901210000",
+          "section": "0901210000, ancestor 31704"
+        },
+        {
+          "url": "https://www.trade-tariff.service.gov.uk/api/v2/commodities/0901220000",
+          "section": "0901220000, ancestor 31704"
+        }
+      ],
+      "findingJa": "マン島で関税同盟域外との取引に共通税表を適用する条項を確認。1979年協定第8項の例外に注意し、純コーヒー粒状豆の090111・090121・090122の名称に限って参照する。"
+    },
+    {
+      "id": "fo-taks-coffee-nomenclature",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://voruskra.taks.fo/en/Chapters/Details/09",
+          "section": "TAKS Nomenclature, 09.01、0901.11・21・22"
+        }
+      ],
+      "findingJa": "フェロー諸島のオンライン品目表を参照。国際HS版は特定しない。コーヒーのみの未粉砕豆に限定。090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "xk-tarik-2026-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://dogana.rks-gov.net/sharedfolder/ProductFiles/2026_488f89e7-9610-4161-b671-3e11c747d458.pdf",
+          "section": "TARIK version 01.01.2026、序文およびPDF 119頁、0901"
+        }
+      ],
+      "findingJa": "0901 1100 00、2100 00、2200 00の焙煎・カフェイン除去条件を確認。単一の粒状コーヒー豆に限定。XK-TARIK-2026 の候補としてのみ扱う。"
+    },
+    {
+      "id": "kw-pai-tariff-2022-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.pai.gov.kw/documents/d/guest/tariffschedule",
+          "section": "GCC統一関税表 2022 ワークシート 第1550～1556行"
+        }
+      ],
+      "findingJa": "クウェート産業庁が公開する2022年表のアラビア語・英語両欄で12桁の先頭6桁を照合。国際版年は推定しない。コーヒーのみの未粉砕豆に限定。090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "il-official-customs-coffee-csv",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://data.gov.il/dataset/3de0e7f0-03e1-4665-b078-da6e87543ed7/resource/c96d99fe-fd3a-4e86-a767-4119dd8b723e/download/c96d99fe-fd3a-4e86-a767-4119dd8b723e.csv",
+          "section": "Israel Customs Tariff and Purchase Tax 公開CSV（直接取得は403）"
+        },
+        {
+          "url": "https://data.gov.il/api/3/action/package_show?id=3de0e7f0-03e1-4665-b078-da6e87543ed7",
+          "section": "Israel Customs Book for import のリソース一覧"
+        },
+        {
+          "url": "https://data.gov.il/api/3/action/datastore_search?resource_id=c96d99fe-fd3a-4e86-a767-4119dd8b723e&limit=45&filters=%7B%22CustomsItem_4_Digits%22%3A%220901%22%7D",
+          "section": "CustomsItem_4_Digits=0901、CustomsItem_6_Digits と FullGoodsDescription"
+        }
+      ],
+      "findingJa": "イスラエル政府の輸入品目表と同じリソースIDをAPIで参照し、0901の8行から6桁列と品名階層を照合。版年や他地域への適用は推定しない。コーヒーのみの未粉砕豆に限定。090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "ba-inspection-list-v208-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://fuzip.gov.ba/wp-content/uploads/2022/10/1512138700Jedinstvena_lista_roba_v208compressed.pdf",
+          "section": "Jedinstvena lista roba v208、PDF 63頁、第9章 0901 11・21・22"
+        }
+      ],
+      "findingJa": "ボスニア・ヘルツェゴビナの検査対象表v208の分類記述で確認。現行税率・検査義務は判断しない。コーヒーのみの未粉砕豆に限定。090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "lb-customs-integrated-tariff-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.customs.gov.lb/Tariff/Tariff_Table.aspx?CH=9",
+          "section": "レバノン税関統合関税表 第9章 09.01、0901.11・21・22"
+        }
+      ],
+      "findingJa": "公開表のアラビア語の焙煎区分、カフェイン除去の有無を照合。国際版・最新統合日は未特定。コーヒーのみの未粉砕豆に限定。090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "gi-official-harmonised-tariff-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.hmcustoms.gov.gi/portal/services/tariff/print.jsf?c=09",
+          "section": "HM Customs Gibraltar、Chapter 09、09011・09012の各行"
+        },
+        {
+          "url": "https://www.gibraltarlaws.gov.gi/legislations/integrated-tariff-regulations-2017-2817",
+          "section": "Integrated Tariff Regulations 2017、2017年9月13日"
+        }
+      ],
+      "findingJa": "ジブラルタル税関表で照合。2017年は規則の名称に由来し、国際HS版や対EU手続を示さない。コーヒーのみの未粉砕豆に限定。090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "qa-import-statistics-2025-2026-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.data.gov.qa/api/explore/v2.1/catalog/datasets/qatar-imports-2025-2026",
+          "section": "Qatar Imports 2025–2026、数値型の品目コード及び英語・アラビア語の説明欄"
+        },
+        {
+          "url": "https://www.data.gov.qa/api/explore/v2.1/catalog/datasets/qatar-imports-2025-2026/records?group_by=harmonized_system_code%2Cdetails%2Cltfsyl&where=harmonized_system_code%3E%3D90111000000%20AND%20harmonized_system_code%3C90123000000&limit=25",
+          "section": "90111000000～90122999999、harmonized_system_code・details・ltfsyl の全4区分"
+        }
+      ],
+      "findingJa": "カタール輸入統計の12桁に先頭0を復元。アラビア語欄によりコーヒーのみの未粉砕・カフェイン未除去豆の090111（未焙煎）、090121（焙煎）を確認。090111の英訳は採用せず、二言語で異なる090122は除外。"
+    },
+    {
+      "id": "tr-tgtc-2026-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://ticaret.gov.tr/data/5dee4b8813b876e93804be6f/2026%20TGTC.zip",
+          "section": "2026 TGTC/2026 TGTC/09 fasıl 2025.xls、09.01の焙煎別各行"
+        }
+      ],
+      "findingJa": "トルコ商務省の2026年配布版で照合。内部ファイル名の2025年は改訂年として扱わない。コーヒーのみの未粉砕豆に限定。090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "az-decision500-2017-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://frameworks.e-qanun.az/37/f_37035.html",
+          "section": "2017年11月17日決定第500号、QRUP 09、0901 11・21・22"
+        }
+      ],
+      "findingJa": "アゼルバイジャン政府の法令本文と分類表該当部分を取得し照合。2017年は決定年で、国際版や最新改訂時点は推定しない。コーヒーのみの未粉砕豆に限定。090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "ge-order21-2024-hs2022-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://matsne.gov.ge/ka/document/download/6086072/0/1",
+          "section": "財務大臣令第21号付表 第1条第1項、ჯგუფი 09・0901 11・21・22"
+        },
+        {
+          "url": "https://matsne.gov.ge/ka/document/view/6086072?publication=0",
+          "section": "財務大臣令第21号第1・3条及び付表へのリンク"
+        }
+      ],
+      "findingJa": "ジョージアの2024年1月26日付省令の付表にHS2022を基礎とする11桁分類と明記。先頭6桁を確認。コーヒーのみの未粉砕豆に限定。090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "bh-gazette3585-hs2022-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.mia.gov.bh/wp-content/uploads/2022/02/3585-sup.pdf",
+          "section": "バーレーン官報3585号別冊（2022年2月10日）4頁 決定19号、54頁 第9章 09.01"
+        },
+        {
+          "url": "https://www.pai.gov.kw/documents/d/guest/tariffschedule",
+          "section": "GCC統一関税表 2022 ワークシート 第1550～1556行"
+        }
+      ],
+      "findingJa": "官報のHS2022採用と第9章の公式検索本文を確認。文字認識に乱れがあるため同年のGCC統一表両言語とも照合。現行税率・国内細分は対象外。コーヒーのみの未粉砕豆に限定。090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "ps-pcbs-local2009-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.pcbs.gov.ps/Portals/_PCBS/Class/Arabic/Economic/HarmonizedSystem-ar-en-class-doc.pdf",
+          "section": "PCBS パレスチナ地方版 2009年3月、表紙及びPDF 123～124頁 第9章 0901"
+        },
+        {
+          "url": "https://www.pcbs.gov.ps/Portals/_Rainbow/Documents/HarmonizedSystem.pdf#page=563",
+          "section": "原刊 Preface、HS2007と財務省のパレスチナ関税表を基礎とする旨"
+        },
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-older-edition/2007/hs-2007/0209_2007e.pdf?la=en#page=1",
+          "section": "WCO HS2007 第9章 09.01の4区分"
+        }
+      ],
+      "findingJa": "現地統計分類のアラビア語欄と階層を確認。英訳の省略は原刊序文が示すHS2007の同一項で補足し、現行税表やイスラエル分類には拡張しない。コーヒーのみの未粉砕豆に限定。090111は未焙煎・カフェイン未除去、090121は焙煎・未除去、090122は焙煎・除去済みで一致。"
+    },
+    {
+      "id": "tl-customs-hs2017-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://customs.gov.tl/wp-content/uploads/formidable/2/TL-Tariff-HS-Codes-2017-1.pdf",
+          "section": "Timor-Leste Working Tariff HS 2017, Ch. 9 pp.66, 74, 82, 0901.11/.21/.22, 0901.21.10/.22.10"
+        }
+      ],
+      "findingJa": "東ティモール税関の2017年版PDFは直接取得時503。公式PDFの検索索引本文で親見出しと非粉砕品の記述を確認。コーヒーのみの粒状豆に限定し、未焙煎・カフェイン未除去090111、焙煎・未除去090121、焙煎・除去済み090122を照合。当時の版に限り、現行版とは扱わない。"
+    },
+    {
+      "id": "la-moci-ahtn2022-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": null,
+      "decision": "hold",
+      "evidence": [
+        {
+          "url": "https://www.laotradeportal.gov.la/en-gb/site/full-tree",
+          "section": "Lao Trade Portal, Full Tree, 0901 → 090111, 090121, 090122"
+        },
+        {
+          "url": "https://www.laotradeportal.gov.la/en-gb/site/listcommodity",
+          "section": "Search Commodity, Tariff Nomenclature 2022, AHTN 2022, 10 digits"
+        },
+        {
+          "url": "https://www.laotradeportal.gov.la/lo-la/site/commodity/0901211100",
+          "section": "0901 → 09012 → 090121 → 0901211 → 0901211100"
+        },
+        {
+          "url": "https://www.laotradeportal.gov.la/en-gb/search-measure/view/391",
+          "section": "Commodity list, nos.211–217, 0901221000 / 0901222000"
+        }
+      ],
+      "findingJa": "ラオスの全品目階層は動的表示で本文を取得できない。個別品目と輸入措置表の豆・粉の区別だけでは、090122の焙煎・カフェイン除去済みを含む全階層を再確認できず保留。"
+    },
+    {
+      "id": "la-moci-ahtn2022-index",
+      "checkedOn": "2026-12-21",
+      "reviewBy": null,
+      "decision": "hold",
+      "evidence": [
+        {
+          "url": "https://www.laotradeportal.gov.la/en-gb/site/listcommodity",
+          "section": "Search Commodity, Tariff Nomenclature 2022, AHTN 2022, 10 digits"
+        },
+        {
+          "url": "https://www.laotradeportal.gov.la/en-gb/site/full-tree",
+          "section": "Lao Trade Portal, Full Tree, 0901 → 090111, 090121, 090122"
+        },
+        {
+          "url": "https://www.laotradeportal.gov.la/lo-la/site/commodity/0901211100",
+          "section": "0901 → 09012 → 090121 → 0901211 → 0901211100"
+        },
+        {
+          "url": "https://www.laotradeportal.gov.la/en-gb/search-measure/view/391",
+          "section": "Commodity list, nos.211–217, 0901221000 / 0901222000"
+        }
+      ],
+      "findingJa": "ラオスのAHTN2022採用と10桁体系は確認。ただし別原典の090111・090121・090122の親子階層をすべて照合できず、この案内だけで3候補を更新しない。"
+    },
+    {
+      "id": "uz-lexuz-hs2022-roasted-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.lex.uz/mact/-6615175",
+          "section": "ウズベキスタン閣議決定491号（2023年9月22日）本文と付表、焙煎コーヒー 0901 21 000 / 0901 22 000"
+        },
+        {
+          "url": "https://lex.uz/uz/docs/6330257?ONDATE=29.12.2022+00",
+          "section": "2022年12月28日付大統領決定第460号、HS2022との整合"
+        }
+      ],
+      "findingJa": "2023年1月1日からの2022年版採用を確認。単一の焙煎コーヒー粒状豆でカフェイン未除去090121、除去済み090122に限定。未焙煎、検疫条件は対象外。"
+    },
+    {
+      "id": "kh-gdce-hs2022-implementation",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.wto.org/english/tratop_e/markacc_e/session2_cambodia.pdf",
+          "section": "Cambodia GDCE, 17 October 2022, slides 1, 10, AHTN 2022 implementation"
+        },
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/0209_2022e.pdf",
+          "section": "WCO HS 2022, Ch. 9 p.1, 09.01, 0901.11/.21/.22"
+        }
+      ],
+      "findingJa": "カンボジア税関が2022年1月1日から輸出入申告にAHTN2022を適用。WCO同版の第9類3区分を輸入分類で参照するための版の根拠。"
+    },
+    {
+      "id": "kh-wco-hs2022-chapter09",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/0209_2022e.pdf",
+          "section": "WCO HS 2022, Ch. 9 p.1, 09.01, 0901.11/.21/.22"
+        },
+        {
+          "url": "https://www.wto.org/english/tratop_e/markacc_e/session2_cambodia.pdf",
+          "section": "Cambodia GDCE, 17 October 2022, slides 1, 10, AHTN 2022 implementation"
+        }
+      ],
+      "findingJa": "カンボジアの採用資料とWCO第9類を併用。コーヒーのみの粒状豆に限定し、未焙煎・カフェイン未除去090111、焙煎・未除去090121、焙煎・除去済み090122を照合。国内細分は対象外。"
+    },
+    {
+      "id": "tm-customs-national-nomenclature-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://customs.gov.tm/pdf/nomenclature.pdf",
+          "section": "Товарная номенклатура, гл. 9, p.83, 0901 11 000 / 0901 21 000 / 0901 22 000"
+        },
+        {
+          "url": "https://www.customs.gov.tm/en/pages/customs-code",
+          "section": "Customs Code of Turkmenistan, Article 21(1)–(2)"
+        }
+      ],
+      "findingJa": "トルクメニスタン税関の品目表で親見出しと品種別区分を確認。コーヒーのみの粒状豆に限定し、未焙煎・カフェイン未除去090111、焙煎・未除去090121、焙煎・除去済み090122を照合。刊行年や国際改訂年を推定しない。"
+    },
+    {
+      "id": "tm-customs-code-hs-basis",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.customs.gov.tm/en/pages/customs-code",
+          "section": "Customs Code of Turkmenistan, Article 21(1)–(2)"
+        },
+        {
+          "url": "https://customs.gov.tm/pdf/nomenclature.pdf",
+          "section": "Товарная номенклатура, гл. 9, p.83, 0901 11 000 / 0901 21 000 / 0901 22 000"
+        }
+      ],
+      "findingJa": "トルクメニスタン税関法にあるHSに基づく分類と通関・統計での利用を確認。3コードは国別公表表に限定し国際版年は未確定。"
+    },
+    {
+      "id": "mv-wto-hs2017-citrus",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://goods-schedules.wto.org/download_all/43364",
+          "section": "1525-02-en.pdf, WT/Let/1525, Maldives (CXVI), HS 2017, Part I, Section I-A, PDF p. 2 (p. 4), 0805"
+        }
+      ],
+      "findingJa": "モルディブのHS2017改訂添付の第08.05項は生鮮・乾燥を含む。候補は添加物のない単一種類の生鮮果実を丸ごと扱う場合の080521マンダリン、080522クレメンチン、080540グレープフルーツに限定。この版のWTO譲許表の品名に限り、現行の国内税番・税率や輸入可否は判定しない。"
+    },
+    {
+      "id": "mn-wto-hs2017-citrus",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://goods-schedules.wto.org/download_all/43393",
+          "section": "1546-02-en.pdf, WT/Let/1546, Mongolia (CXXXIV), HS 2017, Part I, Section I-A, PDF p. 2 (p. 4), 0805"
+        }
+      ],
+      "findingJa": "モンゴルのHS2017改訂添付の第08.05項は生鮮・乾燥を含む。候補は添加物のない単一種類の生鮮果実を丸ごと扱う場合の080521マンダリン、080522クレメンチン、080540グレープフルーツに限定。この版のWTO譲許表の品名に限り、現行の国内税番・税率や輸入可否は判定しない。"
+    },
+    {
+      "id": "tj-wto-hs2017-citrus",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://goods-schedules.wto.org/download_all/43396",
+          "section": "1549-02-en.pdf, WT/Let/1549, Republic of Tajikistan (CLXVIII), HS 2017, Part I, Section I-A, PDF p. 2 (p. 4), 0805"
+        }
+      ],
+      "findingJa": "タジキスタンのHS2017改訂添付の第08.05項は生鮮・乾燥を含む。候補は添加物のない単一種類の生鮮果実を丸ごと扱う場合の080521マンダリン、080522クレメンチン、080540グレープフルーツに限定。この版のWTO譲許表の品名に限り、現行の国内税番・税率や輸入可否は判定しない。"
+    },
+    {
+      "id": "af-wto-hs2022-fresh-mushrooms",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://goods-schedules.wto.org/download_all/43609",
+          "section": "1808-02-EN-en.pdf, Afghanistan (CLXX), HS 2022, PDF pp. 3–4 (pp. 5–6), 0709, 0709.5"
+        }
+      ],
+      "findingJa": "アフガニスタンのHS2022添付で生鮮・冷蔵のみの食用きのこを照合。無添加で単一種の完全な子実体に限定し、Boletus属070952、Cantharellus属070953、シイタケ（Lentinus edodes）070954を区別。この版のWTO譲許表の品名に限り、現行の国内税番・税率や輸入可否は判定しない。"
+    },
+    {
+      "id": "ir-eec-agreement-national-2016-2017",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://eec.eaeunion.org/upload/medialibrary/7bc/Interim-Agreement-EAEU_Iran_final.pdf",
+          "section": "Annex 1, p.106 (f), note 28, I.R. Iran Schedule pp.163–164 nos.37, 47–48"
+        }
+      ],
+      "findingJa": "イランの2016–2017年国内表に基づく協定イラン欄で、天然はちみつ単品040900、未発酵緑茶の茶葉のみで直接包装の正味重量3kg以下090210、3kg超090220を確認。国際HS版年・現在の譲許は推定しない。"
+    },
+    {
+      "id": "ws-hs2017-official-index",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://customs.gov.ws/rates/",
+          "section": "旧 Rates, HS 2017, Chapter 1–10（直接取得404）"
+        },
+        {
+          "url": "https://customs.gov.ws/tariffs-rates/",
+          "section": "Tariffs & Rates, HS 2017, 1 July 2019, Chapter 1–10 へのリンク"
+        },
+        {
+          "url": "https://customs.gov.ws/wp-content/uploads/2026/10/Chapter-1-10.pdf",
+          "section": "HS 2017 Ch.9 p.52, 0901.1110/.1120/.2100/.2200"
+        }
+      ],
+      "findingJa": "サモア税関の移転先で2019年7月1日のHS2017導入と第1～10類への公式リンクを確認。リンク先の3区分に限定。登録URLは移転先への更新を推奨。"
+    },
+    {
+      "id": "ws-hs2017-coffee-chapter9",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://customs.gov.ws/wp-content/uploads/2022/09/Chapter-1-10.pdf",
+          "section": "旧 Chapter 1–10, Ch.9（直接取得404）"
+        },
+        {
+          "url": "https://customs.gov.ws/tariffs-rates/",
+          "section": "Tariffs & Rates, HS 2017, 1 July 2019, Chapter 1–10 へのリンク"
+        },
+        {
+          "url": "https://customs.gov.ws/wp-content/uploads/2026/10/Chapter-1-10.pdf",
+          "section": "HS 2017 Ch.9 p.52, 0901.1110/.1120/.2100/.2200"
+        },
+        {
+          "url": "https://revenue.gov.ws/wp-content/uploads/2022/09/Chapter-1-10.pdf",
+          "section": "Chapter 1–10, Ch.9 p.52"
+        }
+      ],
+      "findingJa": "サモア税関の再掲HS2017第9類でコーヒーチェリーと生豆の区別を確認しチェリーを除外。コーヒーのみの粒状豆に限定し、未焙煎・カフェイン未除去090111、焙煎・未除去090121、焙煎・除去済み090122を照合。登録URLは再掲先への更新を推奨。"
+    },
+    {
+      "id": "pf-hs2022-official-index",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.service-public.pf/douane/professionnels/procedure-de-dedouanement/le-tarif-douanier/",
+          "section": "Le tarif douanier, 7e amendement du SH, 1er janvier 2023, TAPA 2026"
+        },
+        {
+          "url": "https://www.service-public.pf/douane/wp-content/uploads/sites/18/2026/01/TAPA-2026-V1-sans-sommaire-et-annexes.pdf",
+          "section": "TAPA 2026 V1 janvier, Ch. 9 pp.122–123, 0901 11 10, 0901 21, 0901 22 00"
+        }
+      ],
+      "findingJa": "仏領ポリネシアでの第7次改訂採用と2026年表の掲載を確認。第9類3候補は2026年1月V1の記述に限定し、後続改正は別途確認。"
+    },
+    {
+      "id": "pf-hs2022-tapa2026-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.service-public.pf/douane/wp-content/uploads/sites/18/2026/01/TAPA-2026-V1-sans-sommaire-et-annexes.pdf",
+          "section": "TAPA 2026 V1 janvier, Ch. 9 pp.122–123, 0901 11 10, 0901 21, 0901 22 00"
+        },
+        {
+          "url": "https://www.service-public.pf/douane/professionnels/procedure-de-dedouanement/le-tarif-douanier/",
+          "section": "Le tarif douanier, 7e amendement du SH, 1er janvier 2023, TAPA 2026"
+        }
+      ],
+      "findingJa": "仏領ポリネシアの2026年1月版で生豆と焙煎区分を確認。コーヒーのみの粒状豆に限定し、未焙煎・カフェイン未除去090111、焙煎・未除去090121、焙煎・除去済み090122を照合。包装等の国内細分を除く。"
+    },
+    {
+      "id": "ki-pacer-hs2012-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.mfat.govt.nz/assets/Trade-agreements/PACER-Plus/PACER-Plus-schedule-of-commitments-on-tariffs-for-Kiribati-HS2012.pdf",
+          "section": "NZ外務貿易省 PACER Plus KI HS2012 Part I、PDF 11頁、0901.11・0901.21・0901.22"
+        }
+      ],
+      "findingJa": "KIのHS2012協定附属表と同じ版のWCO第9類で、コーヒー豆単体の090111・090121・090122を焙煎と脱カフェインの組合せに照らして確認。協定上の譲許、発効、現行の国内分類や適用税率は推定しない。"
+    },
+    {
+      "id": "nu-pacer-hs2012-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.mfat.govt.nz/assets/Trade-agreements/PACER-Plus/PACER-Plus-schedule-of-commitments-on-tariffs-for-Niue-HS2012.pdf",
+          "section": "NZ外務貿易省 PACER Plus NU HS2012 Part I、PDF 18頁、0901.11・0901.21・0901.22"
+        }
+      ],
+      "findingJa": "NUのHS2012協定附属表と同じ版のWCO第9類で、コーヒー豆単体の090111・090121・090122を焙煎と脱カフェインの組合せに照らして確認。協定上の譲許、発効、現行の国内分類や適用税率は推定しない。"
+    },
+    {
+      "id": "sb-pacer-hs2012-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.mfat.govt.nz/assets/Trade-agreements/PACER-Plus/PACER-Plus-schedule-of-commitments-on-tariffs-for-Solomon-Islands-HS2012.pdf",
+          "section": "NZ外務貿易省 PACER Plus SB HS2012 Part I、PDF 14頁、0901.11・0901.21・0901.22"
+        }
+      ],
+      "findingJa": "SBのHS2012協定附属表と同じ版のWCO第9類で、コーヒー豆単体の090111・090121・090122を焙煎と脱カフェインの組合せに照らして確認。協定上の譲許、発効、現行の国内分類や適用税率は推定しない。"
+    },
+    {
+      "id": "to-pacer-hs2012-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.mfat.govt.nz/assets/Trade-agreements/PACER-Plus/PACER-Plus-schedule-of-commitments-on-tariffs-for-Tonga-HS2012.pdf",
+          "section": "NZ外務貿易省 PACER Plus TO HS2012 Part I、PDF 10頁、0901.11・0901.21・0901.22"
+        }
+      ],
+      "findingJa": "TOのHS2012協定附属表と同じ版のWCO第9類で、コーヒー豆単体の090111・090121・090122を焙煎と脱カフェインの組合せに照らして確認。協定上の譲許、発効、現行の国内分類や適用税率は推定しない。"
+    },
+    {
+      "id": "tv-pacer-hs2012-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.mfat.govt.nz/assets/Trade-agreements/PACER-Plus/PACER-Plus-schedule-of-commitments-on-tariffs-for-Tuvalu-HS2012.pdf",
+          "section": "NZ外務貿易省 PACER Plus TV HS2012 Part I、PDF 13頁、0901.11・0901.21・0901.22"
+        }
+      ],
+      "findingJa": "TVのHS2012協定附属表と同じ版のWCO第9類で、コーヒー豆単体の090111・090121・090122を焙煎と脱カフェインの組合せに照らして確認。協定上の譲許、発効、現行の国内分類や適用税率は推定しない。"
+    },
+    {
+      "id": "nr-pacer-hs2012-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.mfat.govt.nz/assets/Trade-agreements/PACER-Plus/PACER-Plus-schedule-of-commitments-on-tariffs-for-Nauru-HS2012.pdf",
+          "section": "NZ外務貿易省 PACER Plus NR HS2012 Part I、PDF 14頁、0901.11・0901.21・0901.22"
+        }
+      ],
+      "findingJa": "NRのHS2012協定附属表と同じ版のWCO第9類で、コーヒー豆単体の090111・090121・090122を焙煎と脱カフェインの組合せに照らして確認。協定上の譲許、発効、現行の国内分類や適用税率は推定しない。"
+    },
+    {
+      "id": "mh-pacer-hs2012-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.mfat.govt.nz/assets/Trade-agreements/PACER-Plus/PACER-Plus-schedule-of-commitments-on-tariffs-for-the-Republic-of-the-Marshall-Islands-HS2012.pdf",
+          "section": "NZ外務貿易省 PACER Plus MH HS2012 Part I、PDF 11頁、0901.11・0901.21・0901.22"
+        }
+      ],
+      "findingJa": "MHのHS2012協定附属表と同じ版のWCO第9類で、コーヒー豆単体の090111・090121・090122を焙煎と脱カフェインの組合せに照らして確認。協定上の譲許、発効、現行の国内分類や適用税率は推定しない。"
+    },
+    {
+      "id": "fm-pacer-hs2002-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.mfat.govt.nz/assets/Trade-agreements/PACER-Plus/PACER-Plus-schedule-of-commitments-on-tariffs-for-the-Federated-States-of-Micronesia-HS2002.pdf",
+          "section": "NZ外務貿易省 PACER Plus FM HS2002 Part I、0901.11・0901.21・0901.22"
+        }
+      ],
+      "findingJa": "FMのHS2002協定附属表と同じ版のWCO第9類で、コーヒー豆単体の090111・090121・090122を焙煎と脱カフェインの組合せに照らして確認。協定上の譲許、発効、現行の国内分類や適用税率は推定しない。"
+    },
+    {
+      "id": "wco-hs2012-pacer-coffee-hierarchy",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2012/hs-2012/0209_2012e.pdf?la=en",
+          "section": "WCO HS2012 第9類、PDF 1頁09.01"
+        }
+      ],
+      "findingJa": "単一原料の粒状コーヒー豆に限定し、未焙煎・非脱カフェインの090111、焙煎済み・非脱カフェインの090121、焙煎済み・脱カフェインの090122を確認した。KI・NU・SB・TO・TV・NR・MHのPACER Plus国別表と併用して親見出しを補う。現行の採用版を示す資料ではない。"
+    },
+    {
+      "id": "wco-hs2002-pacer-coffee-hierarchy",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-older-edition/2002/hs-2002/0209e.pdf?la=en",
+          "section": "WCO HS2002 第9類、PDF 1頁09.01"
+        }
+      ],
+      "findingJa": "単一原料の粒状コーヒー豆に限定し、未焙煎・非脱カフェインの090111、焙煎済み・非脱カフェインの090121、焙煎済み・脱カフェインの090122を確認した。FMのPACER Plus国別表と併用して親見出しを補う。現行の採用版を示す資料ではない。"
+    },
+    {
+      "id": "wf-tariff2020-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.douane.wf/wp-content/uploads/2016/06/TARIF-DES-DOUANES-mis-%C3%A0-jour-le-23.04.2020.pdf",
+          "section": "Tarif des douanes, mise à jour 23/04/2020, pp.2–3, Ch. 9 p.43, 0901.11.00/.21.00/.22.00"
+        },
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/overview/hs-contracting-parties/list-of-countries/countries_applying_hs.pdf?db=web",
+          "section": "WCO Countries applying HS, p.2, Wallis and Futuna (French Terr.)"
+        }
+      ],
+      "findingJa": "ワリス・フツナ2020年4月23日更新の国別表。コーヒーのみの粒状豆に限定し、未焙煎・カフェイン未除去090111、焙煎・未除去090121、焙煎・除去済み090122を照合。国際改訂年は特定しない。"
+    },
+    {
+      "id": "wf-wco-hs-application-reference",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/overview/hs-contracting-parties/list-of-countries/countries_applying_hs.pdf?db=web",
+          "section": "WCO Countries applying HS, p.2, Wallis and Futuna (French Terr.)"
+        },
+        {
+          "url": "https://www.douane.wf/wp-content/uploads/2016/06/TARIF-DES-DOUANES-mis-%C3%A0-jour-le-23.04.2020.pdf",
+          "section": "Tarif des douanes, mise à jour 23/04/2020, pp.2–3, Ch. 9 p.43, 0901.11.00/.21.00/.22.00"
+        }
+      ],
+      "findingJa": "ワリス・フツナのHS使用地域掲載を確認。3品目の分類は併用の2020年国別表に限定し、国際版年・現行版は推定しない。"
+    },
+    {
+      "id": "ky-tariff2026-maize-honey",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://legislation.gov.ky/cms/images/LEGISLATION/PRINCIPAL/2012/2012-0001/2012-0001.pdf",
+          "section": "Customs Tariff Act 2026 Revision、Schedule 1 pp.22・35、第10類注1・2、Schedule 6 p.367 規則6・7"
+        }
+      ],
+      "findingJa": "ケイマン諸島の2026年版で、甘味種を除く未加工の乾燥とうもろこし粒は播種用100510、食用・飼料用100590。巣なし無添加の天然蜂蜜は040900。国際HSの改訂年は特定せず、この3候補のみとする。"
+    },
+    {
+      "id": "vg-tariff2010-maize-honey",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://laws.gov.vg/sites/default/files/2026-01/G00333_Customs%20Management%20and%20Duties%20Act%2C%202010.pdf",
+          "section": "Customs Management and Duties Act 2010 第61条、Schedule 4 pp.161・177–178、第10類注1・2、04.09、10.05"
+        }
+      ],
+      "findingJa": "英領ヴァージン諸島の2010年原法では、甘味種を除く未加工の乾燥とうもろこし粒は播種用100510、食用・飼料用100590。巣なし無添加の天然蜂蜜は040900。原法の参考候補に限り、現行統合版や適用税率は未確認。"
+    },
+    {
+      "id": "tc-tariff2010-roasted-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://customs.gov.tc/webuploads/currdoc/CustomTariffs%20%282010%29.pdf",
+          "section": "Customs Tariff (General) Order 2010、Schedule Part III、第9類 PDF p.91 09.01"
+        },
+        {
+          "url": "https://customs.gov.tc/webuploads/currdoc/Legal%20Notice%20re%20Unroasted%20coffee%20beans.pdf",
+          "section": "2016年改正の説明書 p.3、未焙煎豆0901.901"
+        }
+      ],
+      "findingJa": "タークス・カイコス諸島の2010年表で、コーヒーのみの焙煎済み丸豆はカフェイン未除去090121、除去済み090122。2016年改正資料が別番号を示す未焙煎品は除外し、現行統合版への適用は推定しない。"
+    },
+    {
+      "id": "vi-gao2026-formal-import-classification",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://files.gao.gov/reports/GAO-26-107811/index.html",
+          "section": "GAO-26-107811 Appendix II、HTSUSと米領ヴァージン諸島の説明、注80・81"
+        }
+      ],
+      "findingJa": "米領ヴァージン諸島にHTSUSは適用されないが、CBPは正式輸入の記録にその分類を使用する。classification_purpose=formal_import_statistics を必須にし、USITC第9類と併用する。独自の課税・申告には使わない。"
+    },
+    {
+      "id": "vi-usitc2026-rev23-coffee-statistics",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://hts.usitc.gov/reststop/file?release=currentRelease&filename=Chapter%209",
+          "section": "USITC HTSUS 2026 第9類 pp.2–3、09.01。可変URLの取得版はRevision 24"
+        },
+        {
+          "url": "https://hts.usitc.gov/reststop/file?release=2026HTSRev23&filename=Chapter%209",
+          "section": "記録版 Revision 23 第9類 pp.2–3、0901.11、0901.21、0901.22"
+        },
+        {
+          "url": "https://hts.usitc.gov/reststop/file?release=2026HTSRev24&filename=Chapter%209",
+          "section": "更新版 Revision 24 第9類 pp.2–3、同3品目の焙煎・脱カフェイン区分"
+        }
+      ],
+      "findingJa": "米領ヴァージン諸島の正式輸入統計参考に限定。単一成分の丸豆で未焙煎・カフェイン未除去090111、焙煎・未除去090121、焙煎・除去済み090122は記録版と更新版で一致。GAOの地域・用途制限を併用する。"
+    },
+    {
+      "id": "mp-finance-pachs2022-adoption",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://finance.gov.mp/division-forms/customs/2021-customs-biosecurity-annual-report.pdf",
+          "section": "CNMI Division of Customs Biosecurity FY2021 Annual Report pp.4–5、PACHS 2022"
+        },
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/0209_2022e.pdf?la=en",
+          "section": "WCO HS2022 第9類 p.1、09.01、0901.11、0901.21、0901.22"
+        }
+      ],
+      "findingJa": "北マリアナがHS2022の全改正を含むPACHS 2022を採用し、2022年1月1日発効と説明。WCO本文との併用でコーヒーのみの丸豆を未焙煎・カフェイン未除去090111、焙煎・未除去090121、焙煎・除去済み090122に限定する。国内細分・税率は対象外。"
+    },
+    {
+      "id": "cc-applied-customs-classification-law",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.legislation.gov.au/F2006B00522/2015-07-01/2015-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+          "section": "F2015C00687, s 3(1), (3)"
+        },
+        {
+          "url": "https://www.legislation.gov.au/F2006B00522/latest/text",
+          "section": "Federal Register of Legislation, In force, latest F2015C00687"
+        },
+        {
+          "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-ii/chapter-9",
+          "section": "Schedule 3, Chapter 9, 0901.11.00, 0901.21.00, 0901.22.00"
+        },
+        {
+          "url": "https://www.abf.gov.au/help-and-support-subsite/CustomsNotices/2026-11.pdf",
+          "section": "ACN 2026/11, pp. 1–2, territory table"
+        }
+      ],
+      "findingJa": "ココス諸島の適用税関法では豪州関税率法に従う分類を参照する旨を現行版で確認。対象取引は同法の適用を確認した場合のみ。純コーヒー粒状豆090111・090121・090122の分類に限定し、本土の関税を適用しない。"
+    },
+    {
+      "id": "cx-applied-customs-classification-law",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.legislation.gov.au/F2006B00138/2015-07-01/2015-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+          "section": "F2015C00685, s 4(1), (3)"
+        },
+        {
+          "url": "https://www.legislation.gov.au/F2006B00138/latest/text",
+          "section": "Federal Register of Legislation, In force, latest F2015C00685"
+        },
+        {
+          "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-ii/chapter-9",
+          "section": "Schedule 3, Chapter 9, 0901.11.00, 0901.21.00, 0901.22.00"
+        },
+        {
+          "url": "https://www.abf.gov.au/help-and-support-subsite/CustomsNotices/2026-11.pdf",
+          "section": "ACN 2026/11, pp. 1–2, territory table"
+        }
+      ],
+      "findingJa": "クリスマス島の適用税関法では豪州関税率法に従う分類を参照する旨を現行版で確認。対象取引は同法の適用を確認した場合のみ。純コーヒー粒状豆090111・090121・090122の分類に限定し、本土の関税を適用しない。"
+    },
+    {
+      "id": "nf-applied-customs-classification-law",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.legislation.gov.au/F2016L00736/asmade/2016-05-09/text/original/epub/OEBPS/document_1/document_1.html",
+          "section": "F2016L00736, s 7(1), (3)"
+        },
+        {
+          "url": "https://www.legislation.gov.au/F2016L00736/latest/text",
+          "section": "Federal Register of Legislation, In force, latest F2016L00736"
+        },
+        {
+          "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-ii/chapter-9",
+          "section": "Schedule 3, Chapter 9, 0901.11.00, 0901.21.00, 0901.22.00"
+        },
+        {
+          "url": "https://www.abf.gov.au/help-and-support-subsite/CustomsNotices/2026-11.pdf",
+          "section": "ACN 2026/11, pp. 1–2, territory table"
+        }
+      ],
+      "findingJa": "ノーフォーク島の適用税関法では豪州関税率法に従う分類を参照する旨を現行版で確認。対象取引は同法の適用を確認した場合のみ。純コーヒー粒状豆090111・090121・090122の分類に限定し、本土の関税を適用しない。"
+    },
+    {
+      "id": "au-external-territories-hs2022-adoption",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.abf.gov.au/help-and-support-subsite/CustomsNotices/2021-50.pdf",
+          "section": "ACN 2021/50, p. 1, 2022 Harmonized System Implementation"
+        },
+        {
+          "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-ii/chapter-9",
+          "section": "Schedule 3, Chapter 9, 0901.11.00, 0901.21.00, 0901.22.00"
+        },
+        {
+          "url": "https://www.legislation.gov.au/F2006B00522/2015-07-01/2015-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+          "section": "s 3(3)"
+        },
+        {
+          "url": "https://www.legislation.gov.au/F2006B00138/2015-07-01/2015-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+          "section": "s 4(3)"
+        },
+        {
+          "url": "https://www.legislation.gov.au/F2016L00736/asmade/2016-05-09/text/original/epub/OEBPS/document_1/document_1.html",
+          "section": "s 7(3)"
+        }
+      ],
+      "findingJa": "2022年1月1日からのHS2022採用を確認。CC・CX・NFへの参照は各島の条例に従い、純コーヒー粒状豆090111・090121・090122の分類のみに限定する。"
+    },
+    {
+      "id": "au-external-territories-customs-scope-2026",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.abf.gov.au/help-and-support-subsite/CustomsNotices/2026-11.pdf",
+          "section": "ACN 2026/11, pp. 1–2, territory table"
+        },
+        {
+          "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-ii/chapter-9",
+          "section": "Schedule 3, Chapter 9, 0901.11.00, 0901.21.00, 0901.22.00"
+        },
+        {
+          "url": "https://www.legislation.gov.au/F2006B00522/2015-07-01/2015-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+          "section": "s 3(3)"
+        },
+        {
+          "url": "https://www.legislation.gov.au/F2006B00138/2015-07-01/2015-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+          "section": "s 4(3)"
+        },
+        {
+          "url": "https://www.legislation.gov.au/F2016L00736/asmade/2016-05-09/text/original/epub/OEBPS/document_1/document_1.html",
+          "section": "s 7(3)"
+        }
+      ],
+      "findingJa": "CC・CX・NFは豪州本土と異なる税関領域で、個別条例により取扱いが決まる。適用税関法の確認を必須として純コーヒー粒状豆090111・090121・090122の分類のみを照合。輸入報告と関税賦課を区別する。"
+    },
+    {
+      "id": "sh-saint-helena-hs2012-coffee-tariff-2025",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.sainthelena.gov.sh/documents/St-Helena-Tariff-July-2025.pdf",
+          "section": "St Helena Tariff July 2025 表紙（HS2012）、PDF p.67 第9類 09.01"
+        },
+        {
+          "url": "https://www.sainthelena.gov.sh/st-helena/government/portfolios/safety-security-and-home-affairs/hm-customs/",
+          "section": "HM Customs 掲載の2025年7月版へのリンク"
+        }
+      ],
+      "findingJa": "セントヘレナ島のみ。コーヒーのみの丸豆についてカフェイン未除去・除去済みの順に未焙煎090111・090112、焙煎090121・090122を確認。同じSHの他の島には展開しない。"
+    },
+    {
+      "id": "gl-statbank-grkn8-commodity-metadata",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://api.statbank.dk/v1/tableinfo/GRKN8?format=JSON&lang=en",
+          "section": "GRKN8 tableinfo、active、updated、INDUD、Tid、VARE 09011100・09011200・09012100・09012200"
+        }
+      ],
+      "findingJa": "グリーンランドの廃止済み統計表で2004年12月17日更新。1989〜2003年の輸入統計参考に限る。コーヒーのみの丸豆でカフェイン未除去・除去済みの順に未焙煎090111・090112、焙煎090121・090122を確認。"
+    },
+    {
+      "id": "gl-statbank-grkn8-official-table-scope",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.statistikbanken.dk/statbank5a/SelectVarVal/Define.asp?Maintable=GRKN8",
+          "section": "GRKN8 表題のKN・AFSLUTTET、Import、年選択欄1989〜2003"
+        }
+      ],
+      "findingJa": "グリーンランド対外貿易の終了したKN統計表。classification_context=historical_grkn8_import_statistics_1989_2003 を必須とし、APIの品目記述と併用する。現行税則やEU関税領域の根拠にはしない。"
+    },
+    {
+      "id": "tk-tnso-hs2017-import-statistics-2019",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.tokelau.org.nz/site/tokelau/files/TokelauNSO/2019-IMTS-reportJJ.pdf",
+          "section": "TNSO, December 2019, Summary p.3, Appendix 5 p.25, HS 2017, tomatoes, garlic, NZ apples"
+        },
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0207_2017e.pdf?la=en",
+          "section": "WCO HS 2017, Ch. 7 p.1, 07.02, 07.03, 0703.20"
+        },
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0208_2017e.pdf?la=en",
+          "section": "WCO HS 2017, Ch. 8 p.1 Note 2, p.3 08.08, 0808.10"
+        }
+      ],
+      "findingJa": "2014年1月～2019年7月のアピア発トケラウ向け輸入統計に限定。WCO同版と一致する生鮮・冷蔵の丸ごとの単一品、トマト070200、にんにく070320、りんご080810のみを確認。現行税則には使わない。"
+    },
+    {
+      "id": "tk-wco-hs2017-vegetable-hierarchy",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0207_2017e.pdf?la=en",
+          "section": "WCO HS 2017, Ch. 7 p.1, 07.02, 07.03, 0703.20"
+        },
+        {
+          "url": "https://www.tokelau.org.nz/site/tokelau/files/TokelauNSO/2019-IMTS-reportJJ.pdf",
+          "section": "TNSO, December 2019, Summary p.3, Appendix 5 p.25, HS 2017, tomatoes, garlic, NZ apples"
+        }
+      ],
+      "findingJa": "統計のトマト070200とにんにく070320について親項の生鮮・冷蔵条件を確認。丸ごとの単一品でアピア発トケラウ向け2014～2019年輸入統計の参照に限定。"
+    },
+    {
+      "id": "tk-wco-hs2017-apple-hierarchy",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2017/2017/0208_2017e.pdf?la=en",
+          "section": "WCO HS 2017, Ch. 8 p.1 Note 2, p.3 08.08, 0808.10"
+        },
+        {
+          "url": "https://www.tokelau.org.nz/site/tokelau/files/TokelauNSO/2019-IMTS-reportJJ.pdf",
+          "section": "TNSO, December 2019, Summary p.3, Appendix 5 p.25, HS 2017, tomatoes, garlic, NZ apples"
+        }
+      ],
+      "findingJa": "りんご080810の生鮮条件と冷蔵品を生鮮と同様に扱う注2を確認。丸ごとの単一品でアピア発トケラウ向け2014～2019年輸入統計の参照に限定。"
+    },
+    {
+      "id": "iq-law22-2010-hs-foundation",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.mof.gov.iq/api/download/920",
+          "section": "財務省 第1部（直接取得は403）、官報4170号 2010年12月6日 第1条"
+        },
+        {
+          "url": "https://www.mof.gov.iq/Customs-tariff-law",
+          "section": "財務省掲載の2010年法第22号の第1部と第2部"
+        },
+        {
+          "url": "https://moj.gov.iq/upload/pdf/%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D8%AA%D8%B9%D8%B1%D9%8A%D9%81%D8%A9%20%D8%A7%D9%84%D9%83%D9%85%D8%B1%D9%83%D9%8A%D8%A9.pdf#page=2",
+          "section": "司法省掲載の官報4170号、関税法第22号 第1条第2・3項"
+        },
+        {
+          "url": "https://www.moj.gov.iq/uploaded/4170%D8%A7%D9%84%D8%AC%D8%B2%D8%A1%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.pdf#page=3",
+          "section": "司法省掲載の同号第2部 PDF 3頁（印刷426頁）63.01、63 01 30 00"
+        }
+      ],
+      "findingJa": "司法省掲載の同じ法律で附属表がWCOの分類に基づくことを確認し、第2部と照合。国際版は特定しない。連邦イラクの2010年公表版に限定。630130に該当する完成した綿100％の非電気毛布のみとし、中綿入り製品やクルディスタン地域への適用は対象外。"
+    },
+    {
+      "id": "iq-law22-2010-part2-cotton-blanket",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://www.mof.gov.iq/api/download/921",
+          "section": "財務省 第2部（直接取得は403）、官報4170号 426頁"
+        },
+        {
+          "url": "https://www.mof.gov.iq/Customs-tariff-law",
+          "section": "財務省掲載の2010年法第22号の第1部と第2部"
+        },
+        {
+          "url": "https://moj.gov.iq/upload/pdf/%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D8%AA%D8%B9%D8%B1%D9%8A%D9%81%D8%A9%20%D8%A7%D9%84%D9%83%D9%85%D8%B1%D9%83%D9%8A%D8%A9.pdf#page=2",
+          "section": "司法省掲載の官報4170号、関税法第22号 第1条第2・3項"
+        },
+        {
+          "url": "https://www.moj.gov.iq/uploaded/4170%D8%A7%D9%84%D8%AC%D8%B2%D8%A1%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.pdf#page=3",
+          "section": "司法省掲載の同号第2部 PDF 3頁（印刷426頁）63.01、63 01 30 00"
+        },
+        {
+          "url": "https://www.mof.gov.iq/Documents/Customs%20tariff%20law%282%29.pdf#page=3",
+          "section": "財務省公開の官報第2部 426頁 63.01"
+        }
+      ],
+      "findingJa": "司法省と財務省が別途公開する同一官報の品名、電気式と素材別の区分を照合。連邦イラクの2010年公表版に限定。630130に該当する完成した綿100％の非電気毛布のみとし、中綿入り製品やクルディスタン地域への適用は対象外。"
+    },
+    {
+      "id": "sy-decree188-2026-announcement",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://sana.sy/presidency/2604942/",
+          "section": "SANA 2026年10月12日公表の政令第188号第1～3条、添付表へのリンク"
+        },
+        {
+          "url": "https://sana.sy/wp-content/uploads/2026/10/%D9%85%D8%B1%D8%B3%D9%88%D9%85-%D8%B1%D9%82%D9%85-188.pdf",
+          "section": "SANA記事の添付PDF 2頁、22.01の2201.10.50行の品名欄"
+        }
+      ],
+      "findingJa": "政令第110号の一部改正と添付表の位置付けを確認。シリアの政令第188号の添付表画像により、ガラス容器入りで糖類その他の甘味料や香料を加えないミネラルウォーターのみを220110と照合。国際HS版は特定しない。"
+    },
+    {
+      "id": "sy-decree188-2026-glass-mineral-water",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://cdn.sananews.sy/2026/10/%D9%85%D8%B1%D8%B3%D9%88%D9%85-%D8%B1%D9%82%D9%85-188.pdf",
+          "section": "政令第188号添付表（CDNでは403）、PDF 2頁 2201.10.50"
+        },
+        {
+          "url": "https://sana.sy/presidency/2604942/",
+          "section": "SANA 2026年10月12日公表の政令第188号第1～3条、添付表へのリンク"
+        },
+        {
+          "url": "https://sana.sy/wp-content/uploads/2026/10/%D9%85%D8%B1%D8%B3%D9%88%D9%85-%D8%B1%D9%82%D9%85-188.pdf",
+          "section": "SANA記事の添付PDF 2頁、22.01の2201.10.50行の品名欄"
+        }
+      ],
+      "findingJa": "記事直結のSANA公式配布版を拡大確認。シリアの政令第188号の添付表画像により、ガラス容器入りで糖類その他の甘味料や香料を加えないミネラルウォーターのみを220110と照合。国際HS版は特定しない。"
+    },
+    {
+      "id": "ve-caricom-1992-import-annex-context",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://sice.oas.org/Trade/CARIVEN1.asp",
+          "section": "Acuerdo CARICOM–Venezuela, art. 4.1(iii)"
+        },
+        {
+          "url": "https://sice.oas.org/Trade/carven4s.asp",
+          "section": "Anexo III, lista de excepciones, columna NANDINA, 0901.11.00 y 0901.21.10"
+        },
+        {
+          "url": "https://sice.oas.org/trade/carivex.asp",
+          "section": "CARICOM–Venezuela, 13 October 1992, Article 4, Annex III"
+        }
+      ],
+      "findingJa": "第4条のベネズエラ向けCARICOM原産品と附属書IIIの例外リストの関係を確認。1992年協定版に限り、粒状の純コーヒー豆のうち未脱カフェインの未焙煎090111と焙煎090121を参照。HS改訂年、現在の国内適用、特恵、原産資格や税率は判定しない。"
+    },
+    {
+      "id": "ve-caricom-1992-annex3-coffee",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://sice.oas.org/Trade/carven4s.asp",
+          "section": "Anexo III, lista de excepciones, columna NANDINA, 0901.11.00 y 0901.21.10"
+        },
+        {
+          "url": "https://sice.oas.org/Trade/CARIVEN1.asp",
+          "section": "Acuerdo CARICOM–Venezuela, art. 4.1(iii)"
+        },
+        {
+          "url": "https://sice.oas.org/trade/carivex.asp",
+          "section": "CARICOM–Venezuela, 13 October 1992, Article 4, Annex III"
+        }
+      ],
+      "findingJa": "附属書IIIのNANDINA欄で2品目を直接照合。CARICOM側の4桁コードは使用しない。1992年協定版に限り、粒状の純コーヒー豆のうち未脱カフェインの未焙煎090111と焙煎090121を参照。HS改訂年、現在の国内適用、特恵、原産資格や税率は判定しない。"
+    },
+    {
+      "id": "ve-caricom-1992-nandina-hs-foundation",
+      "checkedOn": "2026-12-21",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
+      "evidence": [
+        {
+          "url": "https://sice.oas.org/Trade/Junac/decisiones/Dec381s.asp",
+          "section": "Decisión 381, 28/11/1995, considerandos sobre la Decisión 249"
+        },
+        {
+          "url": "https://sice.oas.org/Trade/carven4s.asp",
+          "section": "Anexo III, lista de excepciones, columna NANDINA, 0901.11.00 y 0901.21.10"
+        },
+        {
+          "url": "https://sice.oas.org/Trade/CARIVEN1.asp",
+          "section": "Acuerdo CARICOM–Venezuela, art. 4.1(iii)"
+        },
+        {
+          "url": "https://sice.oas.org/trade/carivex.asp",
+          "section": "CARICOM–Venezuela, 13 October 1992, Article 4, Annex III"
+        }
+      ],
+      "findingJa": "決定381前文で旧決定249のNANDINAがHSを基礎とする旨のみ確認。1995年改正を遡及適用しない。1992年協定版に限り、粒状の純コーヒー豆のうち未脱カフェインの未焙煎090111と焙煎090121を参照。HS改訂年、現在の国内適用、特恵、原産資格や税率は判定しない。"
+    }
+  ]
+}

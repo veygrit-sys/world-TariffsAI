@@ -9,6 +9,7 @@ import type {
   SupplementalRegion,
 } from "./types.ts";
 import { validateDataset } from "./data-schema.ts";
+import { loadReferenceReviews, reviewedReference } from "./reference-reviews.ts";
 import { loadTradeBlocs } from "./trade-blocs.ts";
 import { loadSpecialProcedureReferences } from "./special-procedures.ts";
 import { loadSpecialTerritoryReferences } from "./special-territories.ts";
@@ -35,6 +36,8 @@ export function loadDataset(): Dataset {
     "knowledge.json",
     "rules.json",
     "review-history.json",
+    "reference-reviews.json",
+    "classification-reviews.json",
     "customs-asia.json",
     "customs-europe.json",
     "customs-americas.json",
@@ -104,6 +107,16 @@ export function loadDataset(): Dataset {
   ]);
   data.customsFeeReferences = loadCustomsFeeReferences(data, read<unknown>("customs-fees.json"));
   data.importControlReferences = loadImportControls(data, read<unknown>("import-controls.json"));
+  data.referenceReviews = loadReferenceReviews(data, read<unknown>("reference-reviews.json"));
+  // Validate each materialized revision against the same schemas as the original data.
+  for (const review of data.referenceReviews) {
+    if (review.decision !== "verified") continue;
+    const fee = review.kind === "customs_fee";
+    const original = (fee ? data.customsFeeReferences : data.importControlReferences).find(r => r.id === review.id)!;
+    const current = reviewedReference(data, original, review.checkedOn, review.checkedOn);
+    if (fee) loadCustomsFeeReferences(data, [current]);
+    else loadImportControls(data, [current]);
+  }
   data.tradeBlocs = loadTradeBlocs(data, read<unknown>("trade-blocs.json"));
   data.specialProcedureReferences = loadSpecialProcedureReferences(data, read<unknown>("special-procedures.json"));
   data.specialTerritoryReferences = loadSpecialTerritoryReferences(data, read<unknown>("special-territory-references.json"));

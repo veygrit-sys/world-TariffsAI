@@ -1,3 +1,4 @@
+import { latestReview } from "./reference-reviews.ts";
 import { reviewAsOf, todayJst } from "./dataset.ts";
 import type { Dataset, Rule, Source } from "./types.ts";
 import type { ClassificationSource } from "./classification-types.ts";
@@ -95,7 +96,9 @@ export function createDataReviewReport(
     ["import_control", data.importControlReferences ?? []],
   ] as const;
   for (const [kind, references] of referenceGroups) {
-    for (const { id, countries, referenceThrough } of references) {
+    for (const row of references) {
+      const { id, countries } = row;
+      const referenceThrough = latestReview(data, row, date)?.reviewBy ?? row.referenceThrough;
       if (country && !countries.includes(country)) continue;
       tracked[kind]++;
       if (referenceThrough > warnThrough) continue;
