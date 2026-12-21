@@ -6232,6 +6232,7 @@
                       "type": "array",
                       "items": {
                         "type": "object",
+                        "additionalProperties": false,
                         "required": [
                           "id",
                           "decision",
@@ -6277,9 +6278,12 @@
                               },
                               "additionalProperties": false
                             }
+                          },
+                          "pendingOriginalUrl": {
+                            "type": "string",
+                            "format": "uri"
                           }
-                        },
-                        "additionalProperties": false
+                        }
                       }
                     }
                   },

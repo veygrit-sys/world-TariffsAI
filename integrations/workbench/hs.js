@@ -356,6 +356,10 @@ function showResults(result, moveFocus) {
     article.append(element("h3", source.id),
       element("p", "確認日 " + source.checkedOn + "　確認期限 " + source.reviewBy, "muted"),
       element("p", source.findingJa));
+    if (source.pendingOriginalUrl) {
+      article.append(element("strong", "登録原表は未取得です。別の公式資料で照合したHS6検索候補です。"),
+        links([{ url: source.pendingOriginalUrl, section: "再取得待ちの原表" }]));
+    }
     const refs = details("原典を開く（" + source.evidence.length + "件）");
     refs.append(links(source.evidence));
     article.append(refs);

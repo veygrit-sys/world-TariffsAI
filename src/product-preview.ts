@@ -5,7 +5,8 @@ import { namedProducts } from "./hs-products.ts";
 import type { ReviewEntry } from "./reference-reviews.ts";
 import type { Dataset } from "./types.ts";
 
-const checkedOn = "2026-12-21", reviewBy = "2026-12-28";
+export const productQuestionWindow = Object.freeze({ checkedOn: "2026-12-21", reviewBy: "2026-12-31" });
+const { checkedOn, reviewBy } = productQuestionWindow;
 const prompts: Record<string, string> = {
   hs_heading: "輸入する品物の種類・用途はどれに当たりますか。除外条件も確認してください。",
   hs_group: "原料・製法・構造などの条件に合うグループを選んでください。",

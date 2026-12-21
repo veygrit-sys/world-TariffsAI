@@ -1,3 +1,5 @@
+import { candidateStatus, candidateSummary, validateCandidateMonitor } from "../src/candidate-monitor.ts";
+const candidateMarker = "<!-- veygrit:candidate-coverage:v4 -->";
 import { createHash } from "node:crypto";
 import { appendFileSync, readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
@@ -28,6 +30,8 @@ export function parseNotificationReport(value: unknown): DataReviewReport {
   if (value === null || typeof value !== "object") throw new Error("INVALID_DATA_REVIEW_REPORT");
   const supplied = value as Record<string, unknown>;
   let report = value as DataReviewReport;
+  if (report.reportVersion !== 4 && "candidateCoverage" in supplied)
+    throw new Error("INVALID_DATA_REVIEW_REPORT");
   if ((report.reportVersion === 1 || report.reportVersion === 2) && "referenceCoverage" in supplied)
     throw new Error("INVALID_DATA_REVIEW_REPORT");
   if (report.reportVersion === 1) {
@@ -38,7 +42,7 @@ export function parseNotificationReport(value: unknown): DataReviewReport {
       classificationSourcesDue: [], classificationSourcesDueToday: [], classificationSourcesExpired: [],
       classificationSourcesUpcoming: [], unobservedClassificationSources: [] };
   }
-  if ((report.reportVersion !== 2 && report.reportVersion !== 3) || report.scope !== "bundled_primary_sources_and_current_rules" ||
+  if ((report.reportVersion !== 2 && report.reportVersion !== 3 && report.reportVersion !== 4) || report.scope !== "bundled_primary_sources_and_current_rules" ||
       !["loaded_classification_catalog_sources", "not_supplied"].includes(report.classificationScope) ||
       !validDate(report.date) || !validDate(report.warnThrough) ||
       typeof report.ruleSetVersion !== "string" || !/^[A-Za-z0-9_.:-]{1,100}$/.test(report.ruleSetVersion) ||
@@ -81,7 +85,7 @@ export function parseNotificationReport(value: unknown): DataReviewReport {
   checkPartitions(report.classificationSourcesDue, report.classificationSourcesDueToday, report.classificationSourcesExpired, report.classificationSourcesUpcoming,
     row => (row as { id: string; dueOn: string }).dueOn);
   const coverage = report.referenceCoverage;
-  if (report.reportVersion === 3) {
+  if (report.reportVersion === 3 || report.reportVersion === 4) {
     if (!coverage || (coverage.country !== null && (typeof coverage.country !== "string" || !/^[A-Z]{2}$/.test(coverage.country))) ||
         !coverage.tracked || [coverage.tracked.customs_fee, coverage.tracked.import_control].some(n => !Number.isSafeInteger(n) || n < 0) ||
         !Array.isArray(coverage.warnings) || coverage.warnings.length > 10_000)
@@ -109,7 +113,13 @@ export function parseNotificationReport(value: unknown): DataReviewReport {
   const due = warnings.filter(row => row.status !== "upcoming").length + report.primarySourcesDue.length + report.activeRulesDue.length + report.classificationSourcesDue.length +
     report.unobservedSources.length + report.unobservedActiveRules.length + report.unobservedClassificationSources.length;
   const upcoming = warnings.filter(row => row.status === "upcoming").length + report.primarySourcesUpcoming.length + report.activeRulesUpcoming.length + report.classificationSourcesUpcoming.length;
-  const expected = due ? "due" : upcoming ? "upcoming" : "clear";
+  if (report.reportVersion === 4) {
+    if (report.classificationScope !== "loaded_classification_catalog_sources")
+      throw new Error("INVALID_DATA_REVIEW_REPORT");
+    validateCandidateMonitor(report.candidateCoverage, report, validDate);
+  }
+  const candidates = report.candidateCoverage && candidateStatus(report.candidateCoverage, report);
+  const expected = due || candidates === "due" ? "due" : upcoming || candidates === "upcoming" ? "upcoming" : "clear";
   if (report.status !== expected) throw new Error("INCONSISTENT_DATA_REVIEW_REPORT");
   return report;
 }
@@ -128,6 +138,7 @@ function fingerprint(report: DataReviewReport): string {
     rules: [...ordered(report.activeRulesDue), ...ordered(report.activeRulesUpcoming)],
     classificationSources: [...ordered(report.classificationSourcesDue), ...ordered(report.classificationSourcesUpcoming)],
     classificationScope: report.classificationScope,
+    candidates: report.candidateCoverage && candidateSummary(report),
     dueSources: ids(report.primarySourcesDue), dueRules: ids(report.activeRulesDue),
     dueClassification: ids(report.classificationSourcesDue), references,
     unobservedClassificationSources: ordered(report.unobservedClassificationSources),
@@ -153,12 +164,14 @@ function deadlineTable(report: DataReviewReport): string {
       lines.push(`| ${kind === "customs_fee" ? "Customs fees" : "Import controls"} | ${counts.join(" | ")} | — |`);
     }
   }
+  if (report.candidateCoverage) lines.push("", candidateSummary(report));
   return lines.join("\n");
 }
 
-function issueBody(report: DataReviewReport, runUrl: string): string {
+export function issueBody(report: DataReviewReport, runUrl: string): string {
   const lines = [reviewIssueMarker, `<!-- review-fingerprint:${fingerprint(report)} -->`,
     ...(report.referenceCoverage ? [referenceMonitorMarker] : []),
+    ...(report.candidateCoverage ? [candidateMarker] : []),
     "# Customs data review", "", `Checked: ${report.date} (JST). Status: **${report.status}**.`, "",
     `Warning window: ${report.warningDays} days. Dataset: \`${report.ruleSetVersion.replaceAll("`", "")}\`.`, "",
     deadlineTable(report), ""];
@@ -238,6 +251,8 @@ export async function updateReviewIssue(
   }
   if (existing.length > 1) throw new Error("MULTIPLE_DATA_REVIEW_TRACKING_ISSUES");
   const issue = existing[0];
+  if (!report.candidateCoverage && issue?.body?.includes(candidateMarker))
+    throw new Error("LEGACY_REPORT_CANNOT_REPLACE_CANDIDATE_COVERAGE");
   if (!report.referenceCoverage && issue?.body?.includes(referenceMonitorMarker))
     throw new Error("LEGACY_REPORT_CANNOT_REPLACE_REFERENCE_COVERAGE");
   if (!issue && report.status === "clear") return { action: "clear" };

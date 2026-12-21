@@ -231,3 +231,50 @@ test("rule and catalog expirations each alert once under a standing due status",
   assert.match(api.issues[0]!.body, /Expired current rules \(22\)/);
   assert.match(api.issues[0]!.body, /2 more/);
 });
+
+test("v4 projections track actual JST expiry, retain alternatives and reject a silent downgrade", async () => {
+  const { spawnSync } = await import("node:child_process");
+  const snapshot = (date: string) => {
+    const result = spawnSync(process.execPath, ["scripts/review.ts", "--date", date], {
+      cwd: new URL("../", import.meta.url), encoding: "utf8",
+    });
+    assert.equal(result.status, 2, result.stderr);
+    return parseNotificationReport(JSON.parse(result.stdout));
+  };
+  const start = snapshot("2026-12-21");
+  const latest = snapshot("2026-12-28");
+  const next = snapshot("2026-12-29");
+  const end = snapshot("2026-12-31");
+  const rollover = snapshot("2027-01-01");
+  assert.equal(start.reportVersion, 4);
+  assert.equal(start.classificationSourcesExpired.length, 271);
+  const monitor = start.candidateCoverage!;
+  assert.equal(monitor.originalsPending.length, 2);
+  assert.equal(monitor.productQuestions.reviewBy, "2026-12-31");
+  assert.deepEqual(monitor.current, { sources: 271, rules: 664, destinations: 234, references: 37 });
+  assert.deepEqual(monitor.current, latest.candidateCoverage!.current);
+  for (const [through, actual] of [["2026-12-28", next], ["2026-12-31", rollover]] as const)
+    assert.deepEqual(monitor.deadlines.find(row => row.through === through)!.after, actual.candidateCoverage!.current);
+  assert.deepEqual(next.candidateCoverage!.current, end.candidateCoverage!.current);
+  assert.equal(rollover.candidateCoverage!.current.references, 0);
+  const api = github();
+  for (const bad of [{...start, candidateCoverage: undefined}, {...start, reportVersion: 3},
+      {...start, candidateCoverage: {...monitor, deadlines: []}},
+      {...start, candidateCoverage: {...monitor, originalsPending: ["@invalid"]}},
+      {...start, candidateCoverage: {...monitor, current: {...monitor.current, rules: 665}}}])
+    await assert.rejects(updateReviewIssue(bad, api.options), /INVALID_DATA_REVIEW_REPORT/);
+  assert.equal(api.calls.length, 0);
+  await updateReviewIssue(start, api.options);
+  assert.match(api.issues[0]!.body, /After 2026-12-28/);
+  assert.match(api.issues[0]!.body, /original retrieval pending/);
+  await updateReviewIssue(start, api.options);
+  assert.equal(api.comments.length, 0);
+  await assert.rejects(updateReviewIssue(report(), api.options), /LEGACY_REPORT_CANNOT_REPLACE_CANDIDATE/);
+  await updateReviewIssue(latest, api.options);
+  assert.match(api.issues[0]!.body, /After 2026-12-28 \(due today\)/);
+  await updateReviewIssue(end, api.options);
+  assert.match(api.issues[0]!.body, /product questions: due today/);
+  await updateReviewIssue(rollover, api.options);
+  assert.match(api.issues[0]!.body, /product questions: expired/);
+  assert.equal(api.comments.length, 3);
+});

@@ -8,11 +8,13 @@ import { latestReview, validateReview, type ReviewEntry } from "./reference-revi
 import { InputError } from "./schema.ts";
 import type { Dataset } from "./types.ts";
 
+type CandidateReview = ReviewEntry & { pendingOriginalUrl?: string };
+
 interface PreviewDocument {
   version: string;
   baseDigest: string;
   decision: "candidate_only";
-  entries: ReviewEntry[];
+  entries: CandidateReview[];
 }
 
 const additionalConditions: Record<string, readonly [string, string, string][]> = {
@@ -69,7 +71,7 @@ function constrain(rule: ClassificationRule): ClassificationRule {
 export class ClassificationPreview {
   readonly #base: ClassificationCatalog;
   readonly #preview: ClassificationCatalog;
-  readonly #reviews: Map<string, ReviewEntry>;
+  readonly #reviews: Map<string, CandidateReview>;
   readonly #data: Dataset;
   constructor(base: ClassificationCatalog, data: Dataset,
     document: PreviewDocument = JSON.parse(readFileSync(new URL("classification-reviews.json", dataDirectory), "utf8"))) {
@@ -84,6 +86,10 @@ export class ClassificationPreview {
       const old = base.source(row.id);
       if (!old || this.#reviews.has(row.id) || row.checkedOn <= old.effectiveThrough)
         throw new Error("INVALID_PREVIEW_SOURCE");
+      if (row.pendingOriginalUrl !== undefined && (row.decision !== "verified" ||
+          row.pendingOriginalUrl !== old.url || row.evidence.some(e => e.url === old.url) ||
+          new Set(row.evidence.map(e => e.url)).size < 2))
+        throw new Error("INVALID_ALTERNATIVE_EVIDENCE");
       this.#reviews.set(row.id, structuredClone(row));
     }
     const sources = base.sources.flatMap(source => {
@@ -122,6 +128,21 @@ export class ClassificationPreview {
       matchedHs6, questions, evidence, approvalGranted: false as const, shippingAuthorized: false as const,
       declarationAuthorized: false as const,
     };
+  }
+
+  /** A copy of the active candidate windows for the daily expiry forecast. */
+  activeWindows(date: string) {
+    const sources = this.#preview.sources.filter(s => s.checkedOn <= date && date <= s.reviewBy)
+      .map(({ id, reviewBy }) => ({ id, reviewBy }));
+    const ends = new Map(sources.map(s => [s.id, s.reviewBy]));
+    const rules = this.#preview.rules.flatMap(r => {
+      const dates = r.sourceIds.map(id => ends.get(id));
+      if (dates.includes(undefined)) return [];
+      return [{ country: r.country, through: dates.sort()[0]! }];
+    });
+    const originalsPending = sources.filter(s => this.#reviews.get(s.id)?.pendingOriginalUrl)
+      .map(s => s.id).sort();
+    return { sources, rules, originalsPending };
   }
 
   coverage(now = new Date(), country?: string) {

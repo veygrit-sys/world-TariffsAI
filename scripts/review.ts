@@ -1,3 +1,5 @@
+import { candidateMonitor, candidateStatus, candidateSummary } from "../src/candidate-monitor.ts";
+import { productQuestionWindow } from "../src/product-preview.ts";
 import { appendFileSync } from "node:fs";
 import { ClassificationPreview } from "../src/classification-preview.ts";
 import { loadDataset } from "../src/dataset.ts";
@@ -18,22 +20,21 @@ for (let index = 0; index < args.length; index += 2) {
 const data = loadDataset();
 const catalog = loadClassificationCatalog(process.env, data);
 const report = createDataReviewReport(data, { ...options, classificationSources: catalog.sources });
-console.log(JSON.stringify(report, null, 2));
-if (process.env.GITHUB_STEP_SUMMARY) {
-  const lines = [reviewReportSummary(report)];
+if (!options.referenceCountry) {
   try {
-    const coverage = new ClassificationPreview(catalog, data).coverage(
-      new Date(report.date + "T00:00:00+09:00"), options.referenceCountry);
-    lines.push("### HS6 candidate review (independent of approvals)", "",
-      "Available references: " + coverage.availableSources + " / " + coverage.totalSources,
-      "Active candidate rules: " + coverage.availableRules + " across " + coverage.countries.length + " destinations",
-      "Held rules: " + coverage.heldRules, "Next review: " + (coverage.nextDeadline ?? "none"), "",
-      ...coverage.queue.slice(0, 5).map(group =>
-        "- " + group.ruleCount + " pending rules: " + group.sourceIds.join(", ")), "");
+    const preview = new ClassificationPreview(catalog, data);
+    report.candidateCoverage = candidateMonitor(preview, report.date, productQuestionWindow);
+    report.reportVersion = 4;
+    const status = candidateStatus(report.candidateCoverage, report);
+    if (status === "due" || report.status === "clear") report.status = status;
   } catch (err) {
-    if (!(err instanceof Error && err.message === "PREVIEW_CATALOG_MISMATCH")) throw err;
-    lines.push("Candidate review unavailable for this catalog. Existing deadlines still apply.");
+    if (!(err instanceof Error && err.message === "PREVIEW_CATALOG_MISMATCH") ||
+        !process.env.VEYGRIT_CLASSIFICATION_CATALOG) throw err;
+    // Private catalogs do not share the public preview's evidence or its forecast.
   }
-  appendFileSync(process.env.GITHUB_STEP_SUMMARY, lines.join("\n"));
 }
+console.log(JSON.stringify(report, null, 2));
+if (process.env.GITHUB_STEP_SUMMARY)
+  appendFileSync(process.env.GITHUB_STEP_SUMMARY, [reviewReportSummary(report),
+    candidateSummary(report) || "Global candidate review omitted for this scope. Existing deadlines still apply.", ""].join("\n"));
 if (report.status === "due") process.exitCode = 2;

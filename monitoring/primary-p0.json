@@ -1,0 +1,953 @@
+{
+  "asOfJst": "2026-12-21",
+  "baselineCommit": "392bad726877d066f758ed093a6901612bbefea5",
+  "baselineReviewBy": "2026-12-28",
+  "nextReviewBy": "2026-12-31",
+  "productionAuthorized": false,
+  "sources": [
+    {
+      "id": "primary-cn-limit",
+      "catalogUrl": "https://www.chinatax.gov.cn/chinatax/n810341/n810765/n3359382/201812/c4182338/content.html",
+      "record": "docs/CN_US_SOURCE_REVIEW_20261221.json",
+      "section": "财关税〔2018〕49号 第1～3項、施行日",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.chinatax.gov.cn/chinatax/n810341/n810765/n3359382/201812/c4182338/content.html",
+          "bytes": 27252,
+          "sha256": "b4a13b526aae61be053d60d50034fdec29702e6a0f613aa87cedba4664183a26",
+          "markers": [
+            "5000元",
+            "26000元",
+            "2019年1月1日"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-cn-process",
+      "catalogUrl": "https://chinawto.mofcom.gov.cn/article/jsbl/zszc/202106/20210603070381.shtml",
+      "record": "docs/CN_US_SOURCE_REVIEW_20261221.json",
+      "section": "商财发〔2018〕486号 第1項、事業者の責任に関する規定",
+      "catalogHttp": [
+        404
+      ],
+      "method": "official_alternative",
+      "evidence": [
+        {
+          "url": "https://www.mofcom.gov.cn/zfxxgk/gkml/art/2018/art_1e2248ade45e4652a12c25d6a45e4f28.html",
+          "bytes": 48889,
+          "sha256": "b7e5a1b59722060df1cfbc4ba2d38d7949c6804eb515a67a0e77f5d86551858d",
+          "markers": [
+            "1210",
+            "9610",
+            "个人自用",
+            "交易、支付、物流"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-cn-tariff-2026",
+      "catalogUrl": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202512/t20251231_3981044.htm",
+      "record": "docs/CN_US_SOURCE_REVIEW_20261221.json",
+      "section": "税委会公告2025年第12号 本文",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202512/t20251231_3981044.htm",
+          "bytes": 15188,
+          "sha256": "d725cb7df35275e5739c6e21916e1df39a220b49ef36026a08c9e143cc0545f2",
+          "markers": [
+            "中华人民共和国进出口税则（2026）",
+            "2026年1月1日起实施"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-us-de-minimis",
+      "catalogUrl": "https://www.whitehouse.gov/presidential-actions/2026/02/continuing-the-suspension-of-duty-free-de-minimis-treatment-for-all-countries/",
+      "record": "docs/CN_US_SOURCE_REVIEW_20261221.json",
+      "section": "Executive Order 14388, §§2–5",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/02/continuing-the-suspension-of-duty-free-de-minimis-treatment-for-all-countries/",
+          "bytes": 306645,
+          "sha256": "5cca8fec41ceb7fd15ca008da46980329ebc5bf9fceda40007becd3b61a49a2d",
+          "markers": [
+            "1321(a)(2)(C) shall not apply",
+            "50 U.S.C. 1702(b)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-us-nonpostal-suspension",
+      "catalogUrl": "https://www.govinfo.gov/content/pkg/FR-2026-06-24/html/2026-12670.htm",
+      "record": "docs/CN_US_SOURCE_REVIEW_20261221.json",
+      "section": "FR 2026-12670, Summary, Dates, 19 CFR 10.151",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-24/html/2026-12670.htm",
+          "bytes": 99501,
+          "sha256": "541827f95b2ecbeac7d3ec0c30778b5ca112cc6740b7ab62465db8fb3d8691b6",
+          "markers": [
+            "indefinite suspension",
+            "10.151",
+            "effective on June 24, 2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-us-postal-suspension",
+      "catalogUrl": "https://www.govinfo.gov/content/pkg/FR-2026-06-24/html/2026-12669.htm",
+      "record": "docs/CN_US_SOURCE_REVIEW_20261221.json",
+      "section": "FR 2026-12669, Summary, Dates, 19 CFR 145.12, 145.31",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-24/html/2026-12669.htm",
+          "bytes": 173644,
+          "sha256": "26fe3a130f7c2c82737d57835df55a963b04bc7dc9c40233e13ff61d07d9a026",
+          "markers": [
+            "145.31",
+            "effective on June 24, 2026",
+            "July 24, 2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-us-postal-delayed-compliance",
+      "catalogUrl": "https://www.govinfo.gov/content/pkg/FR-2026-10-22/html/2026-21600.htm",
+      "record": "docs/CN_US_SOURCE_REVIEW_20261221.json",
+      "section": "FR 2026-21600, Summary, Dates",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-22/html/2026-21600.htm",
+          "bytes": 13077,
+          "sha256": "4688c71087b31a384b71a0c197158a2c5655b4f5c3dc80252b4ff9cdd1e637f4",
+          "markers": [
+            "145.12(a)(2)(v) and (vi)",
+            "January 20, 2027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-us-postal-entry13-modification",
+      "catalogUrl": "https://www.govinfo.gov/content/pkg/FR-2026-10-22/html/2026-21570.htm",
+      "record": "docs/CN_US_SOURCE_REVIEW_20261221.json",
+      "section": "FR 2026-21570, Supplementary Information",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-22/html/2026-21570.htm",
+          "bytes": 5396,
+          "sha256": "90a34e1d388a0c7b7c4e3782761615d0b5e40dc2c5683e10ca06756efb5ded2b",
+          "markers": [
+            "temporarily accept",
+            "entry type 13",
+            "electronic PGA data"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-eu-law",
+      "catalogUrl": "https://eur-lex.europa.eu/eli/reg/2026/382/oj/eng",
+      "record": "docs/EU_SOURCE_REVIEW_20261221.json",
+      "section": "理事会規則2026/382 第1～4条、官報2～3頁",
+      "catalogHttp": [
+        202
+      ],
+      "method": "indexed_text_and_official_corroboration",
+      "evidence": [
+        {
+          "url": "https://taxation-customs.ec.europa.eu/document/download/053e5b4e-f0be-4f20-9a23-3e3b659a6676_en?filename=Customs+Guidance+on+EUR+3+customs+duty.pdf",
+          "bytes": 942043,
+          "sha256": "2bdbe0eab260918f8bfcf2d935ce24f3143d56241786515bc07c3f0b88f49a63",
+          "markers": [
+            "2026/382",
+            "EUR 3 per item",
+            "EUR 150",
+            "1 July 2026 until 1 July 2028"
+          ]
+        }
+      ],
+      "indexedTextUrl": "https://eur-lex.europa.eu/eli/reg/2026/382/oj/eng/pdf#page=2"
+    },
+    {
+      "id": "primary-eu-guidance",
+      "catalogUrl": "https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en",
+      "record": "docs/EU_SOURCE_REVIEW_20261221.json",
+      "section": "欧州委員会の暫定関税FAQ、EU Customs Reform の Latest news と Key documents",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en",
+          "bytes": 104605,
+          "sha256": "807a0a959d9c6e2eac1ea2c518421f98aa05aae0640ef7387b316db7da8857d1",
+          "markers": [
+            "1 July 2026",
+            "€3 customs duty per item",
+            "up to €150"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-eu-declaration-item",
+      "catalogUrl": "https://eur-lex.europa.eu/eli/reg_del/2026/1022/oj/eng",
+      "record": "docs/EU_SOURCE_REVIEW_20261221.json",
+      "section": "委任規則2026/1022 第1条第1号・第2条と2026年7月3日付訂正",
+      "catalogHttp": [
+        202
+      ],
+      "method": "indexed_text_and_official_corroboration",
+      "evidence": [
+        {
+          "url": "https://taxation-customs.ec.europa.eu/document/download/053e5b4e-f0be-4f20-9a23-3e3b659a6676_en?filename=Customs+Guidance+on+EUR+3+customs+duty.pdf",
+          "bytes": 942043,
+          "sha256": "2bdbe0eab260918f8bfcf2d935ce24f3143d56241786515bc07c3f0b88f49a63",
+          "markers": [
+            "2026/1022",
+            "same tariff classification, description",
+            "country of origin"
+          ]
+        }
+      ],
+      "indexedTextUrl": "https://eur-lex.europa.eu/eli/reg_del/2026/1022/oj/eng"
+    },
+    {
+      "id": "primary-eu-union-handling-fee",
+      "catalogUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602152",
+      "record": "docs/EU_SOURCE_REVIEW_20261221.json",
+      "section": "委任規則2026/2152 第1～2条、実施規則2026/2403 第1条第3号・第2条",
+      "catalogHttp": [
+        202
+      ],
+      "method": "indexed_text_and_official_corroboration",
+      "evidence": [
+        {
+          "url": "https://taxation-customs.ec.europa.eu/document/download/053e5b4e-f0be-4f20-9a23-3e3b659a6676_en?filename=Customs+Guidance+on+EUR+3+customs+duty.pdf",
+          "bytes": 942043,
+          "sha256": "2bdbe0eab260918f8bfcf2d935ce24f3143d56241786515bc07c3f0b88f49a63",
+          "markers": [
+            "EUR 2 fixed fee",
+            "applies per item",
+            "1 November 2026"
+          ]
+        },
+        {
+          "url": "https://publications.europa.eu/resource/cellar/b3db5c06-d339-11f1-9458-01aa75ed71a1.0006.01/DOC_1",
+          "bytes": 478528,
+          "sha256": "f0d85d8a861480723a070a7395e669729f849cb79ef488397281216dc896da58",
+          "markers": [
+            "F00 Union Handling Fee",
+            "apply from 1 November 2026"
+          ]
+        }
+      ],
+      "indexedTextUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2152"
+    },
+    {
+      "id": "primary-eu-duty-handling-guidance",
+      "catalogUrl": "https://taxation-customs.ec.europa.eu/document/download/053e5b4e-f0be-4f20-9a23-3e3b659a6676_en?filename=Customs+Guidance+on+EUR+3+customs+duty.pdf",
+      "record": "docs/EU_SOURCE_REVIEW_20261221.json",
+      "section": "欧州委員会の2026年10月5日版実務指針 §§5.2, 5.4",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://taxation-customs.ec.europa.eu/document/download/053e5b4e-f0be-4f20-9a23-3e3b659a6676_en?filename=Customs+Guidance+on+EUR+3+customs+duty.pdf",
+          "bytes": 942043,
+          "sha256": "2bdbe0eab260918f8bfcf2d935ce24f3143d56241786515bc07c3f0b88f49a63",
+          "markers": [
+            "H1 must be used",
+            "claiming preferential rates",
+            "IOSS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-eu-taric-scope",
+      "catalogUrl": "https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-customs/eu-customs-tariff-taric_en",
+      "record": "docs/EU_SOURCE_REVIEW_20261221.json",
+      "section": "TARIC の Categories of measures",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-customs/eu-customs-tariff-taric_en",
+          "bytes": 96956,
+          "sha256": "3cd6a3cf29ab94d7a938f826e9d878acc453b2961f8a5d6618a1c37eaec7fba9",
+          "markers": [
+            "TARIC does not contain",
+            "rates of VAT",
+            "excise"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-gb-sale",
+      "catalogUrl": "https://www.gov.uk/guidance/vat-and-overseas-goods-sold-directly-to-customers-in-the-uk",
+      "record": "docs/GB_SOURCE_REVIEW_20261221.json",
+      "section": "Overview, Goods that are outside the UK at the point of sale",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.gov.uk/guidance/vat-and-overseas-goods-sold-directly-to-customers-in-the-uk",
+          "bytes": 96773,
+          "sha256": "c7624872521add4fcecce7b665c477a0e14c04a5b17c8174c44041531b7d49b0",
+          "markers": [
+            "£135 limit",
+            "total consignment",
+            "transport or insurance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-gb-rate",
+      "catalogUrl": "https://www.gov.uk/tax-on-shopping/vat-duties",
+      "record": "docs/GB_SOURCE_REVIEW_20261221.json",
+      "section": "VAT and duties, VAT rate table",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.gov.uk/tax-on-shopping/vat-duties",
+          "bytes": 106186,
+          "sha256": "3d275782859dc653bd29f71c5661f6fb8e42333f2ac627d72a60db0c75960b30",
+          "markers": [
+            "Standard rate",
+            "20%",
+            "Reduced rate",
+            "Zero rate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-gb-delivery",
+      "catalogUrl": "https://www.gov.uk/guidance/vat-on-postage-delivery-and-direct-marketing-notice-70024",
+      "record": "docs/GB_SOURCE_REVIEW_20261221.json",
+      "section": "VAT Notice 700/24 §2.2",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.gov.uk/guidance/vat-on-postage-delivery-and-direct-marketing-notice-70024",
+          "bytes": 113205,
+          "sha256": "7aa30e58a334591054e3f477fd904a9d4d0b26863ca8a99c15c3a0f890efaa8d",
+          "markers": [
+            "under the contract, you must deliver",
+            "single supply"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-gb-duty",
+      "catalogUrl": "https://www.gov.uk/goods-sent-from-abroad/tax-and-duty",
+      "record": "docs/GB_SOURCE_REVIEW_20261221.json",
+      "section": "Goods worth £135 or less in total, Customs Duty if you’re in Great Britain",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.gov.uk/goods-sent-from-abroad/tax-and-duty",
+          "bytes": 85207,
+          "sha256": "01e2f17020dcc83730346c087bc52b56c0170dc892d6c20dce376bbf40393719",
+          "markers": [
+            "Non-excise goods worth £135 or less",
+            "No charge"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-wco-hs",
+      "catalogUrl": "https://www.wcoomd.org/en/topics/nomenclature/overview/harmonized_system_faq.aspx",
+      "record": "docs/GENERAL_SOURCE_REVIEW_20261221.json",
+      "section": "HS FAQ 2, 5",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.wcoomd.org/en/topics/nomenclature/overview/harmonized_system_faq.aspx",
+          "bytes": 70103,
+          "sha256": "cb814b8ddf4db13e63741b006708b594a25a1d2c276c64615953f6bb8efe6243",
+          "markers": [
+            "6-digit code",
+            "national"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-wco-valuation",
+      "catalogUrl": "https://www.wcoomd.org/en/topics/valuation/overview/wto-valuation-agreement.aspx",
+      "record": "docs/GENERAL_SOURCE_REVIEW_20261221.json",
+      "section": "Introduction",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.wcoomd.org/en/topics/valuation/overview/wto-valuation-agreement.aspx",
+          "bytes": 53455,
+          "sha256": "e9cd8ee8e462f39d111cad18f39affe96ba119b8526fb3e99db1d2220e34f9f4",
+          "markers": [
+            "transaction value",
+            "identical goods",
+            "similar goods"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-wco-origin",
+      "catalogUrl": "https://www.wcoomd.org/en/topics/origin/overview/faq-origin.aspx",
+      "record": "docs/GENERAL_SOURCE_REVIEW_20261221.json",
+      "section": "Rules of Origin FAQ 2–6",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.wcoomd.org/en/topics/origin/overview/faq-origin.aspx",
+          "bytes": 53729,
+          "sha256": "43884c2073836026ccec912ef2b33db69aaf0a6823816f4aacd868a97d656382",
+          "markers": [
+            "proof of origin",
+            "preferential treatment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-wco-clearance",
+      "catalogUrl": "https://www.wcoomd.org/~/media/wco/public/global/pdf/topics/wto-atf/dev/rkc-guidelines-ch3.pdf",
+      "record": "docs/GENERAL_SOURCE_REVIEW_20261221.json",
+      "section": "General Annex, chapter 3, §3.6, Standard 3.16, p. 18",
+      "catalogHttp": [
+        522,
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.wcoomd.org/~/media/wco/public/global/pdf/topics/wto-atf/dev/rkc-guidelines-ch3.pdf",
+          "bytes": 980653,
+          "sha256": "c3f3ff4178791dc60ef32049c4f7cb13dc176e758d9f7d9e214ebd7d77c9be26",
+          "markers": [
+            "Standard 3.16",
+            "supporting documents",
+            "invoice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-upu-postal",
+      "catalogUrl": "https://www.upu.int/en/postal-solutions/technical-solutions/products/ead-customs-declarations-app",
+      "record": "docs/GENERAL_SOURCE_REVIEW_20261221.json",
+      "section": "EAD Customs Declarations app",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.upu.int/en/postal-solutions/technical-solutions/products/ead-customs-declarations-app",
+          "bytes": 117739,
+          "sha256": "7da18096f4b3711088461520d7808eaaaf32b0ff9fd108a0c9765d69d73bf26b",
+          "markers": [
+            "CN22/CN23",
+            "Postal operators and Customs",
+            "national laws"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-wto-advance-ruling",
+      "catalogUrl": "https://www.wto.org/english/docs_e/legal_e/downloads_e/tfa_en.pdf",
+      "record": "docs/GENERAL_SOURCE_REVIEW_20261221.json",
+      "section": "Article 3, paragraphs 1–5, 9(a), pp. 4–5",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.wto.org/english/docs_e/legal_e/downloads_e/tfa_en.pdf",
+          "bytes": 300086,
+          "sha256": "9096e369709b6d1cc6132be901e097fddb2de95f2c723a01670d159da4d8bbd1",
+          "markers": [
+            "ARTICLE 3: ADVANCE RULINGS",
+            "tariff classification",
+            "origin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-us-hts",
+      "catalogUrl": "https://www.usitc.gov/faq/question/what_classification_good_i_am_trying_import_or.htm",
+      "record": "docs/GENERAL_SOURCE_REVIEW_20261221.json",
+      "section": "HTSUS classification FAQ, columns 1 and 2, Chapter 99, CBP rulings",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.usitc.gov/faq/question/what_classification_good_i_am_trying_import_or.htm",
+          "bytes": 49069,
+          "sha256": "9695caf1d986352b4c1b425db4890bbe2caed1aa833e2224d0cf0c9f4687faf6",
+          "markers": [
+            "Chapter 99",
+            "column 2",
+            "CBP"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-ch-assessment-bases",
+      "catalogUrl": "https://www.bazg.admin.ch/en/customs-assessment-bases-gross-weight-and-effective-weight",
+      "record": "docs/GENERAL_SOURCE_REVIEW_20261221.json",
+      "section": "Gross weight, Effective weight, Others assessment bases",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.bazg.admin.ch/en/customs-assessment-bases-gross-weight-and-effective-weight",
+          "bytes": 384489,
+          "sha256": "0fa2b416e4181defd95ebe496fd70aa67bb7d04a0294f0c979ecaed5fafc6a50",
+          "markers": [
+            "gross weight",
+            "CHF per 100 kg",
+            "net mass"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-hk-cargo-clearance",
+      "catalogUrl": "https://www.customs.gov.hk/en/service-enforcement-information/cargo-clearance/",
+      "record": "docs/GENERAL_SOURCE_REVIEW_20261221.json",
+      "section": "Cargo Clearance, paragraphs 1–2 and procedure index",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.customs.gov.hk/en/service-enforcement-information/cargo-clearance/",
+          "bytes": 4046,
+          "sha256": "dd16f1f36a3d43215e043b07f3841107572c0419d0c8636fda9f837a0204743a",
+          "markers": [
+            "free port",
+            "tobacco",
+            "methyl alcohol"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-jp-relief",
+      "catalogUrl": "https://www.customs.go.jp/english/c-answer_e/imtsukan/1006_e.htm",
+      "record": "docs/JP_SOURCE_REVIEW_20261221.json",
+      "section": "税関1006 本文、判定基準（1）（2）、免税対象外の例",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.customs.go.jp/english/c-answer_e/imtsukan/1006_e.htm",
+          "bytes": 14713,
+          "sha256": "3b408b3dccd03053b7a4009b22c8b9da17a0e80ce8d2c17a1435ed08c87aa3ff",
+          "markers": [
+            "10,000 yen or less",
+            "Leather bags",
+            "knitted apparel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-jp-rates",
+      "catalogUrl": "https://www.customs.go.jp/english/summary/tariff.htm",
+      "record": "docs/JP_SOURCE_REVIEW_20261221.json",
+      "section": "1、2(2)、Consumption Tax",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.customs.go.jp/english/summary/tariff.htm",
+          "bytes": 19827,
+          "sha256": "2df9474302882fa46c4e748ce75b77cef92f3c3710f2f5e1723a1bd0d8d1b326",
+          "markers": [
+            "Temporary Rate",
+            "General Rate",
+            "WTO rate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-jp-import-tax-calculation",
+      "catalogUrl": "https://www.customs.go.jp/tetsuzuki/c-answer/pdf/FAX1111.pdf",
+      "record": "docs/JP_SOURCE_REVIEW_20261221.json",
+      "section": "税関1111 1頁、例A、合算後の端数処理、税率表",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.customs.go.jp/tetsuzuki/c-answer/pdf/FAX1111.pdf",
+          "bytes": 83756,
+          "sha256": "4ec61619bb8ef6fe658e742ef4c418e38fc18a64bd32f9409c76411b4f691c58",
+          "markers": [
+            "534,795",
+            "74,700",
+            "609,000",
+            "47,500",
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-jp-ordinary-duty-election",
+      "catalogUrl": "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1001_jr.htm",
+      "record": "docs/JP_SOURCE_REVIEW_20261221.json",
+      "section": "税関1001 冒頭、関税定率法第3条の3",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1001_jr.htm",
+          "bytes": 25291,
+          "sha256": "ae6ff6520fab7380ff406aa6b3f4ca5cec5953d509c5a66fc7f0d970790323e8",
+          "markers": [
+            "20万円以下",
+            "貨物の全部",
+            "一般の関税率"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-jp-duty-rate-selection",
+      "catalogUrl": "https://www.customs.go.jp/tariff/mikata/mikata2_ex.htm",
+      "record": "docs/JP_SOURCE_REVIEW_20261221.json",
+      "section": "税率決定までの流れ 1、2（D・E）、Q3",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.customs.go.jp/tariff/mikata/mikata2_ex.htm",
+          "bytes": 16598,
+          "sha256": "f59b3541856229f8bfc967e4ae0b64d72471bdcdb3876b12083a562700e863e5",
+          "markers": [
+            "暫定税率≦協定税率",
+            "基本税率≦協定税率"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-jp-import-consumption-base",
+      "catalogUrl": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6563.htm",
+      "record": "docs/JP_SOURCE_REVIEW_20261221.json",
+      "section": "国税庁No.6563 課税標準、令和8年4月1日現在",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6563.htm",
+          "bytes": 15716,
+          "sha256": "90bf9f6f100d2994f64573df1ed48f783289af5b435f2d59475cd865a2f9d194",
+          "markers": [
+            "関税課税価格",
+            "消費税以外の個別消費税",
+            "関税の額"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-au-lvg",
+      "catalogUrl": "https://www.abf.gov.au/importing-exporting-and-manufacturing/importing/cost-of-importing-goods/gst-and-other-taxes/gst-on-low-value-goods",
+      "record": "docs/OCEANIA_SOURCE_REVIEW_20261221.json",
+      "section": "Overview / Changes to the ICS / GST-paid exemption code",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/importing/cost-of-importing-goods/gst-and-other-taxes/gst-on-low-value-goods",
+          "bytes": 1159123,
+          "sha256": "0bc9a4fc6613ba57e89e8ca957f511352e72f5db3c7f7acd0d4ea5e8c33accd7",
+          "markers": [
+            "customs value",
+            "AUD 1000 or less",
+            "GST-paid"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-au-post",
+      "catalogUrl": "https://www.abf.gov.au/buying-online-subsite/Pages/importing-post-mail.aspx",
+      "record": "docs/OCEANIA_SOURCE_REVIEW_20261221.json",
+      "section": "Goods with a value of AUD1,000 or less / Alcoholic beverages / Tobacco products / One parcel for multiple people",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.abf.gov.au/buying-online-subsite/Pages/importing-post-mail.aspx",
+          "bytes": 1163054,
+          "sha256": "b68241eec998d16fba0d36e6e7b591446977cbaa8b5768efcc9a45bda9cf3ccf",
+          "markers": [
+            "AUD1,000 or less",
+            "generally not subject to duties",
+            "alcoholic beverages",
+            "tobacco"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-nz-border",
+      "catalogUrl": "https://www.customs.govt.nz/sending-and-receiving/duty-and-gst/duty-and-allowances",
+      "record": "docs/OCEANIA_SOURCE_REVIEW_20261221.json",
+      "section": "Duty and allowances / Import duty / Levies",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.customs.govt.nz/sending-and-receiving/duty-and-gst/duty-and-allowances",
+          "bytes": 577305,
+          "sha256": "be5b59521b7f6bbccaa5b6818084681311bd46d2d7f78bb8f752e2545d031730",
+          "markers": [
+            "over NZ$1000",
+            "same day from the same supplier",
+            "alcohol or tobacco"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-nz-sale",
+      "catalogUrl": "https://www.ird.govt.nz/gst/gst-for-overseas-businesses/gst-on-low-value-imported-goods/when-to-charge-gst-on-low-value-imported-goods",
+      "record": "docs/OCEANIA_SOURCE_REVIEW_20261221.json",
+      "section": "When a sale is connected with New Zealand / Calculating GST on taxable goods / Sellers / Who must charge GST",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.ird.govt.nz/gst/gst-for-overseas-businesses/gst-on-low-value-imported-goods/when-to-charge-gst-on-low-value-imported-goods",
+          "bytes": 101807,
+          "sha256": "833d5c16b97adb8e08979ba667a135f3676b71abd89004c39778307586a2b9f4",
+          "markers": [
+            "individually",
+            "NZ$1,000 or less",
+            "freight and insurance",
+            "15%"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-sg-lvg",
+      "catalogUrl": "https://www.customs.gov.sg/personal-shipment/buying-from-overseas/gst-on-low-value-goods/",
+      "record": "docs/SG_SOURCE_REVIEW_20261221.json",
+      "section": "When GST is Charged, Buying Multiple Low-value Goods, Import GST Relief, If GST Was Already Paid",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.customs.gov.sg/personal-shipment/buying-from-overseas/gst-on-low-value-goods/",
+          "bytes": 341347,
+          "sha256": "adaa52b429ee70bdd20a0499aaf9c98644d9b678b623eb910d923f6c2da9ea6a",
+          "markers": [
+            "S$400 or less",
+            "air or post",
+            "Each item"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-sg-rate",
+      "catalogUrl": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/consumers/consumers-importing-goods-into-singapore",
+      "record": "docs/SG_SOURCE_REVIEW_20261221.json",
+      "section": "When you need to pay GST, How much GST you pay",
+      "catalogHttp": [
+        200
+      ],
+      "method": "registered",
+      "evidence": [
+        {
+          "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/consumers/consumers-importing-goods-into-singapore",
+          "bytes": 263980,
+          "sha256": "3da2dfea6fbda51c3f02984f14e10c3da3b7aad90532eae95cd0a0f0f62b9af4",
+          "markers": [
+            "9% of the total CIF value",
+            "customs duties",
+            "$400"
+          ]
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "GB_LOW_VALUE",
+      "currency": "GBP",
+      "threshold": "135",
+      "validFrom": "2021-01-01",
+      "validTo": null,
+      "sourceIds": [
+        "primary-gb-sale",
+        "primary-gb-rate",
+        "primary-gb-delivery",
+        "primary-gb-duty"
+      ],
+      "vatBps": 2000
+    },
+    {
+      "id": "EU_TEMP_LOW_VALUE",
+      "currency": "EUR",
+      "threshold": "150",
+      "validFrom": "2026-07-01",
+      "validTo": "2028-07-01",
+      "sourceIds": [
+        "primary-eu-law",
+        "primary-eu-guidance",
+        "primary-eu-declaration-item"
+      ],
+      "flatDuty": "3"
+    },
+    {
+      "id": "SG_LOW_VALUE",
+      "currency": "SGD",
+      "threshold": "400",
+      "validFrom": "2024-01-01",
+      "validTo": null,
+      "sourceIds": [
+        "primary-sg-lvg",
+        "primary-sg-rate"
+      ],
+      "vatBps": 900
+    },
+    {
+      "id": "JP_LOW_VALUE",
+      "currency": "JPY",
+      "threshold": "10000",
+      "validFrom": "2026-11-11",
+      "validTo": null,
+      "sourceIds": [
+        "primary-jp-relief"
+      ]
+    },
+    {
+      "id": "AU_LOW_VALUE_POST",
+      "currency": "AUD",
+      "threshold": "1000",
+      "validFrom": "2026-11-11",
+      "validTo": null,
+      "sourceIds": [
+        "primary-au-lvg",
+        "primary-au-post"
+      ]
+    },
+    {
+      "id": "NZ_LOW_VALUE",
+      "currency": "NZD",
+      "threshold": "1000",
+      "validFrom": "2026-11-11",
+      "validTo": null,
+      "sourceIds": [
+        "primary-nz-border",
+        "primary-nz-sale"
+      ],
+      "vatBps": 1500
+    }
+  ]
+}
