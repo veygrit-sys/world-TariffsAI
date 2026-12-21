@@ -101,7 +101,7 @@ for (const market of ["JP","US","GB"] as const) {
   }
   assert.equal(seen, countryCodes[market]);
 }
-assert.deepEqual(publicationCounts, { JP9: 9650, US8: 11414, US10: 19831, GB10: 23791 });
+assert.deepEqual(publicationCounts, { JP9: 9650, US8: 11414, US10: 19831, GB10: 21296 });
 console.log(JSON.stringify({
   date, distinctHs6: codes.size, headings: headings.size, outside0901: [...codes].filter(c => !c.startsWith("0901")).length,
   countryCodes, aliasProducts, aliasPairs, distinctSearchTerms: aliases.size,

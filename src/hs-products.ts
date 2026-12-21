@@ -90,7 +90,7 @@ function indexProducts() {
     }
   }
   if (items.size !== 5612 || sections.size !== 96 || sources.edition !== "HS2022" ||
-      sources.documents.length !== 99 || sources.observedOn !== "2026-12-21" ||
+      sources.documents.length !== 100 || sources.observedOn !== "2026-12-21" ||
       Object.keys(aliases).some(code => !items.has(code))) throw new Error("INVALID_HS_PRODUCT_INDEX");
   const numbers = new Map<Market, Map<string, string[]>>();
   function published(market: Market) {

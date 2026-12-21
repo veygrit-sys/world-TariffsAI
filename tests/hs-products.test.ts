@@ -177,6 +177,9 @@ test("national publication lookup requires a matching market, full number and ac
   assert.equal(search("610910000", { market: "JP" }).total, 0);
   assert.equal(search("9102111000", { market: "US" }).total, 0);
   assert.equal(search("6109100004", { market: "GB" }).total, 0);
+  for (const q of ["0302410010", "0210993910"])
+    assert.equal(search(q, { market: "GB" }).total, 0);
+  assert.deepEqual(search("030241", { market: "GB" }).items[0]!.publication!.numbers, ["0302410000"]);
   assert.equal(search("610910010", { market: "JP", chapter: "62" }).total, 0);
   for (const q of ["market=US&market=GB", "market=DE", "market=JP&q=85171300", "q=610910010",
     "market=US&q=6109.1.00004", "market=JP&q=610910010-", "market=GB&q=61091000"])
