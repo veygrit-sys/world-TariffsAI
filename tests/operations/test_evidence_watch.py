@@ -1,6 +1,8 @@
 from collections import Counter
 from datetime import date, timedelta
 from hashlib import sha256
+from contextlib import redirect_stdout
+import io
 import importlib.util
 import json
 import os
@@ -118,7 +120,7 @@ class EvidenceWatchTests(TestCase):
                     patch.object(script.sys, "argv", ["check", "1", str(path)]), \
                     patch.object(script.subprocess, "run", side_effect=subprocess.TimeoutExpired("worker", 240)), \
                     patch.object(script, "read_watch", side_effect=OSError("ledger unavailable")):
-                with self.assertRaises(OSError):
+                with self.assertRaises(OSError), redirect_stdout(io.StringIO()):
                     script.main()
             report = json.loads(path.read_bytes())
             self.assertEqual(report["classificationEvidence"]["error"], "TimeoutExpired")

@@ -17,6 +17,7 @@ SOURCES = {
     "un.json": "https://comtradeapi.un.org/files/v1/app/reference/H6.json",
     "us.json": "https://hts.usitc.gov/reststop/exportList?from=0100&to=9799&format=JSON&styles=false",
     "uk.csv": "https://data.api.trade.gov.uk/v1/datasets/uk-tariff-2021-01-01/versions/v4.0.1689/tables/commodities/data?format=csv&download",
+    "uk-report.csv": "https://data.api.trade.gov.uk/v1/datasets/uk-tariff-2021-01-01/versions/v4.0.1689/tables/commodities-report/data?format=csv&download",
     **{f"jp{i}.htm": JP.format(i) for i in CHAPTERS},
 }
 
@@ -89,14 +90,25 @@ def structure(raw):
     return set(codes)
 
 
-def uk_numbers(rows):
-    return {r["item_id"] for r in rows if re.fullmatch(r"[0-9]{10}", r["item_id"])
-            and r["suffix"] == "80" and r["validity_start"] <= DAY
-            and (r["validity_end"] == "#NA" or r["validity_end"] >= DAY)}
+def uk_active(number, suffix, start, end):
+    return (re.fullmatch(r"[0-9]{10}", number) and suffix == "80" and start <= DAY
+            and (end == "#NA" or end >= DAY))
 
 
 def uk_prefixes(rows):
-    return {number[:6] for number in uk_numbers(rows)}
+    return {r["item_id"][:6] for r in rows if uk_active(r["item_id"], r["suffix"], r["validity_start"], r["validity_end"])}
+
+
+def uk_numbers(history, report):
+    # The versioned commodities table contains superseded rows with open end dates.
+    # Only the report for the same release determines which identities to expose.
+    recorded = {(r["sid"], r["item_id"]) for r in history
+                if uk_active(r["item_id"], r["suffix"], r["validity_start"], r["validity_end"])}
+    published = {(r["commodity__sid"], r["commodity__code"]) for r in report
+                 if uk_active(r["commodity__code"], r["commodity__suffix"],
+                              r["commodity__validity_start"], r["commodity__validity_end"])}
+    check(published and published <= recorded, "UK report conflicts with commodity history")
+    return {number for _, number in published}
 
 
 def us_numbers(rows):
@@ -120,8 +132,10 @@ def build(root):
     check(jp.keys() == codes - {"271600"}, "Japanese code set changed")
     us_rows = json.loads((root / "us.json").read_bytes())
     us = english(us_rows, jp)
-    with (root / "uk.csv").open(encoding="utf-8-sig", newline="") as stream:
-        gb_numbers = {n for n in uk_numbers(csv.DictReader(stream)) if n[:6] in codes}
+    with ((root / "uk.csv").open(encoding="utf-8-sig", newline="") as history,
+          (root / "uk-report.csv").open(encoding="utf-8-sig", newline="") as report):
+        gb_numbers = {n for n in uk_numbers(csv.DictReader(history), csv.DictReader(report)) if n[:6] in codes}
+    check(len(gb_numbers) == 21296, "unexpected UK publication size")
     gb = {n[:6] for n in gb_numbers}
     check(us.keys() == codes and codes <= gb, "US or UK code set changed")
     results = {}
@@ -164,7 +178,7 @@ def main():
             path.write_text(text, encoding="utf-8")
         else:
             check(path.read_bytes() == text.encode(), "different snapshot " + name)
-    print("HS2022: 5612 distinct codes, 1228 headings, 96 chapters, 99 source hashes")
+    print("HS2022: 5612 distinct codes, 1228 headings, 96 chapters, 100 source hashes")
 
 
 if __name__ == "__main__":

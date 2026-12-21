@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-21.v18",
+  "version": "2026-12-21.v19",
   "algorithm": "sha256",
   "files": {
     "countries.json": "c9025979316b5680df9685b951ea348d86aa789d1447294c0bcf4b8fcea5064d",
@@ -21,10 +21,10 @@
     "hs2022/80-97.json": "f55b90d6c53b1f04c4595f41c478ab8b0fb113a9936a56e0f6a5792b2b12a5e3",
     "hs2022/chapters.json": "3e47b8d9d9ba8a2ab4a2f2189d3f49c08e950d58b3baf2fea239644965e6c3a3",
     "hs2022/aliases.json": "dfaab1970f4e3afdb073b91e121a6f2c78793b954e0b7f06e9de7ed09684b01b",
-    "hs2022/sources.json": "13e1602e766789509c4da5fce80ec99b9fdd08a2bb34bb9f1ff47f7258b5d8ab",
+    "hs2022/sources.json": "9a6afee60d3be396c945ce9efef12d636233fc3d18d425e76fc4c40c064579e8",
     "hs2022/numbers-JP.json": "acea68d90bff7251b524d76f83e7779d3b3cf6a9dba31e44aafb873798ec8967",
     "hs2022/numbers-US.json": "aac58b1114f018fd2795b258a2958e450942f4e58d9083f0e2da144f0f0d6479",
-    "hs2022/numbers-GB.json": "23c5a13362850495aac30f0bb559688a04d08618dc79717312d8da0b739b18bb",
+    "hs2022/numbers-GB.json": "cdfc8cb82300d8870c589ee9e096317531792fe6b1df906ae6991571eec98ebe",
     "customs-asia.json": "a381404be4f5767bd549ba83fd89c80429ff7ab15d573f519bdd25a3bdf258e5",
     "customs-europe.json": "65fe91457824953a64a8e666151a3fd5026f5154c46a6769d3dcb7188c96fa64",
     "customs-americas.json": "b995a4e41e7c4688806ee62cc9fffdca3a40a78867ab2ec455e33d50fd79a86b",

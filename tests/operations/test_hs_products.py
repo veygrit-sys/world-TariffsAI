@@ -1,6 +1,6 @@
 from unittest import TestCase
 
-from operations.hs_products import english, japanese, structure, uk_prefixes
+from operations.hs_products import english, japanese, structure, uk_numbers, uk_prefixes
 
 
 class ProductIndexTests(TestCase):
@@ -49,3 +49,16 @@ class ProductIndexTests(TestCase):
                 japanese((data + invalid).encode(), "61", set())
         self.assertEqual(us_numbers([{"htsno": "9102.11.10"}, {"htsno": "8517.13.00.00"}]),
                          {"91021110", "85171300", "8517130000"})
+
+    def test_uk_suppressed_history_cannot_reappear_from_an_open_ended_record(self):
+        old = dict(sid="93999", item_id="0302410010", suffix="80", validity_start="2012-01-01", validity_end="#NA")
+        live = dict(old, sid="112", item_id="0302410000")
+        history = [old, dict(old, validity_end="2023-12-31"), live]
+        report = dict(commodity__sid="112", commodity__code="0302410000", commodity__suffix="80",
+                      commodity__validity_start="2024-01-01", commodity__validity_end="#NA")
+        self.assertEqual(uk_numbers(history, [report, dict(report, commodity__code="0302410010",
+                         commodity__sid="93999", commodity__validity_end="2023-12-31")]), {"0302410000"})
+        for invalid in ([], [dict(report, commodity__sid="999")], [dict(report, commodity__suffix="10")],
+                        [dict(report, commodity__validity_start="2027-01-01")]):
+            with self.assertRaises(ValueError):
+                uk_numbers(history, invalid)
