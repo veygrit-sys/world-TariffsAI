@@ -24,8 +24,8 @@ const coffee = read("examples/coffee-review.json");
 const preview = new ClassificationPreview(base, data);
 const date = "2026-12-21";
 const now = new Date("2026-12-20T15:00:00Z");
-const last = new Date("2026-12-28T14:59:59.999Z");
-const expired = new Date("2026-12-28T15:00:00Z");
+const last = new Date("2026-12-31T14:59:59.999Z");
+const expired = new Date("2026-12-31T15:00:00Z");
 
 test("dated fee and control reviews do not backfill, alter rates or accept changed records", () => {
   const rows = [...data.customsFeeReferences!, ...data.importControlReferences!];
@@ -37,13 +37,14 @@ test("dated fee and control reviews do not backfill, alter rates or accept chang
     assert.deepEqual(reviewedReference(data, row, "2026-11-12", "2026-11-12"), row);
     assert.equal(reviewedReference(data, row, "2026-12-20", date), null);
     assert.equal(reviewedReference(data, row, date, "2026-12-20"), null);
-    assert.equal(reviewedReference(data, row, "2026-12-29", date), null);
-    assert.equal(reviewedReference(data, row, date, "2026-12-29"), null);
+    assert.equal(reviewedReference(data, row, "2027-01-01", date), null);
+    assert.equal(reviewedReference(data, row, date, "2027-01-01"), null);
     const active = reviewedReference(data, row, date, date);
     if (checked.decision === "hold") {
       assert.equal(active, null); continue;
     }
-    assert.ok(active && active.referenceFrom === date && active.referenceThrough === "2026-12-28");
+    assert.ok(active && active.referenceFrom === date && active.referenceThrough === "2026-12-31");
+    assert.ok(reviewedReference(data, row, "2026-12-29", "2026-12-31"));
     assert.deepEqual(active.sources.map(s => s.url), checked.evidence.map(s => s.url));
     if ("terms" in row) {
       assert.ok("terms" in active);
@@ -94,7 +95,7 @@ test("unseen evidence and excluded routes do not yield HS6 results", () => {
   assert.equal(preview.propose(coffee, last).proposal.candidates.length, 3);
   assert.equal(preview.propose(coffee, expired).proposal.candidates.length, 0);
   assert.equal(proposeClassification(coffee, base, data, now).candidates.length, 0);
-  for (const change of [{ date: "2026-12-20" }, { date: "2026-12-29" }, { country: "KP" },
+  for (const change of [{ date: "2026-12-20" }, { date: "2027-01-01" }, { country: "KP" },
     { country: "AQ" }, { hsEdition: "HS2017" }, { direction: "export" }]) {
     const p = preview.propose({ ...coffee, context: { ...coffee.context, ...change } }, now);
     assert.deepEqual(p.proposal.candidates, []);
@@ -155,10 +156,18 @@ test("all bundled rules have consistent availability and contradictory examples 
   assert.equal(coverage.heldRules + hits, 664);
   assert.equal(coverage.totalSources, 271);
   assert.equal(reviews.entries.length, coverage.totalSources);
-  assert.equal(coverage.availableSources, 268);
-  assert.equal(coverage.availableRules, 658);
-  assert.equal(coverage.countries.length, 232);
-  assert.match(preview.coverage(now, "MG").queue[0]!.reasons[0]!.messageJa, /マダガスカル/);
+  assert.equal(coverage.availableSources, 271);
+  assert.equal(coverage.availableRules, 664);
+  assert.equal(coverage.countries.length, 234);
+  const doc = structuredClone(reviews);
+  const mg = doc.entries.find((e: {id:string}) => e.id.startsWith("mg-customs-"));
+  mg.evidence = mg.evidence.slice(0, 1);
+  assert.throws(() => new ClassificationPreview(base, data, doc), /INVALID_ALTERNATIVE_EVIDENCE/);
+  delete mg.pendingOriginalUrl;
+  Object.assign(mg, { decision: "hold", reviewBy: null, findingJa: "マダガスカルの原表を再確認" });
+  const held = new ClassificationPreview(base, data, doc).coverage(now, "MG");
+  assert.equal(held.availableRules, 0);
+  assert.match(held.queue[0]!.reasons[0]!.messageJa, /マダガスカル/);
   assert.match(preview.coverage(new Date(+now - 1), "LA").queue[0]!.reasons[0]!.messageJa, /記録がありません/);
   assert.match(preview.coverage(expired, "AU").queue[0]!.reasons[0]!.messageJa, /確認期限/);
   assert.equal(preview.coverage(new Date("2027-02-01")).availableRules, 0);
@@ -182,9 +191,11 @@ test("preview API authenticates, validates requests, rejects foreign catalogs an
   assert.equal((await call(post, { ...coffee, address: "unexpected" })).status, 400);
   const foreign = new ClassificationCatalog({ version: "custom", rules: [], sources: [] }, data);
   assert.equal((await call(post, coffee, apiKey, createHandler({ dataset: data, apiKey, classificationCatalog: foreign }))).status, 409);
+  const alternative = { ...coffee, context: { ...coffee.context, country: "MG" } };
   const spec = read("docs/openapi.json");
   for (const [path, method, payload, expected] of [
     [post, "post", coffee, preview.propose(coffee, now)],
+    [post, "post", alternative, preview.propose(alternative, now)],
     [get, "get", undefined, preview.coverage(now, "AU")],
     [get, "get", undefined, preview.coverage(now, "MG")],
   ] as const) {
@@ -226,5 +237,5 @@ test("every first answer in the bundled examples filters the search without intr
     }
   }
   assert.equal(visited.size, 322);
-  assert.equal(branches, 2420);
+  assert.equal(branches, 2434);
 });

@@ -567,8 +567,10 @@ const reviewPreviewResponse = record({
   matchedHs6: array({ type: "string", pattern: "^[0-9]{6}$" }),
   questions: array(record({ attribute: string, question: string, candidateRuleIds: array(string),
     guaranteedReduction: nonNegativeInteger, branches: array(record({ value: string, remainingHs6: array(string) })) })),
-  evidence: array(record({ id: string, decision: { const: "verified" }, checkedOn: date, reviewBy: date,
-    findingJa: string, evidence: evidenceList })),
+  evidence: array({ type: "object", additionalProperties: false,
+    required: ["id", "decision", "checkedOn", "reviewBy", "findingJa", "evidence"],
+    properties: { id: string, decision: { const: "verified" }, checkedOn: date, reviewBy: date,
+      findingJa: string, evidence: evidenceList, pendingOriginalUrl: { type: "string", format: "uri" } } }),
 });
 const reviewCoverageResponse = record({
   ...reviewBoundary, date, country: { anyOf: [string, { type: "null" }] }, catalogVersion: string,

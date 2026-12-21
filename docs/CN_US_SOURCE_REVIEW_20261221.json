@@ -1,6 +1,6 @@
 {
   "reviewedOn": "2026-12-21",
-  "reviewBy": "2026-12-28",
+  "reviewBy": "2026-12-31",
   "scopeJa": "制度案内と要件の照合のみ。個別の税額、最新の通達の網羅性、通関の受理を保証しない。米国の個別手続データの収録終了日は変更しない。",
   "sources": [
     {
@@ -11,7 +11,8 @@
     },
     {
       "sourceId": "primary-cn-process",
-      "url": "https://chinawto.mofcom.gov.cn/article/jsbl/zszc/202106/20210603070381.shtml",
+      "url": "https://www.mofcom.gov.cn/zfxxgk/gkml/art/2018/art_1e2248ade45e4652a12c25d6a45e4f28.html",
+      "previousUrl": "https://chinawto.mofcom.gov.cn/article/jsbl/zszc/202106/20210603070381.shtml",
       "sections": "商财发〔2018〕486号 第1項、事業者の責任に関する規定",
       "findingJa": "登録解説ページの本文を取得できなかったため、商務部掲載の共同通知を照合。直送9610と保税1210、個人使用、対象リスト、取引・決済・物流情報、購入者本人確認の要件を確認した。個別の申告受付や本人確認を代行しない。",
       "reviewedUrls": [

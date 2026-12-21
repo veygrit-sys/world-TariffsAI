@@ -56,3 +56,34 @@ class ClassificationAuditTests(TestCase):
         self.assertEqual(find_codes("7090111\f09 01 22", ["090111", "090122"]), {"090122": 2})
         with self.assertRaises(ValueError):
             audit(dict(CATALOG, sources=[{"id": "a", "url": "http://example.org"}]), None)
+
+    def test_supplementary_urls_deduplicate_and_comparison_is_by_document(self):
+        from operations.classification_audit import with_review_evidence, compare_documents
+        extra = with_review_evidence(CATALOG, {"entries": [
+            {"id": "a", "evidence": [{"url": "https://example.org/p#other"}, {"url": "https://example.org/new"}]}
+        ]})
+        before = audit(CATALOG, lambda url, limit: b"first")
+        after = audit(extra, lambda url, limit: b"first" if url.endswith("p") else b"new")
+        self.assertEqual((after["sourceCount"], after["documentCount"]), (3, 3))
+        self.assertEqual(compare_documents(after, before)["counts"], {"unchanged": 1, "changed": 1, "new": 1})
+        failed = audit(CATALOG, lambda url, limit: b"")
+        self.assertEqual(compare_documents(failed, after)["counts"], {"unavailable": 2, "removed": 1})
+        self.assertEqual(compare_documents(before, failed)["counts"], {"recovered": 2})
+        self.assertFalse(after["approved"] or after["updatesCatalog"])
+        with self.assertRaises(ValueError):
+            with_review_evidence(CATALOG, {"entries": [{"id": "absent", "evidence": []}]})
+
+    def test_resume_refetches_a_corrupt_private_copy(self):
+        calls = []
+        def read(url, limit):
+            calls.append(url)
+            return url.encode()
+        with TemporaryDirectory() as tmp:
+            cache = Path(tmp)
+            resume = cache / "session"
+            before = audit(CATALOG, read, cache=cache, resume=resume)
+            row = before["documents"][0]
+            (cache / row["sha256"]).write_bytes(b"x" * row["size"])
+            after = audit(CATALOG, read, cache=cache, resume=resume)
+            self.assertEqual(len(calls), 3)
+            self.assertEqual(after["documents"][0]["sha256"], row["sha256"])

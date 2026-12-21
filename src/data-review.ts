@@ -1,3 +1,4 @@
+import type { CandidateMonitor } from "./candidate-monitor.ts";
 import { latestReview } from "./reference-reviews.ts";
 import { reviewAsOf, todayJst } from "./dataset.ts";
 import type { Dataset, Rule, Source } from "./types.ts";
@@ -27,7 +28,8 @@ export interface ReferenceWindowWarning {
   status: "expired" | "ends_today" | "upcoming";
 }
 export interface DataReviewReport {
-  reportVersion: 1 | 2 | 3;
+  reportVersion: 1 | 2 | 3 | 4;
+  candidateCoverage?: CandidateMonitor;
   /** Present for v3 reports. A null country includes every destination. */
   referenceCoverage?: { country: string | null; tracked: Record<ReferenceWindowWarning["kind"], number>; warnings: ReferenceWindowWarning[] };
   date: string;

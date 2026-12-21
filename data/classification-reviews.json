@@ -1,12 +1,12 @@
 {
-  "version": "2026-12-21.hs-preview.3",
+  "version": "2026-12-21.hs-preview.4",
   "baseDigest": "fa8e2c874df9806e34563e1c7ec318a84e364a5a8ca054f10a82220a11eb9dbb",
   "decision": "candidate_only",
   "entries": [
     {
       "id": "jp-ruling-cellulose-filter-2024",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -27,7 +27,7 @@
     {
       "id": "jp-ruling-mineral-filter-2024",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -44,7 +44,7 @@
     {
       "id": "us-usitc-vacuum-vessels-hs6-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -65,7 +65,7 @@
     {
       "id": "us-usitc-nonporcelain-tableware-hs6-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -90,7 +90,7 @@
     {
       "id": "ca-cbsa-ceramic-products-hs6-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -103,7 +103,7 @@
     {
       "id": "cn-gacc-2025-259-official-reprint",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -116,7 +116,7 @@
     {
       "id": "sg-customs-product-guide-2022",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -133,7 +133,7 @@
     {
       "id": "au-hs2022-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -162,7 +162,7 @@
     {
       "id": "nz-hs2022-coffee-20261020",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -209,7 +209,7 @@
     {
       "id": "gb-hmrc-ceramics-guidance-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -222,7 +222,7 @@
     {
       "id": "gb-hmrc-coffee-roasted-api-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -247,7 +247,7 @@
     {
       "id": "gb-hs2022-nomenclature-annex-2025",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -284,7 +284,7 @@
     {
       "id": "kr-government-coffee-hs6-20221231",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -301,7 +301,7 @@
     {
       "id": "kr-kcs-hs2022-adoption",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -318,7 +318,7 @@
     {
       "id": "tw-customs-coffee-hs2022-2023",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -335,7 +335,7 @@
     {
       "id": "tw-customs-hs2022-downloads",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -352,7 +352,7 @@
     {
       "id": "hk-censtatd-hkhs2022-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -365,7 +365,7 @@
     {
       "id": "hk-censtatd-alpha-list-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -382,7 +382,7 @@
     {
       "id": "mo-dsec-ncem-hs2022-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -395,7 +395,7 @@
     {
       "id": "my-customs-duty-order-2025-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -412,7 +412,7 @@
     {
       "id": "my-hs2022-coffee-annex-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -425,7 +425,7 @@
     {
       "id": "th-customs-coffee-nomenclature",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -442,7 +442,7 @@
     {
       "id": "th-customs-hs2022-coffee-annex",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -455,7 +455,7 @@
     {
       "id": "ph-tc-ahtn2022-coffee-2024-2028",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -472,7 +472,7 @@
     {
       "id": "ph-tc-ahtn2022-index",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -493,7 +493,7 @@
     {
       "id": "vn-customs-hs2022-coffee-annex-2024",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -506,7 +506,7 @@
     {
       "id": "id-mof-hs2022-coffee-base",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -523,7 +523,7 @@
     {
       "id": "id-customs-btki2022-reference",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -540,7 +540,7 @@
     {
       "id": "in-dgft-itc2022-import-appendix-v",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -553,7 +553,7 @@
     {
       "id": "ae-dubai-coffee-correlation-v3-3",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -590,7 +590,7 @@
     {
       "id": "ae-dubai-gcc-hs2022-transition-guide",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -607,7 +607,7 @@
     {
       "id": "sa-zatca-coffee-hs6-search",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -620,7 +620,7 @@
     {
       "id": "ch-bazg-general-tariff-20250301",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -633,7 +633,7 @@
     {
       "id": "ch-bazg-hs2022-revision",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -646,7 +646,7 @@
     {
       "id": "no-tolletaten-coffee-tariff-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -659,7 +659,7 @@
     {
       "id": "is-skatturinn-coffee-hs2022-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -672,7 +672,7 @@
     {
       "id": "br-mdic-tec-coffee-20261111",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -685,7 +685,7 @@
     {
       "id": "br-mdic-hs2022-current-guide",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -702,7 +702,7 @@
     {
       "id": "mx-snice-ligie-coffee-20250728",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -715,7 +715,7 @@
     {
       "id": "mx-snice-fractions-20261014",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -732,7 +732,7 @@
     {
       "id": "mx-snice-hs2022-implementation",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -753,7 +753,7 @@
     {
       "id": "za-sars-coffee-20261113",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -766,7 +766,7 @@
     {
       "id": "za-sars-hs2022-implementation",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -779,7 +779,7 @@
     {
       "id": "cl-subrei-hs2022-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -792,7 +792,7 @@
     {
       "id": "wco-hs2022-implementation-20260723",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -805,7 +805,7 @@
     {
       "id": "sieca-sac-v6-coffee-202508",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -822,7 +822,7 @@
     {
       "id": "sieca-sac-hs2022-resolution-450-2021",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -839,7 +839,7 @@
     {
       "id": "ar-arca-ncm2022-coffee-reference",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -852,7 +852,7 @@
     {
       "id": "py-mef-ncm2022-coffee-202510",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -865,7 +865,7 @@
     {
       "id": "uy-mef-ncm2022-coffee-annex",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -878,7 +878,7 @@
     {
       "id": "uy-mef-national-coffee-202502",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -895,7 +895,7 @@
     {
       "id": "uy-mef-hs2022-nomenclature-guide",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -916,7 +916,7 @@
     {
       "id": "pe-sunat-hs2022-coffee-2022",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -929,7 +929,7 @@
     {
       "id": "co-dian-decree1881-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -942,7 +942,7 @@
     {
       "id": "ec-comex-hs2022-coffee-2023",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -955,7 +955,7 @@
     {
       "id": "jm-jca-integrated-coffee-20261030",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -968,7 +968,7 @@
     {
       "id": "bz-customs-hs2022-coffee-ch09",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -981,7 +981,7 @@
     {
       "id": "vc-customs-classification-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1002,7 +1002,7 @@
     {
       "id": "vc-customs-hs2022-adoption-act21",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1023,7 +1023,7 @@
     {
       "id": "caricom-cet-hs2022-coffee-for-vc",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1048,7 +1048,7 @@
     {
       "id": "do-dga-arancel2022-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1061,7 +1061,7 @@
     {
       "id": "do-dga-arancel2022-official-publication",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1086,7 +1086,7 @@
     {
       "id": "pa-gaceta-hs2022-coffee-20211202",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1103,7 +1103,7 @@
     {
       "id": "bo-production-hs2022-annex2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1142,7 +1142,7 @@
     {
       "id": "gn-dgd-cet-coffee-hs2022",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1155,7 +1155,7 @@
     {
       "id": "ng-ncs-cet-coffee-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1168,7 +1168,7 @@
     {
       "id": "eg-customs-hs2022-decree-218-2022",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1189,7 +1189,7 @@
     {
       "id": "lr-lra-coffee-hs2022",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1214,7 +1214,7 @@
     {
       "id": "lr-lra-hs2022-publication",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1239,61 +1239,62 @@
     {
       "id": "cv-dnre-coffee-hs2022-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": null,
-      "decision": "hold",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
       "evidence": [
         {
-          "url": "https://www.mf.gov.cv/documents/54571/63592/PAUTA+ADUANEIRA_2026.xlsx/7c03ad59-cf82-efbc-f965-e72d12eb35e9?t=1770725795112",
-          "section": "DNRE Pauta 2026 SH 2022、第9類09.01（登録原表はHTTP 503）"
+          "url": "https://boe.incv.cv/Bulletins/DownloadAct?id=88473",
+          "section": "カーボベルデ官報の決議22/2025（輸入食品を含む2026年のERIS対象品）。PDF1～3・17～18頁、第1条第2・3項と第2条、附表090111、0901211000、0901220000。"
         },
         {
-          "url": "https://www.mf.gov.cv/web/dnre/legislacao/-/document_library/kawUcttkhMXD/view/63592",
-          "section": "Legislação Aduaneira、PAUTA ADUANEIRA_2026の掲載を確認。資料詳細6290653は取得不能"
-        },
-        {
-          "url": "https://boe.incv.cv/Bulletins/View/84887",
-          "section": "2025年4月17日官報第30号、法律51/X/2025前文・第1条・第2条、SH2022第7次改訂"
-        },
-        {
-          "url": "https://boe.incv.cv/Bulletins/Attachment/84887/127/2",
-          "section": "法律51/X/2025第1条附表7頁、08.12から第10類に移り、第9類09.01の品目行はない"
+          "url": "https://boe.incv.cv/Bulletins/DownloadAct?id=84887",
+          "section": "カーボベルデ官報の法律51/X/2025前文・第1条と第2条、PDF4～5頁。第7次改訂の採用と公布翌日の施行。"
         },
         {
           "url": "https://boe.incv.cv/Bulletins/DownloadAct?id=89137",
-          "section": "2026年度予算法69/X/2025、第94条と附表III（PDF第64頁以降）。関税率改正表に対象3行なし"
+          "section": "カーボベルデ2026年予算法69/X/2025第94条、PDF45頁。法律51/X/2025の品目表への参照と税率改正。"
+        },
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/overview/hs-contracting-parties/positions-of-cp/situation_hs.pdf?db=web",
+          "section": "WCOのHS条約締約国別採用状況、2026年12月14日版。HS2022欄の第28行（3頁、CV）と第90行（6頁、MG）。"
+        },
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/0209_2022e.pdf?la=en#page=1",
+          "section": "WCO HS2022 第9類1頁09.01。未焙煎と焙煎、カフェイン除去の有無、0901.11・12・21・22・90。"
         }
       ],
-      "findingJa": "DNREの2026年表は掲載名まで確認した。別の配布経路でも原表が取得できず、官報の改正附表は第9類を収録しない。丸豆090111・090121・090122の焙煎・カフェイン除去条件を同版で再確認できないため保留。"
+      "findingJa": "【代替資料による参考候補】DNRE登録原表はHTTP 503。2026年1月施行の官報決議が組み込む附表の品名と番号を、採用法・WCOのHS2022と突合。附表の表題には2025年とあるため、丸豆の未焙煎・未除去090111、焙煎・未除去090121、焙煎・除去済み090122の検索候補だけを参照する。原表の同一性、税率・賦課金は未確認。",
+      "pendingOriginalUrl": "https://www.mf.gov.cv/documents/54571/63592/PAUTA+ADUANEIRA_2026.xlsx/7c03ad59-cf82-efbc-f965-e72d12eb35e9?t=1770725795112"
     },
     {
       "id": "cv-boe-hs2022-adoption-2025",
       "checkedOn": "2026-12-21",
-      "reviewBy": null,
-      "decision": "hold",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
       "evidence": [
         {
-          "url": "https://boe.incv.cv/Bulletins/View/84887",
-          "section": "2025年4月17日官報第30号、法律51/X/2025前文・第1条・第2条、SH2022第7次改訂"
-        },
-        {
-          "url": "https://boe.incv.cv/Bulletins/Attachment/84887/127/2",
-          "section": "法律51/X/2025第1条附表7頁、08.12から第10類に移り、第9類09.01の品目行はない"
+          "url": "https://boe.incv.cv/Bulletins/DownloadAct?id=84887",
+          "section": "カーボベルデ官報の法律51/X/2025前文・第1条と第2条、PDF4～5頁。第7次改訂の採用と公布翌日の施行。"
         },
         {
           "url": "https://boe.incv.cv/Bulletins/DownloadAct?id=89137",
-          "section": "2026年度予算法69/X/2025、第94条と附表III（PDF第64頁以降）。関税率改正表に対象3行なし"
+          "section": "カーボベルデ2026年予算法69/X/2025第94条、PDF45頁。法律51/X/2025の品目表への参照と税率改正。"
         },
         {
-          "url": "https://www.mf.gov.cv/documents/54571/63592/PAUTA+ADUANEIRA_2026.xlsx/7c03ad59-cf82-efbc-f965-e72d12eb35e9?t=1770725795112",
-          "section": "DNRE Pauta 2026 SH 2022、第9類09.01（登録原表はHTTP 503）"
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/overview/hs-contracting-parties/positions-of-cp/situation_hs.pdf?db=web",
+          "section": "WCOのHS条約締約国別採用状況、2026年12月14日版。HS2022欄の第28行（3頁、CV）と第90行（6頁、MG）。"
+        },
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/0209_2022e.pdf?la=en#page=1",
+          "section": "WCO HS2022 第9類1頁09.01。未焙煎と焙煎、カフェイン除去の有無、0901.11・12・21・22・90。"
         }
       ],
-      "findingJa": "カーボベルデのHS2022導入は法令の前文と第1条で確認済み。改正箇所のみの附表には09.01がなく、併用するDNREの2026年表も取得できない。090111・090121・090122の丸豆3区分の参考提示は原表確認まで保留。"
+      "findingJa": "法律51/X/2025とWCOの採用状況表でHS2022を確認。2026年予算法第94条も同法の表を参照している。採用法の改正附表に09.01の記載はなく、090111・090121・090122の候補には官報決議の品目対応とWCO原表を併用する。"
     },
     {
       "id": "ma-finance-act-2023-green-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1310,7 +1311,7 @@
     {
       "id": "tn-customs-unroasted-coffee-lookup",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1323,7 +1324,7 @@
     {
       "id": "tn-customs-roasted-coffee-lookup",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1336,7 +1337,7 @@
     {
       "id": "sacu-hs2022-simultaneous-adoption",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1349,7 +1350,7 @@
     {
       "id": "na-government-sacu-tariff-scope",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1362,7 +1363,7 @@
     {
       "id": "eac-cet-hs2022-coffee-202506",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1375,7 +1376,7 @@
     {
       "id": "ke-kra-hs2022-cet-implementation",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1388,7 +1389,7 @@
     {
       "id": "rw-rra-hs2022-cet-publication",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1401,7 +1402,7 @@
     {
       "id": "bi-obr-cet2022-implementation",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1414,7 +1415,7 @@
     {
       "id": "tz-tra-cet-hs2022-coffee-202506",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1427,7 +1428,7 @@
     {
       "id": "ug-ura-cet2022-publication",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1440,32 +1441,37 @@
     {
       "id": "mg-customs-coffee-hs2022-202607",
       "checkedOn": "2026-12-21",
-      "reviewBy": null,
-      "decision": "hold",
+      "reviewBy": "2026-12-28",
+      "decision": "verified",
       "evidence": [
         {
-          "url": "https://www.douanes.gov.mg/srcs/uploads/2026/07/TARIF-DES-DOUANES-2026-MAJ-LFR.pdf",
-          "section": "Tarif des Douanes 2026 après LFR、7月版表紙・印刷38頁09.01（登録PDFはHTTP 503）"
-        },
-        {
-          "url": "https://www.douanes.gov.mg/tarifs-des-douanes/",
-          "section": "Documents à télécharger、LFR 2026反映後の版と当初版が別に掲載されていることを確認"
-        },
-        {
           "url": "https://www.douanes.gov.mg/srcs/uploads/2026/01/TARIF-DES-DOUANES-2026.pdf",
-          "section": "2026年1月版第9類38頁09.01、焙煎・カフェイン除去の見出しのみ補助確認。7月版代用不可"
+          "section": "マダガスカル税関2026年1月版表紙と38頁09.01。検索索引でSH2022、未焙煎豆と焙煎コーヒーの各カフェイン区分を確認。番号の対応はWCO原表を併用。"
         },
         {
-          "url": "https://assemblee-nationale.mg/textes/loi-n-2026-004portant-loi-de-finances-rectificative-pour-2026/",
-          "section": "国民議会、2026-004の採択案内と概要。改定後のコーヒー品目本文を含まない"
+          "url": "https://cnlegis.gov.mg/uploads/L2026-004-VF.pdf",
+          "section": "マダガスカル2026年7月16日公布の補正予算法2026-004、第3条（PDF36～40頁）と公布欄50頁。1901.90と2106.90にクリーマーの追加あり。09.01の改正なし。"
+        },
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/overview/hs-contracting-parties/positions-of-cp/situation_hs.pdf?db=web",
+          "section": "WCOのHS条約締約国別採用状況、2026年12月14日版。HS2022欄の第28行（3頁、CV）と第90行（6頁、MG）。"
+        },
+        {
+          "url": "https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/0209_2022e.pdf?la=en#page=1",
+          "section": "WCO HS2022 第9類1頁09.01。未焙煎と焙煎、カフェイン除去の有無、0901.11・12・21・22・90。"
+        },
+        {
+          "url": "https://www.douanes.gov.mg/srcs/uploads/2025/01/TARIF-DES-DOUANES-2025.pdf#page=38",
+          "section": "補助照合のみ。マダガスカル税関2025年1月版SH2022表紙と38頁09.01。豆0901.11の下位区分、焙煎0901.21・22。"
         }
       ],
-      "findingJa": "マダガスカル税関の一覧で補正予算法反映版を確認したが、7月版のHS2022表記と09.01の丸豆090111・090121・090122の各条件を再取得できなかった。1月版と議会の概要を代用せず保留。"
+      "findingJa": "【代替資料による参考候補】7月統合版の登録PDFはHTTP 503。1月税関版の品名階層、公布済み7月補正法の改正範囲、WCOのHS2022原表と採用状況を照合。純コーヒー丸豆のみ、未焙煎・未除去090111、焙煎・未除去090121、焙煎・除去済み090122の検索候補に限定する。7月統合版の直接確認、国内細分・税率の確認は未了。",
+      "pendingOriginalUrl": "https://www.douanes.gov.mg/srcs/uploads/2026/07/TARIF-DES-DOUANES-2026-MAJ-LFR.pdf"
     },
     {
       "id": "zw-zimra-coffee-hs2022-si203",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1482,7 +1488,7 @@
     {
       "id": "zw-zimra-hs2022-adoption",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1499,7 +1505,7 @@
     {
       "id": "mw-rat-coffee-hs2022-2025-reference",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1516,7 +1522,7 @@
     {
       "id": "mw-rat-hs2022-tariff-publication",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1533,7 +1539,7 @@
     {
       "id": "sc-tradeportal-hs2022-coffee-reference",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1546,7 +1552,7 @@
     {
       "id": "sc-tradeportal-tariff-publication",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1559,7 +1565,7 @@
     {
       "id": "mu-mra-coffee-hs2022-20261001",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1572,7 +1578,7 @@
     {
       "id": "mu-mra-tariff-publication-202610",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1585,7 +1591,7 @@
     {
       "id": "eaeu-eec-coffee-hs2022-chapter09",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1598,7 +1604,7 @@
     {
       "id": "eaeu-eec-five-country-hs2022-classifications",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1611,7 +1617,7 @@
     {
       "id": "al-customs-nomenclature-coffee-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1624,7 +1630,7 @@
     {
       "id": "rs-customs-coffee-consolidated-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1637,7 +1643,7 @@
     {
       "id": "rs-customs-hs2022-basis-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1650,7 +1656,7 @@
     {
       "id": "mk-customs-coffee-workbook-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1663,7 +1669,7 @@
     {
       "id": "me-taricg-coffee-hierarchy-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1688,7 +1694,7 @@
     {
       "id": "me-customs-hs2022-reference",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1709,7 +1715,7 @@
     {
       "id": "md-statistics-hs2022-combined-nomenclature",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1726,7 +1732,7 @@
     {
       "id": "md-trade-portal-hs2022-adoption",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1743,7 +1749,7 @@
     {
       "id": "jo-customs-jcap-coffee-search",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1756,7 +1762,7 @@
     {
       "id": "om-customs-coffee-tariff-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1769,7 +1775,7 @@
     {
       "id": "om-gazette-hs2022-own-schedule-annex2b",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1782,7 +1788,7 @@
     {
       "id": "li-government-swiss-customs-territory",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1795,7 +1801,7 @@
     {
       "id": "ua-customs-import-control-coffee-2025",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1812,7 +1818,7 @@
     {
       "id": "ua-customs-hs2022-uktzed-adoption",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1829,7 +1835,7 @@
     {
       "id": "bd-nbr-coffee-ch9",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1842,7 +1848,7 @@
     {
       "id": "np-customs-coffee-2083-84",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1855,7 +1861,7 @@
     {
       "id": "pk-fbr-coffee-2026-27",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1872,7 +1878,7 @@
     {
       "id": "pk-fbr-hs2022-adoption",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1889,7 +1895,7 @@
     {
       "id": "lk-customs-coffee-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1906,7 +1912,7 @@
     {
       "id": "lk-customs-hs2022-preamble",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1923,7 +1929,7 @@
     {
       "id": "bt-drc-coffee-2022",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1940,7 +1946,7 @@
     {
       "id": "bt-ecms-classification-index",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1957,7 +1963,7 @@
     {
       "id": "fj-frcs-coffee-2026-27",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1974,7 +1980,7 @@
     {
       "id": "fj-frcs-hs2022-index",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -1991,7 +1997,7 @@
     {
       "id": "pg-customs-coffee-hs2022",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2004,7 +2010,7 @@
     {
       "id": "vu-customs-coffee-hs2022-v4",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2017,7 +2023,7 @@
     {
       "id": "pw-customs-coffee-hs2022",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2030,7 +2036,7 @@
     {
       "id": "ck-mfem-coffee-hs2022",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2047,7 +2053,7 @@
     {
       "id": "ck-mfem-hs2022-notice",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2064,7 +2070,7 @@
     {
       "id": "mm-customs-coffee-hs2022",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2077,7 +2083,7 @@
     {
       "id": "bn-rced-coffee-bdttc2022",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2094,7 +2100,7 @@
     {
       "id": "bn-rced-import-hs2022",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2111,7 +2117,7 @@
     {
       "id": "nc-customs-coffee-2023",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2128,7 +2134,7 @@
     {
       "id": "nc-customs-hs2022-notice",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2145,7 +2151,7 @@
     {
       "id": "ca-cbsa-ch39-products-hs6-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2166,7 +2172,7 @@
     {
       "id": "ca-cbsa-ch40-products-hs6-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2187,7 +2193,7 @@
     {
       "id": "ca-cbsa-ch44-products-hs6-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2208,7 +2214,7 @@
     {
       "id": "ca-cbsa-ch48-products-hs6-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2229,7 +2235,7 @@
     {
       "id": "ca-cbsa-ch49-products-hs6-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2250,7 +2256,7 @@
     {
       "id": "ca-cbsa-ch61-products-hs6-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2271,7 +2277,7 @@
     {
       "id": "ca-cbsa-ch63-products-hs6-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2292,7 +2298,7 @@
     {
       "id": "ca-cbsa-ch65-products-hs6-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2313,7 +2319,7 @@
     {
       "id": "ca-cbsa-ch66-products-hs6-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2334,7 +2340,7 @@
     {
       "id": "ca-cbsa-ch73-products-hs6-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2355,7 +2361,7 @@
     {
       "id": "ca-cbsa-ch85-products-hs6-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2376,7 +2382,7 @@
     {
       "id": "ca-cbsa-ch95-products-hs6-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2397,7 +2403,7 @@
     {
       "id": "ca-cbsa-ch96-products-hs6-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2418,7 +2424,7 @@
     {
       "id": "ca-cbsa-hs2022-adoption-cn21-19",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2436,7 +2442,7 @@
       "id": "eu-customs-territorial-scope-2026",
       "decision": "verified",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-30",
+      "reviewBy": "2026-12-31",
       "evidence": [
         {
           "url": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-directive/how-does-vat-work/territorial-scope_en",
@@ -2500,7 +2506,7 @@
     {
       "id": "pr-gao-us-customs-territory-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2521,7 +2527,7 @@
     {
       "id": "ag-customs-hs2007-coffee-reference-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2534,7 +2540,7 @@
     {
       "id": "ai-customs-hs2017-coffee-reference-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2547,7 +2553,7 @@
     {
       "id": "aw-customs-hs2012-coffee-reference-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2564,7 +2570,7 @@
     {
       "id": "bm-customs-hs2022-coffee-reference-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2581,7 +2587,7 @@
     {
       "id": "cw-customs-hs2017-coffee-reference-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2598,7 +2604,7 @@
     {
       "id": "dm-customs-hs2017-coffee-reference-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2611,7 +2617,7 @@
     {
       "id": "gd-customs-hs2012-coffee-reference-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2624,7 +2630,7 @@
     {
       "id": "gy-customs-hs2017-coffee-reference-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2637,7 +2643,7 @@
     {
       "id": "ht-customs-hs2022-coffee-reference-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2650,7 +2656,7 @@
     {
       "id": "lc-customs-hs2022-coffee-reference-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2663,7 +2669,7 @@
     {
       "id": "ms-customs-hs2017-coffee-reference-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2676,7 +2682,7 @@
     {
       "id": "pm-customs-hs2022-coffee-reference-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2689,7 +2695,7 @@
     {
       "id": "aw-customs-gs2012-publishing-page",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2706,7 +2712,7 @@
     {
       "id": "bm-parliament-hs2022-first-schedule-reference",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2723,7 +2729,7 @@
     {
       "id": "nl-treaty-hs2017-bq-cw-sx-adoption-reference",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2744,7 +2750,7 @@
     {
       "id": "nl-official-gazette-hs2017-coffee-bq-sx-reference",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2761,7 +2767,7 @@
     {
       "id": "bs-statistics-hs2012-adoption-reference",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2778,7 +2784,7 @@
     {
       "id": "bs-wco-hs2012-ch09-adoption-pair-reference",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2795,7 +2801,7 @@
     {
       "id": "bb-wto-hs2017-citrus-nomenclature-reference",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2808,7 +2814,7 @@
     {
       "id": "kn-wto-hs2017-citrus-nomenclature-reference",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2821,7 +2827,7 @@
     {
       "id": "sr-wto-hs2017-citrus-nomenclature-reference",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2834,7 +2840,7 @@
     {
       "id": "tt-wto-hs2017-citrus-nomenclature-reference",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2847,7 +2853,7 @@
     {
       "id": "cu-wto-hs2017-citrus-nomenclature-reference",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2860,7 +2866,7 @@
     {
       "id": "cemac-coffee-hs2007-2009-baseline",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2873,7 +2879,7 @@
     {
       "id": "ao-tariff-coffee-hs2022-2024",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2886,7 +2892,7 @@
     {
       "id": "ly-tariff-coffee-hs2022",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2899,7 +2905,7 @@
     {
       "id": "gm-gra-hs2022-adoption",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2916,7 +2922,7 @@
     {
       "id": "wco-hs2022-chapter09-gm-reference",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2953,7 +2959,7 @@
     {
       "id": "mr-tariff-coffee-national2021",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2966,7 +2972,7 @@
     {
       "id": "gh-wto-bound-hs2017-citrus",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -2983,7 +2989,7 @@
     {
       "id": "sl-wto-bound-hs2017-citrus",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3000,7 +3006,7 @@
     {
       "id": "dz-finance2017-fresh-fruit",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3021,7 +3027,7 @@
     {
       "id": "dz-customs-hs2017-adoption",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3042,7 +3048,7 @@
     {
       "id": "st-tariff-coffee-national2023",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3055,7 +3061,7 @@
     {
       "id": "wco-hs2017-chapter08-dz-reference",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3076,7 +3082,7 @@
     {
       "id": "mz-at-customs-workbook-2026-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3097,7 +3103,7 @@
     {
       "id": "mz-mef-hs2022-transition-cfmp2024-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3118,7 +3124,7 @@
     {
       "id": "et-motri-afcfta-schedule-2025-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3139,7 +3145,7 @@
     {
       "id": "et-ecc-hs2022-notification-20220101",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3160,7 +3166,7 @@
     {
       "id": "so-mof-customs-tariff-2022-reference",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3173,7 +3179,7 @@
     {
       "id": "km-customs-tariff-v2022-reference",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3190,7 +3196,7 @@
     {
       "id": "ss-eac-tfta-concessions-2026-reference",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3203,7 +3209,7 @@
     {
       "id": "sd-customs-published-tariff-2017-reference",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3228,7 +3234,7 @@
     {
       "id": "dj-wto-hs2022-certified-schedule-1793",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3241,7 +3247,7 @@
     {
       "id": "zm-wto-hs2022-certified-schedule-1802",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3254,7 +3260,7 @@
     {
       "id": "ye-wto-hs2022-certified-schedule-1807",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3267,7 +3273,7 @@
     {
       "id": "cd-wto-hs2022-certified-schedule-1801",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3280,7 +3286,7 @@
     {
       "id": "er-unep-government-report-hfc-hs2022-2025",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3297,7 +3303,7 @@
     {
       "id": "er-wco-hs2022-chapter29-hfc-reference",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3314,7 +3320,7 @@
     {
       "id": "crown-uk-coffee-090122",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3339,7 +3345,7 @@
     {
       "id": "crown-uk-coffee-090111",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3364,7 +3370,7 @@
     {
       "id": "gg-uk-common-tariff-arrangement",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3389,7 +3395,7 @@
     {
       "id": "je-uk-common-tariff-arrangement",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3418,7 +3424,7 @@
     {
       "id": "im-uk-common-tariff-arrangement",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3443,7 +3449,7 @@
     {
       "id": "fo-taks-coffee-nomenclature",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3456,7 +3462,7 @@
     {
       "id": "xk-tarik-2026-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3469,7 +3475,7 @@
     {
       "id": "kw-pai-tariff-2022-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3482,7 +3488,7 @@
     {
       "id": "il-official-customs-coffee-csv",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3503,7 +3509,7 @@
     {
       "id": "ba-inspection-list-v208-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3516,7 +3522,7 @@
     {
       "id": "lb-customs-integrated-tariff-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3529,7 +3535,7 @@
     {
       "id": "gi-official-harmonised-tariff-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3546,7 +3552,7 @@
     {
       "id": "qa-import-statistics-2025-2026-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3563,7 +3569,7 @@
     {
       "id": "tr-tgtc-2026-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3576,7 +3582,7 @@
     {
       "id": "az-decision500-2017-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3589,7 +3595,7 @@
     {
       "id": "ge-order21-2024-hs2022-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3606,7 +3612,7 @@
     {
       "id": "bh-gazette3585-hs2022-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3623,7 +3629,7 @@
     {
       "id": "ps-pcbs-local2009-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3644,7 +3650,7 @@
     {
       "id": "tl-customs-hs2017-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3657,7 +3663,7 @@
     {
       "id": "la-moci-ahtn2022-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3678,7 +3684,7 @@
     {
       "id": "la-moci-ahtn2022-index",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3703,7 +3709,7 @@
     {
       "id": "uz-lexuz-hs2022-roasted-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3720,7 +3726,7 @@
     {
       "id": "kh-gdce-hs2022-implementation",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3737,7 +3743,7 @@
     {
       "id": "kh-wco-hs2022-chapter09",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3754,7 +3760,7 @@
     {
       "id": "tm-customs-national-nomenclature-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3771,7 +3777,7 @@
     {
       "id": "tm-customs-code-hs-basis",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3788,7 +3794,7 @@
     {
       "id": "mv-wto-hs2017-citrus",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3801,7 +3807,7 @@
     {
       "id": "mn-wto-hs2017-citrus",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3814,7 +3820,7 @@
     {
       "id": "tj-wto-hs2017-citrus",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3827,7 +3833,7 @@
     {
       "id": "af-wto-hs2022-fresh-mushrooms",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3840,7 +3846,7 @@
     {
       "id": "ir-eec-agreement-national-2016-2017",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3853,7 +3859,7 @@
     {
       "id": "ws-hs2017-official-index",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3874,7 +3880,7 @@
     {
       "id": "ws-hs2017-coffee-chapter9",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3899,7 +3905,7 @@
     {
       "id": "pf-hs2022-official-index",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3916,7 +3922,7 @@
     {
       "id": "pf-hs2022-tapa2026-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3933,7 +3939,7 @@
     {
       "id": "ki-pacer-hs2012-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3946,7 +3952,7 @@
     {
       "id": "nu-pacer-hs2012-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3959,7 +3965,7 @@
     {
       "id": "sb-pacer-hs2012-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3972,7 +3978,7 @@
     {
       "id": "to-pacer-hs2012-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3985,7 +3991,7 @@
     {
       "id": "tv-pacer-hs2012-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -3998,7 +4004,7 @@
     {
       "id": "nr-pacer-hs2012-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4011,7 +4017,7 @@
     {
       "id": "mh-pacer-hs2012-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4024,7 +4030,7 @@
     {
       "id": "fm-pacer-hs2002-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4037,7 +4043,7 @@
     {
       "id": "wco-hs2012-pacer-coffee-hierarchy",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4050,7 +4056,7 @@
     {
       "id": "wco-hs2002-pacer-coffee-hierarchy",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4063,7 +4069,7 @@
     {
       "id": "wf-tariff2020-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4080,7 +4086,7 @@
     {
       "id": "wf-wco-hs-application-reference",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4097,7 +4103,7 @@
     {
       "id": "ky-tariff2026-maize-honey",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4110,7 +4116,7 @@
     {
       "id": "vg-tariff2010-maize-honey",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4123,7 +4129,7 @@
     {
       "id": "tc-tariff2010-roasted-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4140,7 +4146,7 @@
     {
       "id": "vi-gao2026-formal-import-classification",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4153,7 +4159,7 @@
     {
       "id": "vi-usitc2026-rev23-coffee-statistics",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4174,7 +4180,7 @@
     {
       "id": "mp-finance-pachs2022-adoption",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4191,7 +4197,7 @@
     {
       "id": "cc-applied-customs-classification-law",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4216,7 +4222,7 @@
     {
       "id": "cx-applied-customs-classification-law",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4241,7 +4247,7 @@
     {
       "id": "nf-applied-customs-classification-law",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4266,7 +4272,7 @@
     {
       "id": "au-external-territories-hs2022-adoption",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4295,7 +4301,7 @@
     {
       "id": "au-external-territories-customs-scope-2026",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4324,7 +4330,7 @@
     {
       "id": "sh-saint-helena-hs2012-coffee-tariff-2025",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4341,7 +4347,7 @@
     {
       "id": "gl-statbank-grkn8-commodity-metadata",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4354,7 +4360,7 @@
     {
       "id": "gl-statbank-grkn8-official-table-scope",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4367,7 +4373,7 @@
     {
       "id": "tk-tnso-hs2017-import-statistics-2019",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4388,7 +4394,7 @@
     {
       "id": "tk-wco-hs2017-vegetable-hierarchy",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4405,7 +4411,7 @@
     {
       "id": "tk-wco-hs2017-apple-hierarchy",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4422,7 +4428,7 @@
     {
       "id": "iq-law22-2010-hs-foundation",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4447,7 +4453,7 @@
     {
       "id": "iq-law22-2010-part2-cotton-blanket",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4476,7 +4482,7 @@
     {
       "id": "sy-decree188-2026-announcement",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4493,7 +4499,7 @@
     {
       "id": "sy-decree188-2026-glass-mineral-water",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4514,7 +4520,7 @@
     {
       "id": "ve-caricom-1992-import-annex-context",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4535,7 +4541,7 @@
     {
       "id": "ve-caricom-1992-annex3-coffee",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {
@@ -4556,7 +4562,7 @@
     {
       "id": "ve-caricom-1992-nandina-hs-foundation",
       "checkedOn": "2026-12-21",
-      "reviewBy": "2026-12-28",
+      "reviewBy": "2026-12-31",
       "decision": "verified",
       "evidence": [
         {

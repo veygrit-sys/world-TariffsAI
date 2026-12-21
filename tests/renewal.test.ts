@@ -14,8 +14,8 @@ import { data, shipment } from "./helpers.ts";
 const catalog = loadTariffCatalog(data);
 const reviewedOn = "2026-12-21";
 const renewed = new Date("2026-12-20T15:00:00Z");
-const last = new Date("2026-12-28T14:59:59.999Z");
-const expired = new Date("2026-12-28T15:00:00Z");
+const last = new Date("2026-12-31T14:59:59.999Z");
+const expired = new Date("2026-12-31T15:00:00Z");
 
 test("each renewal has dated evidence and covers the exact rule inputs", () => {
   const sourceIds: string[] = [], ruleIds: string[] = [];
@@ -23,7 +23,7 @@ test("each renewal has dated evidence and covers the exact rule inputs", () => {
     const file = new URL("../docs/" + area + "_SOURCE_REVIEW_20261221.json", import.meta.url);
     const review = JSON.parse(readFileSync(file, "utf8"));
     assert.equal(review.reviewedOn, reviewedOn);
-    assert.equal(review.reviewBy, "2026-12-28");
+    assert.equal(review.reviewBy, "2026-12-31");
     assert.equal(review.productionAuthorized, false);
     for (const row of review.sources) {
       const source = data.sources.find(s => s.id === row.sourceId)!;
@@ -54,7 +54,10 @@ test("deadline reports preserve the gap and distinguish new reviews from first o
   assert.equal(previous.primarySourcesExpired.length, 35);
   assert.equal(previous.primarySourcesUpcoming.length, 4);
   assert.equal(previous.activeRulesExpired.length, 6);
-  const current = createDataReviewReport(data, { now: renewed });
+  const beforeWindow = createDataReviewReport(data, { now: renewed });
+  assert.equal(beforeWindow.activeRulesUpcoming.length, 0);
+  assert.equal(beforeWindow.primarySourcesUpcoming.length, 0);
+  const current = createDataReviewReport(data, { date: "2026-12-24" });
   assert.equal(current.primarySourcesExpired.length, 0);
   assert.equal(current.activeRulesExpired.length, 0);
   assert.equal(current.primarySourcesUpcoming.length, 39);
@@ -93,11 +96,13 @@ for (const [id, changes] of Object.entries(cases)) {
     assert.equal(result.shippingAuthorized, false);
     assert.equal(result.checkoutReady, false);
     assert.equal(result.landedCostTotal, null);
-    const final = assess({ ...request, importDate: "2026-12-28" }, data, last);
+    const interim = assess({ ...request, importDate: "2026-12-29" }, data, new Date("2026-12-29T00:00:00+09:00"));
+    assert.equal(interim.status, "partial_estimate");
+    const final = assess({ ...request, importDate: "2026-12-31" }, data, last);
     assert.equal(final.expiresAt, expired.toISOString());
     assert.ok(final.charges.length > 0);
     assert.equal(assess(backdated, data, expired).charges.length, 0);
-    assert.equal(assess({ ...request, importDate: "2026-12-29" }, data, renewed).charges.length, 0);
+    assert.equal(assess({ ...request, importDate: "2027-01-01" }, data, renewed).charges.length, 0);
   });
 }
 
@@ -116,7 +121,7 @@ test("customs guidance excludes future, unobserved and overdue sources", () => {
   assert.equal(guidance("2026-11-11", new Date("2026-11-09")).length, 0);
   assert.equal(guidance("2026-11-25", new Date("2026-12-20T12:00:00Z")).length, 0);
   assert.equal(guidance(reviewedOn, renewed).length, 6);
-  assert.equal(guidance("2026-12-29", renewed).length, 0);
+  assert.equal(guidance("2027-01-01", renewed).length, 0);
   assert.equal(guidance(reviewedOn, expired).length, 0);
 });
 
@@ -150,17 +155,17 @@ test("unknown IDs, duplicated renewals and invalid timelines are rejected", () =
   const core = { version, sources, cards, rules, countries, supplementalRegions };
   validateDataset({ ...core, reviewHistory: [entry] });
   for (const invalid of [[entry, entry], [{ ...entry, previousReviewBy: "2025-12-01" }],
-    [{ ...entry, sourceIds: ["unknown"] }], [{ ...entry, reviewedOn: "2026-12-29" }]])
+    [{ ...entry, sourceIds: ["unknown"] }], [{ ...entry, reviewedOn: "2027-01-01" }]])
     assert.throws(() => validateDataset({ ...core, reviewHistory: invalid }), /INVALID_REVIEW_HISTORY/);
 });
 
 test("multiple reviews resolve by date independently of input order", () => {
   const rule: Rule = { ...data.rules[0]!, reviewBy: "2027-01-15" };
-  const latest = { sourceIds: [], ruleIds: [rule.id], reviewedOn: "2027-01-02", previousReviewBy: "2026-12-28" };
+  const latest = { sourceIds: [], ruleIds: [rule.id], reviewedOn: "2027-01-02", previousReviewBy: "2026-12-31" };
   for (const history of [[latest, ...data.reviewHistory!], [...data.reviewHistory!, latest]]) {
     const replay = { ...data, reviewHistory: history };
     assert.equal(reviewAsOf(replay, rule, "2026-12-20").reviewBy, "2026-12-11");
-    assert.equal(reviewAsOf(replay, rule, "2026-12-30").reviewBy, "2026-12-28");
+    assert.equal(reviewAsOf(replay, rule, "2026-12-30").reviewBy, "2026-12-31");
     assert.equal(reviewAsOf(replay, rule, "2027-01-02").reviewBy, "2027-01-15");
   }
 });

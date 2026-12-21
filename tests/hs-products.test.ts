@@ -88,7 +88,7 @@ test("guided product terms expose actual alternatives while keeping scope, const
   }
   assert.deepEqual(preview.propose(input("271600"), now).matchedHs6, []);
   assert.deepEqual(preview.propose(input("271600", "US"), now).matchedHs6, ["271600"]);
-  for (const t of [new Date(+now - 1), new Date("2026-12-28T15:00:00Z")]) {
+  for (const t of [new Date(+now - 1), new Date("2026-12-31T15:00:00Z")]) {
     const r = preview.propose(input("851713"), t);
     assert.deepEqual(r.matchedHs6, []);
     assert.deepEqual(r.evidence, []);
@@ -96,10 +96,9 @@ test("guided product terms expose actual alternatives while keeping scope, const
 });
 
 test("all 24 previously held examples must pass their own country and edition checks", () => {
-  const restored = ["AE","VC","DO","LA","KM","SD"];
-  const held = ["CV","MG"];
-  let hits = 0, blocked = 0;
-  for (const country of [...restored, ...held]) {
+  const restored = ["AE","VC","DO","LA","KM","SD","CV","MG"];
+  let hits = 0, alternatives = 0;
+  for (const country of restored) {
     const rules = base.rules.filter(rule => rule.country === country);
     assert.equal(rules.length, 3);
     for (const rule of rules) {
@@ -107,23 +106,29 @@ test("all 24 previously held examples must pass their own country and edition ch
         Object.fromEntries(Object.entries(rule.attributeConditions).map(([key, values]) => [key, values[0]!])));
       x.context.hsEdition = rule.hsEdition;
       const r = preview.propose(x, now);
-      if (held.includes(country)) {
-        assert.equal(r.proposal.status, "review_required");
-        assert.equal(r.evidence.length, 0);
-        assert.deepEqual(r.matchedHs6, []);
-        blocked++;
-      } else {
-        assert.ok(r.matchedHs6.includes(rule.hs6));
-        assert.ok(rule.sourceIds.every(id => r.evidence.some(e => e.id === id && e.evidence.length > 0)));
-        if (country === "SD") assert.match(r.evidence[0]!.findingJa, /2017年3月/);
-        if (country === "AE") assert.ok(r.evidence.every(e => !e.evidence[0]!.url.endsWith(".xlsx")));
-        hits++;
+      assert.ok(r.matchedHs6.includes(rule.hs6));
+      assert.ok(rule.sourceIds.every(id => r.evidence.some(e => e.id === id && e.evidence.length > 0)));
+      if (country === "SD") assert.match(r.evidence[0]!.findingJa, /2017年3月/);
+      if (country === "AE") assert.ok(r.evidence.every(e => !e.evidence[0]!.url.endsWith(".xlsx")));
+      if (country === "CV" || country === "MG") {
+        const pending = r.evidence.filter(e => "pendingOriginalUrl" in e);
+        assert.equal(pending.length, 1);
+        assert.equal(Reflect.get(pending[0]!, "pendingOriginalUrl"), base.source(pending[0]!.id)!.url);
+        assert.ok(pending[0]!.evidence.some(e => new URL(e.url).hostname === "www.wcoomd.org"));
+        assert.ok(pending[0]!.evidence.some(e => new URL(e.url).hostname ===
+          (country === "CV" ? "boe.incv.cv" : "cnlegis.gov.mg")));
+        assert.equal(r.approvalGranted || r.declarationAuthorized || r.shippingAuthorized, false);
+        assert.deepEqual(preview.propose({ ...x, product: { ...x.product,
+          attributes: { ...x.product.attributes, form: "powder" } } }, now).matchedHs6, []);
+        assert.deepEqual(preview.propose(x, new Date("2026-12-28T15:00:00Z")).matchedHs6, []);
+        alternatives++;
       }
+      hits++;
       assert.deepEqual(preview.propose(x, new Date(+now - 1)).matchedHs6, []);
-      assert.deepEqual(preview.propose(x, new Date("2026-12-28T15:00:00Z")).matchedHs6, []);
+      assert.deepEqual(preview.propose(x, new Date("2026-12-31T15:00:00Z")).matchedHs6, []);
     }
   }
-  assert.deepEqual([hits, blocked], [18, 6]);
+  assert.deepEqual([hits, alternatives], [24, 6]);
 });
 
 test("authenticated product search checks parameters and returns the documented shape", async () => {
