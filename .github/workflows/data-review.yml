@@ -28,7 +28,7 @@ jobs:
         shell: bash
         run: |
           set +e
-          node scripts/review.ts --warn-days 7 > data-review.json
+          node scripts/review.ts --warn-days 30 > data-review.json
           review_status=$?
           set -e
           if [ "$review_status" -ne 0 ] && [ "$review_status" -ne 2 ]; then

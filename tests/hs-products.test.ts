@@ -26,6 +26,7 @@ test("the HS2022 index pages through every six-digit identity and never treats a
   for (let offset = 0; offset < result.total; offset += 100) {
     for (const row of search("", { offset: String(offset), limit: "100" }).items) {
       assert.equal(row.heading, row.hs6.slice(0, 4));
+      assert.ok(row.aliases.length > 0);
       assert.deepEqual(search(row.hs6).items, [row]);
       assert.equal(row.pathJa.length, row.pathEn.length);
       assert.ok(row.pathJa.every(Boolean) && row.pathEn.every(Boolean));
@@ -149,4 +150,71 @@ test("authenticated product search checks parameters and returns the documented 
   (addFormatsModule as unknown as (instance: Ajv) => void)(ajv);
   const check = ajv.compile(spec.paths[path].get.responses[200].content["application/json"].schema);
   assert.ok(check(result), JSON.stringify(check.errors));
+  const jp = await call("?market=JP&q=6109.10-020");
+  assert.equal(jp.status, 200);
+  assert.ok(check(await jp.json()), JSON.stringify(check.errors));
+  assert.equal((await call("?market=US&q=6109.10-020")).status, 400);
+});
+
+test("national publication lookup requires a matching market, full number and actual published suffix", () => {
+  for (const [market, input, number] of [
+    ["JP", "６１０９．１０－０１０", "610910010"], ["JP", "851713000", "851713000"],
+    ["US", "6109.10.00.04", "6109100004"], ["US", "9102.11.10", "91021110"],
+    ["GB", "6109 10 00 90", "6109100090"],
+  ]) {
+    const row = search(input!, { market: market! }).items[0]!;
+    assert.equal(row.hs6, number!.slice(0, 6));
+    assert.deepEqual(row.publication!.numbers, [number]);
+    assert.equal(row.publication!.market, market);
+    assert.equal(row.publication!.url.startsWith("https://"), true);
+  }
+  assert.equal(search("610910").items[0]!.publication, undefined);
+  const first = search("610910", { market: "JP" }).items[0]!.publication!;
+  assert.deepEqual(first.numbers, ["610910010", "610910020"]);
+  first.numbers.length = 0;
+  assert.equal(search("610910", { market: "JP" }).items[0]!.publication!.numbers.length, 2);
+  assert.equal(search("271600", { market: "JP" }).total, 0);
+  assert.equal(search("610910000", { market: "JP" }).total, 0);
+  assert.equal(search("9102111000", { market: "US" }).total, 0);
+  assert.equal(search("6109100004", { market: "GB" }).total, 0);
+  assert.equal(search("610910010", { market: "JP", chapter: "62" }).total, 0);
+  for (const q of ["market=US&market=GB", "market=DE", "market=JP&q=85171300", "q=610910010",
+    "market=US&q=6109.1.00004", "market=JP&q=610910010-", "market=GB&q=61091000"])
+    assert.throws(() => searchHsProducts(new URLSearchParams(q)));
+  assert.deepEqual(preview.propose(input("610910010"), now).matchedHs6, []);
+});
+
+test("ambiguous fabric, proportions and shipment mass never imply a single product detail", () => {
+  for (const name of ["半袖Tシャツ","ロンT","티셔츠","Ｔ シャツ","速乾Tシャツ"])
+    assert.deepEqual(preview.propose(input(name), now).matchedHs6, ["610910","610990"]);
+  for (const name of ["抹茶","煎茶","thé vert"])
+    assert.deepEqual(preview.propose(input(name), now).matchedHs6, ["090210","090220"]);
+  for (const name of ["緑茶合計4kg", "紅茶1包装－3kg", "緑茶1包装0g", "抹茶1包装3000mg", "緑茶1包装3kg×2",
+    "綿50%の半袖Tシャツ", "綿100%ではないTシャツ", "スマートフォン用ダミーケース"])
+    assert.deepEqual(preview.propose(input(name), now).matchedHs6, [], name);
+  const next = preview.propose(input("緑茶1包装3000g", "JP", { hs_detail: "不一致" }), now);
+  assert.deepEqual(next.matchedHs6, []);
+});
+
+test("a substring like mug in tuna or coffee in an extract cannot replace a precise product name", () => {
+  for (const [market, description, hs6] of [
+    ["US", "活クロマグロ", "030194"], ["US", "生鮮キハダマグロ", "030232"],
+    ["GB", "コーヒー抽出物", "210111"], ["GB", "coffee extract", "210111"],
+  ] as const) {
+    const found = preview.propose(input(description, market), now);
+    assert.deepEqual(found.matchedHs6, [hs6]);
+    assert.equal(found.approvalGranted || found.shippingAuthorized || found.declarationAuthorized, false);
+    assert.deepEqual(preview.propose(input(description, market), new Date("2027-01-01")).matchedHs6, []);
+  }
+  assert.ok(preview.propose(input("マグ", "US"), now).matchedHs6.includes("691200"));
+});
+
+test("50 targeted product queries rank as expected and preserve every expected branch", () => {
+  const cases: {q:string; hs6:string[]; previousTop: string|null; previousExact: string[]}[] =
+    JSON.parse(readFileSync(new URL("fixtures/hs-queries-20261221.json", import.meta.url), "utf8"));
+  assert.equal(cases.length, 50);
+  for (const { q, hs6 } of cases) {
+    assert.ok(hs6.includes(search(q).items[0]!.hs6), q);
+    assert.deepEqual(preview.propose(input(q), now).matchedHs6, hs6, q);
+  }
 });

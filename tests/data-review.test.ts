@@ -157,3 +157,13 @@ test("country-scoped CLI keeps global source checks and limits bundled reference
   assert.equal(report.referenceCoverage.tracked.customs_fee + report.referenceCoverage.tracked.import_control, expected.length);
   assert.deepEqual(report.referenceCoverage.warnings.map((row: { id: string }) => row.id).sort(), expected.map(row => row.id).sort());
 });
+
+test("review CLI looks ahead 30 days by default and honors a narrower explicit horizon", () => {
+  for (const [args, through] of [[[], "2027-01-20"], [["--warn-days","7"], "2026-12-28"]] as const) {
+    const result = spawnSync(process.execPath, ["scripts/review.ts", "--date", "2026-12-21", ...args], {
+      cwd: new URL("../", import.meta.url), encoding: "utf8",
+    });
+    assert.equal(result.status, 2, result.stderr);
+    assert.equal(JSON.parse(result.stdout).warnThrough, through);
+  }
+});

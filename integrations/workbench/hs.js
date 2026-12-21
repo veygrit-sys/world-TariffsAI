@@ -450,7 +450,8 @@ async function initialize() {
     country.disabled = description.disabled = $("example").disabled = $("reset").disabled = false;
     const code = new URLSearchParams(location.search).get("hs6");
     if (code && /^[0-9]{6}$/.test(code)) {
-      country.value = code === "271600" ? "US" : "JP";
+      const market = new URLSearchParams(location.search).get("market");
+      country.value = ["US", "GB"].includes(market) ? market : code === "271600" ? "US" : "JP";
       description.value = code;
       selectCountry();
     } else example();

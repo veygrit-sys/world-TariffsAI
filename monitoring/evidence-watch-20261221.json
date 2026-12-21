@@ -1,0 +1,1760 @@
+{
+  "version": 1,
+  "catalogVersion": "2026-11-18.classification-v6",
+  "sourceCount": 72,
+  "documentCount": 52,
+  "statusCounts": {
+    "body_received": 41,
+    "read_failed": 2,
+    "http_503": 7,
+    "http_404": 1,
+    "http_403": 1
+  },
+  "documentsWithCodeHits": 23,
+  "approved": false,
+  "updatesCatalog": false,
+  "documents": [
+    {
+      "ids": [
+        "crown-uk-coffee-090111",
+        "crown-uk-coffee-090122",
+        "gb-hmrc-coffee-roasted-api-2026",
+        "gb-hs2022-nomenclature-annex-2025",
+        "im-uk-common-tariff-arrangement"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:12:56.317626+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 244725,
+      "sha256": "2c3d7ff4146d547ab865fa452b300c896f4a753e3b1e7b23c95910ae65afe434",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "urlSha256": "67a7d22d6b208d3c264224fb618ed1c7a3d9f8a4c810ceaab7386300084a2305",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "2c3d7ff4146d547ab865fa452b300c896f4a753e3b1e7b23c95910ae65afe434"
+    },
+    {
+      "ids": [
+        "ar-arca-ncm2022-coffee-reference"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:12:56.322964+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 5771824,
+      "sha256": "f09aed8dc1244916fa2621ba66640d613aa613513169eb0cbf28ef9b313d7be6",
+      "codeHits": {
+        "090111": 44,
+        "090121": 44,
+        "090122": 44
+      },
+      "missingCodes": [],
+      "urlSha256": "d419e0fc6bc574152f1c43bc86bf06f914cdcbef198fc6ccf32da8eb4f0acdc7",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "f09aed8dc1244916fa2621ba66640d613aa613513169eb0cbf28ef9b313d7be6"
+    },
+    {
+      "ids": [
+        "bs-statistics-hs2012-adoption-reference",
+        "bs-wco-hs2012-ch09-adoption-pair-reference"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:12:56.323814+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 605388,
+      "sha256": "8bfb1a1fa66887fc6c593ec9682b979cd0dec70c3495669d74a7a092bff507fb",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "urlSha256": "f1875590a528727681627329f777ededa361b2d3df7b1f1355f6c17fab73becd",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "8bfb1a1fa66887fc6c593ec9682b979cd0dec70c3495669d74a7a092bff507fb"
+    },
+    {
+      "ids": [
+        "do-dga-arancel2022-coffee",
+        "do-dga-arancel2022-official-publication"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:12:56.324736+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 6049029,
+      "sha256": "99def5010dddf0b8b035bc81e5fc2ea8a32abecd3354c3b0ee2fee7757cbe9b6",
+      "codeHits": {
+        "090111": 77,
+        "090121": 77,
+        "090122": 77
+      },
+      "missingCodes": [],
+      "urlSha256": "5890009db06a90a05ca553d0adb700fd24557e6dcf2cbd9f9b0decbda739fbb9",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "99def5010dddf0b8b035bc81e5fc2ea8a32abecd3354c3b0ee2fee7757cbe9b6"
+    },
+    {
+      "ids": [
+        "mm-customs-coffee-hs2022"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:12:56.326281+00:00",
+      "state": "read_failed",
+      "reason": "ValueError",
+      "urlSha256": "90ed716aad5725a7a4c015028f97276feb57646bd6ea60230facc2fb1d41c156",
+      "comparison": "unavailable",
+      "previousState": "read_failed",
+      "previousSha256": null,
+      "ruleIds": [
+        "mm-coffee-roasted-not-decaf-hs6",
+        "mm-coffee-roasted-decaf-hs6",
+        "mm-coffee-unroasted-not-decaf-hs6"
+      ]
+    },
+    {
+      "ids": [
+        "pg-customs-coffee-hs2022"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:13:02.103115+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 9795238,
+      "sha256": "fe65b98cd942d14cb79e9bece4bdc7f90db480e2d37c9ac9ccec20860c389fce",
+      "codeHits": {
+        "090111": 34,
+        "090121": 34,
+        "090122": 34
+      },
+      "missingCodes": [],
+      "urlSha256": "7b34916482a8755f3f31aefd8fd9be7d2cfb4927609691b0f5ba9007ddae8331",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "fe65b98cd942d14cb79e9bece4bdc7f90db480e2d37c9ac9ccec20860c389fce"
+    },
+    {
+      "ids": [
+        "tc-tariff2010-roasted-coffee"
+      ],
+      "expected": [
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:13:03.351500+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 9717711,
+      "sha256": "2a8eeaabffa3adf404e0476f0723baee6d93c1961905b4cc30a71d58ae645e69",
+      "codeHits": {
+        "090121": 91,
+        "090122": 91
+      },
+      "missingCodes": [],
+      "urlSha256": "c1de0dee4afd98d8f56745a7ca34f697b1d98644e3e62ce6e3702ce19b5a69f3",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "2a8eeaabffa3adf404e0476f0723baee6d93c1961905b4cc30a71d58ae645e69"
+    },
+    {
+      "ids": [
+        "dz-customs-hs2017-adoption",
+        "dz-finance2017-fresh-fruit",
+        "wco-hs2017-chapter08-dz-reference"
+      ],
+      "expected": [
+        "080390",
+        "080430",
+        "081050"
+      ],
+      "observedAt": "2026-12-21T07:13:03.568006+00:00",
+      "state": "http_503",
+      "urlSha256": "efefe168830e8d27931683379953acf8727e6e6e4b6381e1f6ab80f1cb1e4c45",
+      "comparison": "unavailable",
+      "previousState": "http_503",
+      "previousSha256": null,
+      "ruleIds": [
+        "dz-fresh-banana-hs6",
+        "dz-fresh-pineapple-hs6",
+        "dz-fresh-kiwi-hs6"
+      ]
+    },
+    {
+      "ids": [
+        "bt-drc-coffee-2022",
+        "bt-ecms-classification-index"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:13:05.144123+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 21765,
+      "sha256": "df8d7a72db582cff95782a3c46535cf309325c475e70ed344cfa72943522bac8",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "urlSha256": "0e041f62fae626d4d5b7d50f4f4cf6024f01243f8fe1996bdc6b64a6a9e4e928",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "df8d7a72db582cff95782a3c46535cf309325c475e70ed344cfa72943522bac8"
+    },
+    {
+      "ids": [
+        "eaeu-eec-five-country-hs2022-classifications"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:13:09.276026+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 402768,
+      "sha256": "595988b46bfb3c5f929ccfa07f40d806a1fa5ff545f4d17e0ee3fdcaaf3440a4",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "urlSha256": "0bc86a99b0d980eea5dbf37126bbb3f6bcd7584cca24bc546d4c4874a4390bcc",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "595988b46bfb3c5f929ccfa07f40d806a1fa5ff545f4d17e0ee3fdcaaf3440a4"
+    },
+    {
+      "ids": [
+        "eu-ucc-article4-territories"
+      ],
+      "expected": [
+        "630790",
+        "691110"
+      ],
+      "observedAt": "2026-12-21T07:13:11.343311+00:00",
+      "state": "read_failed",
+      "reason": "ValueError",
+      "urlSha256": "53624e8eaaccdc5073fa4a4efd82499a918e2b535d7d2407a7f586aedac1a31b",
+      "comparison": "unavailable",
+      "previousState": "read_failed",
+      "previousSha256": null,
+      "ruleIds": [
+        "ax-eu-bone-china-plate-hs6",
+        "ax-eu-unfilled-beanbag-shell-hs6",
+        "gf-eu-bone-china-plate-hs6",
+        "gf-eu-unfilled-beanbag-shell-hs6",
+        "gp-eu-bone-china-plate-hs6",
+        "gp-eu-unfilled-beanbag-shell-hs6",
+        "mq-eu-bone-china-plate-hs6",
+        "mq-eu-unfilled-beanbag-shell-hs6",
+        "re-eu-bone-china-plate-hs6",
+        "re-eu-unfilled-beanbag-shell-hs6",
+        "yt-eu-bone-china-plate-hs6",
+        "yt-eu-unfilled-beanbag-shell-hs6",
+        "mf-eu-bone-china-plate-hs6",
+        "mf-eu-unfilled-beanbag-shell-hs6",
+        "mc-eu-bone-china-plate-hs6",
+        "mc-eu-unfilled-beanbag-shell-hs6"
+      ]
+    },
+    {
+      "ids": [
+        "pr-gao-us-customs-territory-2026",
+        "us-usitc-nonporcelain-tableware-hs6-2026",
+        "us-usitc-vacuum-vessels-hs6-2026",
+        "vi-gao2026-formal-import-classification"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122",
+        "691200",
+        "961700"
+      ],
+      "observedAt": "2026-12-21T07:13:15.282934+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 551706,
+      "sha256": "bb6a8e36b1c8bcc751dddce62b9dd3c96025b8cf7ba1785a2761af22d81e3087",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122",
+        "691200",
+        "961700"
+      ],
+      "urlSha256": "d01337139f375a03599537822f6f18b658743b360233d00bed0f42082eda2679",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "bb6a8e36b1c8bcc751dddce62b9dd3c96025b8cf7ba1785a2761af22d81e3087"
+    },
+    {
+      "ids": [
+        "mp-finance-pachs2022-adoption",
+        "wco-hs2022-chapter09-gm-reference"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:13:17.187554+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 727035,
+      "sha256": "9bc30af5b46a860984ced58c6ce36b2f8dd700e4dcdfb8b4c86e88bc598f496d",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "urlSha256": "7e8d55fe73760b2bf7e23d91bfac9b9e809c8f9898f967bfd34df12bff6f3500",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "9bc30af5b46a860984ced58c6ce36b2f8dd700e4dcdfb8b4c86e88bc598f496d"
+    },
+    {
+      "ids": [
+        "gh-wto-bound-hs2017-citrus"
+      ],
+      "expected": [
+        "080510",
+        "080521",
+        "080522"
+      ],
+      "observedAt": "2026-12-21T07:13:17.935592+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 25385,
+      "sha256": "ca7ee39387e11c340ea1c77bc016d635c9be5dc9050e512a66a55e6a17f376b6",
+      "codeHits": {},
+      "missingCodes": [
+        "080510",
+        "080521",
+        "080522"
+      ],
+      "urlSha256": "1d6656eb4ae2cdcf3e019f6c044b22231eca09b53b5bf69c2bc4a4f6e039d717",
+      "comparison": "changed",
+      "previousState": "body_received",
+      "previousSha256": "652af6328a9ac50c62e54d45946ac75b590ad037d38c0c4ade461d87c7d5e468",
+      "ruleIds": [
+        "gh-fresh-orange-hs6",
+        "gh-fresh-mandarin-hs6",
+        "gh-fresh-clementine-hs6"
+      ]
+    },
+    {
+      "ids": [
+        "cu-wto-hs2017-citrus-nomenclature-reference"
+      ],
+      "expected": [
+        "080510",
+        "080521",
+        "080522"
+      ],
+      "observedAt": "2026-12-21T07:13:19.041598+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 703051,
+      "sha256": "00021aa5b86ebd1283af80d1547f1bca7e2262f0012dbea5e206927c02ca1a03",
+      "codeHits": {
+        "080510": 2,
+        "080521": 2,
+        "080522": 2
+      },
+      "missingCodes": [],
+      "urlSha256": "432c8fea15591136b9a56411dcccba8ba1240b2de2eaf93e685015ee3700040e",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "00021aa5b86ebd1283af80d1547f1bca7e2262f0012dbea5e206927c02ca1a03"
+    },
+    {
+      "ids": [
+        "id-customs-btki2022-reference",
+        "id-mof-hs2022-coffee-base"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:13:19.042098+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 26345564,
+      "sha256": "ae0caa3d9f49fbdd3378af0ff4cbf84350cfe29f28ef767d07e2a063bf5e1fd6",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "urlSha256": "ffd3ff2ec38e697191297f45dd1a77e4afcaf1099013e29a3ede33408fd8afc5",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "ae0caa3d9f49fbdd3378af0ff4cbf84350cfe29f28ef767d07e2a063bf5e1fd6"
+    },
+    {
+      "ids": [
+        "so-mof-customs-tariff-2022-reference"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:13:22.376754+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 7112356,
+      "sha256": "aa9657fae9104e83e35455f19bee6c7ab3ae5073081da7735e8853e20233fbfd",
+      "codeHits": {
+        "090111": 32,
+        "090121": 32,
+        "090122": 32
+      },
+      "missingCodes": [],
+      "urlSha256": "da7d28ab21ae14048cb33b9e1e7890b552a42f65e43010dae9989e7a3f4d044a",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "aa9657fae9104e83e35455f19bee6c7ab3ae5073081da7735e8853e20233fbfd"
+    },
+    {
+      "ids": [
+        "iq-law22-2010-hs-foundation",
+        "iq-law22-2010-part2-cotton-blanket"
+      ],
+      "expected": [
+        "630130"
+      ],
+      "observedAt": "2026-12-21T07:13:22.528583+00:00",
+      "state": "http_503",
+      "urlSha256": "b5cff754924c9429cbfce71c0207d1821bc58300c1cc4a68e346a6565359a89b",
+      "comparison": "unavailable",
+      "previousState": "http_503",
+      "previousSha256": null,
+      "ruleIds": [
+        "iq-law22-2010-cotton-non-electric-blanket-hs6"
+      ]
+    },
+    {
+      "ids": [
+        "co-dian-decree1881-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:13:27.661161+00:00",
+      "state": "body_received",
+      "format": "other",
+      "size": 5629639,
+      "sha256": "8ac2d02b54d7e39dcfa1dfe2fb53598a64c09651e380b41eb1ab84d00797342a",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "urlSha256": "6bf118f3781fa1d95e7d379355d6529c43ec66119a1a18671b7067a41d63fe4a",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "8ac2d02b54d7e39dcfa1dfe2fb53598a64c09651e380b41eb1ab84d00797342a"
+    },
+    {
+      "ids": [
+        "eu-customs-territorial-scope-2026"
+      ],
+      "expected": [
+        "630790",
+        "691110"
+      ],
+      "observedAt": "2026-12-21T07:13:29.458332+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 126393,
+      "sha256": "759aad1e333fc13113c6201100615966ba94f5b5f6ddb8380be30326ea177010",
+      "codeHits": {},
+      "missingCodes": [
+        "630790",
+        "691110"
+      ],
+      "urlSha256": "702b0a34a8ee526f3f8ac86ba9b79a2f619a45abd30ea458f5f5a38d690b7040",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "759aad1e333fc13113c6201100615966ba94f5b5f6ddb8380be30326ea177010"
+    },
+    {
+      "ids": [
+        "vu-customs-coffee-hs2022-v4"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:13:29.522316+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 10929913,
+      "sha256": "192d001c6723dce020370af773f6e8145fdddbb8ab1c59323499603e4d8bc4fe",
+      "codeHits": {
+        "090111": 62,
+        "090121": 62,
+        "090122": 62
+      },
+      "missingCodes": [],
+      "urlSha256": "b54eff95d2fbb6957d5cdb47ce882a4a266b5e7008f338ef44d0bcea33cb2e19",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "192d001c6723dce020370af773f6e8145fdddbb8ab1c59323499603e4d8bc4fe"
+    },
+    {
+      "ids": [
+        "ca-cbsa-hs2022-adoption-cn21-19"
+      ],
+      "expected": [
+        "392410",
+        "401692",
+        "441912",
+        "482020",
+        "490199",
+        "610910",
+        "630231",
+        "650500",
+        "660191",
+        "732393",
+        "851830",
+        "950300",
+        "960810",
+        "960820",
+        "960910"
+      ],
+      "observedAt": "2026-12-21T07:13:34.255437+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 13173,
+      "sha256": "0b40d0361449e4f422af60a6c65eba3f1cf9450a9df5228ca65f2c26fb67063b",
+      "codeHits": {},
+      "missingCodes": [
+        "392410",
+        "401692",
+        "441912",
+        "482020",
+        "490199",
+        "610910",
+        "630231",
+        "650500",
+        "660191",
+        "732393",
+        "851830",
+        "950300",
+        "960810",
+        "960820",
+        "960910"
+      ],
+      "urlSha256": "a269cc2a12a7c73882cff0f0b53f99d1fed1153ed46d4d61695d73144ffa0696",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "0b40d0361449e4f422af60a6c65eba3f1cf9450a9df5228ca65f2c26fb67063b"
+    },
+    {
+      "ids": [
+        "ca-cbsa-ch61-products-hs6-2026"
+      ],
+      "expected": [
+        "610910"
+      ],
+      "observedAt": "2026-12-21T07:13:34.354845+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 109020,
+      "sha256": "60f6ccbc1274fade86a78a76019f2d7ead68ddbae183f25ac2c4a9e4ec1cd781",
+      "codeHits": {
+        "610910": 1
+      },
+      "missingCodes": [],
+      "urlSha256": "da85292a28301aac2c297e604ea9c763a075ccccd2a31fba7f6b22a1b692fc2f",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "60f6ccbc1274fade86a78a76019f2d7ead68ddbae183f25ac2c4a9e4ec1cd781"
+    },
+    {
+      "ids": [
+        "ca-cbsa-ch65-products-hs6-2026"
+      ],
+      "expected": [
+        "650500"
+      ],
+      "observedAt": "2026-12-21T07:13:34.844679+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 23151,
+      "sha256": "826ad6d8b0d209074c7d10a810e364d52569b7fc0e27334b682abb1d87809146",
+      "codeHits": {
+        "650500": 1
+      },
+      "missingCodes": [],
+      "urlSha256": "b48124f9b6ef9c84729bcd3cdec5c0e9da579524a9d9fb265312b3440e5655d8",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "826ad6d8b0d209074c7d10a810e364d52569b7fc0e27334b682abb1d87809146"
+    },
+    {
+      "ids": [
+        "ca-cbsa-ch39-products-hs6-2026"
+      ],
+      "expected": [
+        "392410"
+      ],
+      "observedAt": "2026-12-21T07:13:36.840059+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 184418,
+      "sha256": "2a94ec85e729404475024d0f474705847e417ef4f7c145dd3574aaa1efd085f5",
+      "codeHits": {
+        "392410": 1
+      },
+      "missingCodes": [],
+      "urlSha256": "6f5fb9b044b49f64c1a357c73d3539bbabd3d0b118aa555bff0962cf72a9e401",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "2a94ec85e729404475024d0f474705847e417ef4f7c145dd3574aaa1efd085f5"
+    },
+    {
+      "ids": [
+        "ca-cbsa-ch40-products-hs6-2026"
+      ],
+      "expected": [
+        "401692"
+      ],
+      "observedAt": "2026-12-21T07:13:38.886509+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 86268,
+      "sha256": "f176c05b1ed9d6b91322924ae980d85eed2fb7cb9dca6227f74dbd0e630a24e8",
+      "codeHits": {
+        "401692": 1
+      },
+      "missingCodes": [],
+      "urlSha256": "afaf33bb7d972b78cc70a228f4e18a3e44ac5d5bc9967dfeb120e95a92f7fbfa",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "f176c05b1ed9d6b91322924ae980d85eed2fb7cb9dca6227f74dbd0e630a24e8"
+    },
+    {
+      "ids": [
+        "ca-cbsa-ch73-products-hs6-2026"
+      ],
+      "expected": [
+        "732393"
+      ],
+      "observedAt": "2026-12-21T07:13:41.242492+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 303200,
+      "sha256": "22e1ebb35370139179a8d316013ef68a01285de1c37f375b3b90c80e3caecd48",
+      "codeHits": {
+        "732393": 1
+      },
+      "missingCodes": [],
+      "urlSha256": "0b684de505d12795e5340fbc1901390f59d3dc99ada6484a41f25d83f8f45e37",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "22e1ebb35370139179a8d316013ef68a01285de1c37f375b3b90c80e3caecd48"
+    },
+    {
+      "ids": [
+        "hk-censtatd-alpha-list-2026",
+        "hk-censtatd-hkhs2022-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:13:44.697074+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 15110370,
+      "sha256": "e497bd0e92d8b12ba722cad5d16c2ef8b67872d106cb1d2f2ecfa517580ce1bf",
+      "codeHits": {
+        "090111": 60,
+        "090121": 60,
+        "090122": 60
+      },
+      "missingCodes": [],
+      "urlSha256": "89c0b63629d7014d75305d1345fa07ea2971b0e562d5499f535d9684590ac1f3",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "e497bd0e92d8b12ba722cad5d16c2ef8b67872d106cb1d2f2ecfa517580ce1bf"
+    },
+    {
+      "ids": [
+        "lk-customs-coffee-2026",
+        "lk-customs-hs2022-preamble"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:13:52.182401+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 525138,
+      "sha256": "0a6aa394e67e00e2cae3d8b613cf439d62421d2872738061d4e74ddbf2060272",
+      "codeHits": {
+        "090111": 1,
+        "090121": 1,
+        "090122": 1
+      },
+      "missingCodes": [],
+      "urlSha256": "bdd6b33252d8008e7f918875c99c7c890ff4ddbd7e55035b533614e63a471e03",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "0a6aa394e67e00e2cae3d8b613cf439d62421d2872738061d4e74ddbf2060272"
+    },
+    {
+      "ids": [
+        "my-customs-duty-order-2025-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:13:56.974652+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 25247089,
+      "sha256": "e51c740cf95290cb71cd473596adc21ef159d1aa4f2a0282c73b4b3815beea99",
+      "codeHits": {
+        "090111": 110,
+        "090121": 110,
+        "090122": 110
+      },
+      "missingCodes": [],
+      "urlSha256": "569d770f56fd3939697be874d61b2c915987fc4b25c060a3cce086f70816283c",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "e51c740cf95290cb71cd473596adc21ef159d1aa4f2a0282c73b4b3815beea99"
+    },
+    {
+      "ids": [
+        "om-customs-coffee-tariff-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:13:58.744297+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 18338590,
+      "sha256": "ea3be328e3d33813dd1b863a0e3b126b2e23edfea4678d6b31061b3a966d8a51",
+      "codeHits": {
+        "090111": 22,
+        "090121": 23,
+        "090122": 23
+      },
+      "missingCodes": [],
+      "urlSha256": "188e71dbffe10bc842d314770d34457823272605dbe01cbdbc8fdb85a1a04dd4",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "ea3be328e3d33813dd1b863a0e3b126b2e23edfea4678d6b31061b3a966d8a51"
+    },
+    {
+      "ids": [
+        "sg-customs-product-guide-2022"
+      ],
+      "expected": [
+        "220300",
+        "220600",
+        "220820"
+      ],
+      "observedAt": "2026-12-21T07:14:03.118190+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 283379,
+      "sha256": "75fa47bb17a73df095667d7732a7608d23236729108eb03bb8431d2ff4b39316",
+      "codeHits": {},
+      "missingCodes": [
+        "220300",
+        "220600",
+        "220820"
+      ],
+      "urlSha256": "787bef6ddfeb598551d4721f9e6d6dfca97ad326d8db34f867c766f059a408b2",
+      "comparison": "changed",
+      "previousState": "body_received",
+      "previousSha256": "13be5ad66f0b0e6a4ee83dec24dbd12a95d7a95d5fcbd64ba2fd313a8cd90f86",
+      "ruleIds": [
+        "sg-malt-beer-hs6",
+        "sg-wine-distilled-brandy-hs6",
+        "sg-fermented-apple-cider-hs6"
+      ]
+    },
+    {
+      "ids": [
+        "tn-customs-unroasted-coffee-lookup"
+      ],
+      "expected": [
+        "090111"
+      ],
+      "observedAt": "2026-12-21T07:14:09.628559+00:00",
+      "state": "body_received",
+      "format": "text",
+      "size": 18808,
+      "sha256": "5a93dada84d4657662b2b19dec1f2143a6f8e4fae8aea530b507be82d72ec6dc",
+      "codeHits": {
+        "090111": 1
+      },
+      "missingCodes": [],
+      "urlSha256": "9060726778b41ac88c4f4ed215e009af6049e419037c08b6eb4b2adc59d03eeb",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "5a93dada84d4657662b2b19dec1f2143a6f8e4fae8aea530b507be82d72ec6dc"
+    },
+    {
+      "ids": [
+        "mg-customs-coffee-hs2022-202607"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:14:10.183898+00:00",
+      "state": "http_503",
+      "urlSha256": "9d88332c9f8730f05ac4c74a280a08f29f75f8e730b3490bd38c49f82a1b2408",
+      "comparison": "unavailable",
+      "previousState": "http_503",
+      "previousSha256": null,
+      "ruleIds": [
+        "mg-coffee-roasted-not-decaf-hs6",
+        "mg-coffee-roasted-decaf-hs6",
+        "mg-coffee-unroasted-not-decaf-hs6"
+      ]
+    },
+    {
+      "ids": [
+        "mg-customs-coffee-hs2022-202607"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:14:13.746020+00:00",
+      "state": "http_503",
+      "urlSha256": "c02f311be9d531cdc95efafac5f18d69ef74327f63d46bf75628db1a05ad5410",
+      "comparison": "unavailable",
+      "previousState": "http_503",
+      "previousSha256": null,
+      "ruleIds": [
+        "mg-coffee-roasted-not-decaf-hs6",
+        "mg-coffee-roasted-decaf-hs6",
+        "mg-coffee-unroasted-not-decaf-hs6"
+      ]
+    },
+    {
+      "ids": [
+        "mr-tariff-coffee-national2021"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:14:14.554947+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 3616552,
+      "sha256": "3585fbe23bf6b7be3c4e9eb963fdb31bf0336b059bf0019e4b471f178829c182",
+      "codeHits": {
+        "090111": 38,
+        "090121": 39,
+        "090122": 39
+      },
+      "missingCodes": [],
+      "urlSha256": "606421bb889ea9173faab595919a4d5f5054e1de1a07bf2450dae5c9ee199779",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "3585fbe23bf6b7be3c4e9eb963fdb31bf0336b059bf0019e4b471f178829c182"
+    },
+    {
+      "ids": [
+        "ae-dubai-coffee-correlation-v3-3"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:14:15.464423+00:00",
+      "state": "http_503",
+      "urlSha256": "7509500b169a7e0d6829af499291e3e7b27d2773e081b997281c1d123d855f0b",
+      "comparison": "unavailable",
+      "previousState": "http_503",
+      "previousSha256": null,
+      "ruleIds": [
+        "ae-coffee-roasted-not-decaf-hs6",
+        "ae-coffee-roasted-decaf-hs6",
+        "ae-coffee-unroasted-not-decaf-hs6"
+      ]
+    },
+    {
+      "ids": [
+        "ss-eac-tfta-concessions-2026-reference"
+      ],
+      "expected": [
+        "090112",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:14:27.451675+00:00",
+      "state": "http_503",
+      "urlSha256": "e28292d7f6558649dc0597748a207ced093ec96c6478c663d433eb7871c152d6",
+      "comparison": "unavailable",
+      "previousState": "http_503",
+      "previousSha256": null,
+      "ruleIds": [
+        "ss-coffee-unroasted-decaf-hs6",
+        "ss-coffee-roasted-decaf-hs6"
+      ]
+    },
+    {
+      "ids": [
+        "pr-gao-us-customs-territory-2026"
+      ],
+      "expected": [
+        "691200",
+        "961700"
+      ],
+      "observedAt": "2026-12-21T07:14:30.749152+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 88871,
+      "sha256": "64781c7d62cc6eae3d6f32ae7e521aebee73aacd0e89759097f1fe9cb564516c",
+      "codeHits": {},
+      "missingCodes": [
+        "691200",
+        "961700"
+      ],
+      "urlSha256": "8767cc1779632ba26b92426055af3d85c96ad018878f0f1d213d8507ff0d7a78",
+      "comparison": "changed",
+      "previousState": "body_received",
+      "previousSha256": "405cc704bbfd5326911073d7a464343c0cef00dfb5caf9fbdacd544e44771b2c",
+      "ruleIds": [
+        "pr-stainless-vacuum-flask-hs6",
+        "pr-stoneware-drinking-cup-hs6"
+      ]
+    },
+    {
+      "ids": [
+        "pk-fbr-coffee-2026-27",
+        "pk-fbr-hs2022-adoption"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:14:36.972030+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 335186,
+      "sha256": "c1d07b3d623cb343dbb27d72ca34c68a9b86c5645defedd32ee3a201bd753a7a",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "urlSha256": "4b1df23eccfcc7421ac59678b53f5c222b9c4f13fa0da9202359c6b260edaafc",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "c1d07b3d623cb343dbb27d72ca34c68a9b86c5645defedd32ee3a201bd753a7a"
+    },
+    {
+      "ids": [
+        "pa-gaceta-hs2022-coffee-20211202"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:14:37.422848+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 10380812,
+      "sha256": "c5daedfae2e8e9db05809c0b82a0e871f33aab8002c15b8b2e5c14ecde7fdad0",
+      "codeHits": {
+        "090111": 68,
+        "090121": 68,
+        "090122": 68
+      },
+      "missingCodes": [],
+      "urlSha256": "f9849f02573f6f9fd00113755297ee114cc64261d0106b96df059f916354e5d5",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "c5daedfae2e8e9db05809c0b82a0e871f33aab8002c15b8b2e5c14ecde7fdad0"
+    },
+    {
+      "ids": [
+        "br-mdic-hs2022-current-guide",
+        "br-mdic-tec-coffee-20261111"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:14:37.644403+00:00",
+      "state": "body_received",
+      "format": "workbook_or_archive",
+      "size": 1434495,
+      "sha256": "dd33ad822566d9083f210cc873d278da266425fd734a3008fc1fd27b68f948ef",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "urlSha256": "419f08f786a70d75b43cb4471c3855c2d41f01c115325049e487025dba2995fd",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "dd33ad822566d9083f210cc873d278da266425fd734a3008fc1fd27b68f948ef"
+    },
+    {
+      "ids": [
+        "gb-hmrc-ceramics-guidance-2026"
+      ],
+      "expected": [
+        "691200"
+      ],
+      "observedAt": "2026-12-21T07:14:40.385270+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 118663,
+      "sha256": "e4530e41f433a2f4e665e15a7d8b7f4f3b87c80c231378fd93ad3540af8d96db",
+      "codeHits": {
+        "691200": 1
+      },
+      "missingCodes": [],
+      "urlSha256": "1751329b27921bf3e60f05b72feb840fb1c4ac078057ac95fdbbe3bbcb49e98d",
+      "comparison": "changed",
+      "previousState": "body_received",
+      "previousSha256": "44d9ad3a85b7cbe9540c1e5ca78bfa1be4c037bc54d6a1cb01259fcf2fc98151",
+      "ruleIds": [
+        "gb-hand-held-ceramic-salt-mill-hs6"
+      ]
+    },
+    {
+      "ids": [
+        "uy-mef-hs2022-nomenclature-guide",
+        "uy-mef-national-coffee-202502",
+        "uy-mef-ncm2022-coffee-annex"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:14:43.431844+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 6119333,
+      "sha256": "6a7804e80d32ab332d3e27652e96e8f5b62c78fe10812fd113c1b49865612e3e",
+      "codeHits": {
+        "090111": 42,
+        "090121": 42,
+        "090122": 42
+      },
+      "missingCodes": [],
+      "urlSha256": "9657aaadcf961312c77400a386e6de91f2b2d65b931e84b5ae30b4a2c39c1dc2",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "6a7804e80d32ab332d3e27652e96e8f5b62c78fe10812fd113c1b49865612e3e"
+    },
+    {
+      "ids": [
+        "la-moci-ahtn2022-coffee",
+        "la-moci-ahtn2022-index"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:14:45.725351+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 65022,
+      "sha256": "28ebd663a3eb16673bb9f4386aaa2f132af5f46f112d2324fb926af3f727dd18",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "urlSha256": "a6f62ffe5c96819b3752ec62ddd78f42fc40c7dd6d3875c4540e23be3fd8ced4",
+      "comparison": "changed",
+      "previousState": "body_received",
+      "previousSha256": "0981a4bbe24d2c3b698030282491e1ada7aee249cece196b238e0022dc8f080d",
+      "ruleIds": [
+        "la-coffee-roasted-not-decaf-hs6",
+        "la-coffee-roasted-decaf-hs6",
+        "la-coffee-unroasted-not-decaf-hs6"
+      ]
+    },
+    {
+      "ids": [
+        "cv-dnre-coffee-hs2022-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:14:45.922138+00:00",
+      "state": "http_503",
+      "urlSha256": "faf95da37d04551cd26f00e6ae2dffc0e2c17b607671c3afeaa457f79eebdce5",
+      "comparison": "unavailable",
+      "previousState": "http_503",
+      "previousSha256": null,
+      "ruleIds": [
+        "cv-coffee-roasted-not-decaf-hs6",
+        "cv-coffee-roasted-decaf-hs6",
+        "cv-coffee-unroasted-not-decaf-hs6"
+      ]
+    },
+    {
+      "ids": [
+        "fm-pacer-hs2002-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:14:51.790382+00:00",
+      "state": "http_404",
+      "urlSha256": "080c116ea0ca9544098ba5551da67da34e47d26b91312f94a2b2bdaf2e17bf5f",
+      "comparison": "unavailable",
+      "previousState": "http_404",
+      "previousSha256": null,
+      "ruleIds": [
+        "fm-hs2002-coffee-unroasted-not-decaf-hs6",
+        "fm-hs2002-coffee-roasted-not-decaf-hs6",
+        "fm-hs2002-coffee-roasted-decaf-hs6"
+      ]
+    },
+    {
+      "ids": [
+        "mu-mra-tariff-publication-202610"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:14:53.039474+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 45190,
+      "sha256": "665a2effb67d1a552f6cb1ce9ce4884f7f3c7857a21f2836e7eee50ce04483bf",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "urlSha256": "a72a0c55da0d1f81cb9ab24cb974a56a72df018459b2d8b9dc64bec3e5f1dc7a",
+      "comparison": "changed",
+      "previousState": "body_received",
+      "previousSha256": "125a0039be957288d9cc2b772360d664afa60cbf5d74af86bcbec7bc1be2cc7a",
+      "ruleIds": [
+        "mu-coffee-roasted-not-decaf-hs6",
+        "mu-coffee-roasted-decaf-hs6",
+        "mu-coffee-unroasted-not-decaf-hs6"
+      ]
+    },
+    {
+      "ids": [
+        "rw-rra-hs2022-cet-publication"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:14:53.759876+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 57659,
+      "sha256": "8648bec28a8be75d0cd2927819ede946649e26b75d4623f5f9143d41cc307bb0",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "urlSha256": "be559576100aa7e582d6ff8cfa0e8f92b5a519319767854fb34546a00c369335",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "8648bec28a8be75d0cd2927819ede946649e26b75d4623f5f9143d41cc307bb0"
+    },
+    {
+      "ids": [
+        "sieca-sac-hs2022-resolution-450-2021"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:14:58.356853+00:00",
+      "state": "http_403",
+      "urlSha256": "f63ba45fb94555ae84456d61b2c29be913c9d55c2b308ba07275fce72e302908",
+      "comparison": "unavailable",
+      "previousState": "http_403",
+      "previousSha256": null,
+      "ruleIds": [
+        "gt-coffee-roasted-not-decaf-hs6",
+        "gt-coffee-roasted-decaf-hs6",
+        "gt-coffee-unroasted-not-decaf-hs6",
+        "sv-coffee-roasted-not-decaf-hs6",
+        "sv-coffee-roasted-decaf-hs6",
+        "sv-coffee-unroasted-not-decaf-hs6",
+        "hn-coffee-roasted-not-decaf-hs6",
+        "hn-coffee-roasted-decaf-hs6",
+        "hn-coffee-unroasted-not-decaf-hs6",
+        "ni-coffee-roasted-not-decaf-hs6",
+        "ni-coffee-roasted-decaf-hs6",
+        "ni-coffee-unroasted-not-decaf-hs6",
+        "cr-coffee-roasted-not-decaf-hs6",
+        "cr-coffee-roasted-decaf-hs6",
+        "cr-coffee-unroasted-not-decaf-hs6"
+      ]
+    },
+    {
+      "ids": [
+        "is-skatturinn-coffee-hs2022-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:15:02.459127+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 3030353,
+      "sha256": "ca3ce9719269121a972baa5243dd75d07fc7d99ec77ae7d4c53970a430f8ee46",
+      "codeHits": {
+        "090111": 75,
+        "090121": 75,
+        "090122": 75
+      },
+      "missingCodes": [],
+      "urlSha256": "e574f1f386d229361928656cbc67d9b34a7e24bdfe8e6177c4d784ba57d15a4f",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "ca3ce9719269121a972baa5243dd75d07fc7d99ec77ae7d4c53970a430f8ee46"
+    },
+    {
+      "ids": [
+        "pe-sunat-hs2022-coffee-2022"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:15:05.392866+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 2426962,
+      "sha256": "f5e17dc6c96792d373623926d8d9ec440df600b27ae59abc03bd554152e6f6e3",
+      "codeHits": {
+        "090111": 33,
+        "090121": 33,
+        "090122": 33
+      },
+      "missingCodes": [],
+      "urlSha256": "ac5ff877fd1103e9a323fecf6f007e1dba0e098d729a12ca4d805ec0a28ac5e5",
+      "comparison": "unchanged",
+      "previousState": "body_received",
+      "previousSha256": "f5e17dc6c96792d373623926d8d9ec440df600b27ae59abc03bd554152e6f6e3"
+    }
+  ],
+  "asOfJst": "2026-12-21",
+  "shard": null,
+  "reviewWindowDays": 30,
+  "baselineAsOfJst": "2026-12-21",
+  "dueSourceCount": 271,
+  "overdueSourceCount": 0,
+  "reviewBy": {
+    "ae-dubai-coffee-correlation-v3-3": "2026-12-31",
+    "ar-arca-ncm2022-coffee-reference": "2026-12-31",
+    "br-mdic-hs2022-current-guide": "2026-12-31",
+    "br-mdic-tec-coffee-20261111": "2026-12-31",
+    "bs-statistics-hs2012-adoption-reference": "2026-12-31",
+    "bs-wco-hs2012-ch09-adoption-pair-reference": "2026-12-31",
+    "bt-drc-coffee-2022": "2026-12-31",
+    "bt-ecms-classification-index": "2026-12-31",
+    "ca-cbsa-ch39-products-hs6-2026": "2026-12-31",
+    "ca-cbsa-ch40-products-hs6-2026": "2026-12-31",
+    "ca-cbsa-ch61-products-hs6-2026": "2026-12-31",
+    "ca-cbsa-ch65-products-hs6-2026": "2026-12-31",
+    "ca-cbsa-ch73-products-hs6-2026": "2026-12-31",
+    "ca-cbsa-hs2022-adoption-cn21-19": "2026-12-31",
+    "co-dian-decree1881-coffee": "2026-12-31",
+    "crown-uk-coffee-090111": "2026-12-31",
+    "crown-uk-coffee-090122": "2026-12-31",
+    "cu-wto-hs2017-citrus-nomenclature-reference": "2026-12-31",
+    "cv-dnre-coffee-hs2022-2026": "2026-12-28",
+    "do-dga-arancel2022-coffee": "2026-12-31",
+    "do-dga-arancel2022-official-publication": "2026-12-31",
+    "dz-customs-hs2017-adoption": "2026-12-31",
+    "dz-finance2017-fresh-fruit": "2026-12-31",
+    "eaeu-eec-five-country-hs2022-classifications": "2026-12-31",
+    "eu-customs-territorial-scope-2026": "2026-12-31",
+    "eu-ucc-article4-territories": "2027-01-04",
+    "fm-pacer-hs2002-coffee": "2026-12-31",
+    "gb-hmrc-ceramics-guidance-2026": "2026-12-31",
+    "gb-hmrc-coffee-roasted-api-2026": "2026-12-31",
+    "gb-hs2022-nomenclature-annex-2025": "2026-12-31",
+    "gh-wto-bound-hs2017-citrus": "2026-12-31",
+    "hk-censtatd-alpha-list-2026": "2026-12-31",
+    "hk-censtatd-hkhs2022-coffee": "2026-12-31",
+    "id-customs-btki2022-reference": "2026-12-31",
+    "id-mof-hs2022-coffee-base": "2026-12-31",
+    "im-uk-common-tariff-arrangement": "2026-12-31",
+    "iq-law22-2010-hs-foundation": "2026-12-31",
+    "iq-law22-2010-part2-cotton-blanket": "2026-12-31",
+    "is-skatturinn-coffee-hs2022-2026": "2026-12-31",
+    "la-moci-ahtn2022-coffee": "2026-12-31",
+    "la-moci-ahtn2022-index": "2026-12-31",
+    "lk-customs-coffee-2026": "2026-12-31",
+    "lk-customs-hs2022-preamble": "2026-12-31",
+    "mg-customs-coffee-hs2022-202607": "2026-12-28",
+    "mm-customs-coffee-hs2022": "2026-12-31",
+    "mp-finance-pachs2022-adoption": "2026-12-31",
+    "mr-tariff-coffee-national2021": "2026-12-31",
+    "mu-mra-tariff-publication-202610": "2026-12-31",
+    "my-customs-duty-order-2025-coffee": "2026-12-31",
+    "om-customs-coffee-tariff-2026": "2026-12-31",
+    "pa-gaceta-hs2022-coffee-20211202": "2026-12-31",
+    "pe-sunat-hs2022-coffee-2022": "2026-12-31",
+    "pg-customs-coffee-hs2022": "2026-12-31",
+    "pk-fbr-coffee-2026-27": "2026-12-31",
+    "pk-fbr-hs2022-adoption": "2026-12-31",
+    "pr-gao-us-customs-territory-2026": "2026-12-31",
+    "rw-rra-hs2022-cet-publication": "2026-12-31",
+    "sg-customs-product-guide-2022": "2026-12-31",
+    "sieca-sac-hs2022-resolution-450-2021": "2026-12-31",
+    "so-mof-customs-tariff-2022-reference": "2026-12-31",
+    "ss-eac-tfta-concessions-2026-reference": "2026-12-31",
+    "tc-tariff2010-roasted-coffee": "2026-12-31",
+    "tn-customs-unroasted-coffee-lookup": "2026-12-31",
+    "us-usitc-nonporcelain-tableware-hs6-2026": "2026-12-31",
+    "us-usitc-vacuum-vessels-hs6-2026": "2026-12-31",
+    "uy-mef-hs2022-nomenclature-guide": "2026-12-31",
+    "uy-mef-national-coffee-202502": "2026-12-31",
+    "uy-mef-ncm2022-coffee-annex": "2026-12-31",
+    "vi-gao2026-formal-import-classification": "2026-12-31",
+    "vu-customs-coffee-hs2022-v4": "2026-12-31",
+    "wco-hs2017-chapter08-dz-reference": "2026-12-31",
+    "wco-hs2022-chapter09-gm-reference": "2026-12-31"
+  },
+  "comparisonCounts": {
+    "unchanged": 35,
+    "unavailable": 11,
+    "changed": 6
+  },
+  "affectedRules": [
+    {
+      "id": "mm-coffee-roasted-not-decaf-hs6",
+      "country": "MM",
+      "hs6": "090121"
+    },
+    {
+      "id": "mm-coffee-roasted-decaf-hs6",
+      "country": "MM",
+      "hs6": "090122"
+    },
+    {
+      "id": "mm-coffee-unroasted-not-decaf-hs6",
+      "country": "MM",
+      "hs6": "090111"
+    },
+    {
+      "id": "dz-fresh-banana-hs6",
+      "country": "DZ",
+      "hs6": "080390"
+    },
+    {
+      "id": "dz-fresh-pineapple-hs6",
+      "country": "DZ",
+      "hs6": "080430"
+    },
+    {
+      "id": "dz-fresh-kiwi-hs6",
+      "country": "DZ",
+      "hs6": "081050"
+    },
+    {
+      "id": "ax-eu-bone-china-plate-hs6",
+      "country": "AX",
+      "hs6": "691110"
+    },
+    {
+      "id": "ax-eu-unfilled-beanbag-shell-hs6",
+      "country": "AX",
+      "hs6": "630790"
+    },
+    {
+      "id": "gf-eu-bone-china-plate-hs6",
+      "country": "GF",
+      "hs6": "691110"
+    },
+    {
+      "id": "gf-eu-unfilled-beanbag-shell-hs6",
+      "country": "GF",
+      "hs6": "630790"
+    },
+    {
+      "id": "gp-eu-bone-china-plate-hs6",
+      "country": "GP",
+      "hs6": "691110"
+    },
+    {
+      "id": "gp-eu-unfilled-beanbag-shell-hs6",
+      "country": "GP",
+      "hs6": "630790"
+    },
+    {
+      "id": "mq-eu-bone-china-plate-hs6",
+      "country": "MQ",
+      "hs6": "691110"
+    },
+    {
+      "id": "mq-eu-unfilled-beanbag-shell-hs6",
+      "country": "MQ",
+      "hs6": "630790"
+    },
+    {
+      "id": "re-eu-bone-china-plate-hs6",
+      "country": "RE",
+      "hs6": "691110"
+    },
+    {
+      "id": "re-eu-unfilled-beanbag-shell-hs6",
+      "country": "RE",
+      "hs6": "630790"
+    },
+    {
+      "id": "yt-eu-bone-china-plate-hs6",
+      "country": "YT",
+      "hs6": "691110"
+    },
+    {
+      "id": "yt-eu-unfilled-beanbag-shell-hs6",
+      "country": "YT",
+      "hs6": "630790"
+    },
+    {
+      "id": "mf-eu-bone-china-plate-hs6",
+      "country": "MF",
+      "hs6": "691110"
+    },
+    {
+      "id": "mf-eu-unfilled-beanbag-shell-hs6",
+      "country": "MF",
+      "hs6": "630790"
+    },
+    {
+      "id": "mc-eu-bone-china-plate-hs6",
+      "country": "MC",
+      "hs6": "691110"
+    },
+    {
+      "id": "mc-eu-unfilled-beanbag-shell-hs6",
+      "country": "MC",
+      "hs6": "630790"
+    },
+    {
+      "id": "gh-fresh-orange-hs6",
+      "country": "GH",
+      "hs6": "080510"
+    },
+    {
+      "id": "gh-fresh-mandarin-hs6",
+      "country": "GH",
+      "hs6": "080521"
+    },
+    {
+      "id": "gh-fresh-clementine-hs6",
+      "country": "GH",
+      "hs6": "080522"
+    },
+    {
+      "id": "iq-law22-2010-cotton-non-electric-blanket-hs6",
+      "country": "IQ",
+      "hs6": "630130"
+    },
+    {
+      "id": "sg-malt-beer-hs6",
+      "country": "SG",
+      "hs6": "220300"
+    },
+    {
+      "id": "sg-wine-distilled-brandy-hs6",
+      "country": "SG",
+      "hs6": "220820"
+    },
+    {
+      "id": "sg-fermented-apple-cider-hs6",
+      "country": "SG",
+      "hs6": "220600"
+    },
+    {
+      "id": "mg-coffee-roasted-not-decaf-hs6",
+      "country": "MG",
+      "hs6": "090121"
+    },
+    {
+      "id": "mg-coffee-roasted-decaf-hs6",
+      "country": "MG",
+      "hs6": "090122"
+    },
+    {
+      "id": "mg-coffee-unroasted-not-decaf-hs6",
+      "country": "MG",
+      "hs6": "090111"
+    },
+    {
+      "id": "ae-coffee-roasted-not-decaf-hs6",
+      "country": "AE",
+      "hs6": "090121"
+    },
+    {
+      "id": "ae-coffee-roasted-decaf-hs6",
+      "country": "AE",
+      "hs6": "090122"
+    },
+    {
+      "id": "ae-coffee-unroasted-not-decaf-hs6",
+      "country": "AE",
+      "hs6": "090111"
+    },
+    {
+      "id": "ss-coffee-unroasted-decaf-hs6",
+      "country": "SS",
+      "hs6": "090112"
+    },
+    {
+      "id": "ss-coffee-roasted-decaf-hs6",
+      "country": "SS",
+      "hs6": "090122"
+    },
+    {
+      "id": "pr-stainless-vacuum-flask-hs6",
+      "country": "PR",
+      "hs6": "961700"
+    },
+    {
+      "id": "pr-stoneware-drinking-cup-hs6",
+      "country": "PR",
+      "hs6": "691200"
+    },
+    {
+      "id": "gb-hand-held-ceramic-salt-mill-hs6",
+      "country": "GB",
+      "hs6": "691200"
+    },
+    {
+      "id": "la-coffee-roasted-not-decaf-hs6",
+      "country": "LA",
+      "hs6": "090121"
+    },
+    {
+      "id": "la-coffee-roasted-decaf-hs6",
+      "country": "LA",
+      "hs6": "090122"
+    },
+    {
+      "id": "la-coffee-unroasted-not-decaf-hs6",
+      "country": "LA",
+      "hs6": "090111"
+    },
+    {
+      "id": "cv-coffee-roasted-not-decaf-hs6",
+      "country": "CV",
+      "hs6": "090121"
+    },
+    {
+      "id": "cv-coffee-roasted-decaf-hs6",
+      "country": "CV",
+      "hs6": "090122"
+    },
+    {
+      "id": "cv-coffee-unroasted-not-decaf-hs6",
+      "country": "CV",
+      "hs6": "090111"
+    },
+    {
+      "id": "fm-hs2002-coffee-unroasted-not-decaf-hs6",
+      "country": "FM",
+      "hs6": "090111"
+    },
+    {
+      "id": "fm-hs2002-coffee-roasted-not-decaf-hs6",
+      "country": "FM",
+      "hs6": "090121"
+    },
+    {
+      "id": "fm-hs2002-coffee-roasted-decaf-hs6",
+      "country": "FM",
+      "hs6": "090122"
+    },
+    {
+      "id": "mu-coffee-roasted-not-decaf-hs6",
+      "country": "MU",
+      "hs6": "090121"
+    },
+    {
+      "id": "mu-coffee-roasted-decaf-hs6",
+      "country": "MU",
+      "hs6": "090122"
+    },
+    {
+      "id": "mu-coffee-unroasted-not-decaf-hs6",
+      "country": "MU",
+      "hs6": "090111"
+    },
+    {
+      "id": "gt-coffee-roasted-not-decaf-hs6",
+      "country": "GT",
+      "hs6": "090121"
+    },
+    {
+      "id": "gt-coffee-roasted-decaf-hs6",
+      "country": "GT",
+      "hs6": "090122"
+    },
+    {
+      "id": "gt-coffee-unroasted-not-decaf-hs6",
+      "country": "GT",
+      "hs6": "090111"
+    },
+    {
+      "id": "sv-coffee-roasted-not-decaf-hs6",
+      "country": "SV",
+      "hs6": "090121"
+    },
+    {
+      "id": "sv-coffee-roasted-decaf-hs6",
+      "country": "SV",
+      "hs6": "090122"
+    },
+    {
+      "id": "sv-coffee-unroasted-not-decaf-hs6",
+      "country": "SV",
+      "hs6": "090111"
+    },
+    {
+      "id": "hn-coffee-roasted-not-decaf-hs6",
+      "country": "HN",
+      "hs6": "090121"
+    },
+    {
+      "id": "hn-coffee-roasted-decaf-hs6",
+      "country": "HN",
+      "hs6": "090122"
+    },
+    {
+      "id": "hn-coffee-unroasted-not-decaf-hs6",
+      "country": "HN",
+      "hs6": "090111"
+    },
+    {
+      "id": "ni-coffee-roasted-not-decaf-hs6",
+      "country": "NI",
+      "hs6": "090121"
+    },
+    {
+      "id": "ni-coffee-roasted-decaf-hs6",
+      "country": "NI",
+      "hs6": "090122"
+    },
+    {
+      "id": "ni-coffee-unroasted-not-decaf-hs6",
+      "country": "NI",
+      "hs6": "090111"
+    },
+    {
+      "id": "cr-coffee-roasted-not-decaf-hs6",
+      "country": "CR",
+      "hs6": "090121"
+    },
+    {
+      "id": "cr-coffee-roasted-decaf-hs6",
+      "country": "CR",
+      "hs6": "090122"
+    },
+    {
+      "id": "cr-coffee-unroasted-not-decaf-hs6",
+      "country": "CR",
+      "hs6": "090111"
+    }
+  ],
+  "updatesReviews": false
+}

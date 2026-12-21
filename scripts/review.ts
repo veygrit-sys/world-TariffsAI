@@ -7,7 +7,7 @@ import { loadClassificationCatalog } from "../src/classification-catalog.ts";
 import { createDataReviewReport, reviewReportSummary } from "../src/data-review.ts";
 
 const args = process.argv.slice(2);
-const options: { date?: string; warningDays?: number; referenceCountry?: string } = {};
+const options: { date?: string; warningDays?: number; referenceCountry?: string } = { warningDays: 30 };
 for (let index = 0; index < args.length; index += 2) {
   const flag = args[index];
   const value = args[index + 1];

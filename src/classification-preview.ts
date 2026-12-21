@@ -1,7 +1,8 @@
+import { exactAliasScope } from "./hs-products.ts";
 import { productPreview } from "./product-preview.ts";
 import { readFileSync } from "node:fs";
 import { ClassificationCatalog } from "./classification-catalog.ts";
-import { analyzeClassificationCandidates, classificationSourceIssue } from "./classification.ts";
+import { analyzeClassificationCandidates, classificationSourceIssue, parseClassificationRequest } from "./classification.ts";
 import type { ClassificationRule } from "./classification-types.ts";
 import { dataDirectory, todayJst } from "./dataset.ts";
 import { latestReview, validateReview, type ReviewEntry } from "./reference-reviews.ts";
@@ -105,9 +106,12 @@ export class ClassificationPreview {
   }
 
   propose(input: unknown, now = new Date()) {
-    const specific = analyzeClassificationCandidates(input, this.#preview, this.#data, now, "description");
-    const { request } = specific;
-    const original = analyzeClassificationCandidates(request, this.#base, this.#data, now, "description");
+    const request = parseClassificationRequest(input, this.#data);
+    const { context, product } = request;
+    const scope = context.direction === "import" && context.hsEdition === "HS2022"
+      ? exactAliasScope(product.description, context.country) : undefined;
+    const specific = analyzeClassificationCandidates(request, this.#preview, this.#data, now, "description", scope);
+    const original = analyzeClassificationCandidates(request, this.#base, this.#data, now, "description", scope);
     // Do not let the index replace a held, expired or contradicted country-specific decision.
     const extra = specific.proposal.status === "unsupported" && original.proposal.status === "unsupported"
       ? productPreview(request, this.#data, now) : undefined;

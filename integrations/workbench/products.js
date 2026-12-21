@@ -3,6 +3,7 @@
 const $ = id => document.getElementById(id);
 const query = $("q");
 const chapter = $("chapter");
+const market = $("market");
 const results = $("results");
 const pageSize = 20;
 const countries = new Map([["JP", "日本"], ["US", "米国"], ["GB", "英国"]]);
@@ -86,8 +87,19 @@ function product(item, chapters) {
   const meta = node("div", null, "meta");
   const matched = [...new Set(item.countries)].map(id => countries.get(id) ?? id);
   meta.append(node("span", matched.length ? "税番の先頭6桁を確認済み　" + matched.join("・") : "地域別の税番は未照合"));
-  if (URL.canParse(item.sourceUrl)) {
-    const source = new URL(item.sourceUrl);
+  const publication = item.publication;
+  if (publication) {
+    const box = node("details", null, "numbers");
+    const label = { JP: "輸入統計品目番号", US: "HTS掲載番号", GB: "品目ID（中間階層を含む）" }[publication.market];
+    box.open = publication.numbers.length <= 6;
+    box.append(node("summary", countries.get(publication.market) + "の" + label + "　" + publication.numbers.length + "件"));
+    for (const number of publication.numbers) box.append(node("code", number));
+    box.append(node("p", "番号の掲載を確認した範囲です。この商品の申告番号は未確定です。", "meta"));
+    body.append(box);
+  }
+  const sourceUrl = publication?.url ?? item.sourceUrl;
+  if (URL.canParse(sourceUrl)) {
+    const source = new URL(sourceUrl);
     if (source.protocol === "https:" && !source.username && !source.password) {
       const link = node("a", "原典を開く（" + source.hostname + "）");
       link.href = source.href;
@@ -98,7 +110,7 @@ function product(item, chapters) {
     }
   }
   const guided = node("a", "輸入先別に条件を照合");
-  guided.href = "/hs?hs6=" + item.hs6;
+  guided.href = "/hs?hs6=" + item.hs6 + (publication ? "&market=" + publication.market : "");
   guided.setAttribute("aria-label", item.hs6 + " の輸入条件を照合");
   meta.append(guided);
   body.append(meta);
@@ -125,8 +137,8 @@ function render(report, filters) {
     chapter.value = selected;
   }
   chapter.disabled = false;
-  $("size").textContent = "収録範囲　" + chapters.length + "類 ／ " + catalogSize.toLocaleString("ja-JP") + "品目";
-  const scope = [filters.chapter && "第" + filters.chapter + "類", filters.q && "「" + filters.q + "」"].filter(Boolean);
+  $("size").textContent = chapters.length + "類 ／ " + catalogSize.toLocaleString("ja-JP") + "品目　取得日 " + report.observedOn;
+  const scope = [countries.get(filters.market), filters.chapter && "第" + filters.chapter + "類", filters.q && "「" + filters.q + "」"].filter(Boolean);
   $("summary").textContent = scope.length ? scope.join("　") + "の検索結果" : "全品目";
   const count = total.toLocaleString("ja-JP") + "件";
   $("status").textContent = items.length ? count + "中 " + (offset + 1) + "～" + (offset + items.length) + "件を表示" : count;
@@ -135,11 +147,12 @@ function render(report, filters) {
     if (filters.chapter && filters.q) {
       message("選択した類では見つかりませんでした。", "同じ商品名・番号ですべての類を検索", () => {
         query.value = filters.q;
+        market.value = filters.market;
         chapter.value = "";
         search();
       });
     } else {
-      message("該当する品目がありません。短い商品名や別の呼び方、6桁の番号でお試しください。", "全品目を表示", () => showExample(""));
+      message("該当する品目がありません。輸入先、番号、商品名を確認してください。", "全品目を表示", () => showExample(""));
     }
     return;
   }
@@ -154,9 +167,10 @@ async function search(offset = 0, focus = true) {
   request?.abort();
   request = new AbortController();
   const { signal } = request;
-  const filters = { q: query.value.normalize("NFKC").trim(), chapter: chapter.value };
+  const filters = { q: query.value.normalize("NFKC").trim(), chapter: chapter.value, market: market.value };
   const params = new URLSearchParams({ limit: String(pageSize), offset: String(offset) });
   if (filters.q) params.set("q", filters.q);
+  if (filters.market) params.set("market", filters.market);
   if (filters.chapter) params.set("chapter", filters.chapter);
   $("status").textContent = "検索しています。";
   $("summary").textContent = "検索結果";
@@ -165,6 +179,13 @@ async function search(offset = 0, focus = true) {
   results.replaceChildren();
   try {
     const response = await fetch("/api/hs-products?" + params, { signal, mode: "same-origin", cache: "no-store" });
+    if (response.status === 400 || response.status === 422) {
+      if (signal.aborted) return;
+      $("status").textContent = "検索条件を確認してください。";
+      message("HSは2・4・6桁です。国内番号は輸入先を選び、日本は9桁、米国は8・10桁、英国は10桁の数字で入力してください。",
+        "入力を修正", () => query.focus());
+      return;
+    }
     if (!response.ok) throw new Error("HS_PRODUCTS_UNAVAILABLE");
     const report = await response.json();
     if (signal.aborted) return;
@@ -188,6 +209,7 @@ function compareHeading(heading) {
     $("original-search").textContent = "比較前　" + $("summary").textContent + "（" + pageNumber + "ページ目）";
     $("comparison").hidden = false;
   }
+  market.value = current.market;
   query.value = heading;
   chapter.value = "";
   search();
@@ -201,6 +223,7 @@ function endComparison() {
 function showExample(value) {
   endComparison();
   query.value = value;
+  if (!value) market.value = "";
   chapter.value = "";
   search();
 }
@@ -208,6 +231,7 @@ function showExample(value) {
 function page(direction) {
   // Always paginate the displayed search, even if the input has since been edited.
   query.value = current.q;
+  market.value = current.market;
   chapter.value = current.chapter;
   search(current.offset + direction * current.limit);
 }
@@ -220,10 +244,12 @@ $("filters").addEventListener("submit", event => {
 $("back").addEventListener("click", () => {
   const { q, chapter: group, offset } = original;
   query.value = q;
+  market.value = original.market;
   chapter.value = group;
   endComparison();
   search(offset);
 });
+market.addEventListener("change", () => search(0, false));
 chapter.addEventListener("change", () => search(0, false));
 for (const example of document.querySelectorAll("[data-example]")) {
   example.addEventListener("click", () => showExample(example.textContent));
@@ -231,6 +257,8 @@ for (const example of document.querySelectorAll("[data-example]")) {
 $("all").addEventListener("click", () => showExample(""));
 $("prev").addEventListener("click", () => page(-1));
 $("next").addEventListener("click", () => page(1));
-const initialQuery = new URLSearchParams(window.location.search).get("q");
+const initial = new URLSearchParams(window.location.search);
+const initialQuery = initial.get("q");
+if (countries.has(initial.get("market"))) market.value = initial.get("market");
 if (initialQuery !== null) query.value = initialQuery.slice(0, query.maxLength);
 search(0, false);
