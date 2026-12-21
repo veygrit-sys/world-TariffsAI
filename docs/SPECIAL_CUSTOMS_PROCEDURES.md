@@ -21,7 +21,7 @@ v1.0.0-rc.7は、2026年11月12日の公的資料をもとに、特別税関領�
 
 ## 少額輸入と書類確認
 
-- EUの対象貨物の3ユーロ暫定関税は、申告担当者が確認した `shipment.euDeclaration.itemCount` と `countConfirmed: true` を使います。11月以降の通常申告方式では `flatDutyTreatmentConfirmed: true` も必要です。分類済みHS6の異なる品目数は、申告明細数の下限確認に使います。 [EU委任規則 2026/1022](https://eur-lex.europa.eu/eli/reg_del/2026/1022/oj/eng)
+- EUの対象貨物の3ユーロ暫定関税は、申告担当者が確認した `shipment.euDeclaration.itemCount` と `countConfirmed: true` を使います。2026年7月1日以降の通常申告方式では `flatDutyTreatmentConfirmed: true` も必要です。分類済みHS6の異なる品目数は、申告明細数の下限確認に使います。 [EU委任規則 2026/1022](https://eur-lex.europa.eu/eli/reg_del/2026/1022/oj/eng)
 - EUの対象輸入通信販売では、11月1日開始の取扱手数料F00を別に案内します。法定額は申告明細ごとに2ユーロです。支払額は申告方式と貨物に基づき担当者が確認します。 [EU委任規則 2026/2152](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602152)
 - 米国は国際郵便の少額簡易申告と、免税停止を区別します。中国は直送 `9610` と保税在庫からの `1210` に対し、本人確認、対象品目、注文・決済・物流、購入枠の確認を案内します。 [米CBPの郵便簡易申告](https://www.govinfo.gov/content/pkg/FR-2026-10-22/html/2026-21600.htm) ・ [中国財政部の越境EC小売輸入税制](https://www.chinatax.gov.cn/chinatax/n810341/n810765/n3359382/201812/c4182338/content.html)
 - `POST /v1/customs/plan` の `specialProcedures` に、取引・貨物情報に合うルール、書類種別、確認状態を返します。金額照合を持つルールは指定通貨と確認済み集計がそろう場合に比較します。受領済みとして入力した書類は `reported_present` になります。通関担当者が原本と取引を照合し、当局が受理・適用を判断します。

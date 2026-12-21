@@ -1,0 +1,65 @@
+{
+  "reviewedOn": "2026-12-21",
+  "timezone": "Asia/Tokyo",
+  "reviewBy": "2026-12-28",
+  "productionAuthorized": false,
+  "sources": [
+    {
+      "sourceId": "primary-au-lvg",
+      "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/importing/cost-of-importing-goods/gst-and-other-taxes/gst-on-low-value-goods",
+      "sections": "Overview / Changes to the ICS / GST-paid exemption code",
+      "findingJa": "豪州国境警備隊のページ内に埋め込まれた本文を確認。課税価格が1,000豪ドル以下でも、登録要件を満たす販売者等に販売時のGST徴収義務が生じ得る。国境関税の概算からGSTを判定しない。"
+    },
+    {
+      "sourceId": "primary-au-post",
+      "url": "https://www.abf.gov.au/buying-online-subsite/Pages/importing-post-mail.aspx",
+      "sections": "Goods with a value of AUD1,000 or less / Alcoholic beverages / Tobacco products / One parcel for multiple people",
+      "findingJa": "同庁の郵便輸入案内の埋め込み本文を確認。申告・評価額が1,000豪ドル以下の通常の郵便物は原則として国境関税がかからない。酒・たばこを除外し、複数人分の同一小包を分割して判定しない。"
+    },
+    {
+      "sourceId": "primary-nz-border",
+      "url": "https://www.customs.govt.nz/sending-and-receiving/duty-and-gst/duty-and-allowances",
+      "sections": "Duty and allowances / Import duty / Levies",
+      "additionalUrls": [
+        "https://www.customs.govt.nz/business/goods-levies"
+      ],
+      "findingJa": "同じ供給者から同日に届く注文を合算し、1,000NZドル以下なら通常は税関で関税・GSTを徴収しない。酒・たばこを除く。2026年4月施行の専用料金表には少額貨物・国際郵便の賦課金もあるため、諸費用は別途確認する。"
+    },
+    {
+      "sourceId": "primary-nz-sale",
+      "url": "https://www.ird.govt.nz/gst/gst-for-overseas-businesses/gst-on-low-value-imported-goods/when-to-charge-gst-on-low-value-imported-goods",
+      "sections": "When a sale is connected with New Zealand / Calculating GST on taxable goods / Sellers / Who must charge GST",
+      "additionalUrls": [
+        "https://www.ird.govt.nz/gst/gst-for-overseas-businesses/gst-on-low-value-imported-goods/what-low-value-goods-are",
+        "https://www.ird.govt.nz/gst/gst-for-overseas-businesses/gst-on-low-value-imported-goods/who-needs-to-charge-gst",
+        "https://www.ird.govt.nz/gst/gst-for-overseas-businesses/gst-on-low-value-imported-goods/who-needs-to-charge-gst/merchants"
+      ],
+      "findingJa": "販売時の少額判定は送料・保険料とGSTを除く商品ごとの課税価格で1,000NZドル以下。標準税率15%の計算には請求する送料・保険料を含める。酒・たばこ・所定の高純度貴金属を除く。販売者・モール等のうち徴収責任を負う一者を確認する。"
+    }
+  ],
+  "rules": [
+    {
+      "id": "AU_LOW_VALUE_POST",
+      "sourceIds": [
+        "primary-au-lvg",
+        "primary-au-post"
+      ],
+      "decisionJa": "合算確認済みの通常B2C郵便で課税価格の確認があり、1,000豪ドル以下の場合に限り、国境関税ゼロの概算を維持する。販売・輸入GST、許認可、費用総額は保留する。",
+      "threshold": "1000",
+      "currency": "AUD"
+    },
+    {
+      "id": "NZ_LOW_VALUE",
+      "sourceIds": [
+        "primary-nz-border",
+        "primary-nz-sale"
+      ],
+      "decisionJa": "通常のB2Cで合算済み商品額が1,000NZドル以下の範囲に限定する。税関評価額を明示した場合は確認済みかつ上限内であることも必要。販売GSTは各品の標準課税と徴収責任主体の登録を確認し、輸入GSTゼロには証拠の引継ぎも求める。",
+      "threshold": "1000",
+      "currency": "NZD",
+      "vatBps": 1500,
+      "limitsJa": "評価調整のない場合に限り商品額を税関評価額の目安とする。合算額が上限を超える場合は個々の商品が少額でも見積もりを保留する。合算範囲、徴収主体、商品区分の確認は連携元が行う。"
+    }
+  ],
+  "held": []
+}

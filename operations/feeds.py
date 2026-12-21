@@ -7,6 +7,9 @@ import sqlite3
 import unicodedata
 from contextlib import closing
 from datetime import datetime, timezone, timedelta
+from http.client import IncompleteRead
+from time import sleep
+from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, build_opener, HTTPRedirectHandler
 from .store import canonical, code, country, digest, require, sha, transaction, utc
@@ -22,15 +25,61 @@ class NoRedirect(HTTPRedirectHandler):
         return None
 
 
+def read_http(request, consume, timeout=35):
+    """Retry a transient public read once, including interruptions during the body."""
+    require(urlsplit(request.full_url).scheme == "https", "HTTPS required")
+    retry = request.get_method() in ("GET", "HEAD") and not request.has_header("Authorization")
+    opener = build_opener(NoRedirect())
+    while True:
+        delay = 0.7
+        try:
+            with opener.open(request, timeout=timeout) as response:
+                return consume(response)
+        except HTTPError as error:
+            if not retry or error.code not in (408, 429, 500, 502, 503, 504):
+                raise
+            wait = (error.headers or {}).get("Retry-After")
+            if wait is not None:
+                # Leave longer waits and HTTP dates to the next monitoring cycle.
+                if not re.fullmatch(r"[0-5]", wait.strip()):
+                    raise
+                delay = max(delay, int(wait))
+            elif error.code == 429:
+                raise
+            error.close()
+        except IncompleteRead as error:
+            if not retry:
+                raise OSError("incomplete publication") from error
+        except (TimeoutError, ConnectionError, URLError) as error:
+            cause = error.reason if isinstance(error, URLError) else error
+            if not retry or not isinstance(cause, (TimeoutError, ConnectionError)):
+                raise
+        retry = False
+        sleep(delay)
+
+
 def download(url, limit=64 * 1024 * 1024, headers=None):
-    require(urlsplit(url).scheme == "https", "HTTPS required")
     request = Request(
         url, headers={"Accept": "application/json", "User-Agent": "Veygrit-Customs/1", **(headers or {})}
     )
-    with build_opener(NoRedirect()).open(request, timeout=35) as response:
+
+    def read_body(response):
+        require(response.status == 200, "expected complete publication")
+        length = response.headers.get("Content-Length")
+        if length is not None:
+            require(length.isdecimal() and int(length) <= limit, "invalid or oversized publication length")
         data = response.read(limit + 1)
-    require(len(data) <= limit, "publication too large")
-    return data
+        require(len(data) <= limit, "publication too large")
+        # A bounded HTTPResponse.read() may silently return a truncated body.
+        if length is not None and len(data) != int(length):
+            raise IncompleteRead(b"")
+        # Some publishers attach a full Content-Range to a 200 response.
+        content_range = response.headers.get("Content-Range")
+        if content_range is not None:
+            require(content_range.lower() == f"bytes 0-{len(data) - 1}/{len(data)}", "partial publication")
+        return data
+
+    return read_http(request, read_body)
 
 
 def download_document(url, limit=64 * 1024 * 1024):

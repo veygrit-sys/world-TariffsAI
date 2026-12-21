@@ -87,8 +87,7 @@ export function importSettlementCoverage(input: unknown, data: Dataset, catalog:
     ?.generalDutyPolicy?.treatment ?? null;
 
   const ruleId = calculationRuleId(input.destinationCountry);
-  const conditionalDutyRule = ruleId && ruleId !== "AU_LOW_VALUE_POST" &&
-    (ruleId !== "EU_TEMP_LOW_VALUE" || referenceDate >= "2026-11-01")
+  const conditionalDutyRule = ruleId && ruleId !== "AU_LOW_VALUE_POST"
     ? currentRule(data, ruleId, referenceDate, now) : null;
   const conditionalDutyRuleId = conditionalDutyRule && conditionalDutyRule.checkedOn <= reviewedOn
     ? conditionalDutyRule.id : null;

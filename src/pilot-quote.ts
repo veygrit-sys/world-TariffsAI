@@ -1,7 +1,7 @@
 import { Ajv } from "ajv";
 import addFormatsModule from "ajv-formats";
 import { planCustoms } from "./customs-plan.ts";
-import { todayJst } from "./dataset.ts";
+import { endOfDayJst as endOfDay, todayJst } from "./dataset.ts";
 import { requestDigest } from "./engine.ts";
 import {
   invoiceEstimateChargeCategories,
@@ -279,7 +279,6 @@ function evidenceReference(
   return { evidence: { ...proof, sourceUrl } };
 }
 
-const endOfDay = (value: string) => Date.parse(value + "T23:59:59.999+09:00") + 1;
 const settlementCategory = (category: PilotChargeCategory): category is InvoiceEstimateChargeCategory =>
   category !== "checkout_tax";
 

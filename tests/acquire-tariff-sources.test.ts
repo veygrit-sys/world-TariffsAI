@@ -251,6 +251,36 @@ test("an interrupted registered PDF can be recovered and published as one verifi
   }
 });
 
+for (const [country, id] of [
+  ["RS", "rs_tariff_2026_consolidated"],
+  ["MY", "my_customs_duties_order_pua384"],
+] as const) {
+  test(country + " recovers a failed full transfer only through verified ranges", async () => {
+    const output = await mkdtemp(join(tmpdir(), "official-recover-"));
+    const fixture = pdfRangeFixture("valid");
+    const fetchImpl: typeof fetch = async (input, init) => {
+      if (new Headers(init?.headers).has("range")) return fixture.fetchImpl(input, init);
+      if (country === "MY") return new Response(null, { status: 502 });
+      return new Response(new ReadableStream({
+        start(controller) { controller.error(new Error("interrupted body")); },
+      }), { headers: { "content-type": "application/pdf" } });
+    };
+    try {
+      const run = await acquireTariffSources({ output, countries: [country], sourceIds: [id],
+        timeoutMs: 1000, fetchImpl, now });
+      assert.equal(run.status, "acquired_for_review");
+      assert.equal(run.approvalGranted, false);
+      const asset = run.results[0]!.assets[0]!;
+      assert.equal(asset.sourceId, id);
+      assert.equal(asset.transfer, "verified_http_ranges");
+      assert.deepEqual(await readFile(join(output, asset.sha256)), Buffer.from(fixture.original));
+      assert.deepEqual((await readdir(output)).sort(), [asset.sha256, "runs"]);
+    } finally {
+      await rm(output, { recursive: true, force: true });
+    }
+  });
+}
+
 test("range fallback discards weak, changed or misplaced source bytes", async () => {
   const output = await mkdtemp(join(tmpdir(), "official-range-reject-"));
   try {

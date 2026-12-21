@@ -1,0 +1,65 @@
+{
+  "reviewedOn": "2026-12-21",
+  "timezone": "Asia/Tokyo",
+  "reviewBy": "2026-12-28",
+  "productionAuthorized": false,
+  "scopeJa": "国際機関の案内6件と米国、スイス、香港の案内各1件を、既存の知識カード8件の用途に限り再確認した。個別商品の分類、税率、減免、輸入許可は審査対象外。",
+  "sources": [
+    {
+      "sourceId": "primary-wco-hs",
+      "url": "https://www.wcoomd.org/en/topics/nomenclature/overview/harmonized_system_faq.aspx",
+      "sections": "HS FAQ 2, 5",
+      "findingJa": "HSの6桁は国際的な分類の出発点。個別の分類や国内の追加桁は当該国の税関に照会する。"
+    },
+    {
+      "sourceId": "primary-wco-valuation",
+      "url": "https://www.wcoomd.org/en/topics/valuation/overview/wto-valuation-agreement.aspx",
+      "sections": "Introduction",
+      "findingJa": "原則は輸入国向けの売買で実際に支払った、または支払うべき価格に調整を加えた取引価格。採用できない場合は代替評価方法に順序があり、無償品を一律にゼロとしない。"
+    },
+    {
+      "sourceId": "primary-wco-origin",
+      "url": "https://www.wcoomd.org/en/topics/origin/overview/faq-origin.aspx",
+      "sections": "Rules of Origin FAQ 2–6",
+      "findingJa": "原産国と直前の経由国を区別する。特恵適用には該当協定の対象品、原産地基準、証明方法を確認する。すべての貨物で同じ証明書が必要とは限らない。"
+    },
+    {
+      "sourceId": "primary-wco-clearance",
+      "url": "https://www.wcoomd.org/~/media/wco/public/global/pdf/topics/wto-atf/dev/rkc-guidelines-ch3.pdf",
+      "sections": "General Annex, chapter 3, §3.6, Standard 3.16, p. 18",
+      "findingJa": "インボイス、運送書類、許可証、特恵・衛生関係の書類は確認候補。適用手続と国内法に照らして必要な書類に限る。"
+    },
+    {
+      "sourceId": "primary-upu-postal",
+      "url": "https://www.upu.int/en/postal-solutions/technical-solutions/products/ead-customs-declarations-app",
+      "sections": "EAD Customs Declarations app",
+      "findingJa": "郵便事業者と税関へ事前に電子情報を送る仕組みを確認。CN22・CN23の紙様式が不要かどうかは国やサービスごとに確認する。"
+    },
+    {
+      "sourceId": "primary-wto-advance-ruling",
+      "url": "https://www.wto.org/english/docs_e/legal_e/downloads_e/tfa_en.pdf",
+      "sections": "Article 3, paragraphs 1–5, 9(a), pp. 4–5",
+      "findingJa": "輸入前の分類・原産地の書面による事前教示を確認。拒否事由、有効期間や事実関係の変更があるため、別の申請者や商品に判断を流用しない。"
+    },
+    {
+      "sourceId": "primary-us-hts",
+      "url": "https://www.usitc.gov/faq/question/what_classification_good_i_am_trying_import_or.htm",
+      "sections": "HTSUS classification FAQ, columns 1 and 2, Chapter 99, CBP rulings",
+      "findingJa": "原産地ごとに通常税率、特恵、列2の適用と第99章の追加措置を個別に照合する。法的拘束力のある分類判断はCBPが行う。"
+    },
+    {
+      "sourceId": "primary-ch-assessment-bases",
+      "url": "https://www.bazg.admin.ch/en/customs-assessment-bases-gross-weight-and-effective-weight",
+      "sections": "Gross weight, Effective weight, Others assessment bases",
+      "findingJa": "他の基準の指定がなければ原則として総重量100kg当たりのCHF額を使う。包装材を含み、輸送用コンテナ等は除く。正味質量や容量、個数などを指定する税番は別扱い。"
+    },
+    {
+      "sourceId": "primary-hk-cargo-clearance",
+      "url": "https://www.customs.gov.hk/en/service-enforcement-information/cargo-clearance/",
+      "sections": "Cargo Clearance, paragraphs 1–2 and procedure index",
+      "findingJa": "自由港でも貨物の通関管理は残る。通常関税と、酒類・たばこ・炭化水素油・メチルアルコールに係る物品税を区別し、申告や許可の要否を確認する。"
+    }
+  ],
+  "rules": [],
+  "held": []
+}

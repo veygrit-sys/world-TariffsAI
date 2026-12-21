@@ -7,7 +7,7 @@ import type {
   Card,
 } from "./types.ts";
 import { parseAsk, parseClassify, InputError } from "./schema.ts";
-import { todayJst } from "./dataset.ts";
+import { reviewAsOf, todayJst } from "./dataset.ts";
 import { EU_COUNTRIES } from "./engine.ts";
 import { message } from "./messages.ts";
 import { loadTariffCatalog, type TariffCatalog } from "./tariffs.ts";
@@ -58,7 +58,8 @@ function evidence(
     (card.validFrom !== null && importDate < card.validFrom) ||
     (card.validTo !== null && importDate >= card.validTo) ||
     card.sourceIds.some((id) => {
-      const s = data.sources.find((x) => x.id === id);
+      const original = data.sources.find((x) => x.id === id);
+      const s = original && reviewAsOf(data, original, reviewedOn);
       return !s || s.checkedOn > reviewedOn || reviewedOn > s.reviewBy || importDate > s.reviewBy;
     });
   return {
@@ -161,7 +162,7 @@ export async function ask(
     locale,
     summary: message(chosen.length ? "ASK_SUMMARY" : "ASK_EMPTY", locale),
     evidence: chosen,
-    sources: data.sources.filter((s) => sourceIds.has(s.id)),
+    sources: data.sources.filter((s) => sourceIds.has(s.id)).map(s => reviewAsOf(data, s, todayJst(now))),
     requiresReview: true,
     followUpQuestions: [message("ASK_INPUTS", locale)],
     numericQuote: null,

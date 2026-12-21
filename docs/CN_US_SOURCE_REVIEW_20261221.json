@@ -1,0 +1,61 @@
+{
+  "reviewedOn": "2026-12-21",
+  "reviewBy": "2026-12-28",
+  "scopeJa": "制度案内と要件の照合のみ。個別の税額、最新の通達の網羅性、通関の受理を保証しない。米国の個別手続データの収録終了日は変更しない。",
+  "sources": [
+    {
+      "sourceId": "primary-cn-limit",
+      "url": "https://www.chinatax.gov.cn/chinatax/n810341/n810765/n3359382/201812/c4182338/content.html",
+      "sections": "财关税〔2018〕49号 第1～3項、施行日",
+      "findingJa": "2019年1月から通常の越境小売輸入の1取引5,000元、年間26,000元の確認を維持する。上限超過の単品例外は人が審査し、税率の一律適用や再販売の許可は行わない。"
+    },
+    {
+      "sourceId": "primary-cn-process",
+      "url": "https://chinawto.mofcom.gov.cn/article/jsbl/zszc/202106/20210603070381.shtml",
+      "sections": "商财发〔2018〕486号 第1項、事業者の責任に関する規定",
+      "findingJa": "登録解説ページの本文を取得できなかったため、商務部掲載の共同通知を照合。直送9610と保税1210、個人使用、対象リスト、取引・決済・物流情報、購入者本人確認の要件を確認した。個別の申告受付や本人確認を代行しない。",
+      "reviewedUrls": [
+        "https://www.mofcom.gov.cn/zfxxgk/gkml/art/2018/art_1e2248ade45e4652a12c25d6a45e4f28.html"
+      ]
+    },
+    {
+      "sourceId": "primary-cn-tariff-2026",
+      "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202512/t20251231_3981044.htm",
+      "sections": "税委会公告2025年第12号 本文",
+      "findingJa": "2026年1月1日施行の輸出入税則の公表元と版を確認。品目別税率や後続の改正は別途確認する。"
+    },
+    {
+      "sourceId": "primary-us-de-minimis",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/02/continuing-the-suspension-of-duty-free-de-minimis-treatment-for-all-countries/",
+      "sections": "Executive Order 14388, §§2–5",
+      "findingJa": "800ドル以下という理由だけで免税を適用しない。郵便の過渡的な税率を現在の取引に流用しない。"
+    },
+    {
+      "sourceId": "primary-us-nonpostal-suspension",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-24/html/2026-12670.htm",
+      "sections": "FR 2026-12670, Summary, Dates, 19 CFR 10.151",
+      "findingJa": "6月24日施行の郵便以外の少額免税停止と申告要件を照合した。取引ごとの申告方式と税率は個別に審査する。"
+    },
+    {
+      "sourceId": "primary-us-postal-suspension",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-24/html/2026-12669.htm",
+      "sections": "FR 2026-12669, Summary, Dates, 19 CFR 145.12, 145.31",
+      "findingJa": "郵便少額免税停止の6月24日と新郵便手続の7月24日を区別。簡易申告の金額基準だけでは適格とみなさない。"
+    },
+    {
+      "sourceId": "primary-us-postal-delayed-compliance",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-22/html/2026-21600.htm",
+      "sections": "FR 2026-21600, Summary, Dates",
+      "findingJa": "郵便手続の19 CFR 145.12(a)(2)(v)・(vi)の遵守期限を2027年1月20日と確認した。免税停止は維持される。"
+    },
+    {
+      "sourceId": "primary-us-postal-entry13-modification",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-22/html/2026-21570.htm",
+      "sections": "FR 2026-21570, Supplementary Information",
+      "findingJa": "Entry Type 13試行で電子PGA情報が未完の送信を暫定受理する取扱いを確認。実体要件は別に審査し、試行変更・終了の官報通知を次回も確認する。"
+    }
+  ],
+  "rules": [],
+  "productionAuthorized": false,
+  "timezone": "Asia/Tokyo"
+}

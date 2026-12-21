@@ -37,26 +37,26 @@ const digest = (value: string) => createHash("sha256").update(value).digest("hex
 const timeOk = (s: unknown): s is string =>
   typeof s === "string" && Number.isFinite(Date.parse(s)) && new Date(s).toISOString() === s;
 
-// The daily rotation continues even when a publisher repeatedly fails. Retry the oldest outstanding records first.
+// A delayed scheduled run can skip an entire UTC slot. Recover up to one
+// missed slot in addition to the regular rotation and short-term retries.
 export function watchCountries(now: Date, previous: ObservationLedger = emptyLedger()): string[] {
   const slot = Math.floor(now.getTime() / epochSlot) % dailySlots;
   const rotating = acquisitionCountries.filter((c) => c !== "KP" && !major.has(c));
   const due = new Set([...major, ...rotating.filter((_, i) => i % dailySlots === slot)]);
-  const retries = rotating
-    .filter((country) => {
-      const row = previous.countries[country];
-      if (!row || due.has(country) || now.getTime() - Date.parse(row.attemptedAt) < epochSlot / 2) return false;
-      return (
-        row.result === "incomplete" ||
-        (row.observedAt !== null && now.getTime() - Date.parse(row.observedAt) >= dailySlots * epochSlot)
-      );
-    })
-    .sort(
-      (a, b) =>
-        previous.countries[a]!.attemptedAt.localeCompare(previous.countries[b]!.attemptedAt) ||
-        a.localeCompare(b),
-    );
-  return [...due, ...retries.slice(0, 3)];
+  const oldestFirst = rotating
+    .filter(c => !due.has(c) && previous.countries[c])
+    .sort((a, b) => previous.countries[a]!.attemptedAt.localeCompare(previous.countries[b]!.attemptedAt) ||
+      a.localeCompare(b));
+  const missed: string[] = [], retries: string[] = [];
+  for (const country of oldestFirst) {
+    const row = previous.countries[country]!;
+    const age = now.getTime() - Date.parse(row.attemptedAt);
+    if (age >= dailySlots * epochSlot) missed.push(country);
+    else if (age >= epochSlot / 2 && row.result === "incomplete" && row.failures.length &&
+      row.failures.every(({ reason }) => /^SOURCE_(TIMEOUT|TRANSPORT_FAILED|BODY_READ_FAILED|(?:RANGE_)?(?:LENGTH_MISMATCH|HTTP_5[0-9]{2}))$/.test(reason)))
+      retries.push(country);
+  }
+  return [...due, ...missed.slice(0, Math.ceil(rotating.length / dailySlots)), ...retries.slice(0, 3)];
 }
 
 function documentList(assets: readonly ObservedAsset[]): ObservedAsset[] {

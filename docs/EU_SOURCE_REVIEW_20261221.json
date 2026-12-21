@@ -1,0 +1,70 @@
+{
+  "reviewedOn": "2026-12-21",
+  "reviewBy": "2026-12-28",
+  "timezone": "Asia/Tokyo",
+  "productionAuthorized": false,
+  "sources": [
+    {
+      "sourceId": "primary-eu-law",
+      "url": "https://eur-lex.europa.eu/eli/reg/2026/382/oj/eng",
+      "reviewedUrls": [
+        "https://eur-lex.europa.eu/eli/reg/2026/382/oj/eng/pdf#page=2",
+        "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32026R0382"
+      ],
+      "sections": "理事会規則2026/382 第1～4条、官報2～3頁",
+      "findingJa": "2026年7月1日から2028年7月1日未満、貨物の本体価格合計が150ユーロ以下で、IOSSによる輸入時VAT免除または法令上の郵便貨物に該当すれば、申告品目ごとに暫定関税3ユーロ。第3条の見直し規定だけで対象拡大や期間延長を適用しない。"
+    },
+    {
+      "sourceId": "primary-eu-guidance",
+      "url": "https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en",
+      "additionalUrl": "https://taxation-customs.ec.europa.eu/customs/eu-customs-reform_en",
+      "sections": "欧州委員会の暫定関税FAQ、EU Customs Reform の Latest news と Key documents",
+      "findingJa": "FAQで金額と閾値を確認。手数料を提案段階とする旧説明は採用せず、委員会の改革ページに掲載された最終法令で確認した。"
+    },
+    {
+      "sourceId": "primary-eu-declaration-item",
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2026/1022/oj/eng",
+      "additionalUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1022R(01)",
+      "sections": "委任規則2026/1022 第1条第1号・第2条と2026年7月3日付訂正",
+      "findingJa": "7月から通常申告では距離販売と特恵適用の有無を確認する。輸送方法だけでは決められない。申告品目の区分には分類と記述、および申告上必要な場合の原産地を使う。商品識別情報の対象規定は11月から適用。訂正は採択日に関するもので適用日は変わらない。"
+    },
+    {
+      "sourceId": "primary-eu-union-handling-fee",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602152",
+      "reviewedUrls": [
+        "https://eur-lex.europa.eu/eli/reg_del/2026/2152/oj/eng",
+        "https://publications.europa.eu/resource/cellar/b3db5c06-d339-11f1-9458-01aa75ed71a1.0006.01/DOC_1"
+      ],
+      "sections": "委任規則2026/2152 第1～2条、実施規則2026/2403 第1条第3号・第2条",
+      "findingJa": "2026年11月1日から対象の申告品目ごとに2ユーロ。申告コードF00の取扱手数料は暫定関税と別に適用を確認する。"
+    },
+    {
+      "sourceId": "primary-eu-duty-handling-guidance",
+      "url": "https://taxation-customs.ec.europa.eu/document/download/053e5b4e-f0be-4f20-9a23-3e3b659a6676_en?filename=Customs+Guidance+on+EUR+3+customs+duty.pdf",
+      "sections": "欧州委員会の2026年10月5日版実務指針 §§5.2, 5.4",
+      "findingJa": "数量から申告明細数を算出しない。IOSSを利用した取引と、IOSSを使わずH1で特恵を申告する取引を区別する。特恵が適用されても距離販売の取扱手数料は別途確認する。"
+    },
+    {
+      "sourceId": "primary-eu-taric-scope",
+      "url": "https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-customs/eu-customs-tariff-taric_en",
+      "sections": "TARIC の Categories of measures",
+      "findingJa": "TARICにはEU共通の関税措置や輸入制限等が収録される。加盟国のVATや物品税の税率は含まれない。"
+    }
+  ],
+  "rules": [
+    {
+      "id": "EU_TEMP_LOW_VALUE",
+      "sourceIds": [
+        "primary-eu-law",
+        "primary-eu-guidance",
+        "primary-eu-declaration-item"
+      ],
+      "currency": "EUR",
+      "threshold": "150",
+      "flatDuty": "3",
+      "decisionJa": "通常商品を対象とする域外からのB2C取引に限定した暫定関税の概算を維持する。登録済みIOSSの利用または通常申告での対象確認に加え、確認済みの分類と申告明細数が必要。",
+      "limitsJa": "個別の申告内容と特恵、取扱手数料、VAT、支払総額は確定しない。官報と委員会の掲載資料を照合した範囲に限り、加盟国の全運用変更を網羅しない。"
+    }
+  ],
+  "held": []
+}

@@ -7,7 +7,7 @@ import type {
   Locale,
   Charge,
 } from "./types.ts";
-import { currentRule, sourcesCurrent } from "./dataset.ts";
+import { currentRule, endOfDayJst, reviewAsOf, sourcesCurrent, todayJst } from "./dataset.ts";
 import { parseShipment, InputError } from "./schema.ts";
 import { minor, money, tax } from "./money.ts";
 import { message } from "./messages.ts";
@@ -131,6 +131,7 @@ export function assess(
     ]);
   }
   const cif = goods + freight + insurance;
+  const reviewedOn = todayJst(now);
   const result: Assessment = {
     schemaVersion: "1.0",
     ruleSetVersion: data.version,
@@ -193,7 +194,7 @@ export function assess(
     result.sourceIds = [...new Set(result.sourceIds)];
     result.sources = data.sources.filter((source) =>
       result.sourceIds.includes(source.id),
-    );
+    ).map(source => reviewAsOf(data, source, reviewedOn));
     result.documents = [...new Set(result.documents)];
     result.questions = result.findings
       .filter((f) => f.severity !== "info")
@@ -222,10 +223,10 @@ export function assess(
     const limit = [
       r.reviewBy,
       ...r.sourceIds.map(
-        (id) => data.sources.find((x) => x.id === id)!.reviewBy,
+        (id) => reviewAsOf(data, data.sources.find((x) => x.id === id)!, reviewedOn).reviewBy,
       ),
     ].sort()[0]!;
-    const reviewEnd = Date.parse(limit + "T23:59:59+09:00");
+    const reviewEnd = endOfDayJst(limit);
     const legalEnd = r.validTo
       ? Date.parse(r.validTo + "T00:00:00+09:00")
       : Infinity;
@@ -548,7 +549,12 @@ export function assess(
       note("TRANSACTION_REVIEW");
       return finish();
     }
-    if (goods > minor(r.threshold, s.currency)) {
+    if (customs !== undefined && !s.customsValueConfirmed) {
+      note("CUSTOMS_VALUE_REQUIRED");
+      return finish();
+    }
+    const threshold = minor(r.threshold, s.currency);
+    if (goods > threshold || (customs !== undefined && customs > threshold)) {
       note("THRESHOLD_EXCEEDED");
       return finish();
     }

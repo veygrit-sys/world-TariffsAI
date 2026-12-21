@@ -178,7 +178,14 @@ export interface Rule {
   reviewBy: string;
   sourceIds: string[];
 }
+export interface ReviewHistoryEntry {
+  reviewedOn: string;
+  previousReviewBy: string;
+  sourceIds: string[];
+  ruleIds: string[];
+}
 export interface Dataset {
+  reviewHistory?: readonly ReviewHistoryEntry[];
   version: string;
   countries: Country[];
   supplementalRegions: SupplementalRegion[];

@@ -1,4 +1,4 @@
-import { todayJst } from "./dataset.ts";
+import { endOfDayJst, todayJst } from "./dataset.ts";
 import { hasRequiredImportCodeLength, isPublishedTariff } from "./duty-scenario.ts";
 import { assess } from "./engine.ts";
 import { minor, money } from "./money.ts";
@@ -162,7 +162,7 @@ export function checkoutPreview(
     requestDigest: assessment.requestDigest,
     assessedAt: assessment.assessedAt,
     expiresAt: tariffThrough ? new Date(Math.min(
-      Date.parse(assessment.expiresAt), Date.parse(tariffThrough + "T23:59:59.999+09:00") + 1,
+      Date.parse(assessment.expiresAt), endOfDayJst(tariffThrough),
     )).toISOString() : assessment.expiresAt,
     importDate: assessment.importDate,
     route: assessment.route,

@@ -14,8 +14,8 @@ import subprocess
 import tempfile
 from urllib.parse import urljoin
 from urllib.error import HTTPError
-from urllib.request import Request, build_opener
-from .feeds import WATCH, NoRedirect, confirm_cached_lines, download, download_document, freshness, install_lines
+from urllib.request import Request
+from .feeds import WATCH, confirm_cached_lines, download, download_document, freshness, install_lines, read_http
 from .store import EU, digest, require, utc
 
 
@@ -161,13 +161,18 @@ def refresh_national(db, feed, ledger):
         suffix = "/tables/commodities-report/data?format=csv&download"
         latest = base + "latest" + suffix
         # Permit only the catalogue's same-host redirect to an immutable numbered edition.
-        try:
-            with build_opener(NoRedirect()).open(Request(latest, method="HEAD"), timeout=20) as reply:
-                target = reply.geturl()
-        except HTTPError as err:
-            if err.code not in (301, 302, 303, 307, 308):
-                raise
-            target = urljoin(latest, err.headers.get("Location", ""))
+        for method in ("HEAD", "GET"):
+            request = Request(latest, method=method, headers={"User-Agent": "Veygrit-Customs/1"})
+            try:
+                target = read_http(request, lambda reply: reply.geturl(), timeout=20)
+            except HTTPError as err:
+                with err:
+                    if method == "HEAD" and err.code in (405, 501):
+                        continue
+                    if err.code not in (301, 302, 303, 307, 308):
+                        raise
+                    target = urljoin(latest, err.headers.get("Location", ""))
+            break
         require(
             re.fullmatch(re.escape(base) + r"v[0-9]+(?:\.[0-9]+){1,4}" + re.escape(suffix), target),
             "unrecognized UK dataset edition",

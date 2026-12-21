@@ -17,7 +17,7 @@ import { coverageLedger } from "./coverage-ledger.ts";
 import { tariffEvidence } from "./tariff-evidence.ts";
 import { ask, classify } from "./assistant.ts";
 import { InputError } from "./schema.ts";
-import { todayJst } from "./dataset.ts";
+import { currentRule, reviewAsOf, todayJst } from "./dataset.ts";
 import { loadTariffCatalog, type TariffCatalog } from "./tariffs.ts";
 import { ClassificationCatalog, loadClassificationCatalog } from "./classification-catalog.ts";
 import { proposeClassification } from "./classification.ts";
@@ -159,7 +159,10 @@ export function createHandler(options: HandlerOptions) {
           },
           id,
         );
-      if (path === "/v1/coverage" && request.method === "GET")
+      if (path === "/v1/coverage" && request.method === "GET") {
+        const reviewedOn = todayJst(now);
+        const imports = classificationRollout({ hsEdition: "all", direction: "import", limit: 1 },
+          classificationCatalog, options.dataset, now);
         return reply(
           200,
           {
@@ -175,6 +178,16 @@ export function createHandler(options: HandlerOptions) {
               (c) => c.verification === "inherited_research",
             ).length,
             calculationRuleIds: options.dataset.rules.map((r) => r.id),
+            reviewedOn,
+            currentCalculationRuleIds: options.dataset.rules
+              .filter(rule => currentRule(options.dataset, rule.id, reviewedOn, now)).map(rule => rule.id),
+            importClassification: {
+              catalogVersion: imports.catalogVersion,
+              hsEdition: imports.hsEdition,
+              destinationsWithCandidates: imports.totals.byStatus.candidate_references,
+              destinationsRequiringSourceReview: imports.totals.byStatus.source_review_required,
+              rolloutPath: "/v1/classification/rollout?direction=import&hsEdition=all",
+            },
             commerciallyAuthorisedRoutes: 0,
             allWorldTaxRatesComplete: false,
             tariffCoveragePath: "/v1/tariffs/coverage",
@@ -197,8 +210,11 @@ export function createHandler(options: HandlerOptions) {
           },
           id,
         );
-      if (path === "/v1/sources" && request.method === "GET")
-        return reply(200, { sources: options.dataset.sources }, id);
+      }
+      if (path === "/v1/sources" && request.method === "GET") {
+        const reviewedOn = todayJst(now);
+        return reply(200, { sources: options.dataset.sources.map(s => reviewAsOf(options.dataset, s, reviewedOn)) }, id);
+      }
       if (path === "/v1/tariffs/coverage" && request.method === "GET")
         return reply(200, tariffs.coverage(), id);
       if ([

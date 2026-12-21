@@ -42,7 +42,10 @@ test("notifier creates one issue, updates unchanged runs without comments, alert
   assert.equal(api.comments.length, 1);
   assert.match(api.comments[0]!, /\*\*due\*\*/);
   await updateReviewIssue(report("2026-11-21"), api.options);
-  assert.equal(api.comments.length, 1);
+  assert.equal(api.comments.length, 2);
+  assert.match(api.comments[1]!, /Primary sources \| 1 \| 0 \| 0/);
+  await updateReviewIssue(report("2026-11-22"), api.options);
+  assert.equal(api.comments.length, 2);
 });
 
 test("review resolution closes the issue; repeated clear is inert; recurrence reopens the same issue", async () => {
@@ -87,8 +90,8 @@ test("ambiguous duplicate tracking issues fail rather than updating unrelated re
   await assert.rejects(updateReviewIssue(report(), api.options), /MULTIPLE_DATA_REVIEW_TRACKING_ISSUES/);
 });
 
-function classificationReport(date = "2026-11-18") {
-  return createDataReviewReport(base, { date, classificationSources: [{
+function classificationReport(date = "2026-11-18", rules: typeof data.rules = []) {
+  return createDataReviewReport({ ...base, rules }, { date, classificationSources: [{
     id: "classification-source", title: "Classification source", url: "https://example.test/classification",
     kind: "classification_ruling", countries: ["JP"], direction: "import", hsEdition: "HS2022",
     checkedOn: "2026-11-01", reviewBy: "2026-12-01", effectiveFrom: "2026-11-01",
@@ -140,6 +143,21 @@ test("classification deadline metadata and partition membership must agree", () 
   }
   const wrongPartition = { ...current, classificationSourcesDueToday: current.classificationSourcesUpcoming };
   assert.throws(() => parseNotificationReport(wrongPartition), /DATA_REVIEW_REPORT/);
+  const today = classificationReport("2026-11-20");
+  const conflicts = { ...today, classificationSourcesDueToday: [
+    { ...today.classificationSourcesDueToday[0]!, reviewBy: "2026-11-30" },
+  ] };
+  assert.throws(() => parseNotificationReport(conflicts), /INCONSISTENT_DATA_REVIEW_REPORT/);
+});
+
+test("a record cannot be both due and upcoming even with different review dates", async () => {
+  const api = github();
+  const today = report("2026-11-20");
+  const conflicting = { ...today, primarySourcesUpcoming: [
+    { ...today.primarySourcesDueToday[0]!, reviewBy: "2026-11-21" },
+  ] };
+  await assert.rejects(updateReviewIssue(conflicting, api.options), /INCONSISTENT_DATA_REVIEW_REPORT/);
+  assert.equal(api.calls.length, 0);
 });
 
 test("reference alerts identify covered countries, persist through source refresh and deduplicate unchanged runs", async () => {
@@ -177,17 +195,39 @@ test("scope, version, data and inclusive dates must agree before a coverage noti
   assert.equal(api.issues[0]!.state, "open");
 });
 
-test("a standing coverage warning does not mask a newly due primary source", async () => {
+test("a standing coverage warning does not mask a newly due or expired primary source", async () => {
   const api = github();
   const dataset = { ...base, customsFeeReferences: [data.customsFeeReferences![0]!], sources: [{
     id: "upcoming", title: "Source", url: "https://example.test/source", verification: "primary_rechecked" as const,
     checkedOn: "2026-11-14", reviewBy: "2026-11-20",
   }] };
-  for (const date of ["2026-11-19", "2026-11-20", "2026-11-21"]) {
+  for (const date of ["2026-11-19", "2026-11-20", "2026-11-20", "2026-11-21", "2026-11-22"]) {
     const result = createDataReviewReport(dataset, { date });
     assert.equal(result.status, "due");
     await updateReviewIssue(result, api.options);
   }
-  assert.equal(api.comments.length, 1);
+  assert.equal(api.comments.length, 2);
   assert.match(api.comments[0]!, /2026-11-20/);
+  assert.match(api.comments[1]!, /2026-11-21/);
+  assert.match(api.issues[0]!.body, /Customs fees \| 1 \| 0 \| 0/);
+});
+
+test("rule and catalog expirations each alert once under a standing due status", async () => {
+  const api = github();
+  const rules = Array.from({ length: 22 }, (_, i) => ({
+    ...data.rules[0]!, id: "rule-" + i, reviewBy: i === 0 ? "2026-11-22" : "2026-11-15",
+  }));
+  for (const date of ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24"]) {
+    const snapshot = classificationReport(date, rules);
+    await updateReviewIssue(snapshot, api.options);
+    snapshot.activeRulesDue.reverse();
+    snapshot.activeRulesExpired.reverse();
+    await updateReviewIssue(snapshot, api.options);
+  }
+  assert.equal(api.comments.length, 3);
+  assert.match(api.comments[0]!, /Classification sources \| 1 \| 0 \| 0/);
+  assert.match(api.comments[1]!, /Current rules \| 21 \| 1 \| 0/);
+  assert.match(api.comments[2]!, /Current rules \| 22 \| 0 \| 0/);
+  assert.match(api.issues[0]!.body, /Expired current rules \(22\)/);
+  assert.match(api.issues[0]!.body, /2 more/);
 });

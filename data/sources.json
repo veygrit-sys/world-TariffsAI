@@ -565,7 +565,7 @@
     "url": "https://eur-lex.europa.eu/eli/reg/2026/382/oj/eng",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-02"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-eu-guidance",
@@ -573,7 +573,7 @@
     "url": "https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-02"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-gb-sale",
@@ -581,7 +581,7 @@
     "url": "https://www.gov.uk/guidance/vat-and-overseas-goods-sold-directly-to-customers-in-the-uk",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-11"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-gb-rate",
@@ -589,7 +589,7 @@
     "url": "https://www.gov.uk/tax-on-shopping/vat-duties",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-11"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-gb-delivery",
@@ -597,7 +597,7 @@
     "url": "https://www.gov.uk/guidance/vat-on-postage-delivery-and-direct-marketing-notice-70024",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-11"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-gb-duty",
@@ -605,7 +605,7 @@
     "url": "https://www.gov.uk/goods-sent-from-abroad/tax-and-duty",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-11"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-sg-lvg",
@@ -613,7 +613,7 @@
     "url": "https://www.customs.gov.sg/personal-shipment/buying-from-overseas/gst-on-low-value-goods/",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-11"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-sg-rate",
@@ -621,7 +621,7 @@
     "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/consumers/consumers-importing-goods-into-singapore",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-11"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-jp-relief",
@@ -629,7 +629,7 @@
     "url": "https://www.customs.go.jp/english/c-answer_e/imtsukan/1006_e.htm",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-11"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-cn-limit",
@@ -637,7 +637,7 @@
     "url": "https://www.chinatax.gov.cn/chinatax/n810341/n810765/n3359382/201812/c4182338/content.html",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-11"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-cn-process",
@@ -645,7 +645,7 @@
     "url": "https://chinawto.mofcom.gov.cn/article/jsbl/zszc/202106/20210603070381.shtml",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-11"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-au-lvg",
@@ -653,7 +653,7 @@
     "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/importing/cost-of-importing-goods/gst-and-other-taxes/gst-on-low-value-goods",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-11"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-au-post",
@@ -661,7 +661,7 @@
     "url": "https://www.abf.gov.au/buying-online-subsite/Pages/importing-post-mail.aspx",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-11"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-nz-border",
@@ -669,7 +669,7 @@
     "url": "https://www.customs.govt.nz/sending-and-receiving/duty-and-gst/duty-and-allowances",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-11"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-nz-sale",
@@ -677,7 +677,7 @@
     "url": "https://www.ird.govt.nz/gst/gst-for-overseas-businesses/gst-on-low-value-imported-goods/when-to-charge-gst-on-low-value-imported-goods",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-11"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-us-de-minimis",
@@ -685,7 +685,7 @@
     "url": "https://www.whitehouse.gov/presidential-actions/2026/02/continuing-the-suspension-of-duty-free-de-minimis-treatment-for-all-countries/",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-02"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-wco-hs",
@@ -693,7 +693,7 @@
     "url": "https://www.wcoomd.org/en/topics/nomenclature/overview/harmonized_system_faq.aspx",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-11"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-wco-valuation",
@@ -701,7 +701,7 @@
     "url": "https://www.wcoomd.org/en/topics/valuation/overview/wto-valuation-agreement.aspx",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-11"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-wco-origin",
@@ -709,7 +709,7 @@
     "url": "https://www.wcoomd.org/en/topics/origin/overview/faq-origin.aspx",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-11"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-wco-clearance",
@@ -717,7 +717,7 @@
     "url": "https://www.wcoomd.org/~/media/wco/public/global/pdf/topics/wto-atf/dev/rkc-guidelines-ch3.pdf",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-11"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-upu-postal",
@@ -725,7 +725,7 @@
     "url": "https://www.upu.int/en/postal-solutions/technical-solutions/products/ead-customs-declarations-app",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-11"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-wto-advance-ruling",
@@ -733,7 +733,7 @@
     "url": "https://www.wto.org/english/docs_e/legal_e/downloads_e/tfa_en.pdf",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-11"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-us-hts",
@@ -741,7 +741,7 @@
     "url": "https://www.usitc.gov/faq/question/what_classification_good_i_am_trying_import_or.htm",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-11"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-jp-rates",
@@ -749,7 +749,7 @@
     "url": "https://www.customs.go.jp/english/summary/tariff.htm",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-11"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-cn-tariff-2026",
@@ -757,7 +757,7 @@
     "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202512/t20251231_3981044.htm",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-11"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-eu-taric-scope",
@@ -765,7 +765,7 @@
     "url": "https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-customs/eu-customs-tariff-taric_en",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-11"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-ch-assessment-bases",
@@ -773,7 +773,7 @@
     "url": "https://www.bazg.admin.ch/en/customs-assessment-bases-gross-weight-and-effective-weight",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-11"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-hk-cargo-clearance",
@@ -781,7 +781,7 @@
     "url": "https://www.customs.gov.hk/en/service-enforcement-information/cargo-clearance/",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-11",
-    "reviewBy": "2026-12-11"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-jp-kp-trade",
@@ -797,7 +797,7 @@
     "url": "https://eur-lex.europa.eu/eli/reg_del/2026/1022/oj/eng",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-12",
-    "reviewBy": "2026-12-02"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-eu-union-handling-fee",
@@ -805,7 +805,7 @@
     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602152",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-12",
-    "reviewBy": "2026-12-02"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-us-nonpostal-suspension",
@@ -813,7 +813,7 @@
     "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-24/html/2026-12670.htm",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-12",
-    "reviewBy": "2026-12-02"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-us-postal-suspension",
@@ -821,7 +821,7 @@
     "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-24/html/2026-12669.htm",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-12",
-    "reviewBy": "2026-12-02"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-us-postal-delayed-compliance",
@@ -829,7 +829,7 @@
     "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-22/html/2026-21600.htm",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-12",
-    "reviewBy": "2026-12-02"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-eu-duty-handling-guidance",
@@ -837,7 +837,7 @@
     "url": "https://taxation-customs.ec.europa.eu/document/download/053e5b4e-f0be-4f20-9a23-3e3b659a6676_en?filename=Customs+Guidance+on+EUR+3+customs+duty.pdf",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-22",
-    "reviewBy": "2026-12-02"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-us-postal-entry13-modification",
@@ -845,7 +845,7 @@
     "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-22/html/2026-21570.htm",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-22",
-    "reviewBy": "2026-12-02"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-jp-import-tax-calculation",
@@ -853,7 +853,7 @@
     "url": "https://www.customs.go.jp/tetsuzuki/c-answer/pdf/FAX1111.pdf",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-25",
-    "reviewBy": "2026-12-25"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-jp-ordinary-duty-election",
@@ -861,7 +861,7 @@
     "url": "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1001_jr.htm",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-25",
-    "reviewBy": "2026-12-25"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-jp-duty-rate-selection",
@@ -869,7 +869,7 @@
     "url": "https://www.customs.go.jp/tariff/mikata/mikata2_ex.htm",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-25",
-    "reviewBy": "2026-12-25"
+    "reviewBy": "2026-12-28"
   },
   {
     "id": "primary-jp-import-consumption-base",
@@ -877,6 +877,6 @@
     "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6563.htm",
     "verification": "primary_rechecked",
     "checkedOn": "2026-11-25",
-    "reviewBy": "2026-12-25"
+    "reviewBy": "2026-12-28"
   }
 ]

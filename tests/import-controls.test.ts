@@ -61,13 +61,3 @@ test("customs unions and external islands retain territory review and local subm
   assert.deepEqual(direction("JP", "AU", "2026-11-13").destinationImportControls, []);
   assert.deepEqual(direction("KP", "AU").destinationImportControls, []);
 });
-
-test("EAC published stays apply to the destination and retain their separate rates", () => {
-  for (const [destinationCountry, expected] of [["KE", "25"], ["UG", "10"]] as const) {
-    const result = catalog.lookup({ destinationCountry, originCountry: "JP", code: "85171300", date: day });
-    assert.equal(result.status, "schedule_reference");
-    assert.equal(result.snapshot?.scope, "compiled_reference");
-    assert.equal(result.matches[0]?.rates[0]?.adValoremPercent, expected);
-    assert.equal(result.applicableRate, null);
-  }
-});

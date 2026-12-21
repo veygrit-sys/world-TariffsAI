@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { readFileSync } from "node:fs";
 import { ask } from "../src/assistant.ts";
-import { currentRule } from "../src/dataset.ts";
+import { currentRule, reviewAsOf } from "../src/dataset.ts";
 import { createDataReviewReport } from "../src/data-review.ts";
 import { assess } from "../src/engine.ts";
 import { data, shipment } from "./helpers.ts";
@@ -62,15 +62,15 @@ test("the November 25 audit covers every renewed source and preserves first obse
   const audit = JSON.parse(readFileSync(new URL("../docs/EU_US_SOURCE_REVIEW_20261125.json", import.meta.url), "utf8"));
   assert.deepEqual(audit.sources.map((row: {sourceId: string}) => row.sourceId).sort(), [...targetIds].sort());
   assert.equal(audit.reviewedOn, "2026-11-25");
-  assert.equal(audit.dataset, data.version);
+  assert.equal(audit.dataset, "2026-11-25.v13");
   assert.equal(audit.reviewBy, "2026-12-02");
   for (const id of targetIds) {
     const source = data.sources.find(row => row.id === id)!;
-    assert.equal(source.reviewBy, audit.reviewBy, id);
+    assert.equal(reviewAsOf(data, source, audit.reviewedOn).reviewBy, audit.reviewBy, id);
     assert.equal(source.checkedOn, originalCheckedOn[id] ?? "2026-11-12", id);
   }
   const rule = data.rules.find(row => row.id === "EU_TEMP_LOW_VALUE")!;
-  assert.equal(rule.reviewBy, audit.reviewBy);
+  assert.equal(reviewAsOf(data, rule, audit.reviewedOn).reviewBy, audit.reviewBy);
   assert.equal(rule.validFrom, "2026-07-01");
   assert.equal(rule.validTo, "2028-07-01");
   const report = createDataReviewReport(data, { date: "2026-11-25" });
@@ -89,6 +89,7 @@ test("EU fails closed at the JST review boundary even for a backdated import", (
 
 test("EU legal end is exclusive independently of review deadlines (synthetic refreshed fixture)", () => {
   const synthetic = structuredClone(data);
+  delete synthetic.reviewHistory;
   for (const source of synthetic.sources) source.reviewBy = "2029-01-01";
   synthetic.rules.find(r => r.id === "EU_TEMP_LOW_VALUE")!.reviewBy = "2029-01-01";
   assert.equal(currentRule(synthetic, "EU_TEMP_LOW_VALUE", "2026-06-30", reviewedAt), null);

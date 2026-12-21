@@ -1,4 +1,4 @@
-import { todayJst } from "./dataset.ts";
+import { reviewAsOf, todayJst } from "./dataset.ts";
 import type { Dataset, Rule, Source } from "./types.ts";
 import type { ClassificationSource } from "./classification-types.ts";
 
@@ -73,8 +73,10 @@ export function createDataReviewReport(
     throw new Error("INVALID_REVIEW_WARNING_DAYS");
   const warnThrough = new Date(Date.parse(date + "T00:00:00Z") + warningDays * 86_400_000)
     .toISOString().slice(0, 10);
-  const sources = data.sources.filter(({ verification }) => verification === "primary_rechecked");
-  const rules = data.rules.filter(({ validFrom, validTo }) => validFrom <= date && (validTo === null || date < validTo));
+  const sources = data.sources.filter(({ verification }) => verification === "primary_rechecked")
+    .map(row => reviewAsOf(data, row, date));
+  const rules = data.rules.filter(({ validFrom, validTo }) => validFrom <= date && (validTo === null || date < validTo))
+    .map(row => reviewAsOf(data, row, date));
   const classificationSources = options.classificationSources ?? [];
   const sourceDeadline = ({ id, url, reviewBy }: Source): SourceReviewDeadline => ({ id, url, reviewBy });
   const classificationDeadline = ({ id, url, reviewBy, effectiveThrough }: ClassificationSource): ClassificationReviewDeadline => ({

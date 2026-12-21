@@ -34,6 +34,7 @@ export function loadDataset(): Dataset {
     "research-cards.json",
     "knowledge.json",
     "rules.json",
+    "review-history.json",
     "customs-asia.json",
     "customs-europe.json",
     "customs-americas.json",
@@ -64,6 +65,7 @@ export function loadDataset(): Dataset {
       ...read<Card[]>("research-cards.json"),
     ],
     rules: read<Rule[]>("rules.json"),
+    reviewHistory: read("review-history.json"),
   };
   validateDataset(data);
   const ids = new Set(data.sources.map((s) => s.id));
@@ -116,6 +118,26 @@ const jstDateFormatter = new Intl.DateTimeFormat("en-CA", {
 export function todayJst(now: Date): string {
   return jstDateFormatter.format(now);
 }
+/** Use the deadline known on the assessment date, including gaps before renewal.
+ * Never extend a shorter deadline supplied by an operator. */
+export function reviewAsOf<T extends Source | Rule>(data: Dataset, record: T, date: string): T {
+  let next: string | undefined;
+  let reviewBy = record.reviewBy;
+  for (const entry of data.reviewHistory ?? []) {
+    if (entry.reviewedOn <= date || (next && entry.reviewedOn >= next)) continue;
+    const ids = "verification" in record ? entry.sourceIds : entry.ruleIds;
+    if (!ids.includes(record.id)) continue;
+    next = entry.reviewedOn;
+    reviewBy = entry.previousReviewBy < record.reviewBy ? entry.previousReviewBy : record.reviewBy;
+  }
+  return reviewBy === record.reviewBy ? record : { ...record, reviewBy };
+}
+
+/** Exclusive end of the inclusive Japanese calendar day. */
+export function endOfDayJst(date: string): number {
+  return Date.parse(date + "T23:59:59.999+09:00") + 1;
+}
+
 export function sourcesCurrent(
   data: Dataset,
   ids: string[],
@@ -126,7 +148,8 @@ export function sourcesCurrent(
   return (
     ids.length > 0 &&
     ids.every((id) => {
-      const s = data.sources.find((x) => x.id === id);
+      const original = data.sources.find((x) => x.id === id);
+      const s = original && reviewAsOf(data, original, reviewedOn);
       return (
         !!s &&
         s.verification === "primary_rechecked" &&
@@ -150,8 +173,8 @@ export function currentRule(
       (!r.validTo || importDate < r.validTo),
   );
   if (candidates.length !== 1) return null;
-  const r = candidates[0]!;
   const reviewedOn = todayJst(now);
+  const r = reviewAsOf(data, candidates[0]!, reviewedOn);
   if (reviewedOn < r.checkedOn || reviewedOn > r.reviewBy || importDate > r.reviewBy) return null;
   if (!sourcesCurrent(data, r.sourceIds, importDate, now)) return null;
   return r;
