@@ -30,9 +30,9 @@ def clean(text):
     return " ".join(unescape(re.sub(r"<[^>]+>", "", text)).split()).strip(": ")
 
 
-def japanese(raw, chapter):
+def japanese(raw, chapter, numbers=None):
     table = raw.decode("cp932")
-    stack, heading, found = [], None, {}
+    stack, heading, found, current = [], None, {}, None
     for row in re.findall(r"<tr\b[^>]*>(.*?)</tr>", table, re.S):
         cells = re.findall(
             r'<td class="shell_var1_(CSTNO|ITEM_NAME|HSCODE)[^"]*" [^>]*?(?:padding-left:(\d+)em;")?>(.*?)</td>', row, re.S)
@@ -43,6 +43,13 @@ def japanese(raw, chapter):
         level, label = int(cells[2][1] or "0"), clean(cells[2][2])
         if len(code) == 4:
             stack, heading = [], code
+        if code:
+            current = code if re.fullmatch(r"[0-9]{6}", code) else None
+        suffix = clean(cells[1][2])
+        if suffix and numbers is not None:
+            check(current and current.startswith(chapter) and re.fullmatch(r"[0-9]{3}", suffix),
+                  "orphaned or invalid Japanese suffix")
+            numbers.add(current + suffix)
         if not label:
             continue
         stack = stack[:level] + [label]
@@ -82,20 +89,40 @@ def structure(raw):
     return set(codes)
 
 
-def uk_prefixes(rows):
-    return {r["item_id"][:6] for r in rows if re.fullmatch(r"[0-9]{10}", r["item_id"])
+def uk_numbers(rows):
+    return {r["item_id"] for r in rows if re.fullmatch(r"[0-9]{10}", r["item_id"])
             and r["suffix"] == "80" and r["validity_start"] <= DAY
             and (r["validity_end"] == "#NA" or r["validity_end"] >= DAY)}
+
+
+def uk_prefixes(rows):
+    return {number[:6] for number in uk_numbers(rows)}
+
+
+def us_numbers(rows):
+    numbers = set()
+    for row in rows:
+        number = row["htsno"].replace(".", "")
+        if not number or len(number) <= 6:
+            continue
+        check(re.fullmatch(r"[0-9]{8}([0-9]{2})?", number), "unexpected HTS number")
+        # Keep the eight-digit rate line, even when only the statistical line is printed.
+        # Never infer a ten-digit suffix, including in Chapter 91.
+        numbers.update((number[:8], number))
+    return numbers
 
 
 def build(root):
     hashes = {k: sha256((root / k).read_bytes()).hexdigest() for k in SOURCES}
     codes = structure(json.loads((root / "un.json").read_bytes()))
-    jp = {c: path for ch in CHAPTERS for c, path in japanese((root / f"jp{ch}.htm").read_bytes(), ch).items()}
+    jp_numbers = set()
+    jp = {c: path for ch in CHAPTERS for c, path in japanese((root / f"jp{ch}.htm").read_bytes(), ch, jp_numbers).items()}
     check(jp.keys() == codes - {"271600"}, "Japanese code set changed")
-    us = english(json.loads((root / "us.json").read_bytes()), jp)
+    us_rows = json.loads((root / "us.json").read_bytes())
+    us = english(us_rows, jp)
     with (root / "uk.csv").open(encoding="utf-8-sig", newline="") as stream:
-        gb = uk_prefixes(csv.DictReader(stream))
+        gb_numbers = {n for n in uk_numbers(csv.DictReader(stream)) if n[:6] in codes}
+    gb = {n[:6] for n in gb_numbers}
     check(us.keys() == codes and codes <= gb, "US or UK code set changed")
     results = {}
     for first, last in [("01","24"), ("25","49"), ("50","79"), ("80","97")]:
@@ -106,6 +133,11 @@ def build(root):
             rows.append([code, *[[labels.setdefault(s, len(labels)) for s in path] for path in paths],
                          [c for c, lines in (("JP", jp), ("US", us), ("GB", gb)) if code in lines]])
         results[first + "-" + last] = {"labels": list(labels), "rows": rows}
+    # Only reference numbers. UK item identifiers may include intermediate nodes.
+    for market, numbers, prefixes in [("JP", jp_numbers, set(jp)), ("US", us_numbers(us_rows), codes),
+                                      ("GB", gb_numbers, codes)]:
+        check({n[:6] for n in numbers} == prefixes, "national coverage changed in " + market)
+        results["numbers-" + market] = sorted(numbers)
     results["sources"] = {"edition": "HS2022", "observedOn": DAY,
                           "documents": [{"url": url, "sha256": hashes[k]} for k, url in SOURCES.items()]}
     return results

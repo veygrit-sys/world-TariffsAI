@@ -31,3 +31,21 @@ class ProductIndexTests(TestCase):
         self.assertEqual(uk_prefixes([row]), {"610910"})
         self.assertEqual(uk_prefixes([dict(row, validity_end="2026-12-20"), dict(row, suffix="10"),
                                      dict(row, validity_start="2026-12-22")]), set())
+
+    def test_publication_suffixes_keep_zeros_and_do_not_cross_headings(self):
+        from operations.hs_products import us_numbers
+
+        def row(code, suffix, label):
+            return (f'<tr><td class="shell_var1_CSTNO tdf" style="">{code}</td>'
+                    f'<td class="shell_var1_HSCODE" style="">{suffix}</td>'
+                    f'<td class="shell_var1_ITEM_NAME" style="">{label}</td></tr>')
+
+        data = row("61.09", "", "A") + row("6109.10", "", "B") + row("", "010", "C") + row("", "010", "D")
+        numbers = set()
+        japanese(data.encode(), "61", numbers)
+        self.assertEqual(numbers, {"610910010"})
+        for invalid in [row("61.10", "123", "E"), row("", "10", "E")]:
+            with self.assertRaises(ValueError):
+                japanese((data + invalid).encode(), "61", set())
+        self.assertEqual(us_numbers([{"htsno": "9102.11.10"}, {"htsno": "8517.13.00.00"}]),
+                         {"91021110", "85171300", "8517130000"})

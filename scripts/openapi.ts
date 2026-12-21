@@ -884,9 +884,11 @@ const doc = {
     ),
     "/v1/classification/products": {
       get: {
-        summary: "Search the dated HS2022 bilingual reference index by name, chapter or code",
+        summary: "Search the dated HS2022 index, optionally verifying a market-specific publication number",
         parameters: [
           { name: "q", in: "query", schema: { type: "string", maxLength: 100 } },
+          { name: "market", in: "query", description: "Required to look up published JP (9), US (8/10) or GB (10) digit numbers. UK IDs include hierarchy nodes. No determination of declarability.",
+            schema: { type: "string", enum: ["JP", "US", "GB"] } },
           { name: "chapter", in: "query", schema: { type: "string", pattern: "^[0-9]{2}$" } },
           { name: "limit", in: "query", schema: { type: "integer", minimum: 1, maximum: 100, default: 20 } },
           { name: "offset", in: "query", schema: { type: "integer", minimum: 0, maximum: 5612, default: 0 } },
@@ -896,9 +898,12 @@ const doc = {
             edition: { const: "HS2022" }, observedOn: date, catalogSize: nonNegativeInteger, total: nonNegativeInteger,
             offset: nonNegativeInteger, limit: nonNegativeInteger,
             chapters: array(record({ chapter: string, nameJa: string, count: nonNegativeInteger })),
-            items: array(record({ hs6: { type: "string", pattern: "^[0-9]{6}$" }, heading: string,
+            items: array({ ...record({ hs6: { type: "string", pattern: "^[0-9]{6}$" }, heading: string,
               pathJa: array(string), pathEn: array(string), aliases: array(string),
-              countries: array({ enum: ["JP", "US", "GB"] }), sourceUrl: { type: "string", format: "uri" } })),
+              countries: array({ enum: ["JP", "US", "GB"] }), sourceUrl: { type: "string", format: "uri" },
+              publication: record({ market: { enum: ["JP", "US", "GB"] },
+                numbers: array({ type: "string", pattern: "^[0-9]{8,10}$" }), url: { type: "string", format: "uri" } }) }),
+              required: ["hs6", "heading", "pathJa", "pathEn", "aliases", "countries", "sourceUrl"] }),
             classificationConfirmed: { const: false }, approvalGranted: { const: false },
             shippingAuthorized: { const: false }, declarationAuthorized: { const: false },
           })), ...errors,

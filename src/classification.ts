@@ -197,6 +197,7 @@ export interface ClassificationCandidateAnalysis {
 export function analyzeClassificationCandidates(
   input: unknown, catalog: ClassificationCatalog, data: Dataset = loadDataset(), now = new Date(),
   keywordScope: "product" | "description" = "product",
+  allowedHs6?: ReadonlySet<string>,
 ): ClassificationCandidateAnalysis {
   const request = parseClassificationRequest(input, data);
   const { product, context } = request;
@@ -218,6 +219,7 @@ export function analyzeClassificationCandidates(
   const searchable = normalizeClassificationText(keywordScope === "description" ? product.description :
     [product.description, ...Object.values(product.attributes)].join(" "));
   const rankedCandidates = catalog.rules.flatMap((rule) => {
+    if (allowedHs6 && !allowedHs6.has(rule.hs6)) return [];
     const candidate = rankRule(rule, request, catalog, today, findings, searchable);
     return candidate ? [candidate] : [];
   });

@@ -1,0 +1,833 @@
+{
+  "version": 1,
+  "catalogVersion": "2026-11-18.classification-v6",
+  "sourceCount": 14,
+  "documentCount": 37,
+  "statusCounts": {
+    "body_received": 27,
+    "http_503": 9,
+    "http_404": 1
+  },
+  "documentsWithCodeHits": 11,
+  "approved": false,
+  "updatesCatalog": false,
+  "documents": [
+    {
+      "ids": [
+        "km-customs-tariff-v2022-reference"
+      ],
+      "expected": [
+        "090111",
+        "090240",
+        "090300"
+      ],
+      "observedAt": "2026-12-21T07:21:48.242898+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 19935684,
+      "sha256": "39358f7ac01192722c76bf9f11a28247aaea958556d02f960383c5e3a3bbb680",
+      "codeHits": {
+        "090111": 78,
+        "090240": 78,
+        "090300": 78
+      },
+      "missingCodes": [],
+      "urlSha256": "03328715c3e766e57c6c0ac449f142d41af66d0e64288de1014358e8cc517b98"
+    },
+    {
+      "ids": [
+        "cv-dnre-coffee-hs2022-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:20:53.730161+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 574662,
+      "sha256": "ad1f6dedf1316ee840360c001db273ff9e04cc24e54f9a76a2044b9dbb7ca396",
+      "codeHits": {
+        "090111": 17,
+        "090121": 18,
+        "090122": 18
+      },
+      "missingCodes": [],
+      "urlSha256": "0a20de04b61468366d0b6b5690684867a4319fba1be99b7b3aeff531da81856b"
+    },
+    {
+      "ids": [
+        "mg-customs-coffee-hs2022-202607"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:21:52.483545+00:00",
+      "state": "http_503",
+      "urlSha256": "0d0fadcc8af42186d52481aa6fcf8e34737c2566726ca0a8b472a80fb9b15bd7"
+    },
+    {
+      "ids": [
+        "ae-dubai-coffee-correlation-v3-3"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:22:00.312603+00:00",
+      "state": "http_503",
+      "urlSha256": "214f128f664cdebddc4f92ec130c4fc4ce204d9f530f99bebe76bbbd0f72d351"
+    },
+    {
+      "ids": [
+        "do-dga-arancel2022-official-publication"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:21:18.594599+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 25758,
+      "sha256": "0739ba8005eebe8aec4845c42c45d39840f82db271f6cca08ac2166deafe5469",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "urlSha256": "257386a3affee76e7b71aefc7196a420ad0daae9d7fa653cd429dbfdffc5466b"
+    },
+    {
+      "ids": [
+        "la-moci-ahtn2022-coffee",
+        "la-moci-ahtn2022-index"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:22:14.688737+00:00",
+      "state": "body_received",
+      "format": "other",
+      "size": 4351850,
+      "sha256": "fa5dd0832367cd951ce9eaf6ebb9fc1cc8982e06e812b8e3fda3bab413336a36",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "urlSha256": "2e7ecdc45eca6122587b5b68b82a4d35a8163f4fe5a27118c326e6322aa1eac3"
+    },
+    {
+      "ids": [
+        "la-moci-ahtn2022-index"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:21:12.494104+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 1254128,
+      "sha256": "ea2d147935747d0e708fa418782fffc5b7fa34b91442acfcbc0f25c9795c8aba",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "urlSha256": "3b20a741817122641a09e12ebfdbcaf2320ca88f83e97bb61effa7497440efe9"
+    },
+    {
+      "ids": [
+        "sd-customs-published-tariff-2017-reference"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:21:29.552171+00:00",
+      "state": "body_received",
+      "format": "text",
+      "size": 36586,
+      "sha256": "5276839f00c91a86bacb4c5d5ac466276fbb21a6c24bb53dfb3e4a68bf01abcc",
+      "codeHits": {
+        "090111": 1,
+        "090121": 1,
+        "090122": 1
+      },
+      "missingCodes": [],
+      "urlSha256": "4609ec17f0993851b2703569783f68950d45be617ae02b5906d3db4ee4e14948"
+    },
+    {
+      "ids": [
+        "caricom-cet-hs2022-coffee-for-vc"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:20:53.737290+00:00",
+      "state": "http_503",
+      "urlSha256": "4b5dd01dcafd4a31c1906b4799682c88c291a8137c169fd182ab815d1d118152"
+    },
+    {
+      "ids": [
+        "ae-dubai-coffee-correlation-v3-3",
+        "ae-dubai-gcc-hs2022-transition-guide"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:22:00.812995+00:00",
+      "state": "http_503",
+      "urlSha256": "4bc60e19a38378ae19b5394dfe412c0a3983a1f29a1e325cc9ee513fd31fb5a4"
+    },
+    {
+      "ids": [
+        "mg-customs-coffee-hs2022-202607"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:21:02.391418+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 864558,
+      "sha256": "39e20bf49b4f12bfb76ea6772946f3597594137d291879e2cd9866bd46d8b149",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "urlSha256": "563f4ce9dca045cdba8aad9f28486086f5cd04b8f5646ad7914d61c3a43cc582"
+    },
+    {
+      "ids": [
+        "do-dga-arancel2022-coffee",
+        "do-dga-arancel2022-official-publication"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:12:56.324736+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 6049029,
+      "sha256": "99def5010dddf0b8b035bc81e5fc2ea8a32abecd3354c3b0ee2fee7757cbe9b6",
+      "codeHits": {
+        "090111": 77,
+        "090121": 77,
+        "090122": 77
+      },
+      "missingCodes": [],
+      "urlSha256": "5890009db06a90a05ca553d0adb700fd24557e6dcf2cbd9f9b0decbda739fbb9"
+    },
+    {
+      "ids": [
+        "cv-boe-hs2022-adoption-2025",
+        "cv-dnre-coffee-hs2022-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:20:53.736506+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 4018954,
+      "sha256": "86a99336d3a0fa7e287f4f22342298b0a6cc1747bec738b2532faeeea3179fc1",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "urlSha256": "5fe08c00990a88bbd19cdd459bb5521f1d6f83137bbd86e435a858b6e0c3f9f8"
+    },
+    {
+      "ids": [
+        "sd-customs-published-tariff-2017-reference"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:21:25.047650+00:00",
+      "state": "http_404",
+      "urlSha256": "6404a4036547b61efa4c1f2c54daf14eb8a15d082c29d1d8f76ac2e359fa5754"
+    },
+    {
+      "ids": [
+        "do-dga-arancel2022-official-publication"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:21:40.896918+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 75133,
+      "sha256": "7a5d60df2f1c5b4b974ff789556edf5364d9f7e1313141de477084dab63322e6",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "urlSha256": "6a788e80e46d1f93ecb7d58ffaa67ee4b90a0dec96b22bf6510ad6f8fb6e79cd"
+    },
+    {
+      "ids": [
+        "ae-dubai-coffee-correlation-v3-3"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:21:16.855590+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 59107,
+      "sha256": "6419820d578fd3211b023d7c6f817b08f1aadbfd9cb571d65168508c8ad8047b",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "urlSha256": "6ce72b19d5d45dc6f3e636ac832129e0dbd4e8a91afb46794af49f885da49441"
+    },
+    {
+      "ids": [
+        "ae-dubai-coffee-correlation-v3-3"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:14:15.464423+00:00",
+      "state": "http_503",
+      "urlSha256": "7509500b169a7e0d6829af499291e3e7b27d2773e081b997281c1d123d855f0b"
+    },
+    {
+      "ids": [
+        "la-moci-ahtn2022-index"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:22:17.245696+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 343770,
+      "sha256": "36d9f81065207f889840216663c77a1d9b2fe2f0560b9396e64f3a5f447f50aa",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "urlSha256": "9a4ef5367f371af196422168a49dcff4f30f085977fbe95377d9f9c879d0f749"
+    },
+    {
+      "ids": [
+        "caricom-cet-hs2022-coffee-for-vc",
+        "cv-boe-hs2022-adoption-2025",
+        "cv-dnre-coffee-hs2022-2026",
+        "do-dga-arancel2022-official-publication",
+        "mg-customs-coffee-hs2022-202607",
+        "vc-customs-classification-coffee",
+        "vc-customs-hs2022-adoption-act21"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:22:20.806296+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 38608,
+      "sha256": "9c0539b85007b36d55dd672f3090c84f882079bff893485cb2708d07ef109044",
+      "codeHits": {
+        "090111": 1,
+        "090121": 1,
+        "090122": 1
+      },
+      "missingCodes": [],
+      "urlSha256": "9a9236efd3d2cb2caef3f207e6adb4def50fa2f179a2dc529788e7c564850285"
+    },
+    {
+      "ids": [
+        "mg-customs-coffee-hs2022-202607"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:14:10.183898+00:00",
+      "state": "http_503",
+      "urlSha256": "9d88332c9f8730f05ac4c74a280a08f29f75f8e730b3490bd38c49f82a1b2408"
+    },
+    {
+      "ids": [
+        "cv-boe-hs2022-adoption-2025",
+        "cv-dnre-coffee-hs2022-2026",
+        "mg-customs-coffee-hs2022-202607"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:22:25.267584+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 1486528,
+      "sha256": "4026ef330517307396e50840739dd0be5b36f72f2263bf784b86733b481f4963",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "urlSha256": "9f17cdafe7d410296958730ea06a3b72ccd950cc9c2d9da30eff412c95179076"
+    },
+    {
+      "ids": [
+        "la-moci-ahtn2022-coffee",
+        "la-moci-ahtn2022-index"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:14:45.725351+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 65022,
+      "sha256": "28ebd663a3eb16673bb9f4386aaa2f132af5f46f112d2324fb926af3f727dd18",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "urlSha256": "a6f62ffe5c96819b3752ec62ddd78f42fc40c7dd6d3875c4540e23be3fd8ced4"
+    },
+    {
+      "ids": [
+        "ae-dubai-coffee-correlation-v3-3"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:22:07.069949+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 2760318,
+      "sha256": "997f1213904c073bb764d6fd497f76efa3e2c9a34e88bf5ecc06007e3c6ff040",
+      "codeHits": {
+        "090111": 20,
+        "090121": 20,
+        "090122": 20
+      },
+      "missingCodes": [],
+      "urlSha256": "adbbf1d3beb32c25ce2674a1fd557f69f47adb7a76749021f73cd914303ab651"
+    },
+    {
+      "ids": [
+        "sd-customs-published-tariff-2017-reference"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:21:22.058507+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 106272,
+      "sha256": "e0b534c97cb0597e4ed9566b1e701325f5f6e21b69860194fd1d608bc732e132",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "urlSha256": "bd3a6b777007c6301fdd3d78024e1512f5ed0edab945bdc379bf3e9b617a9f87"
+    },
+    {
+      "ids": [
+        "mg-customs-coffee-hs2022-202607"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:14:13.746020+00:00",
+      "state": "http_503",
+      "urlSha256": "c02f311be9d531cdc95efafac5f18d69ef74327f63d46bf75628db1a05ad5410"
+    },
+    {
+      "ids": [
+        "sd-customs-published-tariff-2017-reference"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:21:24.329810+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 63394,
+      "sha256": "5159d6e28fc8b874135662e80f78c5977a58ef19fc788b34b40d464872a5d61e",
+      "codeHits": {
+        "090111": 1,
+        "090121": 1,
+        "090122": 1
+      },
+      "missingCodes": [],
+      "urlSha256": "c2761393017883618d041e10190a94416dc33f7e40c240741f8a7e6637aaa542"
+    },
+    {
+      "ids": [
+        "caricom-cet-hs2022-coffee-for-vc",
+        "vc-customs-classification-coffee",
+        "vc-customs-hs2022-adoption-act21"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:21:03.285465+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 224546,
+      "sha256": "a7863d26d040cca4e917e14da26cbf227e0191aa0286c0660029b40778bbe336",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "urlSha256": "cb474d39ee86f6237eddede28fca3ef2634a7960d3fa62d0c0269ca384cbcb76"
+    },
+    {
+      "ids": [
+        "do-dga-arancel2022-official-publication"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:21:46.880812+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 88743,
+      "sha256": "a5ac8a573a04c2099fd2667906777ede7d5f3a7f0787eecc08224cb3f4023db1",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "urlSha256": "ce44658e0a9e5aa7430ba68104c59b984828ffcf93d01c03068a122f3f422641"
+    },
+    {
+      "ids": [
+        "caricom-cet-hs2022-coffee-for-vc"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:21:09.670513+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 10316182,
+      "sha256": "18e10a46d2b7f4e224a8ff15efa35616e7187d583bcb7f00ea400e35cdbac741",
+      "codeHits": {
+        "090111": 83,
+        "090121": 83,
+        "090122": 83
+      },
+      "missingCodes": [],
+      "urlSha256": "d0c07920c585ff88e91b37d3994b130e8d75b287d40f90145eb5b984c2ce6b3e"
+    },
+    {
+      "ids": [
+        "la-moci-ahtn2022-coffee"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:22:19.293637+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 38608,
+      "sha256": "9c0539b85007b36d55dd672f3090c84f882079bff893485cb2708d07ef109044",
+      "codeHits": {
+        "090111": 1,
+        "090121": 1,
+        "090122": 1
+      },
+      "missingCodes": [],
+      "urlSha256": "d13d2c0c386436975d115139c86aff499a7994e732edd9b6db7a490bd14c51d0"
+    },
+    {
+      "ids": [
+        "ae-dubai-coffee-correlation-v3-3",
+        "ae-dubai-gcc-hs2022-transition-guide"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:22:04.436896+00:00",
+      "state": "http_503",
+      "urlSha256": "da23fc58171e26b3706a0b11e74188a7bf7787895780989c317b4ac51e6fdfa0"
+    },
+    {
+      "ids": [
+        "cv-boe-hs2022-adoption-2025"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:20:53.736953+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 880564,
+      "sha256": "9aabcabad5d96f835298443beb9d8eb930d828b387b44304763816e61e9b49ff",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "urlSha256": "e7a024968412eac56931f0f23bfea28dda81952ffc6988079194868fcc287617"
+    },
+    {
+      "ids": [
+        "cv-boe-hs2022-adoption-2025",
+        "cv-dnre-coffee-hs2022-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:20:53.728722+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 1244793,
+      "sha256": "86d9bdaea0ab192befe503d6b65fd2750d4b92eda1f802fffc48c5ad7063ea83",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "urlSha256": "f0f5baf19e8fc3483ed6e45b79fcb7370d5118c68f8d24d9dcc25f716438c8fb"
+    },
+    {
+      "ids": [
+        "caricom-cet-hs2022-coffee-for-vc",
+        "vc-customs-classification-coffee",
+        "vc-customs-hs2022-adoption-act21"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:21:09.676825+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 6096795,
+      "sha256": "dbc3494a221839cdee6819517191debfe58e0d6d6b6729d3d564eacc828260da",
+      "codeHits": {
+        "090111": 27,
+        "090121": 27,
+        "090122": 27
+      },
+      "missingCodes": [],
+      "urlSha256": "f621ff196a07c369a4898c9e0244e67e23915ecf2c477c6bff55746156e68ae4"
+    },
+    {
+      "ids": [
+        "ae-dubai-coffee-correlation-v3-3"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:21:34.257855+00:00",
+      "state": "body_received",
+      "format": "pdf",
+      "size": 6040320,
+      "sha256": "2942018c8938d7cc0a74d39a60da9cf72235ca224b82602e7fdf28945ea778df",
+      "codeHits": {
+        "090111": 21,
+        "090121": 21,
+        "090122": 21
+      },
+      "missingCodes": [],
+      "urlSha256": "f969d066d44c12fb75529a98815f439bf684c1cb91e3c13b6310fe8cbff64837"
+    },
+    {
+      "ids": [
+        "cv-dnre-coffee-hs2022-2026"
+      ],
+      "expected": [
+        "090111",
+        "090121",
+        "090122"
+      ],
+      "observedAt": "2026-12-21T07:14:45.922138+00:00",
+      "state": "http_503",
+      "urlSha256": "faf95da37d04551cd26f00e6ae2dffc0e2c17b607671c3afeaa457f79eebdce5"
+    },
+    {
+      "ids": [
+        "km-customs-tariff-v2022-reference"
+      ],
+      "expected": [
+        "090111",
+        "090240",
+        "090300"
+      ],
+      "observedAt": "2026-12-21T07:21:47.911025+00:00",
+      "state": "body_received",
+      "format": "html",
+      "size": 67513,
+      "sha256": "b2c31bc5ec3c395b14b1fc1661fc6e7d4313d09299e12c4d0e26c78745051fec",
+      "codeHits": {},
+      "missingCodes": [
+        "090111",
+        "090240",
+        "090300"
+      ],
+      "urlSha256": "ff6a06caf8909a476378d06ffbd85c9b4fc5807b04b04fb3970551b96c9aaca6"
+    }
+  ],
+  "comparison": {
+    "counts": {
+      "unchanged": 23,
+      "unavailable": 10,
+      "changed": 4
+    },
+    "byUrlSha256": {
+      "03328715c3e766e57c6c0ac449f142d41af66d0e64288de1014358e8cc517b98": "unchanged",
+      "0a20de04b61468366d0b6b5690684867a4319fba1be99b7b3aeff531da81856b": "unchanged",
+      "0d0fadcc8af42186d52481aa6fcf8e34737c2566726ca0a8b472a80fb9b15bd7": "unavailable",
+      "214f128f664cdebddc4f92ec130c4fc4ce204d9f530f99bebe76bbbd0f72d351": "unavailable",
+      "257386a3affee76e7b71aefc7196a420ad0daae9d7fa653cd429dbfdffc5466b": "unchanged",
+      "2e7ecdc45eca6122587b5b68b82a4d35a8163f4fe5a27118c326e6322aa1eac3": "unchanged",
+      "3b20a741817122641a09e12ebfdbcaf2320ca88f83e97bb61effa7497440efe9": "unchanged",
+      "4609ec17f0993851b2703569783f68950d45be617ae02b5906d3db4ee4e14948": "unchanged",
+      "4b5dd01dcafd4a31c1906b4799682c88c291a8137c169fd182ab815d1d118152": "unavailable",
+      "4bc60e19a38378ae19b5394dfe412c0a3983a1f29a1e325cc9ee513fd31fb5a4": "unavailable",
+      "563f4ce9dca045cdba8aad9f28486086f5cd04b8f5646ad7914d61c3a43cc582": "unchanged",
+      "5890009db06a90a05ca553d0adb700fd24557e6dcf2cbd9f9b0decbda739fbb9": "unchanged",
+      "5fe08c00990a88bbd19cdd459bb5521f1d6f83137bbd86e435a858b6e0c3f9f8": "unchanged",
+      "6404a4036547b61efa4c1f2c54daf14eb8a15d082c29d1d8f76ac2e359fa5754": "unavailable",
+      "6a788e80e46d1f93ecb7d58ffaa67ee4b90a0dec96b22bf6510ad6f8fb6e79cd": "unchanged",
+      "6ce72b19d5d45dc6f3e636ac832129e0dbd4e8a91afb46794af49f885da49441": "unchanged",
+      "7509500b169a7e0d6829af499291e3e7b27d2773e081b997281c1d123d855f0b": "unavailable",
+      "9a4ef5367f371af196422168a49dcff4f30f085977fbe95377d9f9c879d0f749": "unchanged",
+      "9a9236efd3d2cb2caef3f207e6adb4def50fa2f179a2dc529788e7c564850285": "unchanged",
+      "9d88332c9f8730f05ac4c74a280a08f29f75f8e730b3490bd38c49f82a1b2408": "unavailable",
+      "9f17cdafe7d410296958730ea06a3b72ccd950cc9c2d9da30eff412c95179076": "unchanged",
+      "a6f62ffe5c96819b3752ec62ddd78f42fc40c7dd6d3875c4540e23be3fd8ced4": "changed",
+      "adbbf1d3beb32c25ce2674a1fd557f69f47adb7a76749021f73cd914303ab651": "unchanged",
+      "bd3a6b777007c6301fdd3d78024e1512f5ed0edab945bdc379bf3e9b617a9f87": "changed",
+      "c02f311be9d531cdc95efafac5f18d69ef74327f63d46bf75628db1a05ad5410": "unavailable",
+      "c2761393017883618d041e10190a94416dc33f7e40c240741f8a7e6637aaa542": "changed",
+      "cb474d39ee86f6237eddede28fca3ef2634a7960d3fa62d0c0269ca384cbcb76": "unchanged",
+      "ce44658e0a9e5aa7430ba68104c59b984828ffcf93d01c03068a122f3f422641": "unchanged",
+      "d0c07920c585ff88e91b37d3994b130e8d75b287d40f90145eb5b984c2ce6b3e": "unchanged",
+      "d13d2c0c386436975d115139c86aff499a7994e732edd9b6db7a490bd14c51d0": "unchanged",
+      "da23fc58171e26b3706a0b11e74188a7bf7787895780989c317b4ac51e6fdfa0": "unavailable",
+      "e7a024968412eac56931f0f23bfea28dda81952ffc6988079194868fcc287617": "unchanged",
+      "f0f5baf19e8fc3483ed6e45b79fcb7370d5118c68f8d24d9dcc25f716438c8fb": "unchanged",
+      "f621ff196a07c369a4898c9e0244e67e23915ecf2c477c6bff55746156e68ae4": "unchanged",
+      "f969d066d44c12fb75529a98815f439bf684c1cb91e3c13b6310fe8cbff64837": "unchanged",
+      "faf95da37d04551cd26f00e6ae2dffc0e2c17b607671c3afeaa457f79eebdce5": "unavailable",
+      "ff6a06caf8909a476378d06ffbd85c9b4fc5807b04b04fb3970551b96c9aaca6": "changed"
+    }
+  },
+  "ruleIds": [
+    "ae-coffee-roasted-not-decaf-hs6",
+    "ae-coffee-roasted-decaf-hs6",
+    "ae-coffee-unroasted-not-decaf-hs6",
+    "vc-coffee-roasted-not-decaf-hs6",
+    "vc-coffee-roasted-decaf-hs6",
+    "vc-coffee-unroasted-not-decaf-hs6",
+    "do-coffee-roasted-not-decaf-hs6",
+    "do-coffee-roasted-decaf-hs6",
+    "do-coffee-unroasted-not-decaf-hs6",
+    "cv-coffee-roasted-not-decaf-hs6",
+    "cv-coffee-roasted-decaf-hs6",
+    "cv-coffee-unroasted-not-decaf-hs6",
+    "mg-coffee-roasted-not-decaf-hs6",
+    "mg-coffee-roasted-decaf-hs6",
+    "mg-coffee-unroasted-not-decaf-hs6",
+    "sd-coffee-unroasted-not-decaf-hs6",
+    "sd-coffee-roasted-not-decaf-hs6",
+    "sd-coffee-roasted-decaf-hs6",
+    "km-coffee-unroasted-not-decaf-hs6",
+    "km-black-tea-over3kg-reference-hs6",
+    "km-mate-dried-leaves-reference-hs6",
+    "la-coffee-roasted-not-decaf-hs6",
+    "la-coffee-roasted-decaf-hs6",
+    "la-coffee-unroasted-not-decaf-hs6"
+  ],
+  "asOfJst": "2026-12-21",
+  "updatesReviews": false
+}

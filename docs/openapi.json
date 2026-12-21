@@ -5845,7 +5845,7 @@
     },
     "/v1/classification/products": {
       "get": {
-        "summary": "Search the dated HS2022 bilingual reference index by name, chapter or code",
+        "summary": "Search the dated HS2022 index, optionally verifying a market-specific publication number",
         "parameters": [
           {
             "name": "q",
@@ -5853,6 +5853,19 @@
             "schema": {
               "type": "string",
               "maxLength": 100
+            }
+          },
+          {
+            "name": "market",
+            "in": "query",
+            "description": "Required to look up published JP (9), US (8/10) or GB (10) digit numbers. UK IDs include hierarchy nodes. No determination of declarability.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "JP",
+                "US",
+                "GB"
+              ]
             }
           },
           {
@@ -6005,6 +6018,35 @@
                           "sourceUrl": {
                             "type": "string",
                             "format": "uri"
+                          },
+                          "publication": {
+                            "type": "object",
+                            "required": [
+                              "market",
+                              "numbers",
+                              "url"
+                            ],
+                            "properties": {
+                              "market": {
+                                "enum": [
+                                  "JP",
+                                  "US",
+                                  "GB"
+                                ]
+                              },
+                              "numbers": {
+                                "type": "array",
+                                "items": {
+                                  "type": "string",
+                                  "pattern": "^[0-9]{8,10}$"
+                                }
+                              },
+                              "url": {
+                                "type": "string",
+                                "format": "uri"
+                              }
+                            },
+                            "additionalProperties": false
                           }
                         },
                         "additionalProperties": false
